@@ -1,0 +1,7 @@
+.lake/
+.elan/
+__pycache__/
+*.pyc
+Verification/local/
+sources/
+*.pdf
