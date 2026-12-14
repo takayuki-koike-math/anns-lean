@@ -8,6 +8,6 @@ See the [report](../Verification/v0.49.0-2026-12-14.json), [build](../Verificati
 
 ## Source snapshot
 
-The original ZIP has SHA-256 c80abd8ca3389e0670e9f4a5f311035a5ee6a31cae14d4bd563693d53bdc66cd. All 2,841 files in the original hash table matched before publication preparation. Git normalizes CRLF line endings to LF, affecting 31 Lean files and one JSON file. The mathematical source text, toolchain and dependency versions are preserved. Documentation, citation metadata, search files and CI configuration are maintained separately. Only the verification records for v0.49.0 are included.
+The original ZIP has SHA-256 c80abd8ca3389e0670e9f4a5f311035a5ee6a31cae14d4bd563693d53bdc66cd. All 2,841 files in the original hash table matched before publication preparation. Git normalizes CRLF line endings to LF, affecting 31 Lean files and one JSON file. The mathematical source text, toolchain and dependency versions are preserved. Documentation, license and citation metadata, index generators, search files and CI configuration are maintained separately. Only the verification records for v0.49.0 are included.
 
 The original report covers the local snapshot. It does not certify the packaging changes or a fresh GitHub build.

@@ -4,7 +4,7 @@ The signed double-sum cancellation in [ManifoldChainComplex.lean](../ANNS/Chapte
 
 Copyright (c) 2021 Joël Riou. All rights reserved. Upstream authors: Joël Riou, Adam Topaz, Johan Commelin. The adapted portion is licensed under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). It has been changed from a categorical simplicial-object statement to an additive-group finite-sum lemma and applied to the concrete smooth face chains.
 
-This notice and the included third-party license do not choose a license for the rest of this project or for the ANNS source text. The project-wide proposed license remains [LICENSE.proposed](../LICENSE.proposed), subject to the existing [publication preparation](PUBLICATION.md).
+The [project license](../LICENSE) covers ANNS Lean software. The lecture notes and other reference texts are separate.
 
 ## Selected AxiomMath/Stacks proof adaptations
 
@@ -14,4 +14,4 @@ This notice and the included third-party license do not choose a license for the
 
 Both are from AxiomMath/Stacks commit `0fda22615cc667db43a1f335ab21abba659c976e`, licensed by that repository under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). Upstream attribution is to the AxiomMath/Stacks project and its contributors; these source files carry no additional per-file author/copyright notice. The repository LICENSE blob is `261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64`; no root NOTICE file was returned at this commit.
 
-ANNS modifications on 2026-12-08: selected only the required declarations, split the modules, changed namespaces/imports, removed Stacks registration attributes, exposed the colimit-preservation instance and checked the proofs against ANNS's fixed mathlib. The whole Stacks repository is not imported. These third-party portions retain Apache-2.0; the project-wide license decision remains separate. [Source and validation record](CHAPTER_II_REUSE_SOURCES.json).
+ANNS modifications on 2026-12-08: selected only the required declarations, split the modules, changed namespaces/imports, removed Stacks registration attributes, exposed the colimit-preservation instance and checked the proofs against ANNS's fixed mathlib. The whole Stacks repository is not imported. These third-party portions retain their original Apache-2.0 notices. [Source and validation record](CHAPTER_II_REUSE_SOURCES.json).

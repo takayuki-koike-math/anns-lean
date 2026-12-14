@@ -6,6 +6,8 @@
 
 [使い方と適用範囲](CHAPTER_I.md) ・ [全章の索引](THEOREM_INDEX.md)
 
+[English](CHAPTER_I_LOOKUP.en.md)
+
 ## §1
 
 | ANNS | 内容 | 本文 | Appendix | 宣言の例 |

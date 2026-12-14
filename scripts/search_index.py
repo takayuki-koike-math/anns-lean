@@ -13,6 +13,8 @@ def read(name):
 
 def render():
     labels, preferred = read("chapter-i-ja"), read("entrypoints")
+    english = read("chapter-i-en")
+    assert set(english) == set(labels) and all(english.values())
     rows = []
     for r in read("catalog"):
         if r["chapter"] != "I":
@@ -24,7 +26,7 @@ def render():
         locations = [[name, by_name[name]["module"], by_name[name]["file"], by_name[name]["line"]]
                      for name in names]
         solution = r.get("appendix_solution") or {}
-        rows.append(dict(id=key, ja=labels[key], title=r["title"], kind=r["kind"],
+        rows.append(dict(id=key, ja=labels[key], en=english[key], title=r["title"], kind=r["kind"],
                          status=r["status"], scope=r["scope"], page=r["printed_page"],
                          pdf=r["pdf_page"], appendix=solution.get("pdf_page"),
                          ap=solution.get("printed_page"), loc=locations))

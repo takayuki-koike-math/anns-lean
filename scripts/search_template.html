@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
-<title>ANNS Lean · Chapter I | 定理・演習索引</title>
+<title>ANNS Lean · Chapter I index</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#142f35;font:16px/1.65 system-ui,sans-serif}
 header{background:#12373c;color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px}header a{color:#fff}strong{font:26px Georgia,serif}
@@ -15,12 +15,27 @@ article{min-width:0;overflow-wrap:anywhere;background:white;padding:clamp(16px,3
 pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#ebfaf6;background:#12373c;padding:16px;border-radius:6px;font-size:14px}
 p{margin:8px 0 16px}article button{margin:4px 8px 4px 0;font-size:14px}#status{display:block}
 @media(max-width:760px){main{display:block;padding:0 14px;margin:14px auto}nav{max-height:175px}header{font-size:13px}strong{font-size:21px}}
+
+header{flex-wrap:wrap;gap:8px 20px}
+#book{margin-left:auto;font-size:14px}
+#lang{display:flex;background:#0b282b;border-radius:8px;padding:3px}
+#lang button{font-size:14px;border:none;background:transparent;padding:5px 12px}
+#lang button[aria-pressed=true]{background:#fff;color:#12373c}
+#note{font-size:14px;line-height:1.55;margin:14px 0;color:#38585b}
+#counts{display:flex;align-items:center;justify-content:space-between}
+#results{max-height:calc(100dvh - 388px);min-height:180px}
+#detail p:last-child{color:#446566;font-size:14px;margin-bottom:0}
+#detail h1{text-wrap:balance}
+@media(max-width:760px){header{padding:12px 14px}#book{order:3;margin:0;width:100%}#results{max-height:160px;min-height:0}#note{font-size:13px}#lang button{padding:5px 8px}}
 </style></head>
-<body><header><div><strong>ANNS Lean</strong>　v0.49.0</div><a href="https://tkoike.com/lecture/komaba2026/#notes">講義ノート · ANNS v1.2</a></header>
-<main><aside><label for="q">Chapter I　番号・用語・宣言名 / Find</label>
-<input type="search" id="q" placeholder="I.9.3, 劣調和, harmonic">
-<select id="filter" aria-label="Status"><option value="">すべて / All</option><option value="proved">証明済み / Proved</option><option value="definition">定義・記号 / Definition</option></select>
-<small id="count" aria-live="polite"></small><nav aria-label="Results" id="results"></nav></aside>
+<body><header><div><strong>ANNS Lean</strong>　v0.49.0</div>
+<a id="book" href="https://tkoike.com/lecture/komaba2026/?lang=en#notes">Lecture notes · ANNS v1.2</a>
+<div id="lang" role="group" aria-label="Language / 言語"><button id="en" lang="en">English</button><button id="ja" lang="ja">日本語</button></div></header>
+<main><aside><label for="q" id="label"></label>
+<input type="search" id="q">
+<div id="counts"><select id="filter" aria-describedby="note"><option value=""></option><option value="proved"></option><option value="definition"></option></select>
+<small id="count" aria-live="polite"></small></div>
+<p id="note"></p><nav id="results"></nav></aside>
 <article id="detail"></article></main>
 <script type="application/json" id="data">@ROWS@</script><script>
 'use strict';
@@ -34,43 +49,65 @@ function add(parent,tag,text,url){
  parent.append(e);return e
 }
 let selected=location.hash.slice(1)||'I.9.3';
+let lang=new URL(location.href).searchParams.get('lang')==='ja'?'ja':'en';
+const tr=(en,ja)=>lang==='ja'?ja:en;
+const kind=r=>tr(r.kind,{'Theorem':'定理','Lemma':'補題','Proposition':'命題','Corollary':'系','Remark':'注意','Example':'例','Definition':'定義','Exercise':'章末問題','Mini-Exercise':'小演習'}[r.kind]);
+const label=status=>status==='proved'?tr('Lean-checked','Lean検証済み'):tr('Definition / notation','定義・記号');
+function language(next){
+ lang=next;
+ document.documentElement.lang=lang;
+ document.title='ANNS Lean · '+tr('Chapter I index','第I章 定理・演習索引');
+ const url=new URL(location.href);
+ if(next==='ja')url.searchParams.set('lang','ja');else url.searchParams.delete('lang');
+ if(url.href!==location.href)history.replaceState(null,'',url);
+ for(const name of ['en','ja'])$(name).setAttribute('aria-pressed',String(lang===name));
+ $('book').textContent=tr('Lecture notes','講義ノート')+' · ANNS v1.2';
+ $('book').href='https://tkoike.com/lecture/komaba2026/?lang='+lang+'#notes';
+ $('q').placeholder=tr('I.9.3, subharmonic, harmonic_lower_bound','I.9.3、劣調和、harmonic_lower_bound');
+ $('label').textContent=tr('Chapter I · Number, topic or declaration','第I章　番号・用語・宣言名');
+ $('filter').setAttribute('aria-label',tr('Formalization status','形式化の状況'));
+ for(const opt of $('filter').options)opt.textContent=opt.value?label(opt.value):tr('All entries','すべて');
+ $('results').setAttribute('aria-label',tr('Results','検索結果'));
+ $('note').textContent=tr('Lean-checked means Lean verified a proof of the formal statement. Its correspondence with the notes requires separate review.','「Lean検証済み」は、Lean 上の命題に対する証明が検査を通ったことを示します。原文との対応は別途確認が必要です。');
+ search();
+}
 function show(r){
  const d=$('detail');d.replaceChildren();
- if(!r){add(d,'p','該当項目がありません / No matches');return}
+ if(!r){add(d,'p',tr('No matches','該当項目がありません'));return}
  selected=r.id;
  if(location.hash!=='#'+r.id)history.replaceState(null,'','#'+r.id);
  for(const el of $('results').children)el.setAttribute('aria-current',String(el.dataset.key===r.id));
- add(d,'small',r.kind+' '+r.id+'　·　'+(r.status==='proved'?'証明済み / Proved':'定義・記号 / Definition'));
- add(d,'h1',r.ja);
- if(r.title)add(d,'p',r.title);
+ add(d,'small',kind(r)+' '+r.id+'　·　'+label(r.status));
+ add(d,'h1',r[lang]);
  add(d,'a','ANNS p. '+r.page,pdf+r.pdf);
- if(r.appendix){d.append('　');add(d,'a','Appendix p. '+r.ap,pdf+r.appendix)}
- add(d,'h2','仮定と結論 / Scope');add(d,'p',r.scope);
+ if(r.appendix){d.append('　');add(d,'a',tr('Appendix p. ','付録 p. ')+r.ap,pdf+r.appendix)}
+ add(d,'h2',tr('Scope of the formalization','形式化の範囲（英文）'));add(d,'p',r.scope).lang='en';
  const snippet=[...new Set(r.loc.map(x=>'import '+x[1])),'',...r.loc.map(x=>'#check '+x[0])].join('\n');
  function copy(label,text){
   add(d,'button',label).onclick=async()=>{
-   try{await navigator.clipboard.writeText(text);$('status').textContent='コピー済み / Copied'}
-   catch{const t=add(d,'textarea',text);t.select();$('status').textContent='Ctrl+C でコピー / Copy selection'}
+   try{await navigator.clipboard.writeText(text);$('status').textContent=tr('Copied','コピーしました')}
+   catch{const t=add(d,'textarea',text);t.select();$('status').textContent=tr('Copy the selection','選択部分をコピーしてください')}
   }
  }
- copy('Lean コードをコピー / Copy',snippet);
- copy('引用例 / Cite','ANNS v1.2, '+r.id+', p. '+r.page+' · ANNS Lean v0.49.0 · '+r.loc[0][0]);
+ copy(tr('Copy Lean code','Lean コードをコピー'),snippet);
+ copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.49.0, ANNS v1.2, '+r.id+', p. '+r.page+' · '+r.loc[0][0]);
  add(d,'small','').id='status';$('status').setAttribute('aria-live','polite');
- add(d,'pre',snippet);add(d,'h2','証明と定義 / Source on GitHub');
+ add(d,'pre',snippet);add(d,'h2',tr('Source on GitHub','証明と定義（GitHub）'));
  for(const [name,,file,line] of r.loc)add(add(d,'div',''),'a',name,src+file+'#L'+line);
- add(d,'p','').append('GitHub のリンクは main を開きます。引用時にはコミットIDも併記してください。 Cite the commit you used.');
+ add(d,'p','').append(tr('Headings summarize the topics for this index. Source links open main. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は main です。引用時にはコミットIDも併記してください。'));
 }
 function search(){
  const query=norm($('q').value),filter=$('filter').value;
- const hits=rows.filter(r=>(!filter||filter===r.status)&&norm([r.id,r.ja,r.title,r.scope,...r.loc.map(x=>x[0])].join(' ')).includes(query));
+ const hits=rows.filter(r=>(!filter||filter===r.status)&&norm([r.id,r.ja,r.en,r.title,r.scope,...r.loc.map(x=>x[0])].join(' ')).includes(query));
  const list=$('results');list.replaceChildren();$('count').textContent=hits.length+' / 243';
  for(const r of hits){
-  const b=add(list,'button','');b.dataset.key=r.id;add(b,'small',r.id+' · '+r.kind);add(b,'div',r.ja);b.onclick=()=>show(r)
+  const b=add(list,'button','');b.dataset.key=r.id;add(b,'small',r.id+' · '+kind(r));add(b,'div',r[lang]);b.onclick=()=>show(r)
  }
  show(hits.find(r=>norm(r.id)===query)||hits.find(r=>r.id===selected)||hits[0]);
  const active=list.querySelector('[aria-current=true]');if(active)list.scrollTop=active.offsetTop-list.children[0].offsetTop;
 }
 $('q').oninput=search;$('filter').onchange=search;
 window.onhashchange=()=>{selected=location.hash.slice(1);$('q').value='';$('filter').value='';search()};
-search();
+$('en').onclick=()=>language('en');$('ja').onclick=()=>language('ja');
+language(lang);
 </script></body></html>

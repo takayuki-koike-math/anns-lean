@@ -2,11 +2,11 @@
 
 Find a Lean 4 proof by its number in Takayuki Koike’s [*Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces*](https://tkoike.com/lecture/komaba2026/?lang=en#notes) (ANNS, v1.2).
 
-[日本語](README.ja.md) · [Chapter I by number](docs/CHAPTER_I_LOOKUP.md) · [Search in your browser](#search) · [Assumptions](docs/ASSUMPTIONS.md) · [Verification](docs/VERIFICATION.md)
+[日本語](README.ja.md) · [Chapter I by number](docs/CHAPTER_I_LOOKUP.en.md) · [Search in your browser](#search) · [Assumptions](docs/ASSUMPTIONS.md) · [Verification](docs/VERIFICATION.md)
 
 ## Chapter I
 
-The v0.49.0 snapshot covers **236 numbered entries and 7 end exercises**. Of these 243 entries, 230 are recorded as proved and 13 are definitions or conventions. The count includes all 77 mini-exercises. Coverage is by numbered statement under its documented hypotheses. It does not extend to every unnumbered claim or every proof in the notes.
+The v0.49.0 snapshot covers **236 numbered entries and 7 end exercises**. Of these 243 entries, 230 have proofs checked by Lean and 13 are definitions or conventions. The count includes all 77 mini-exercises. Coverage is by numbered statement under its documented hypotheses. It does not extend to every unnumbered claim or every proof in the notes.
 
 | ANNS | Topic | Checked example |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ import ANNS.ChapterI.PositiveHarmonic
 
 ## Search
 
-Open the [numbered table](docs/CHAPTER_I_LOOKUP.md) and use your browser’s Find command. For interactive search, download [the standalone index](docs/search.html) with GitHub’s **Download raw file** button and open it locally. Search by number, topic or Lean name. The index works offline. Links to the PDF and GitHub require a connection.
+Open the [numbered table](docs/CHAPTER_I_LOOKUP.en.md) and use your browser’s Find command. For interactive search, download [the standalone index](docs/search.html) with GitHub’s **Download raw file** button and open it locally. The index opens in English. Select **日本語** to switch languages. Search by number, English or Japanese topic, or Lean name. The index works offline. Links to the PDF and GitHub require a connection.
 
 From a checkout with Python 3.11 or later, run the following commands to get the hypotheses, the source lines or a short Lean snippet.
 
@@ -55,8 +55,16 @@ git = "https://github.com/takayuki-koike-math/anns-lean.git"
 rev = "<full commit ID>"
 ```
 
-## Provenance and citation
+## About this project
 
-Takayuki Koike wrote ANNS. OpenAI Codex generated the Lean code using the notes, their references and the author's guidance. Formalization sometimes supplies additional arguments or uses another proof. Lean checks the formal statements. Correspondence with the intended mathematics requires separate review. Please report discrepancies with the ANNS number and the Lean declaration.
+Takayuki Koike, the author of ANNS, initiated and directed this project. OpenAI Codex generated the Lean code using the lecture notes, their references and Koike’s guidance. The notes often gave enough detail for Codex to proceed without further instructions for individual proofs.
 
-Cite ANNS v1.2, the item number, the ANNS Lean snapshot and commit, and the full declaration name. See [citation metadata](CITATION.cff), [contributing](CONTRIBUTING.md) and [third-party notices](docs/THIRD_PARTY_NOTICES.md). The project license is pending. The notes and reference PDFs are distributed separately.
+At the time of this snapshot, Koike could not yet read Lean code independently and relied on explanations from Codex to understand the formal statements, proofs and verification results.
+
+**Lean-checked** means Lean verified a proof of the formal statement. Its correspondence with the notes requires separate review. Some proofs use additional arguments or follow a different route. Please report discrepancies with the ANNS number and Lean declaration.
+
+## Citation and license
+
+Takayuki Koike, *ANNS Lean*, v0.49.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+
+Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

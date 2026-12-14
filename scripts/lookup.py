@@ -9,6 +9,9 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 
 
+from build_index import status_label
+
+
 def main():
     # JSON and mathematical symbols must also work when Windows redirects stdout.
     if hasattr(sys.stdout, 'reconfigure'):
@@ -23,13 +26,14 @@ def main():
     args = parser.parse_args()
     rows = json.loads((ROOT/'docs/catalog.json').read_text(encoding='utf-8'))
     labels = json.loads((ROOT/'docs/chapter-i-ja.json').read_text(encoding='utf-8'))
+    english = json.loads((ROOT/'docs/chapter-i-en.json').read_text(encoding='utf-8'))
     query = args.query.casefold().strip().removeprefix('anns ').rstrip('.')
     query = re.sub(r'^(?:mini[ -]exercise|lemma|theorem|remark|corollary|example|definition|proposition)\s+(?=i{1,3}\.)', '', query)
     match = re.fullmatch(r'exercise\s+(i{1,3})\.(\d+)', query)
     if match:
         query = f'{match[1]}.ex.{match[2]}'
     exact = [r for r in rows if r['id'].casefold() == query]
-    found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), r['scope'], *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
+    found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
     if args.status:
         found = [r for r in found if r['status'] == args.status]
     if args.lean:
@@ -43,7 +47,7 @@ def main():
             parser.error(f"{row['id']} has no Lean declarations in this package")
         for module in dict.fromkeys(by_name[name]['module'] for name in names):
             print('import ' + module)
-        print(f"\n-- ANNS {row['id']} [{row['status']}]")
+        print(f"\n-- ANNS {row['id']} [{status_label(row['status'])}]")
         if row['remaining']:
             for line in row['remaining'].splitlines():
                 print('-- Remaining work: ' + line)
@@ -54,9 +58,9 @@ def main():
     else:
         for row in found:
             label = row.get('display_id', f'{row["kind"]} {row["id"]}')
-            print(f'{label}  [{row["status"]}]  ANNS p.{row["printed_page"]} / PDF {row["pdf_page"]}')
+            print(f'{label}  [{status_label(row["status"])}]  ANNS p.{row["printed_page"]} / PDF {row["pdf_page"]}')
             if row['id'] in labels:
-                print('  '+labels[row['id']])
+                print('  '+english[row['id']]+' / '+labels[row['id']])
             if row['title']:
                 print('  '+row['title'])
             if solution := row.get('appendix_solution'):
