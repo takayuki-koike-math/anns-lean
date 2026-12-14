@@ -1,0 +1,1433 @@
+{
+  "I.8.1": [
+    "ANNS.SmoothSlices.regular_fiber"
+  ],
+  "I.8.3": [
+    "ANNS.NormalGeometry.integral_iff_geodesic"
+  ],
+  "I.8.4": [
+    "ANNS.NormalTube.tubular_neighborhood"
+  ],
+  "I.8.5": [
+    "ANNS.OrthogonalSplitting.split_surjection"
+  ],
+  "I.8.6": [
+    "ANNS.NormalGeometry.exponential",
+    "ANNS.NormalGeometry.vertical_horizontal_derivative"
+  ],
+  "I.8.7": [
+    "ANNS.Ehresmann.trivialization"
+  ],
+  "I.8.9": [
+    "ANNS.CircleHeight.critical",
+    "ANNS.CircleHeight.interval",
+    "ANNS.CircleHeight.attach_quotient"
+  ],
+  "I.8.11": [
+    "ANNS.TorusHeight.embedded_torus",
+    "ANNS.TorusHeight.critical_points",
+    "ANNS.TorusHeight.four_indices",
+    "ANNS.TorusHeight.capDisk",
+    "ANNS.TorusHeight.annulus",
+    "ANNS.TorusHeight.topDisk",
+    "ANNS.TorusHeight.square_quotient",
+    "ANNS.TorusHeight.partition",
+    "ANNS.TorusHeight.disjoint_cells",
+    "ANNS.TorusHeight.regularInterior",
+    "ANNS.TorusHeight.Attach.decomposition",
+    "ANNS.TorusHeight.Attach.firstHandle",
+    "ANNS.TorusHeight.Attach.secondHandle",
+    "ANNS.TorusHeight.Attach.lastHandle",
+    "ANNS.TorusHeight.Attach.smooth_second"
+  ],
+  "I.8.12": [
+    "ANNS.RelativeSmoothing.whitney"
+  ],
+  "I.8.13": [
+    "ANNS.RelativeSmoothing.smooth_homotopy"
+  ],
+  "I.8.42": [
+    "ANNS.FlatMaps.homotopy_invariance"
+  ],
+  "I.8.46": [
+    "ANNS.FlatMaps.cylinderEquiv",
+    "ANNS.FlatCylinder.compactCylinderEquiv"
+  ],
+  "I.8.49": [
+    "ANNS.NativeFixedIntegration.PoincareHypotheses",
+    "ANNS.NativeFixedIntegration.poincareEquiv",
+    "ANNS.NativeFixedIntegration.poincareEquiv_integral",
+    "ANNS.NativeFixedIntegration.poincare_finrank",
+    "ANNS.NativeFixedIntegration.openPoincarePairing_bijective",
+    "ANNS.NativeFixedIntegration.ordinary_primitive_iff_integrals_zero",
+    "ANNS.NativeFixedIntegration.compact_primitive_iff_integrals_zero",
+    "ANNS.NativeFixedIntegration.poincareStrongGeneral",
+    "ANNS.NativeFixedIntegration.poincareStrongGeneral_integral",
+    "ANNS.NativeFixedIntegration.ordinary_hausdorff",
+    "ANNS.NativeFixedIntegration.compactSupport_countable_basis"
+  ],
+  "I.8.53": [
+    "ANNS.NativeFixedIntegration.ordinaryGeometricIntegrationEquiv",
+    "ANNS.NativeFixedIntegration.compactSupportIntegrationEquiv",
+    "ANNS.NativeFixedIntegration.compactSupportIntegrationEquiv_integral",
+    "ANNS.NativeFixedIntegration.supportedIntegrationEquiv_unique",
+    "ANNS.NativeFixedIntegration.four_groups_finite",
+    "ANNS.NativeFixedIntegration.supportedRegularLM",
+    "ANNS.NativeFixedIntegration.supportedRegular_d",
+    "ANNS.NativeFixedIntegration.supportedIntegrationGeneral",
+    "ANNS.NativeFixedIntegration.supportedIntegrationGeneral_classOf",
+    "ANNS.NativeFixedIntegration.compactSupportIntegrationEquiv_classOf"
+  ],
+  "I.8.54": [
+    "ANNS.FlatPrimalPeriods.ordinaryPeriodEquiv"
+  ],
+  "I.8.56": [
+    "ANNS.Hypersurface.NormalFrame.separation"
+  ],
+  "I.8.58": [
+    "ANNS.Hypersurface.plane_separation"
+  ],
+  "I.8.63": [
+    "ANNS.Hodge.flat_of_parallel",
+    "ANNS.Hodge.complete_derivative_density",
+    "ANNS.Hodge.complete_delta_density",
+    "ANNS.Hodge.complete_joint_density",
+    "ANNS.Hodge.complete_maximal_adjoint",
+    "ANNS.Hodge.complete_maximal_adjoint_dual",
+    "ANNS.Hodge.complete_maximal_pairing",
+    "ANNS.Hodge.complete_weak_energy",
+    "ANNS.Hodge.complete_weak_energy_zero"
+  ],
+  "I.8.65": [
+    "ANNS.Carleman.ball_principle",
+    "ANNS.SmoothBundle.CoordinateCover.unique_continuation",
+    "ANNS.SmoothBundle.CoordinateCover.unique_of_eq_on_open",
+    "ANNS.Hodge.harmonic_unique"
+  ],
+  "I.8.66": [
+    "ANNS.GreeneWu.embedding",
+    "ANNS.GreeneWu.scalar_embedding",
+    "ANNS.GreeneWu.FlatLine.harmonic_scalar",
+    "ANNS.GreeneWu.Beltrami.harmonic_coordinates",
+    "ANNS.GreeneWu.FlatLine.runge",
+    "ANNS.GreeneWu.FlatLine.laplace_real",
+    "ANNS.GreeneWu.Beltrami.harmonic_chart",
+    "ANNS.GreeneWu.Beltrami.runge",
+    "ANNS.GreeneWu.colours",
+    "ANNS.GreeneWu.FlatLine.laplace_complex"
+  ],
+  "I.8.67": [
+    "ANNS.SmoothSlices.holonomy_identity"
+  ],
+  "I.8.68": [
+    "ANNS.CousinData.Cocycle.fixed_horizontal_leaf",
+    "ANNS.CousinData.Cocycle.coordinate_holonomy"
+  ],
+  "I.9.1": [
+    "ANNS.AnnularCauchy.laurent"
+  ],
+  "I.Ex.1": [
+    "ANNS.RootContinuity.Rouche.lemma_1_3_rouche",
+    "ANNS.RootContinuity.Rouche.viaDisks_continuous"
+  ],
+  "I.Ex.6": [
+    "ANNS.SphereDifference.constant_cokernel",
+    "ANNS.SphereDifference.hol_cokernel",
+    "ANNS.SphereDifference.smooth_cokernel"
+  ],
+  "I.8.22": [
+    "ANNS.BundleConnection.admits_connection",
+    "ANNS.BundleConnection.smoothConnection",
+    "ANNS.BundleConnection.mixed_gauge",
+    "ANNS.BundleConnection.sectionD_change_atlas",
+    "ANNS.BundleConnection.dual_sectionD_change_atlas",
+    "ANNS.BundleConnection.changeConnection",
+    "ANNS.BundleConnection.changeConnection_unique",
+    "ANNS.BundleConnection.sectionD_changeConnection",
+    "ANNS.BundleConnection.dual_sectionD_changeConnection",
+    "ANNS.EmbeddedBoundary.Atlas.stokes",
+    "ANNS.EmbeddedBoundary.Atlas.boundary_eq",
+    "ANNS.EmbeddedBoundary.Atlas.current_stokes",
+    "ANNS.ManifoldFormMaps.currentWedge_anns",
+    "ANNS.BundleConnection.currentAction_regular"
+  ],
+  "I.8.29": [
+    "ANNS.SmoothBundle.CoordinateCover.IsElliptic",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_apriori",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_apriori_completed",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_realization_closed"
+  ],
+  "I.8.30": [
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_regular",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_regular_all",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_smoothRegularity"
+  ],
+  "I.8.31": [
+    "ANNS.CompactSobolev.rellich",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_finite_kernel",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_kernel_eq",
+    "ANNS.SmoothBundle.CoordinateCover.ellipticKernelEquiv"
+  ],
+  "I.8.32": [
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_closedRange",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_compactGreen",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_smoothRange",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_selfAdjoint",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_decomposition"
+  ],
+  "I.8.33": [
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_domain_complement",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_complement"
+  ],
+  "I.8.34": [
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_formal_spectralGap",
+    "ANNS.SmoothBundle.CoordinateCover.smooth_kernel_complement_closed"
+  ],
+  "I.8.35": [
+    "ANNS.SmoothBundle.CoordinateCover.riemannianVolume_spec",
+    "ANNS.SmoothBundle.CoordinateCover.riemannianVolume_unique",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_geometric_selfAdjoint",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_geometric_decomposition"
+  ],
+  "I.8.36": [
+    "ANNS.SmoothBundle.CoordinateCover.IsStronglyElliptic",
+    "ANNS.SmoothBundle.CoordinateCover.garding",
+    "ANNS.SmoothBundle.CoordinateCover.garding_of_positive"
+  ],
+  "I.8.40": [
+    "ANNS.SmoothBundle.CoordinateCover.DistributionAction",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_distribution_regular",
+    "ANNS.SmoothBundle.CoordinateCover.elliptic_distribution_kernel",
+    "ANNS.EllipticLocal.distribution_chart"
+  ],
+  "I.8.60": [
+    "ANNS.Hodge.laplacian",
+    "ANNS.Hodge.laplacian_symbol",
+    "ANNS.Hodge.laplacian_strong",
+    "ANNS.Hodge.laplacian_elliptic"
+  ],
+  "I.8.61": [
+    "ANNS.Hodge.paired_dagger",
+    "ANNS.Hodge.dagger_unique",
+    "ANNS.Hodge.energy_zero",
+    "ANNS.Hodge.energy",
+    "ANNS.Hodge.harmonic_zero_iff",
+    "ANNS.Hodge.harmonic_iff"
+  ],
+  "I.Ex.2": [
+    "ANNS.ChapterI.exercise_2",
+    "ANNS.OrderedEigenvalues.relativeEigenvalues_roots"
+  ],
+  "I.Ex.3": [
+    "ANNS.ChapterI.exercise_3",
+    "ANNS.ChapterI.exercise_3_counterexample"
+  ],
+  "I.Ex.4": [
+    "ANNS.ChapterI.exercise_4_i",
+    "ANNS.ChapterI.exercise_4_ii",
+    "ANNS.ChapterI.exercise_4_iii"
+  ],
+  "I.Ex.5": [
+    "ANNS.SpherePointCurrents.exists_primitive_iff",
+    "ANNS.SpherePointCurrents.integer_exists_primitive_iff",
+    "ANNS.SpherePointCurrents.primitive_solution"
+  ],
+  "I.Ex.7": [
+    "ANNS.HolomorphicFunctionRing.not_noetherian"
+  ],
+  "I.8.2": [
+    "ANNS.ChapterI.proposition_8_2",
+    "ANNS.ChapterI.proposition_8_2_compact",
+    "ANNS.ManifoldLocalFlows.glued_isFlow"
+  ],
+  "I.8.8": [
+    "ANNS.ChapterI.lemma_8_8",
+    "ANNS.ManifoldLocalFlows.IsFlow.affine_coordinate"
+  ],
+  "I.8.10": [
+    "ANNS.HessianCoordinateChange.matrix_congruent",
+    "ANNS.HessianCoordinateChange.inertia_invariant",
+    "ANNS.HessianCoordinateChange.pullback_at_critical"
+  ],
+  "I.8.14": [
+    "ANNS.SmoothBundle.CoordinateCover.sectionEquiv",
+    "ANNS.SmoothBundle.CoordinateCover.changeCover",
+    "ANNS.SmoothBundle.CoordinateCover.changeCover_preserves_section",
+    "ANNS.SmoothBundle.CoordinateCover.frechet"
+  ],
+  "I.8.15": [
+    "ANNS.SmoothBundle.CoordinateCover.measurableGluingEquiv",
+    "ANNS.SmoothBundle.CoordinateCover.locallyLpGluingEquiv",
+    "ANNS.SmoothBundle.CoordinateCover.measurableChangeCover_mem_locallyLp_iff",
+    "ANNS.HermitianMetric.ContinuousMetric.localLp_metricNorm_iff"
+  ],
+  "I.8.16": [
+    "ANNS.SmoothBundle.CoordinateCover.testSpace_continuous_iff",
+    "ANNS.SmoothBundle.CoordinateCover.testSpace_bounded_iff",
+    "ANNS.SmoothBundle.CoordinateCover.testSpace_complete",
+    "ANNS.SmoothBundle.CoordinateCover.testSpaceOnCompactEquiv"
+  ],
+  "I.8.17": [
+    "ANNS.SmoothBundle.CoordinateCover.withCoordinateSeminorms",
+    "ANNS.SmoothBundle.CoordinateCover.finiteCM_choice_bound",
+    "ANNS.SmoothBundle.CoordinateCover.supported_withFiniteCMseminorms",
+    "ANNS.SmoothBundle.CoordinateCover.supported_finiteCM_bounded_iff"
+  ],
+  "I.8.18": [
+    "ANNS.SmoothBundle.CoordinateCover.radonCurrent",
+    "ANNS.SmoothBundle.CoordinateCover.measureCurrent_apply",
+    "ANNS.SmoothBundle.CoordinateCover.measureCurrent_changeCover"
+  ],
+  "I.8.19": [
+    "ANNS.OrientedAtlasIntegral.integral",
+    "ANNS.OrientedAtlasIntegral.integral_change_cover",
+    "ANNS.ExteriorPairing.pairedAtlasIntegral_support_independent",
+    "ANNS.ExteriorPairing.localL1FormCurrent_injective"
+  ],
+  "I.8.20": [
+    "ANNS.ManifoldSimplexCurrents.current",
+    "ANNS.ManifoldSimplexCurrents.current_apply",
+    "ANNS.ManifoldSimplexCurrents.current_eq_pullbackIntegral",
+    "ANNS.ManifoldSimplexCurrents.current_reparametrize_negative"
+  ],
+  "I.8.21": [
+    "ANNS.ManifoldPullback.properCurrent",
+    "ANNS.ManifoldPullback.properCurrent_apply",
+    "ANNS.ManifoldPullback.properCurrent_change_source_cover",
+    "ANNS.ManifoldPullback.properCurrent_change_target_cover"
+  ],
+  "I.8.23": [
+    "ANNS.SmoothBundle.CoordinateCover.sobolevChoiceEquiv",
+    "ANNS.SmoothBundle.CoordinateCover.sobolevChoiceEquiv_inclusion",
+    "ANNS.SmoothBundle.CoordinateCover.metricChoiceEquiv",
+    "ANNS.SmoothBundle.CoordinateCover.metricChangeEquiv"
+  ],
+  "I.8.24": [
+    "ANNS.WeightedL2.weight_smooth",
+    "ANNS.WeightedL2.weight_integrable",
+    "ANNS.WeightedL2.weightedL2_ne_L2"
+  ],
+  "I.8.25": [
+    "ANNS.CircleStandard.chartFourierEquiv",
+    "ANNS.CircleStandard.chartPeriodicEquiv",
+    "ANNS.CircleStandard.sobolevCircleL2_mem_range_iff",
+    "ANNS.CircleStandard.sobolevContinuousRepresentative_injective"
+  ],
+  "I.8.26": [
+    "ANNS.SmoothBundle.CoordinateCover.DifferentialOperator",
+    "ANNS.SmoothBundle.CoordinateCover.principalSymbol",
+    "ANNS.SmoothBundle.CoordinateCover.principalSymbol_cover_independent",
+    "ANNS.SmoothBundle.CoordinateCover.principalSymbol_homogeneous",
+    "ANNS.SmoothBundle.CoordinateCover.differentialOperator_continuous"
+  ],
+  "I.8.27": [
+    "ANNS.CircleOperators.scalarPrincipalSymbol",
+    "ANNS.CircleOperators.scalar_exact_order",
+    "ANNS.CircleOperators.scalar_elliptic_iff",
+    "ANNS.CircleOperators.symbol_elliptic_iff"
+  ],
+  "I.8.28": [
+    "ANNS.IndefiniteElliptic.circleOperator_formula",
+    "ANNS.IndefiniteElliptic.circle_elliptic",
+    "ANNS.IndefiniteElliptic.circle_not_stronglyElliptic",
+    "ANNS.IndefiniteElliptic.unit_energy"
+  ],
+  "I.8.37": [
+    "ANNS.LocalWeakWirtinger.theorem_I_8_37",
+    "ANNS.LocalWeakWirtinger.smooth_of_continuous_weak_dbar"
+  ],
+  "I.8.38": [
+    "ANNS.ComplexTorusNative.smoothMollify_original_data",
+    "ANNS.ComplexTorusNative.scaledMollifier_graph_tendsto",
+    "ANNS.ComplexTorusNative.miniExercise_I_8_38_iii",
+    "ANNS.ComplexTorusNative.energy_anns"
+  ],
+  "I.8.39": [
+    "ANNS.LocalWeakWirtinger.lemma_I_8_39",
+    "ANNS.WirtingerSobolev.weak_dbar_l2_regular"
+  ],
+  "I.8.41": [
+    "ANNS.IntegerManifoldChains.homologyPeriod",
+    "ANNS.Integral.SmoothSingular.integerHomologyEquiv",
+    "ANNS.IntegerManifoldChains.homologyPeriod_apply"
+  ],
+  "I.8.43": [
+    "ANNS.NativeContractible.zeroEquiv",
+    "ANNS.NativeContractible.positive_subsingleton",
+    "ANNS.FlatPrimalDeRham.contractible_positive_subsingleton"
+  ],
+  "I.8.44": [
+    "ANNS.CousinData.Cocycle.flat_trivializing_gauge",
+    "ANNS.CousinData.Cocycle.rawProductEquiv",
+    "ANNS.CousinData.Cocycle.rawProductEquiv_continuous"
+  ],
+  "I.8.45": [
+    "ANNS.FormHomotopy.poincare_positive",
+    "ANNS.FormHomotopy.radialPrimitive_d",
+    "ANNS.OpenEuclideanForms.positiveCohomology_subsingleton",
+    "ANNS.OpenEuclideanForms.starZeroEquiv"
+  ],
+  "I.8.47": [
+    "ANNS.FullChart.cubeIntegralClass_bijective",
+    "ANNS.ManifoldCompactCube.off_top_subsingleton",
+    "ANNS.ManifoldCompactCube.top_exact_iff"
+  ],
+  "I.8.48": [
+    "ANNS.AngularForm.omega_closed",
+    "ANNS.AngularForm.not_exact",
+    "ANNS.PuncturedDeRham.miniExercise_I_8_48_iii",
+    "ANNS.PuncturedDeRham.periodCohomology_bijective"
+  ],
+  "I.8.50": [
+    "ANNS.TopologicalCohomology.dualityEquiv",
+    "ANNS.ManifoldCompactCurrent.generalDualityEquiv",
+    "ANNS.BundleConnection.compactCurrentDualityEquiv",
+    "ANNS.TopologicalCohomology.range_closed_of_finite_cohomology"
+  ],
+  "I.8.51": [
+    "ANNS.SmoothSingular.chain_stokes",
+    "ANNS.SmoothSingular.integerIntegrationClass",
+    "ANNS.SmoothSingular.homologyIntegration",
+    "ANNS.SmoothSingular.integerDuality_homologyIntegration"
+  ],
+  "I.8.52": [
+    "ANNS.CompactCylinder.dual_homotopy_formula",
+    "ANNS.CousinData.Cocycle.flatCubeIntegrationEquiv",
+    "ANNS.CousinData.Cocycle.flatCubeIntegrationEquiv_positive_classOf",
+    "ANNS.CousinData.Cocycle.flatCube_exact_iff"
+  ],
+  "I.8.55": [
+    "ANNS.NativeIdentityFlat.currentOrdinaryEquiv",
+    "ANNS.NativeIdentityFlat.currentOrdinaryEquiv_integration",
+    "ANNS.NativeIdentityFlat.geometricCurrentOrdinaryEquiv"
+  ],
+  "I.8.57": [
+    "ANNS.Spheres.circle_complement_connected",
+    "ANNS.Spheres.circle_complement_contractible"
+  ],
+  "I.8.59": [
+    "ANNS.EuclideanHodge.miniExercise_I_8_59",
+    "ANNS.EuclideanHodge.hodge_laplacian_function",
+    "ANNS.EuclideanHodge.codifferential_formal_adjoint"
+  ],
+  "I.8.62": [
+    "ANNS.IntervalAdjoint.inner_mismatch",
+    "ANNS.IntervalAdjoint.not_isFormalAdjoint"
+  ],
+  "I.8.64": [
+    "ANNS.NonclosedRange.pmap_adjoint",
+    "ANNS.NonclosedRange.pmap_isClosed",
+    "ANNS.NonclosedRange.pmap_range_not_closed"
+  ],
+  "I.6.7": [
+    "ANNS.Uncomplemented.banach_example",
+    "ANNS.Uncomplemented.closed_uncomplemented",
+    "ANNS.Uncomplemented.projection_bound",
+    "ANNS.ChapterI.remark_6_7_projections",
+    "ANNS.ChapterI.remark_6_7_homeomorph",
+    "ANNS.ChapterI.remark_6_7_closed"
+  ],
+  "I.7.1": [
+    "ANNS.AlgebraicTopology.mini_7_1_i",
+    "ANNS.AlgebraicTopology.mini_7_1_ii",
+    "ANNS.AlgebraicTopology.mini_7_1_iii",
+    "ANNS.AlgebraicTopology.TwoCircles.mini_7_1_iv",
+    "ANNS.AlgebraicTopology.TwoCircles.generators"
+  ],
+  "I.7.12": [
+    "ANNS.AlgebraicTopology.Hurewicz.map",
+    "ANNS.AlgebraicTopology.Hurewicz.naturality",
+    "ANNS.AlgebraicTopology.Hurewicz.abelianizationEquiv",
+    "ANNS.AlgebraicTopology.Hurewicz.map_surjective",
+    "ANNS.AlgebraicTopology.Hurewicz.map_ker",
+    "ANNS.AlgebraicTopology.loop_boundary_of_class_eq_one"
+  ],
+  "I.7.17": [
+    "ANNS.Spheres.integral_formula",
+    "ANNS.Spheres.mini_exercise_7_17_i",
+    "ANNS.Spheres.euclidean_caps_contractible",
+    "ANNS.Spheres.euclidean_beltHomotopyEquiv",
+    "ANNS.Spheres.mini_exercise_7_17_iv",
+    "ANNS.Spheres.circleH1_winding",
+    "ANNS.Spheres.topDegree",
+    "ANNS.Spheres.off_degree",
+    "ANNS.MayerVietoris.shortExact",
+    "ANNS.MayerVietoris.shift"
+  ],
+  "I.7.18": [
+    "ANNS.Spheres.mini_exercise_7_18",
+    "ANNS.Spheres.euclidean_dimension",
+    "ANNS.Spheres.finrank_eq_of_homeomorph",
+    "ANNS.Spheres.sphereComparison"
+  ],
+  "I.7.20": [
+    "ANNS.SimplicialStars.Cells.Structure.lemma_7_20",
+    "ANNS.SimplicialStars.Cells.Structure.homeomorph",
+    "ANNS.SimplicialStars.Cells.Structure.triangulable",
+    "ANNS.SimplicialStars.Cells.Structure.meeting"
+  ],
+  "I.7.24": [
+    "ANNS.SimplicialStars.Cells.Structure.singularCechEquiv",
+    "ANNS.SimplicialStars.Triangulation.ordinaryAbelianCechEquiv"
+  ],
+  "I.7.22": [
+    "ANNS.AlgebraicTopology.mini_exercise_7_22_i",
+    "ANNS.AlgebraicTopology.mini_exercise_7_22_ii",
+    "ANNS.AlgebraicTopology.baseChange",
+    "ANNS.AlgebraicTopology.baseChange_tmul",
+    "ANNS.AlgebraicTopology.baseChange_natural",
+    "ANNS.AlgebraicTopology.baseChange_coefficient",
+    "ANNS.AlgebraicTopology.universal_coefficients",
+    "ANNS.AlgebraicTopology.universal_coefficients_zero",
+    "ANNS.UniversalCoefficients.short_exact",
+    "ANNS.PIDSubmodule.free"
+  ],
+  "I.7.23": [
+    "ANNS.AlgebraicTopology.mini_exercise_7_23",
+    "ANNS.AlgebraicTopology.cohomology_torsion",
+    "ANNS.AlgebraicTopology.universal_coefficients"
+  ],
+  "I.7.26": [
+    "ANNS.CousinData.mini_exercise_7_26",
+    "ANNS.CousinData.Atlas.isomorphic_iff",
+    "ANNS.CousinData.Atlas.compatible_of_actsBy",
+    "ANNS.CousinData.Atlas.represented",
+    "ANNS.CousinData.Change.glue",
+    "ANNS.CousinData.Change.glue_lift"
+  ],
+  "I.7.35": [
+    "ANNS.CousinData.Vector.lemma_7_35",
+    "ANNS.CousinData.Vector.vectorCore_forget",
+    "ANNS.CousinData.Vector.nativeAtlas"
+  ],
+  "I.7.31": [
+    "ANNS.CousinData.Atlas.lemma_7_31_iff",
+    "ANNS.CousinData.Flat.lemma_7_31",
+    "ANNS.CousinData.Flat.PathAtlas.realize",
+    "ANNS.CousinData.Flat.suspension_independent",
+    "ANNS.CousinData.Flat.gauge_of_conjugate",
+    "ANNS.CousinData.Flat.PathAtlas.universal",
+    "ANNS.CousinData.Flat.PathAtlas.deck_path",
+    "ANNS.CousinData.Flat.PathAtlas.quotientHomeomorph",
+    "ANNS.CousinData.Flat.PathAtlas.quotient_eq_iff"
+  ],
+  "I.7.32": [
+    "ANNS.CousinData.Flat.remark_7_32",
+    "ANNS.CousinData.Flat.abelian",
+    "ANNS.CousinData.Flat.eval_remark_7_32",
+    "ANNS.CousinData.Flat.characterCohomology"
+  ],
+  "I.7.36": [
+    "ANNS.CousinData.Flat.lemma_7_36_unitary",
+    "ANNS.CousinData.Flat.lemma_7_36_complex",
+    "ANNS.CousinData.Flat.lemma_7_36_unitary_H1",
+    "ANNS.CousinData.Flat.lemma_7_36_complex_H1",
+    "ANNS.CousinData.Flat.unitary_restrict",
+    "ANNS.CousinData.Flat.complex_restrict"
+  ],
+  "I.7.29": [
+    "ANNS.AlgebraicTopology.CircleSuspension.glued",
+    "ANNS.AlgebraicTopology.CircleSuspension.glued_over",
+    "ANNS.AlgebraicTopology.CircleSuspension.dglue_quotient",
+    "ANNS.AlgebraicTopology.CircleSuspension.curve_eq",
+    "ANNS.AlgebraicTopology.CircleSuspension.component",
+    "ANNS.AlgebraicTopology.CircleSuspension.example_7_29_zero",
+    "ANNS.AlgebraicTopology.CircleSuspension.example_7_29_rational",
+    "ANNS.AlgebraicTopology.CircleSuspension.example_7_29_irrational"
+  ],
+  "I.7.33": [
+    "ANNS.AlgebraicTopology.CircleSuspension.generator",
+    "ANNS.AlgebraicTopology.CircleSuspension.remark_7_33_flat",
+    "ANNS.AlgebraicTopology.CircleSuspension.coords_chart",
+    "ANNS.AlgebraicTopology.CircleSuspension.remark_7_33_ordinary",
+    "ANNS.AlgebraicTopology.CircleSuspension.remark_7_33_strict",
+    "ANNS.AlgebraicTopology.CircleSuspension.trivialization_inverse_mk"
+  ],
+  "I.7.25": [
+    "ANNS.SimplicialStars.Cells.Structure.meetingOpen",
+    "ANNS.SimplicialStars.Cells.Structure.meeting_contractible",
+    "ANNS.SimplicialStars.Cells.Structure.meetingZero",
+    "ANNS.SimplicialStars.Cells.Structure.meeting_positive",
+    "ANNS.SimplicialStars.Cells.Structure.meeting_primitive"
+  ],
+  "I.2.3": [
+    "ANNS.Conventions.bracket",
+    "ANNS.Conventions.bracket_left",
+    "ANNS.Conventions.bracket_right",
+    "ANNS.Conventions.bracket_symm"
+  ],
+  "I.3.4": [
+    "ANNS.Conventions.distance_from_metric",
+    "ANNS.Conventions.distance_sq"
+  ],
+  "I.7.8": [
+    "ANNS.Conventions.unitPolydisc",
+    "ANNS.Conventions.polydisc_eq_ball",
+    "ANNS.Conventions.standardSimplex",
+    "ANNS.Conventions.simplex_coordinates"
+  ],
+  "I.7.15": [
+    "ANNS.CWGraph.Simple",
+    "ANNS.CWGraph.edge_set",
+    "ANNS.CWGraph.example_7_15",
+    "ANNS.CWGraph.example_7_15_vertex",
+    "ANNS.CWGraph.example_7_15_edge"
+  ],
+  "I.9.2": [
+    "ANNS.HolomorphicGerm.mini_exercise_9_2_i",
+    "ANNS.HolomorphicGerm.variable_to_coordinate",
+    "ANNS.HolomorphicGerm.mk_eq",
+    "ANNS.HolomorphicGerm.mk_plus",
+    "ANNS.HolomorphicGerm.mk_times",
+    "ANNS.HolomorphicGerm.mem_convergent",
+    "ANNS.HolomorphicGerm.convergence_iff",
+    "ANNS.HolomorphicGerm.evaluation",
+    "ANNS.HolomorphicGerm.mini_exercise_9_2_ii",
+    "ANNS.HolomorphicGerm.order_germ",
+    "ANNS.HolomorphicGerm.order_taylor",
+    "ANNS.HolomorphicGerm.series_ideals"
+  ],
+  "I.9.3": [
+    "ANNS.OneVariable.mini_exercise_9_3",
+    "ANNS.OneVariable.harmonic_lower_bound"
+  ],
+  "I.9.5": [
+    "ANNS.OneVariable.mini_exercise_9_5",
+    "ANNS.OneVariable.mini_exercise_9_5_subharmonic",
+    "ANNS.OneVariable.SubharmonicOn",
+    "ANNS.OneVariable.logSq",
+    "ANNS.OneVariable.log_local_form",
+    "ANNS.OneVariable.multiplicity_order",
+    "ANNS.OneVariable.divisorCurrent",
+    "ANNS.OneVariable.divisorCurrent_finite",
+    "ANNS.OneVariable.divisorCurrent_nonnegative",
+    "ANNS.OneVariable.lelongPoincare",
+    "ANNS.OneVariable.wirtinger",
+    "ANNS.OneVariable.iDDbar_apply",
+    "ANNS.OneVariable.Radial.fundamental_solution",
+    "ANNS.OneVariable.Radial.integrate_log",
+    "ANNS.OneVariable.Radial.log_L1"
+  ],
+  "I.7.7": [
+    "ANNS.AlgebraicTopology.Cell.Surface.group_of_polygon",
+    "ANNS.AlgebraicTopology.Cell.Surface.example_I_7_7",
+    "ANNS.AlgebraicTopology.torusDeckWinding",
+    "ANNS.AlgebraicTopology.torusWindingIso",
+    "ANNS.AlgebraicTopology.deckIso",
+    "ANNS.AlgebraicTopology.Cell.Surface.fundamental",
+    "ANNS.AlgebraicTopology.Cell.Surface.relation_holds",
+    "ANNS.AlgebraicTopology.Cell.Surface.assignment",
+    "ANNS.AlgebraicTopology.Cell.Surface.genus_zero",
+    "ANNS.AlgebraicTopology.Cell.disk_descend",
+    "ANNS.AlgebraicTopology.Cell.Rose.presentation",
+    "ANNS.AlgebraicTopology.fundamentalDomain_unique",
+    "ANNS.AlgebraicTopology.latticeQuotientHomeomorph",
+    "ANNS.AlgebraicTopology.torusCover_covering",
+    "ANNS.AlgebraicTopology.Cell.Surface.polygon_group",
+    "ANNS.AlgebraicTopology.Cell.Surface.quotient_polygon",
+    "ANNS.AlgebraicTopology.Cell.Surface.polygon_eq_iff",
+    "ANNS.AlgebraicTopology.Cell.Surface.polygonHomeomorph",
+    "ANNS.AlgebraicTopology.Cell.Surface.compact_model",
+    "ANNS.AlgebraicTopology.Cell.Surface.model_t2"
+  ],
+  "I.7.37": [
+    "ANNS.LineClass.firstChern",
+    "ANNS.LineClass.remark_I_7_37",
+    "ANNS.LineClass.remark_I_7_37_apply",
+    "ANNS.LineClass.independent",
+    "ANNS.LineClass.firstChern_eq",
+    "ANNS.LineClass.classification",
+    "ANNS.LineClass.exists_rep",
+    "ANNS.LineClass.realize",
+    "ANNS.LineClass.compare",
+    "ANNS.LineClass.frame_on",
+    "ANNS.LineClass.onCover_surjective",
+    "ANNS.LineClass.metric_of_triangulation"
+  ],
+  "I.9.4": [
+    "ANNS.OneVariable.lemma_I_9_4",
+    "ANNS.OneVariable.formula_57",
+    "ANNS.OneVariable.formula_57_clip",
+    "ANNS.OneVariable.SubharmonicOn.circle",
+    "ANNS.OneVariable.SubharmonicOn.finite_disk",
+    "ANNS.OneVariable.SubharmonicOn.dense"
+  ],
+  "I.9.7": [
+    "ANNS.OneVariable.mini_exercise_9_7_integral",
+    "ANNS.OneVariable.mini_exercise_9_7_sup",
+    "ANNS.OneVariable.SubharmonicOn.boundary_L1",
+    "ANNS.OneVariable.mini_exercise_9_7_i",
+    "ANNS.OneVariable.poisson_integral",
+    "ANNS.OneVariable.mini_exercise_9_7_ii",
+    "ANNS.OneVariable.SubharmonicOn.poisson_clip",
+    "ANNS.OneVariable.SubharmonicOn.compare",
+    "ANNS.OneVariable.SubharmonicOn.bdd_disk"
+  ],
+  "I.9.6": [
+    "ANNS.OneVariable.mini_exercise_9_6",
+    "ANNS.OneVariable.mini_exercise_9_6_complex",
+    "ANNS.OneVariable.mini_exercise_9_6_existsUnique",
+    "ANNS.OneVariable.complexCurrent_congr",
+    "ANNS.OneVariable.complexIDDbar_real",
+    "ANNS.OneVariable.semiPositive_complex_tests",
+    "ANNS.OneVariable.mini_exercise_9_6_unique",
+    "ANNS.OneVariable.Represents",
+    "ANNS.OneVariable.SemiPositive",
+    "ANNS.OneVariable.semiPositive_iff",
+    "ANNS.OneVariable.iDDbar_real",
+    "ANNS.OneVariable.Radial.representative",
+    "ANNS.OneVariable.Radial.positive",
+    "ANNS.OneVariable.Radial.mean_mono",
+    "ANNS.OneVariable.Radial.ae_local_mean",
+    "ANNS.OneVariable.Radial.smooth_swap",
+    "ANNS.OneVariable.SubharmonicOn.le_of_ae"
+  ],
+  "I.1.1": [
+    "ANNS.ChapterI.theorem_1_1_exists_root",
+    "ANNS.ChapterI.theorem_1_1_factorization"
+  ],
+  "I.1.2": [
+    "ANNS.ChapterI.lemma_1_2",
+    "ANNS.ChapterI.lemma_1_2_real"
+  ],
+  "I.1.3": [
+    "ANNS.ChapterI.lemma_1_3",
+    "ANNS.RootContinuity.Rouche.lemma_1_3_rouche",
+    "ANNS.RootContinuity.coefficientHomeomorph"
+  ],
+  "I.1.4": [
+    "ANNS.ChapterI.theorem_1_4"
+  ],
+  "I.1.5": [
+    "ANNS.ChapterI.lemma_1_5"
+  ],
+  "I.1.6": [
+    "ANNS.ChapterI.Diophantine.irrational",
+    "ANNS.ChapterI.definition_1_6",
+    "ANNS.ChapterI.diophantine_of_algebraic_irrational",
+    "ANNS.ChapterI.diophantine_of_irrational_root"
+  ],
+  "I.1.7": [
+    "ANNS.ChapterI.liouville_uncountable",
+    "ANNS.ChapterI.mini_exercise_1_7",
+    "ANNS.ChapterI.not_diophantine_of_liouville"
+  ],
+  "I.2.1": [
+    "ANNS.ChapterI.mini_exercise_2_1"
+  ],
+  "I.2.2": [
+    "ANNS.ChapterI.mini_exercise_2_2",
+    "ANNS.ChapterI.positive_sqrt_posDef"
+  ],
+  "I.2.4": [
+    "ANNS.ChapterI.lemma_2_4",
+    "ANNS.ChapterI.lemma_2_4_matrix"
+  ],
+  "I.3.1": [
+    "ANNS.ChapterI.mini_exercise_3_1"
+  ],
+  "I.3.2": [
+    "ANNS.ChapterI.mini_exercise_3_2"
+  ],
+  "I.3.3": [
+    "ANNS.ChapterI.eventually_posDef",
+    "ANNS.ChapterI.mini_exercise_3_3_i",
+    "ANNS.ChapterI.mini_exercise_3_3_ii"
+  ],
+  "I.3.5": [
+    "ANNS.ChapterI.mini_exercise_3_5_counterexample",
+    "ANNS.ChapterI.mini_exercise_3_5_i",
+    "ANNS.ChapterI.mini_exercise_3_5_iii",
+    "ANNS.MetricExamples.boundedDiscreteNat_not_proper"
+  ],
+  "I.3.6": [
+    "ANNS.ChapterI.mini_exercise_3_6_i",
+    "ANNS.ChapterI.mini_exercise_3_6_ii",
+    "ANNS.ChapterI.mini_exercise_3_6_iii"
+  ],
+  "I.3.7": [
+    "ANNS.ChapterI.mini_exercise_3_7_i",
+    "ANNS.ChapterI.mini_exercise_3_7_ii",
+    "ANNS.ChapterI.mini_exercise_3_7_iii",
+    "ANNS.ChapterI.mini_exercise_3_7_iv",
+    "ANNS.ChapterI.mini_exercise_3_7_v",
+    "ANNS.ChapterI.mini_exercise_3_7_vi",
+    "ANNS.HausdorffCompacts.neighborhoodDist_eq_dist"
+  ],
+  "I.3.8": [
+    "ANNS.ChapterI.theorem_3_8"
+  ],
+  "I.3.9": [
+    "ANNS.ChapterI.mini_exercise_3_9",
+    "ANNS.ChapterI.mini_exercise_3_9_distance_estimate"
+  ],
+  "I.3.10": [
+    "ANNS.ChapterI.mini_exercise_3_10_i",
+    "ANNS.ChapterI.mini_exercise_3_10_ii",
+    "ANNS.ChapterI.mini_exercise_3_10_iii",
+    "ANNS.ChapterI.mini_exercise_3_10_iv"
+  ],
+  "I.3.11": [
+    "ANNS.ChapterI.mini_exercise_3_11_i_lower",
+    "ANNS.ChapterI.mini_exercise_3_11_i_upper",
+    "ANNS.ChapterI.mini_exercise_3_11_ii_continuous",
+    "ANNS.ChapterI.mini_exercise_3_11_ii_zero",
+    "ANNS.ChapterI.mini_exercise_3_11_iii"
+  ],
+  "I.3.12": [
+    "ANNS.ChapterI.lemma_3_12"
+  ],
+  "I.3.13": [
+    "ANNS.ChapterI.lemma_3_13"
+  ],
+  "I.3.14": [
+    "ANNS.ChapterI.mini_exercise_3_14_i",
+    "ANNS.ChapterI.mini_exercise_3_14_ii"
+  ],
+  "I.3.15": [
+    "ANNS.ChapterI.lemma_3_15"
+  ],
+  "I.3.16": [
+    "ANNS.ChapterI.mini_exercise_3_16_i",
+    "ANNS.ChapterI.mini_exercise_3_16_ii"
+  ],
+  "I.3.17": [
+    "ANNS.ChapterI.lemma_3_17"
+  ],
+  "I.4.1": [
+    "ANNS.ChapterI.mini_exercise_4_1"
+  ],
+  "I.4.2": [
+    "ANNS.ChapterI.lemma_4_2"
+  ],
+  "I.4.3": [
+    "ANNS.ChapterI.mini_exercise_4_3",
+    "ANNS.ChapterI.mini_exercise_4_3_integral"
+  ],
+  "I.4.4": [
+    "ANNS.ChapterI.mini_exercise_4_4_i",
+    "ANNS.ChapterI.mini_exercise_4_4_ii"
+  ],
+  "I.4.5": [
+    "ANNS.ChapterI.mini_exercise_4_5"
+  ],
+  "I.4.6": [
+    "ANNS.ChapterI.remark_4_6"
+  ],
+  "I.4.7": [
+    "ANNS.ChapterI.proposition_4_7_i",
+    "ANNS.ChapterI.proposition_4_7_ii",
+    "ANNS.Convexity.StrictlyConvexAt",
+    "ANNS.Convexity.strictlyConvexAt_iff_on_open"
+  ],
+  "I.4.8": [
+    "ANNS.ChapterI.example_4_8_i",
+    "ANNS.ChapterI.example_4_8_ii",
+    "ANNS.ChapterI.example_4_8_iii"
+  ],
+  "I.4.9": [
+    "ANNS.ChapterI.example_4_9",
+    "ANNS.RegularizedMax.Profile.regularized_eq_formula",
+    "ANNS.RegularizedMax.standardProfile"
+  ],
+  "I.4.10": [
+    "ANNS.ChapterI.mini_exercise_4_10_i",
+    "ANNS.ChapterI.mini_exercise_4_10_ii",
+    "ANNS.LogSumExp.hessian_apply"
+  ],
+  "I.4.11": [
+    "ANNS.ChapterI.mini_exercise_4_11_i",
+    "ANNS.ChapterI.mini_exercise_4_11_ii"
+  ],
+  "I.4.12": [
+    "ANNS.ChapterI.theorem_4_12",
+    "ANNS.ODE.Data",
+    "ANNS.ODE.timeRadius"
+  ],
+  "I.4.13": [
+    "ANNS.ChapterI.miniExercise_4_13",
+    "ANNS.ODE.CurveSpace",
+    "ANNS.ODE.CurveSpace.const",
+    "ANNS.ODE.CurveSpace.dist_eq_iSup"
+  ],
+  "I.4.14": [
+    "ANNS.ChapterI.miniExercise_4_14",
+    "ANNS.ODE.Data.picard",
+    "ANNS.ODE.Data.picard_apply",
+    "ANNS.ODE.Data.picard_dist_le"
+  ],
+  "I.4.15": [
+    "ANNS.ChapterI.miniExercise_4_15",
+    "ANNS.ChapterI.miniExercise_4_15_exists",
+    "ANNS.RegularSingularODE.H",
+    "ANNS.RegularSingularODE.unique_H"
+  ],
+  "I.4.16": [
+    "ANNS.LocalFlows.IsLocalFlow",
+    "ANNS.LocalFlows.IsTimeFlow"
+  ],
+  "I.4.17": [
+    "ANNS.ChapterI.theorem_4_17",
+    "ANNS.Inputs.flowRegularity",
+    "ANNS.CurveCalculus.contDiffAt_picard_fixedPoints",
+    "ANNS.CurveCalculus.contDiff_picard",
+    "ANNS.LocalFlows.IsTimeFlow.contDiffOn_time"
+  ],
+  "I.4.18": [
+    "ANNS.ChapterI.miniExercise_4_18",
+    "ANNS.ChapterI.miniExercise_4_18_time",
+    "ANNS.LocalFlows.exists_timeFlow",
+    "ANNS.LocalFlows.IsTimeFlow.unique"
+  ],
+  "I.4.19": [
+    "ANNS.ChapterI.corollary_4_19",
+    "ANNS.Inputs.flowRegularity",
+    "ANNS.LocalFlows.IsTimeFlow.add",
+    "ANNS.LocalFlows.IsTimeFlow.contDiffOn",
+    "ANNS.LocalFlows.IsTimeFlow.shift_eq"
+  ],
+  "I.4.20": [
+    "ANNS.ChapterI.miniExercise_4_20",
+    "ANNS.RotationFlow.flow",
+    "ANNS.RotationFlow.isLocalFlow",
+    "ANNS.RotationFlow.unique"
+  ],
+  "I.5.1": [
+    "ANNS.ChapterI.miniExercise_5_1_four_not_prime",
+    "ANNS.ChapterI.miniExercise_5_1_integer_maximal",
+    "ANNS.ChapterI.miniExercise_5_1_integer_prime",
+    "ANNS.ChapterI.miniExercise_5_1_integer_radical",
+    "ANNS.ChapterI.miniExercise_5_1_maximal",
+    "ANNS.ChapterI.miniExercise_5_1_prime",
+    "ANNS.ChapterI.miniExercise_5_1_radical"
+  ],
+  "I.5.2": [
+    "ANNS.ChapterI.miniExercise_5_2_domain",
+    "ANNS.ChapterI.miniExercise_5_2_factorization",
+    "ANNS.ChapterI.miniExercise_5_2_factorization_unique",
+    "ANNS.ChapterI.miniExercise_5_2_integers",
+    "ANNS.ChapterI.miniExercise_5_2_noetherian",
+    "ANNS.ChapterI.miniExercise_5_2_polynomial",
+    "ANNS.ChapterI.miniExercise_5_2_principal"
+  ],
+  "I.5.3": [
+    "ANNS.ChapterI.miniExercise_5_3",
+    "ANNS.ChapterI.miniExercise_5_3_algebraMap",
+    "ANNS.ChapterI.miniExercise_5_3_domain",
+    "ANNS.ChapterI.miniExercise_5_3_fraction"
+  ],
+  "I.5.4": [
+    "ANNS.ChapterI.InfinitePolynomial.variableIdeal_not_fg",
+    "ANNS.ChapterI.miniExercise_5_4_i",
+    "ANNS.ChapterI.miniExercise_5_4_ii"
+  ],
+  "I.5.5": [
+    "ANNS.ChapterI.miniExercise_5_5",
+    "ANNS.PrincipalQuotient.presentation_shortExact",
+    "ANNS.TwoTermResolution.firstLeftDerivedIsoKernel",
+    "ANNS.TwoTermResolution.resolution"
+  ],
+  "I.5.6": [
+    "ANNS.ChapterI.miniExercise_5_6",
+    "ANNS.ChapterI.miniExercise_5_6_pid",
+    "ANNS.ExtPresentation.extOneEquivCokernel",
+    "ANNS.PrincipalQuotient.extOneEquiv"
+  ],
+  "I.5.7": [
+    "ANNS.ChapterI.lemma_5_7_i",
+    "ANNS.ChapterI.lemma_5_7_ii",
+    "ANNS.ChapterI.lemma_5_7_ii_injective",
+    "ANNS.DualHomology.iota",
+    "ANNS.DualHomology.iota_mk_mk",
+    "ANNS.DualHomology.iota_natural"
+  ],
+  "I.5.8": [
+    "ANNS.ChapterI.corollary_5_8_i",
+    "ANNS.ChapterI.corollary_5_8_ii",
+    "ANNS.ChapterI.corollary_5_8_ii_injective"
+  ],
+  "I.5.9": [
+    "ANNS.ChapterI.corollary_5_9",
+    "ANNS.DualHomology.equivalence",
+    "ANNS.DualHomology.iota_injective",
+    "ANNS.DualHomology.iota_surjective"
+  ],
+  "I.5.10": [
+    "ANNS.ChapterI.theorem_5_10",
+    "ANNS.ChapterI.theorem_5_10_finite",
+    "ANNS.ChapterI.theorem_5_10_integral",
+    "ANNS.LinearNormalization.normalization_coefficients",
+    "ANNS.LinearNormalization.normalization_trdeg"
+  ],
+  "I.5.11": [
+    "ANNS.ChapterI.miniExercise_5_11",
+    "ANNS.PowerSeriesCompletion.multivariate_of",
+    "ANNS.PowerSeriesCompletion.multivariate_symm_truncation",
+    "ANNS.PowerSeriesCompletion.polynomialPresentation",
+    "ANNS.PowerSeriesCompletion.polynomialPresentation_ideal"
+  ],
+  "I.5.12": [
+    "ANNS.ChapterI.example_5_12_module",
+    "ANNS.ChapterI.example_5_12_ring",
+    "ANNS.Rees.generators",
+    "ANNS.Rees.homogeneous_decomposition",
+    "ANNS.Rees.homogeneous_mul",
+    "ANNS.Rees.homogeneous_smul",
+    "ANNS.Rees.module_decomposition"
+  ],
+  "I.5.13": [
+    "ANNS.ChapterI.example_5_13_module",
+    "ANNS.ChapterI.example_5_13_ring"
+  ],
+  "I.5.14": [
+    "ANNS.ChapterI.proposition_5_14"
+  ],
+  "I.5.15": [
+    "ANNS.ChapterI.theorem_5_15",
+    "ANNS.ChapterI.theorem_5_15_local"
+  ],
+  "I.5.16": [
+    "ANNS.ChapterI.theorem_5_16",
+    "ANNS.ChapterI.theorem_5_16_standard",
+    "ANNS.Hilbert.series_coeff",
+    "ANNS.Hilbert.module_hasNumerator"
+  ],
+  "I.5.17": [
+    "ANNS.ChapterI.corollary_5_17",
+    "ANNS.ChapterI.corollary_5_17_of_series",
+    "ANNS.ChapterI.corollary_5_17_series"
+  ],
+  "I.5.18": [
+    "ANNS.ChapterI.example_5_18_dimension",
+    "ANNS.ChapterI.example_5_18_hilbert_series",
+    "ANNS.ChapterI.example_5_18_local",
+    "ANNS.ChapterI.example_5_18_piece_dimension",
+    "ANNS.ChapterI.example_5_18_pole_order",
+    "ANNS.ChapterI.example_5_18_prime_chain"
+  ],
+  "I.5.19": [
+    "ANNS.ChapterI.theorem_5_19",
+    "ANNS.ChapterI.theorem_5_19_forward"
+  ],
+  "I.6.1": [
+    "ANNS.ChapterI.mini_6_1_i",
+    "ANNS.ChapterI.mini_6_1_ii",
+    "ANNS.ChapterI.mini_6_1_ii_absorbent",
+    "ANNS.ChapterI.mini_6_1_iii",
+    "ANNS.ChapterI.mini_6_1_iv",
+    "ANNS.ChapterI.mini_6_1_v",
+    "ANNS.ChapterI.mini_6_1_vi",
+    "ANNS.ChapterI.mini_6_1_vii_quotient",
+    "ANNS.ChapterI.mini_6_1_vii_quotient_map",
+    "ANNS.ChapterI.mini_6_1_vii_subspace"
+  ],
+  "I.6.2": [
+    "ANNS.ChapterI.hausdorffization_isHausdorff",
+    "ANNS.ChapterI.lemma_6_2_i",
+    "ANNS.ChapterI.lemma_6_2_ii",
+    "ANNS.ChapterI.lemma_6_2_iii"
+  ],
+  "I.6.3": [
+    "ANNS.ChapterI.mini_6_3"
+  ],
+  "I.6.4": [
+    "ANNS.ChapterI.theorem_6_4_i",
+    "ANNS.ChapterI.theorem_6_4_ii",
+    "ANNS.ChapterI.theorem_6_4_iii"
+  ],
+  "I.6.5": [
+    "ANNS.ChapterI.remark_6_5"
+  ],
+  "I.6.6": [
+    "ANNS.ChapterI.mini_6_6_i",
+    "ANNS.ChapterI.mini_6_6_ii",
+    "ANNS.ChapterI.mini_6_6_iii",
+    "ANNS.ChapterI.mini_6_6_iv",
+    "ANNS.ChapterI.mini_6_6_v"
+  ],
+  "I.6.8": [
+    "ANNS.ChapterI.mini_6_8",
+    "ANNS.ChapterI.mini_6_8_equiv",
+    "ANNS.ChapterI.mini_6_8_projection"
+  ],
+  "I.6.9": [
+    "ANNS.ChapterI.banachAlaoglu_6_9",
+    "ANNS.ChapterI.definition_6_9",
+    "ANNS.ChapterI.definition_6_9_toWeakDual",
+    "ANNS.Dual.TopologicalDual"
+  ],
+  "I.6.10": [
+    "ANNS.ChapterI.mini_6_10_i",
+    "ANNS.ChapterI.mini_6_10_ii",
+    "ANNS.ChapterI.mini_6_10_iii",
+    "ANNS.ChapterI.mini_6_10_iv",
+    "ANNS.ChapterI.mini_6_10_v"
+  ],
+  "I.6.11": [
+    "ANNS.ChapterI.theorem_6_11_annihilators",
+    "ANNS.ChapterI.theorem_6_11_i_iff_ii",
+    "ANNS.ChapterI.theorem_6_11_i_iff_iii"
+  ],
+  "I.6.12": [
+    "ANNS.ChapterI.theorem_6_12"
+  ],
+  "I.6.13": [
+    "ANNS.ChapterI.hilbert_6_13_decomposition",
+    "ANNS.ChapterI.hilbert_6_13_projection",
+    "ANNS.ChapterI.hilbert_6_13_riesz",
+    "ANNS.ChapterI.remark_6_13_complete",
+    "ANNS.ChapterI.remark_6_13_inner"
+  ],
+  "I.6.14": [
+    "ANNS.ChapterI.remark_6_14"
+  ],
+  "I.6.15": [
+    "ANNS.ChapterI.definition_6_15_graph",
+    "ANNS.ChapterI.definition_6_15_kernel",
+    "ANNS.ChapterI.definition_6_15_range",
+    "ANNS.Operator.Map",
+    "ANNS.Operator.hilbertGraph",
+    "ANNS.Operator.isClosed_hilbertGraph_iff"
+  ],
+  "I.6.16": [
+    "ANNS.ChapterI.mini_6_16_i",
+    "ANNS.ChapterI.mini_6_16_ii",
+    "ANNS.ChapterI.mini_6_16_iii",
+    "ANNS.Operator.diagonal"
+  ],
+  "I.6.17": [
+    "ANNS.ChapterI.definition_6_17_bounded",
+    "ANNS.ChapterI.definition_6_17_domain",
+    "ANNS.ChapterI.definition_6_17_identity",
+    "ANNS.ChapterI.definition_6_17_unique"
+  ],
+  "I.6.18": [
+    "ANNS.ChapterI.theorem_6_18_closed",
+    "ANNS.ChapterI.theorem_6_18_dense",
+    "ANNS.ChapterI.theorem_6_18_double",
+    "ANNS.ChapterI.theorem_6_18_orthogonals"
+  ],
+  "I.6.19": [
+    "ANNS.ChapterI.theorem_6_19",
+    "ANNS.ChapterI.theorem_6_19_closed_ranges",
+    "ANNS.Hilbert.OrthogonalDecomposition3",
+    "ANNS.Hilbert.OrthogonalDecomposition3.exists_unique_components",
+    "ANNS.Operator.CoerciveEstimate"
+  ],
+  "I.6.20": [
+    "ANNS.ChapterI.mini_6_20_i",
+    "ANNS.ChapterI.mini_6_20_ii",
+    "ANNS.ChapterI.mini_6_20_iii",
+    "ANNS.ChapterI.mini_6_20_iv"
+  ],
+  "I.6.21": [
+    "ANNS.ChapterI.lemma_6_21",
+    "ANNS.Measure.CountablyGeneratedModuloNull",
+    "ANNS.Measure.isSeparable_of_modulo_null"
+  ],
+  "I.6.22": [
+    "ANNS.ChapterI.mini_6_22",
+    "ANNS.ChapterI.mini_6_22_measure_dense"
+  ],
+  "I.6.23": [
+    "ANNS.ChapterI.hilbert_6_23_exists_countable_basis",
+    "ANNS.ChapterI.remark_6_23_cons"
+  ],
+  "I.6.24": [
+    "ANNS.ChapterI.mini_6_24"
+  ],
+  "I.6.25": [
+    "ANNS.ChapterI.mini_6_25_i_iff_ii",
+    "ANNS.ChapterI.mini_6_25_i_iff_iii",
+    "ANNS.LocallyConvex.finite_bound"
+  ],
+  "I.6.26": [
+    "ANNS.ChapterI.theorem_6_26",
+    "ANNS.ChapterI.theorem_6_26_polynormable",
+    "ANNS.ChapterI.theorem_6_26_withSeminorms"
+  ],
+  "I.6.27": [
+    "ANNS.ChapterI.mini_6_27_i",
+    "ANNS.ChapterI.mini_6_27_ii",
+    "ANNS.ChapterI.mini_6_27_iii",
+    "ANNS.ChapterI.mini_6_27_iv"
+  ],
+  "I.6.28": [
+    "ANNS.ChapterI.remark_6_28"
+  ],
+  "I.6.29": [
+    "ANNS.ChapterI.definition_6_29",
+    "ANNS.DualPair.Separating",
+    "ANNS.DualPair.continuous_weak_iff",
+    "ANNS.DualPair.separating_iff",
+    "ANNS.DualPair.weak_withSeminorms"
+  ],
+  "I.6.30": [
+    "ANNS.ChapterI.mini_6_30",
+    "ANNS.DualPair.exists_dual_eq_one"
+  ],
+  "I.6.31": [
+    "ANNS.ChapterI.mini_6_31"
+  ],
+  "I.6.32": [
+    "ANNS.ChapterI.mini_6_32",
+    "ANNS.DualPair.weak_t2Space"
+  ],
+  "I.6.33": [
+    "ANNS.ChapterI.definition_6_33",
+    "ANNS.TVS.bounded_iff_isVonNBounded"
+  ],
+  "I.6.34": [
+    "ANNS.ChapterI.remark_6_34"
+  ],
+  "I.6.35": [
+    "ANNS.ChapterI.remark_6_35",
+    "ANNS.TVS.seminorm_bounded_of_dual_bounded",
+    "ANNS.TVS.weak_bounded_iff"
+  ],
+  "I.6.36": [
+    "ANNS.ChapterI.mini_6_36",
+    "ANNS.ChapterI.mini_6_36_bounds"
+  ],
+  "I.6.37": [
+    "ANNS.ChapterI.definition_6_37",
+    "ANNS.DualPair.strongSeminorm_apply",
+    "ANNS.DualPair.strongToWeak",
+    "ANNS.DualPair.strong_t2Space",
+    "ANNS.DualPair.strong_withSeminorms",
+    "ANNS.DualPair.weaklyBounded_iff"
+  ],
+  "I.6.38": [
+    "ANNS.ChapterI.mini_6_38",
+    "ANNS.DualPair.strongDualEquiv",
+    "ANNS.DualPair.strongSeminorm_unitBall"
+  ],
+  "I.6.39": [
+    "ANNS.ChapterI.mini_6_39_i",
+    "ANNS.ChapterI.mini_6_39_ii",
+    "ANNS.TVS.strongTranspose_apply"
+  ],
+  "I.6.40": [
+    "ANNS.ChapterI.remark_6_40_weak",
+    "ANNS.ChapterI.remark_6_40_weakStar"
+  ],
+  "I.6.41": [
+    "ANNS.SmoothFunctions.withANNSseminorms",
+    "ANNS.SmoothFunctions.completeSpace",
+    "ANNS.SmoothFunctions.metrizable",
+    "ANNS.SmoothFunctions.multiIndexSeminorm_eq_coordinateSeminorm",
+    "ANNS.SmoothFunctions.isCompact_of_closed_bounded",
+    "ANNS.SmoothFunctions.not_isNormableSpace"
+  ],
+  "I.6.42": [
+    "ANNS.Frechet.closed_quotient",
+    "ANNS.Frechet.closed_subspace",
+    "ANNS.Frechet.countable_product",
+    "ANNS.Frechet.quotient_withIncreasingSeminorms",
+    "ANNS.Frechet.seriesHomeomorph"
+  ],
+  "I.6.43": [
+    "ANNS.Frechet.continuous_into_projectiveLimit_iff",
+    "ANNS.Frechet.projection",
+    "ANNS.Frechet.projectiveLimit",
+    "ANNS.Frechet.projectiveLimit_closed",
+    "ANNS.Frechet.projectiveLimit_frechet"
+  ],
+  "I.6.44": [
+    "ANNS.SmoothSupported.withANNSseminorms",
+    "ANNS.SmoothSupported.frechet",
+    "ANNS.SmoothSupported.completeSpace",
+    "ANNS.StrictLF.completeSpace",
+    "ANNS.TestFunctions.completeSpace",
+    "ANNS.TestFunctions.bounded_iff_stage",
+    "ANNS.TestFunctions.not_metrizable"
+  ],
+  "I.6.45": [
+    "ANNS.SmoothFunctions.CompactCover.compact_subset_stage",
+    "ANNS.TestFunctions.not_baireSpace",
+    "ANNS.TestFunctions.completeSpace",
+    "ANNS.TestFunctions.not_firstCountable",
+    "ANNS.TestFunctions.not_completelyMetrizable"
+  ],
+  "I.6.46": [
+    "ANNS.FrechetOpen.isOpenMap_surjective",
+    "ANNS.StrictLF.isOpenMap_surjective",
+    "ANNS.StrictLF.exists_surjective_stage"
+  ],
+  "I.6.47": [
+    "ANNS.FrechetOpen.isOpenMap_frechet",
+    "ANNS.FrechetOpen.meagre_or_surjective",
+    "ANNS.FrechetOpen.isOpenMap_of_nonmeagre"
+  ],
+  "I.6.48": [
+    "ANNS.Frechet.closedRangeEquiv",
+    "ANNS.Frechet.closed_range_iff_closed_transpose",
+    "ANNS.Frechet.transpose_range_eq_annihilator_of_open"
+  ],
+  "I.6.49": [
+    "ANNS.Distribution.extend",
+    "ANNS.Distribution.extend_apply",
+    "ANNS.Distribution.strongPairing",
+    "ANNS.Distribution.strongPairing_injective"
+  ],
+  "I.6.50": [
+    "ANNS.Distribution.RealLine.regular",
+    "ANNS.Distribution.RealLine.regular_apply",
+    "ANNS.Distribution.RealLine.regular_eq_iff_ae",
+    "ANNS.Distribution.RealLine.smoothEmbedding",
+    "ANNS.Distribution.RealLine.smoothEmbedding_eq_regular",
+    "ANNS.Distribution.RealLine.delta_apply"
+  ],
+  "I.6.51": [
+    "ANNS.Distribution.RealLine.derivative",
+    "ANNS.Distribution.RealLine.derivative_apply",
+    "ANNS.Distribution.RealLine.derivative_heaviside",
+    "ANNS.Distribution.RealLine.derivative_regular",
+    "ANNS.Distribution.RealLine.derivative_smoothEmbedding",
+    "ANNS.Distribution.RealLine.integration_by_parts"
+  ],
+  "I.6.52": [
+    "ANNS.TopologicalCohomology.iota_mk_mk",
+    "ANNS.TopologicalCohomology.iota_surjective",
+    "ANNS.TopologicalCohomology.iota_bijective_LF",
+    "ANNS.TopologicalCohomology.iota_bijective_frechet"
+  ],
+  "I.6.53": [
+    "ANNS.TopologicalCohomology.iota_continuous",
+    "ANNS.TopologicalCohomology.iotaCLM",
+    "ANNS.QuotientDual.boundedLifts_of_section",
+    "ANNS.QuotientDual.boundedLifts_of_finiteDimensional"
+  ],
+  "I.6.54": [
+    "ANNS.DualPair.strongTranspose_range",
+    "ANNS.TopologicalCohomology.strongTranspose_closed_LF",
+    "ANNS.TopologicalCohomology.strongTranspose_closed_frechet"
+  ],
+  "I.6.55": [
+    "ANNS.FiniteCodimension.closed_range_frechet",
+    "ANNS.FiniteCodimension.closed_range_of_open_coprod",
+    "ANNS.FiniteCodimension.closed_range_strictLF",
+    "ANNS.FiniteCodimension.cokernel_t2_frechet",
+    "ANNS.FiniteCodimension.coprod_surjective",
+    "ANNS.FiniteCodimension.productStageEquiv"
+  ],
+  "I.6.56": [
+    "ANNS.CompactPerturbation.schwartz",
+    "ANNS.CompactPerturbation.finiteDimensional_cokernel",
+    "ANNS.CompactPerturbation.closed_range",
+    "ANNS.CompactPerturbation.compact_mod_finite"
+  ],
+  "I.6.57": [
+    "ANNS.CompactCohomology.finiteDimensional_hausdorff",
+    "ANNS.CompactCohomology.diagram_finiteDimensional_hausdorff",
+    "ANNS.CompactCohomology.cohomologyMap"
+  ],
+  "I.7.2": [
+    "ANNS.AlgebraicTopology.twoSheetHomeomorph",
+    "ANNS.AlgebraicTopology.twoSheetProjection",
+    "ANNS.AlgebraicTopology.twoSheetProjection_covering",
+    "ANNS.AlgebraicTopology.twoSheetProjection_surjective",
+    "ANNS.AlgebraicTopology.twoSheet_not_connected"
+  ],
+  "I.7.3": [
+    "ANNS.AlgebraicTopology.circleCover_covering",
+    "ANNS.AlgebraicTopology.restrictedCircleCover_localHomeomorph",
+    "ANNS.AlgebraicTopology.restrictedCircleCover_not_covering",
+    "ANNS.AlgebraicTopology.windingIso"
+  ],
+  "I.7.4": [
+    "ANNS.AlgebraicTopology.covering_induced_injective",
+    "ANNS.AlgebraicTopology.lifting_criterion",
+    "ANNS.AlgebraicTopology.range_induced_comp_le",
+    "ANNS.AlgebraicTopology.range_le_of_lift",
+    "ANNS.AlgebraicTopology.unique_lift_of_range_le"
+  ],
+  "I.7.5": [
+    "ANNS.AlgebraicTopology.circlePower_covering",
+    "ANNS.AlgebraicTopology.windingIso",
+    "ANNS.AlgebraicTopology.winding_powerInduced",
+    "ANNS.AlgebraicTopology.winding_range_powerInduced"
+  ],
+  "I.7.6": [
+    "ANNS.AlgebraicTopology.circlePower_degree",
+    "ANNS.AlgebraicTopology.powerFiberEquivOne",
+    "ANNS.AlgebraicTopology.powerOneFiberEquivRoots"
+  ],
+  "I.7.9": [
+    "ANNS.AlgebraicTopology.loopChain_boundary",
+    "ANNS.AlgebraicTopology.pathChain",
+    "ANNS.AlgebraicTopology.pathChain_boundary",
+    "ANNS.AlgebraicTopology.pointChain"
+  ],
+  "I.7.10": [
+    "ANNS.AlgebraicTopology.MayerVietorisCounterexample.chainDifference_not_surjective",
+    "ANNS.AlgebraicTopology.MayerVietorisCounterexample.crossing_not_mem_range",
+    "ANNS.AlgebraicTopology.MayerVietorisCounterexample.subdivision_endpoints"
+  ],
+  "I.7.11": [
+    "ANNS.AlgebraicTopology.IntegralSingularHomology",
+    "ANNS.AlgebraicTopology.integralSingularHomologyZeroIso",
+    "ANNS.AlgebraicTopology.integralSingularHomology_isZero_of_contractible",
+    "ANNS.AlgebraicTopology.singularHomologyIsoOfHomotopyEquiv",
+    "ANNS.AlgebraicTopology.singularHomologyMap_homotopic",
+    "ANNS.AlgebraicTopology.singularHomologyZeroIso",
+    "ANNS.AlgebraicTopology.singularHomology_isZero_of_contractible"
+  ],
+  "I.7.13": [
+    "ANNS.AlgebraicTopology.IntegralSingularHomology",
+    "ANNS.AlgebraicTopology.integralSingularHomologyZeroIso",
+    "ANNS.AlgebraicTopology.integralSingularHomology_isZero_of_contractible",
+    "ANNS.AlgebraicTopology.singularHomologyIsoOfHomotopyEquiv",
+    "ANNS.AlgebraicTopology.singularHomologyMap_homotopic",
+    "ANNS.AlgebraicTopology.singularHomologyZeroIso",
+    "ANNS.AlgebraicTopology.singularHomology_isZero_of_contractible"
+  ],
+  "I.7.14": [
+    "ANNS.Cells.boundaryCellChart",
+    "ANNS.Cells.closedCellChart",
+    "ANNS.Cells.exists_cell_homeomorph",
+    "ANNS.Cells.openCellChart",
+    "ANNS.Cells.proposition_7_14"
+  ],
+  "I.7.16": [
+    "ANNS.Projective.cwStructure",
+    "ANNS.Projective.finite_cwStructure",
+    "ANNS.Projective.mini_exercise_7_16_cell_count",
+    "ANNS.Projective.mini_exercise_7_16_no_higher_cells",
+    "ANNS.Projective.mini_exercise_7_16_no_odd_cells"
+  ],
+  "I.7.19": [
+    "ANNS.TriangleBoundary.chainHomologyZeroIso",
+    "ANNS.TriangleBoundary.chainHomologyOneIso",
+    "ANNS.TriangleBoundary.chainHomology_isZero",
+    "ANNS.TriangleBoundary.geometricComplex_space",
+    "ANNS.TriangleBoundary.singularComparison"
+  ],
+  "I.7.21": [
+    "ANNS.NonabelianCochains.pointwise_product_hom_iff",
+    "ANNS.NonabelianCochains.pointwise_product_not_hom",
+    "ANNS.NonabelianCochains.powers",
+    "ANNS.NonabelianCochains.symmetric_group_counterexample"
+  ],
+  "I.7.27": [
+    "ANNS.CousinData.Cocycle.Refinement.cocycle",
+    "ANNS.CousinData.Cocycle.Refinement.isQuotientMap_gluingMap",
+    "ANNS.CousinData.Cocycle.Refinement.totalSpaceHomeomorph",
+    "ANNS.CousinData.Cocycle.Refinement.totalSpaceHomeomorph_projection"
+  ],
+  "I.7.28": [
+    "ANNS.ConnectedCovering.lemma_7_28",
+    "ANNS.CousinData.Cocycle.discrete_component_covering",
+    "ANNS.CousinData.Cocycle.discrete_isCoveringMap"
+  ],
+  "I.7.30": [
+    "ANNS.CousinData.Cocycle.monodromyRepresentation",
+    "ANNS.CousinData.Cocycle.monodromyRepresentation_conjugate",
+    "ANNS.CousinData.Cocycle.monodromyRepresentation_transport",
+    "ANNS.CousinData.Cocycle.monodromyRepresentation_unique"
+  ],
+  "I.7.34": [
+    "ANNS.HermitianMetric.ContinuousMetric",
+    "ANNS.HermitianMetric.exists_continuousMetric"
+  ]
+}

@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Check metadata, build Lean, check public examples, and audit transitive axiom use."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import tomllib
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'scripts'))
+from build_index import products, without_comments_and_strings
+
+
+def metadata_checks():
+    for relative, expected in products().items():
+        path = ROOT/relative
+        if not path.exists() or path.read_text(encoding='utf-8') != expected:
+            raise ValueError(f'Stale generated file: {relative}; run scripts/build_index.py')
+    rows = {row['id']: row for row in json.loads((ROOT/'docs/catalog.json').read_text(encoding='utf-8'))}
+    entries = json.loads((ROOT/'docs/entrypoints.json').read_text(encoding='utf-8'))
+    for item, names in entries.items():
+        if (item not in rows or not names or len(set(names)) != len(names)
+                or not set(names).issubset(rows[item]['lean_declarations'])):
+            raise ValueError(f'Stale or duplicate Lean entry points for {item}')
+    forbidden = re.compile(r'\b(sorry|admit|axiom|unsafe|native_decide)\b')
+    lean_files = [ROOT/'ANNS.lean', *sorted((ROOT/'ANNS').rglob('*.lean')),
+                  *sorted((ROOT/'Examples').rglob('*.lean'))]
+    for path in lean_files:
+        code = without_comments_and_strings(path.read_text(encoding='utf-8'))
+        if match := forbidden.search(code):
+            line = code[:match.start()].count('\n')+1
+            raise ValueError(f'Forbidden proof shortcut {match.group()} in {path.relative_to(ROOT)}:{line}')
+    config = tomllib.loads((ROOT/'lakefile.toml').read_text(encoding='utf-8'))
+    manifest = json.loads((ROOT/'lake-manifest.json').read_text(encoding='utf-8'))
+    requirement = next(x for x in config['require'] if x['name'] == 'mathlib')
+    locked = next(x for x in manifest['packages'] if x['name'] == 'mathlib')
+    if not re.fullmatch(r'[0-9a-f]{40}', requirement['rev']) or requirement['rev'] != locked['rev']:
+        raise ValueError('mathlib must use the same immutable revision in config and manifest')
+    registry = json.loads((ROOT/'docs/external-inputs.json').read_text(encoding='utf-8'))
+    # products() validates input provenance and the exact dependent catalog entries.
+    # Explicit theorem parameters are not global axioms; keep the kernel audit unchanged.
+    if registry['inputs']:
+        print('EXTERNAL_INPUTS: '+', '.join(item['id']+' -> '+', '.join(item['used_by'])
+              for item in registry['inputs']))
+    refs = json.loads((ROOT/'docs/references.json').read_text(encoding='utf-8'))
+    keys = [r['key'] for r in refs]
+    if len(keys) != 195 or len(set(keys)) != 195:
+        raise ValueError('Expected 195 unique ANNS bibliography entries')
+    print(f'METADATA_OK: {len(lean_files)} Lean source/example files; catalog current; dependencies pinned.')
+
+
+def run(command):
+    result = subprocess.run(command, cwd=ROOT, text=True, encoding='utf-8',
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if result.returncode:
+        print(result.stdout)
+        raise SystemExit(result.returncode)
+    return result.stdout
+
+
+def main():
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--metadata-only', action='store_true')
+    parser.add_argument('--skip-build', action='store_true', help='use only after a successful build')
+    args = parser.parse_args()
+    metadata_checks()
+    if args.metadata_only:
+        return
+    logs = ROOT/'Verification/local'
+    logs.mkdir(parents=True, exist_ok=True)
+    if not args.skip_build:
+        output = run(['lake', 'build', '--wfail'])
+        (logs/'build.log').write_text(output, encoding='utf-8')
+        print('BUILD_OK')
+    checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean']
+    checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Examples').glob('*.lean'))]
+    checks += ['Verification/AxiomAudit.lean']
+    for name in checks:
+        output = run(['lake', 'env', 'lean', '-DwarningAsError=true', name])
+        (logs/(Path(name).stem+'.log')).write_text(output, encoding='utf-8')
+        if name.endswith('AxiomAudit.lean'):
+            match = re.search(r'AUDIT_OK: (\d+) ANNS declarations; no additional axioms', output)
+            if not match or int(match.group(1)) < 1:
+                raise ValueError('Axiom audit did not report success')
+            print(match.group(0))
+        else:
+            print(f'CHECK_OK: {name}')
+    print('VERIFIED: build, public API, examples, metadata, and axiom allowlist.')
+
+
+if __name__ == '__main__':
+    main()

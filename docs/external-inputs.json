@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "allowed_foundational_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "inputs": [],
+  "note": "No active external mathematical inputs. Smooth triangulation existence is authorized and documented under authorized_pending_inputs; its topological contract and consequences are explicit, but no manifold instance is asserted. Lee D.5 in the required positive finite-order autonomous form is proved. No extra global axioms are introduced; the separate Siegel project is not imported.",
+  "discharged_inputs": [
+    {
+      "id": "lee-jo2-d5-flow-regularity",
+      "name": "Joint Ck regularity of autonomous ODE solution families",
+      "formal_declaration": "ANNS.Inputs.FlowRegularity",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "Lee-Jo2",
+        "author": "John M. Lee",
+        "title": "Introduction to Smooth Manifolds",
+        "edition": "2nd edition, Springer, 2013",
+        "statement": "Theorem D.5 (Smoothness of ODE Solutions)",
+        "printed_page": 667,
+        "pdf_page": 681,
+        "local_source_sha256": "5174707239612bb43c1e448e4f94090439b346a0f37c087e9e7c1d72d65a1616"
+      },
+      "anns_locations": [
+        "I.4.17",
+        "paragraph following I.4.18",
+        "I.4.19",
+        "Appendix solution of I.4.18, printed p. 814"
+      ],
+      "formal_scope": "For each positive integer k, a time-differentiable solution family of a Ck autonomous vector field on an open subset of a finite-dimensional real normed space is jointly Ck on its open time/initial-point domain. Local Lipschitz continuity follows from k >= 1.",
+      "reason": "ANNS explicitly refers this joint regularity step to Lee Theorem D.5. The pinned mathlib has time regularity and joint continuity/Lipschitz dependence, but no reusable theorem for joint Ck dependence was found.",
+      "independent_results": [
+        "I.4.12",
+        "I.4.13",
+        "I.4.14",
+        "I.4.15",
+        "I.4.20",
+        "ANNS.LocalFlows.IsTimeFlow.add",
+        "ANNS.ChapterI.miniExercise_4_18_time",
+        "ANNS.LocalFlows.IsTimeFlow.continuousOn",
+        "ANNS.LocalFlows.IsTimeFlow.contDiffOn_time",
+        "ANNS.FixedPoint.contDiff_fixedPoint"
+      ],
+      "discharged_in": "0.10.0",
+      "proof_declaration": "ANNS.Inputs.flowRegularity",
+      "formerly_used_by": [
+        "I.4.17",
+        "I.4.18",
+        "I.4.19"
+      ],
+      "status": "proved",
+      "resolution": "The actual Picard integral equation is Ck on C([0,1],E); its vertical derivative at time zero is zero. Implicit-function regularity, local smooth extension and connected continuation prove the full registered proposition without an external premise.",
+      "former_representation": "explicit-proposition-parameter"
+    }
+  ],
+  "authorized_pending_inputs": [
+    {
+      "id": "munkres-10-6-smooth-triangulation",
+      "name": "Existence of a locally finite smooth triangulation",
+      "status": "authorized-not-instantiated",
+      "authorization": "User explicitly permits taking smooth-manifold triangulability as an input, 2026-12-08.",
+      "source": {
+        "bibliography_key": "Mu1",
+        "author": "J. R. Munkres",
+        "title": "Elementary Differential Topology",
+        "edition": "ANNS bibliography: Annals of Mathematics Studies 54, Princeton, 1966; local revised-edition scan",
+        "statement": "Theorem 10.6",
+        "printed_pages": [
+          103,
+          104,
+          105
+        ],
+        "pdf_pages": [
+          108,
+          109,
+          110
+        ],
+        "local_source_sha256": "7157fa3f5b9876d75424e6b7dbbca9eb2a8cb8ac4e7df3b9f12c83d3902fc016",
+        "inspection": "Full theorem statement and proof pages rendered and visually inspected."
+      },
+      "anns_locations": [
+        "Chapter I §8.4 (Morse theory), unnumbered discussion on printed p.124 (PDF p.142)",
+        "Lemma I.7.20 open-star consequence"
+      ],
+      "formal_declaration": "ANNS.SimplicialStars.Triangulable",
+      "geometric_data": "ANNS.SimplicialStars.Triangulation",
+      "formal_scope": "Only the topological existence payload: a simplicial complex, a homeomorphism to its barycentric realization, and local finiteness of closed faces. No global theorem asserts this payload for all smooth manifolds.",
+      "proved_parameterized_consequences": [
+        "ANNS.SimplicialStars.Triangulation",
+        "ANNS.SimplicialStars.Triangulation.Vertex",
+        "ANNS.SimplicialStars.Triangulation.openStar",
+        "ANNS.SimplicialStars.Triangulation.isOpen_openStar",
+        "ANNS.SimplicialStars.Triangulation.openStar_nonempty",
+        "ANNS.SimplicialStars.Triangulation.iUnion_openStar",
+        "ANNS.SimplicialStars.Triangulation.locallyFinite_openStar",
+        "ANNS.SimplicialStars.Triangulation.intersectionHomeomorph",
+        "ANNS.SimplicialStars.Triangulation.intersection_nonempty_iff",
+        "ANNS.SimplicialStars.Triangulation.intersection_contractible",
+        "ANNS.SimplicialStars.Triangulation.finite_stars_meeting_compact",
+        "ANNS.SimplicialStars.Triangulation.finite_vertices",
+        "ANNS.SimplicialStars.Triangulation.finite_faces",
+        "ANNS.SimplicialStars.Triangulable",
+        "ANNS.SimplicialStars.goodCover_of_triangulable"
+      ],
+      "used_by": [],
+      "remaining_before_activation": "Instantiate the source theorem for the exact manifold hypotheses, record the dependent ANNS entries as conditional, and supply smooth-face compatibility separately if smooth chains are used.",
+      "not_included": [
+        "Stokes",
+        "de Rham comparison",
+        "Cech-singular comparison",
+        "Poincare duality",
+        "smooth versus continuous singular chain equivalence"
+      ],
+      "separate_project": "Round84 A04 concerns compact complex curves; it is neither imported nor used as the general smooth-manifold theorem."
+    }
+  ]
+}

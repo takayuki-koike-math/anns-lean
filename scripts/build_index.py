@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Build the searchable catalog and Markdown index from inventory + reviewed coverage."""
+from pathlib import Path
+import argparse
+import collections
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+STATUSES = {'proved', 'conditional', 'partial', 'definition', 'external-project', 'not-started', 'pending-verification'}
+
+
+def read_json(name):
+    return json.loads((ROOT/'docs'/name).read_text(encoding='utf-8'))
+
+
+def without_comments_and_strings(text):
+    """Preserve line numbers; handle nested Lean block comments and string escapes."""
+    out, index, depth, string = [], 0, 0, False
+    while index < len(text):
+        pair, ch = text[index:index+2], text[index]
+        if depth:
+            if pair == '/-':
+                depth += 1; out.extend('  '); index += 2; continue
+            if pair == '-/':
+                depth -= 1; out.extend('  '); index += 2; continue
+            out.append('\n' if ch == '\n' else ' ')
+        elif string:
+            if ch == '\\' and index+1 < len(text):
+                out.extend('  '); index += 2; continue
+            if ch == '"':
+                string = False
+            out.append('\n' if ch == '\n' else ' ')
+        elif pair == '/-':
+            depth = 1; out.extend('  '); index += 2; continue
+        elif pair == '--':
+            stop = text.find('\n', index)
+            if stop < 0:
+                stop = len(text)
+            out.extend(' '*(stop-index)); index = stop; continue
+        elif ch == '"':
+            string = True; out.append(' ')
+        else:
+            out.append(ch)
+        index += 1
+    if depth or string:
+        raise ValueError('Unterminated Lean comment or string')
+    return ''.join(out)
+
+
+def declaration_index():
+    """Locate explicit declarations; the generated Lean file checks every referenced name."""
+    result = {}
+    # Path ordering differs on Windows and Linux when a CamelCase boundary differs.
+    # Use the same case-sensitive string ordering on every platform.
+    for path in sorted((ROOT/'ANNS').rglob('*.lean'), key=lambda p: p.as_posix()):
+        namespace = []
+        for line_number, line in enumerate(without_comments_and_strings(path.read_text(encoding='utf-8')).splitlines(), 1):
+            match = re.match(r'^namespace (\S+)\s*$', line)
+            if match:
+                namespace.append(match.group(1))
+                continue
+            if namespace and line.strip() == 'end '+namespace[-1]:
+                namespace.pop()
+            match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(theorem|lemma|def|abbrev|structure|class) ([^\s(:]+)', line)
+            if match:
+                name = '.'.join(namespace+[match.group(2)])
+                if name in result:
+                    raise ValueError(f'Duplicate declaration: {name}')
+                result[name] = dict(name=name, kind=match.group(1),
+                                    module='.'.join(path.relative_to(ROOT).with_suffix('').parts),
+                                    file=path.relative_to(ROOT).as_posix(), line=line_number)
+    return result
+
+
+def chapter_i_products(rows):
+    """Render short, typechecked citations next to the Japanese subject index."""
+    labels = read_json('chapter-i-ja.json')
+    selected = read_json('entrypoints.json')
+    chapter = [r for r in rows if r['chapter'] == 'I']
+    expected = {r['id'] for r in chapter}
+    if set(labels) != expected or not expected.issubset(selected):
+        raise ValueError('Missing or unexpected item in Chapter I lookup')
+    title = '# Chapter I　番号別早見表'
+    body = [title, '',
+            '番号から証明の範囲へ、宣言名から Lean の該当行へ移動できます。列の数字は印刷ページです。',
+            '演習には Appendix の解答開始ページを載せています。定義・記号には「定義」を付けました。',
+            '各行に一つの宣言を示しています。関連する主要な宣言は '
+            '`python3 scripts/lookup.py I.7.37 --lean` のように検索できます。',
+            '', '[使い方と適用範囲](CHAPTER_I.md) ・ [全章の索引](THEOREM_INDEX.md)', '']
+    imports, checks, section = {}, [], None
+    for row in chapter:
+        ident = row['id']
+        current = ident.split('.')[1]
+        if section != current:
+            if section is not None:
+                body.append('')
+            section = current
+            body.extend(['## ' + ('章末問題' if section == 'Ex' else '§' + section), '',
+                         '| ANNS | 内容 | 本文 | Appendix | 宣言の例 |', '| --- | --- | ---: | ---: | --- |'])
+        entries = selected[ident]
+        by_name = {x['name']: x for x in row['lean_locations']}
+        if not entries or len(set(entries)) != len(entries) or not set(entries).issubset(by_name):
+            raise ValueError('Invalid Chapter I declarations for ' + ident)
+        solution = row.get('appendix_solution')
+        if row['kind'] in {'Mini-Exercise', 'Exercise'} and not solution:
+            raise ValueError('Missing Appendix reference for ' + ident)
+        page = solution['printed_page'] if solution else '—'
+        tag = {'definition': '定義　', 'proved': ''}.get(row['status'], row['status'] + '　')
+        link = 'THEOREM_INDEX.md#' + ident.replace('.', '-').lower()
+        lead = by_name[entries[0]]
+        body.append(f'| [{ident}]({link}) | {tag}{labels[ident]} | {row["printed_page"]} | {page} | '
+                    f'[`{lead["name"]}`](../{lead["file"]}#L{lead["line"]}) |')
+        checks.extend(['', '-- ANNS ' + ident])
+        for name in entries:
+            imports[by_name[name]['module']] = None
+            checks.append('#check ' + name)
+    source = ['-- Generated by scripts/build_index.py from the Chapter I short citations.']
+    source += ['import ' + mod for mod in imports]
+    return {'docs/CHAPTER_I_LOOKUP.md': '\n'.join(body) + '\n',
+            'Verification/ChapterICheck.lean': '\n'.join(source + checks) + '\n'}
+
+
+def products():
+    inventory, exercises, coverage = read_json('inventory.json'), read_json('exercises.json'), read_json('coverage.json')
+    if len(inventory) != 651 or len(exercises) != 13:
+        raise ValueError('Expected 651 numbered items and 13 chapter-end exercises')
+    inventory = sorted(inventory+exercises,
+                       key=lambda r: (len(r['chapter']), r['section'] or 1000,
+                                      int(r['id'].split('.')[-1])))
+    api = declaration_index()
+    registry = read_json('external-inputs.json')
+    inputs = {item['id']: item for item in registry['inputs']}
+    if len(inputs) != len(registry['inputs']):
+        raise ValueError('External input IDs must be unique')
+    pending = registry.get('authorized_pending_inputs', [])
+    pending_ids = [item['id'] for item in pending]
+    if len(set(pending_ids)) != len(pending_ids) or set(pending_ids) & set(inputs):
+        raise ValueError('Pending input IDs must be unique and separate from active inputs')
+    for item in pending:
+        if item.get('status') != 'authorized-not-instantiated' or item.get('used_by') != [] or \
+                not item.get('authorization') or not item.get('source') or not item.get('anns_locations') or \
+                item.get('formal_declaration') not in api or item.get('geometric_data') not in api or \
+                not item.get('remaining_before_activation') or \
+                any(name not in api for name in item.get('proved_parameterized_consequences', [])):
+            raise ValueError(f'Incomplete or already used pending input: {item["id"]}')
+    for item in inputs.values():
+        if item.get('representation') != 'explicit-proposition-parameter' or \
+                item.get('formal_declaration') not in api or not item.get('source') or \
+                not item.get('anns_locations') or not item.get('used_by'):
+            raise ValueError(f'Incomplete external input record: {item["id"]}')
+    ids = {r['id'] for r in inventory}
+    if len(ids) != len(inventory):
+        raise ValueError('Inventory IDs must be unique')
+    for item in registry.get('discharged_inputs', []):
+        if item.get('status') != 'proved' or item.get('representation') != 'proved-proposition' or \
+                item.get('proof_declaration') not in api or item.get('formal_declaration') not in api or \
+                not item.get('source') or not item.get('discharged_in') or \
+                not item.get('formerly_used_by') or not set(item['formerly_used_by']) <= ids or \
+                item.get('id') in inputs:
+            raise ValueError(f'Incomplete discharged-input record: {item.get("id")}')
+    unknown = set(coverage)-ids
+    if unknown:
+        raise ValueError(f'Unknown source IDs: {unknown}')
+    for item in inventory:
+        if item['kind'] in {'Exercise', 'Mini-Exercise'}:
+            solution = item.get('appendix_solution')
+            if not solution or not 806 <= solution['pdf_page'] <= 926 or \
+                    solution['printed_page'] + 18 != solution['pdf_page']:
+                raise ValueError(f'Missing or inconsistent Appendix solution location: {item["id"]}')
+    rows = []
+    for item in inventory:
+        row = {**item, 'status': 'not-started', 'lean_declarations': [], 'scope': '',
+               'external_inputs': [], 'remaining': '', 'mathlib_basis': []}
+        if item['chapter'] == 'II' and item['section'] == 1:
+            row.update(status='external-project', scope='User-managed SiegelMajorant project; excluded from this library.',
+                       remaining='Pin and independently verify a package bridge before importing it here.')
+        row.update(coverage.get(item['id'], {}))
+        if row['status'] not in STATUSES:
+            raise ValueError(f'Invalid status: {row["id"]}')
+        if row['status'] in {'proved', 'conditional', 'partial', 'definition', 'pending-verification'} and not row['lean_declarations']:
+            raise ValueError(f'Missing implementation: {row["id"]}')
+        if row['status'] == 'proved' and row['remaining']:
+            raise ValueError(f'A proved item cannot have an unimplemented clause: {row["id"]}')
+        if bool(row['external_inputs']) != (row['status'] == 'conditional'):
+            raise ValueError(f'External inputs must be displayed as conditional: {row["id"]}')
+        for key in row['external_inputs']:
+            if key not in inputs or row['id'] not in inputs[key]['used_by']:
+                raise ValueError(f'Unregistered input use: {row["id"]}: {key}')
+        for name in row['lean_declarations']:
+            if name not in api:
+                raise ValueError(f'Catalog points to missing declaration: {name}')
+        row['lean_locations'] = [api[name] for name in row['lean_declarations']]
+        rows.append(row)
+    for key, item in inputs.items():
+        actual = {r['id'] for r in rows if key in r['external_inputs']}
+        if actual != set(item['used_by']):
+            raise ValueError(f'External input use list is stale: {key}')
+    counts = dict(collections.Counter(r['status'] for r in rows))
+    math_kinds = {'Theorem', 'Lemma', 'Proposition', 'Corollary'}
+    math_counts = dict(collections.Counter(r['status'] for r in rows if r['kind'] in math_kinds))
+    exercise_counts = dict(collections.Counter(r['status'] for r in rows if r['kind'] in {'Exercise', 'Mini-Exercise'}))
+    lines = ['# ANNS 1.2 theorem index', '',
+             'Generated by `python scripts/build_index.py`. Edit `coverage.json`, not this file.', '',
+             '**This is an initial partial formalization, not a formalization of all three chapters.**', '',
+             'Statuses: `proved` = all clauses of that numbered statement are covered, with the stated',
+             'translation of definitions; `partial` = scope is limited; `definition` = a definition is',
+             'adopted; `conditional` = all clauses follow from the displayed external inputs;',
+             '`external-project` = managed separately and not imported here;',
+             '`pending-verification` = implementation present but the current version has not passed Lean;',
+             '`not-started` = an inventory entry only. Counts of rows are not counts of Lean theorems.', '',
+             f'Catalog items: **{len(rows)}** (651 numbered body items and 13 chapter-end exercises). '
+             f'Status counts: `{json.dumps(counts, sort_keys=True)}`.', '',
+             f'Mini-exercises and chapter-end exercises: **{sum(exercise_counts.values())}**; '
+             f'status counts: `{json.dumps(exercise_counts, sort_keys=True)}`.', '',
+             f'Theorems/lemmas/propositions/corollaries: **{sum(math_counts.values())}**; '
+             f'status counts: `{json.dumps(math_counts, sort_keys=True)}`.', '',
+             'Printed page numbers are in ANNS; PDF page numbers count from the first PDF page.',
+             'Citation mentions are automatically extracted from the text up to the next numbered item;',
+             'they are not a dependency graph. See [assumptions](ASSUMPTIONS.md) and [source](source.json).', '']
+    for chapter in ('I', 'II', 'III'):
+        lines += [f'## Chapter {chapter}', '', '| ANNS | Kind | Page (PDF) | Appendix solution | Status | External inputs | Entry points |',
+                  '| --- | --- | --- | --- | --- | --- | --- |']
+        for row in rows:
+            if row['chapter'] != chapter:
+                continue
+            links = '<br>'.join(f'[`{x["name"]}`](../{x["file"]}#L{x["line"]})' for x in row['lean_locations'])
+            sol = row.get('appendix_solution')
+            solution = f'{sol["printed_page"]} ({sol["pdf_page"]})' if sol else '—'
+            lines.append(f'| [{row.get("display_id", row["id"])}](#{row["id"].replace(".", "-").lower()}) | {row["kind"]} | '
+                         f'{row["printed_page"]} ({row["pdf_page"]}) | {solution} | {row["status"]} | '
+                         f'{", ".join(row["external_inputs"]) or "—"} | {links or "—"} |')
+        lines += ['']
+    lines += ['## Implemented scope and gaps', '']
+    for row in rows:
+        if row['status'] in {'not-started', 'external-project'}:
+            continue
+        lines += [f'<a id="{row["id"].replace(".", "-").lower()}"></a>', '',
+                  f'### {row["id"]}', '', f'**{row["status"]}** — {row["scope"]}', '']
+        if row['remaining']:
+            lines += [f'Remaining: {row["remaining"]}', '']
+        if row['external_inputs']:
+            lines += ['External inputs: '+', '.join(
+                f'`{key}` ([source and formal type](ASSUMPTIONS.md#ode-flow-regularity))'
+                for key in row['external_inputs'])+'.', '']
+        if row['mathlib_basis']:
+            lines += ['mathlib: '+', '.join(f'`{name}`' for name in row['mathlib_basis'])+'.', '']
+    # Inventory-only links still have stable anchors without generating hundreds of empty headings.
+    lines += ['## Inventory-only anchors', '', '<!-- No proof is claimed by these anchors. -->', '']
+    lines += [f'<a id="{row["id"].replace(".", "-").lower()}"></a>' for row in rows
+              if row['status'] in {'not-started', 'external-project'}]
+    checks = ['-- Generated by scripts/build_index.py; verifies every catalog entry point.', 'import ANNS', '']
+    checks += [f'#check {name}' for name in sorted(api)]
+    checks += ['', '-- Documented upstream basis.']
+    checks += [f'#check {name}' for name in sorted({n for r in rows for n in r['mathlib_basis']})]
+    return {
+        **chapter_i_products(rows),
+        'docs/catalog.json': json.dumps(rows, ensure_ascii=False, indent=2)+'\n',
+        'docs/api.json': json.dumps(list(api.values()), ensure_ascii=False, indent=2)+'\n',
+        'docs/coverage-summary.json': json.dumps(dict(catalog_items=len(rows), numbered_items=651,
+                    chapter_end_exercises=13, exercise_items=sum(exercise_counts.values()),
+                    exercise_status_counts=exercise_counts, status_counts=counts,
+                    mathematical_statements=sum(math_counts.values()), mathematical_status_counts=math_counts,
+                    explicit_declarations=len(api)), ensure_ascii=False, indent=2)+'\n',
+        'docs/THEOREM_INDEX.md': '\n'.join(lines)+'\n',
+        'Verification/CatalogCheck.lean': '\n'.join(checks)+'\n'}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='fail if generated files are stale')
+    args = parser.parse_args()
+    stale = []
+    for relative, text in products().items():
+        path = ROOT/relative
+        if args.check:
+            if not path.exists() or path.read_text(encoding='utf-8') != text:
+                stale.append(relative)
+        else:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding='utf-8')
+    if stale:
+        raise SystemExit('Stale generated files: '+', '.join(stale))
+    print('Index is current.' if args.check else 'Generated catalog, declaration locations, index, and Lean checks.')
+
+
+if __name__ == '__main__':
+    main()

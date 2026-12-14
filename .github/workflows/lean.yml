@@ -1,0 +1,38 @@
+name: ANNS checks
+on:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Build Lean and verify examples and axioms
+        type: boolean
+        default: false
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/verify.py --metadata-only
+      - run: python3 scripts/search_index.py --check
+  lean:
+    needs: catalog
+    if: github.event_name == 'workflow_dispatch' && inputs.full
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          build: "true"
+          build-args: "--wfail"
+          use-mathlib-cache: "true"
+      - run: python3 scripts/verify.py --skip-build
