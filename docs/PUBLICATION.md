@@ -1,11 +1,9 @@
-# Publication checklist
+# Release checklist
 
-This is a Chapter I release candidate for [ANNS Lean](https://github.com/takayuki-koike-math/anns-lean).
+Use this checklist for [ANNS Lean](https://github.com/takayuki-koike-math/anns-lean) releases. The [verification record](VERIFICATION.md) describes the local checks for each version. A hosted CI run has its own status on GitHub.
 
-- Preserve the [Apache 2.0 license](../LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md). The license covers the software. The lecture notes and reference PDFs are separate.
-- Review [scope](CHAPTER_I.md), attribution and [citation metadata](../CITATION.cff).
-- Check the release commit from a clean checkout. The [local record](VERIFICATION.md) identifies the cache used.
-- Select a tag and test the downstream Lake example with the exact Git commit.
-- Add the links to the [lecture page](https://tkoike.com/lecture/komaba2026/#notes) after checking public access.
-
-After editing the catalog run `python3 scripts/build_index.py`, then `python3 scripts/search_index.py`. Check the result with `python3 scripts/verify.py` and `python3 scripts/search_index.py --check`. Update the search template version and counts when the snapshot changes.
+1. Check the [source edition and hash](source.json), the [coverage totals](coverage-summary.json), and the [documented hypotheses](ASSUMPTIONS.md). Keep partial results and external projects distinct from the numbered entries covered by the release.
+2. Update the Lake version, [citation metadata](../CITATION.cff), [English](../README.md) and [Japanese](../README.ja.md) guides, and the offline index. Preserve the [Apache 2.0 license](../LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+3. Follow the [catalog and search checks](../CONTRIBUTING.md). Open the [offline index](search.html) in both languages and compare the generated imports with the examples.
+4. Build the release commit from a clean checkout. Record the toolchain, dependency revisions and any caches used. Check the examples and the transitive axiom audit. Test a downstream Lake project pinned to this commit.
+5. Associate the version tag with the verified commit. Check public access to the code and search index before linking them from the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=en#notes).

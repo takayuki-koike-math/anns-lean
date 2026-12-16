@@ -25,6 +25,20 @@ def metadata_checks():
         if (item not in rows or not names or len(set(names)) != len(names)
                 or not set(names).issubset(rows[item]['lean_declarations'])):
             raise ValueError(f'Stale or duplicate Lean entry points for {item}')
+    # Exercise the same filters as the README on the exact release catalog.
+    def lookup(item, *options):
+        out = subprocess.check_output([sys.executable, 'scripts/lookup.py', item, '--lean', *options],
+                                      cwd=ROOT, encoding='utf-8')
+        return [s[7:] for s in out.splitlines() if s.startswith('#check ')]
+    for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2'):
+        if lookup(item, '--limit', '3') != entries[item][:3]:
+            raise ValueError(f'Wrong order for selected citations of {item}')
+        items = lookup(item, '--all')
+        if len(items) != len(set(items)) or set(items) != set(rows[item]['lean_declarations']):
+            raise ValueError(f'Incomplete --all result for {item}')
+    if lookup('II.3.73', '--match', 'FORMULA73_REPRESENTATIVE', '--limit', '1') != [
+            'ANNS.ChapterII.LocalDeRham.Supported.formula73_representative']:
+        raise ValueError('Filtering declarations by suffix failed')
     forbidden = re.compile(r'\b(sorry|admit|axiom|unsafe|native_decide)\b')
     lean_files = [ROOT/'ANNS.lean', *sorted((ROOT/'ANNS').rglob('*.lean')),
                   *sorted((ROOT/'Examples').rglob('*.lean'))]
@@ -67,7 +81,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--metadata-only', action='store_true')
     parser.add_argument('--skip-build', action='store_true', help='use only after a successful build')
+    parser.add_argument('--jobs', type=int, default=1, help='concurrent Lean checks after the build')
     args = parser.parse_args()
+    if args.jobs < 1:
+        parser.error('--jobs must be positive')
     metadata_checks()
     if args.metadata_only:
         return
@@ -77,19 +94,24 @@ def main():
         output = run(['lake', 'build', '--wfail'])
         (logs/'build.log').write_text(output, encoding='utf-8')
         print('BUILD_OK')
-    checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean']
+    checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
+              'Verification/ChapterIICheck.lean']
     checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Examples').glob('*.lean'))]
     checks += ['Verification/AxiomAudit.lean']
-    for name in checks:
-        output = run(['lake', 'env', 'lean', '-DwarningAsError=true', name])
-        (logs/(Path(name).stem+'.log')).write_text(output, encoding='utf-8')
-        if name.endswith('AxiomAudit.lean'):
-            match = re.search(r'AUDIT_OK: (\d+) ANNS declarations; no additional axioms', output)
-            if not match or int(match.group(1)) < 1:
-                raise ValueError('Axiom audit did not report success')
-            print(match.group(0))
-        else:
-            print(f'CHECK_OK: {name}')
+    def typecheck(name):
+        return run(['lake', 'env', 'lean', '-DwarningAsError=true', name])
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        for name, output in zip(checks, pool.map(typecheck, checks)):
+            (logs/(Path(name).stem+'.log')).write_text(output, encoding='utf-8')
+            if name.endswith('AxiomAudit.lean'):
+                match = re.search(r'AUDIT_OK: (\d+) ANNS declarations; no additional axioms', output)
+                if not match or int(match.group(1)) < 1:
+                    raise ValueError('Axiom audit did not report success')
+                print(match.group(0))
+            else:
+                print(f'CHECK_OK: {name}')
     print('VERIFIED: build, public API, examples, metadata, and axiom allowlist.')
 
 

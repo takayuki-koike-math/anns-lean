@@ -1,4 +1,4 @@
-"""Build an offline Chapter I finder from the checked catalog, without dependencies."""
+"""Build a bilingual, offline ANNS finder from the checked catalog."""
 import argparse
 import json
 from pathlib import Path
@@ -12,26 +12,36 @@ def read(name):
 
 
 def render():
-    labels, preferred = read("chapter-i-ja"), read("entrypoints")
-    english = read("chapter-i-en")
-    assert set(english) == set(labels) and all(english.values())
+    preferred = read("entrypoints")
+    labels = {lang: {**read(f"chapter-i-{lang}"), **read(f"chapter-ii-{lang}")}
+              for lang in ("en", "ja")}
     rows = []
+    # Share module and source data between entries to keep the offline file small.
+    modules, declarations = {}, {}
     for r in read("catalog"):
-        if r["chapter"] != "I":
+        if r["chapter"] not in ("I", "II") or r["status"] not in ("proved", "definition"):
             continue
         key = r["id"]
         by_name = {x["name"]: x for x in r["lean_locations"]}
-        names = preferred.get(key, list(by_name))
-        assert names and r["status"] in ("proved", "definition"), key
-        locations = [[name, by_name[name]["module"], by_name[name]["file"], by_name[name]["line"]]
-                     for name in names]
+        selected = preferred.get(key, list(by_name))
+        assert selected and all(labels[lang][key] for lang in labels), key
+        loc = []
+        for name in dict.fromkeys([*selected, *by_name]):
+            x = by_name[name]
+            mod = x["module"]
+            assert x["file"] == mod.replace(".", "/") + ".lean", key
+            i = modules.setdefault(mod, len(modules))
+            loc.append(declarations.setdefault((name, i, x["line"]), len(declarations)))
         solution = r.get("appendix_solution") or {}
-        rows.append(dict(id=key, ja=labels[key], en=english[key], title=r["title"], kind=r["kind"],
+        rows.append(dict(id=key, chapter=r["chapter"], ja=labels["ja"][key],
+                         en=labels["en"][key], title=r["title"], kind=r["kind"],
                          status=r["status"], scope=r["scope"], page=r["printed_page"],
                          pdf=r["pdf_page"], appendix=solution.get("pdf_page"),
-                         ap=solution.get("printed_page"), loc=locations))
-    assert len(rows) == 243 and sum(len(r["loc"]) for r in rows) == 945
-    data = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+                         ap=solution.get("printed_page"), loc=loc, preferred=len(selected)))
+    assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
+    assert len(rows) == 370 and sum(r["preferred"] for r in rows) == 3900
+    index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
+    data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
 
 
@@ -46,4 +56,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapter I: 243 entries, 945 selected declarations")
+    print("Chapters I and II: 370 entries, 3,900 selected declarations")

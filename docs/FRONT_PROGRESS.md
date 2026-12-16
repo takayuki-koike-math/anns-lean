@@ -1,4 +1,8 @@
-# Chapter I progress, v0.49.0, 2026-12-14
+# Progress through Chapter II, v0.52.0, 2026-12-16
+
+See the [Chapter II scope](CHAPTER_II_052.md), [citations](CHAPTER_II_LOOKUP.md) and [verification](VERIFICATION.md).
+
+## Chapter I progress, v0.49.0, 2026-12-14
 
 The six additions are I.7.7, I.7.37 and I.9.4–7. The [Chapter I guide](CHAPTER_I.md) lists all nine sections and the end exercises. All 243 short citations are generated from the same registry and typechecked by the standard verification command.
 

@@ -1,10 +1,12 @@
 # Third-party notices
 
+The [project license](../LICENSE) covers ANNS Lean software. The lecture notes and other reference texts are separate.
+
+## mathlib
+
 The signed double-sum cancellation in [ManifoldChainComplex.lean](../ANNS/ChapterI/ManifoldChainComplex.lean), `ANNS.SimplexCurrents.alternating_double_sum_zero`, adapts the proof of `AlgebraicTopology.AlternatingFaceMapComplex.d_squared` from `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean` at the pinned mathlib revision `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`.
 
-Copyright (c) 2021 Joël Riou. All rights reserved. Upstream authors: Joël Riou, Adam Topaz, Johan Commelin. The adapted portion is licensed under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). It has been changed from a categorical simplicial-object statement to an additive-group finite-sum lemma and applied to the concrete smooth face chains.
-
-The [project license](../LICENSE) covers ANNS Lean software. The lecture notes and other reference texts are separate.
+Copyright (c) 2021 Joël Riou. All rights reserved. The upstream authors are Joël Riou, Adam Topaz and Johan Commelin. The adapted portion is licensed under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). It has been changed from a categorical simplicial-object statement to an additive-group finite-sum lemma and applied to the concrete smooth face chains.
 
 ## Selected AxiomMath/Stacks proof adaptations
 
@@ -12,6 +14,6 @@ The [project license](../LICENSE) covers ANNS Lean software. The lecture notes a
 
 [SheafModuleStalkExactness](../ANNS/ChapterII/SheafModuleStalkExactness.lean) adapts [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/StalkwiseExactness.lean](https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/StalkwiseExactness.lean), blob `9d39785411f26b8a0ab952d769d63867dea587de`.
 
-Both are from AxiomMath/Stacks commit `0fda22615cc667db43a1f335ab21abba659c976e`, licensed by that repository under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). Upstream attribution is to the AxiomMath/Stacks project and its contributors; these source files carry no additional per-file author/copyright notice. The repository LICENSE blob is `261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64`; no root NOTICE file was returned at this commit.
+Both are from AxiomMath/Stacks commit `0fda22615cc667db43a1f335ab21abba659c976e`, licensed by that repository under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). Upstream attribution is to the AxiomMath/Stacks project and its contributors. These source files carry no additional per-file author/copyright notice. The repository LICENSE blob is `261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64`. No root NOTICE file was returned at this commit.
 
-ANNS modifications on 2026-12-08: selected only the required declarations, split the modules, changed namespaces/imports, removed Stacks registration attributes, exposed the colimit-preservation instance and checked the proofs against ANNS's fixed mathlib. The whole Stacks repository is not imported. These third-party portions retain their original Apache-2.0 notices. [Source and validation record](CHAPTER_II_REUSE_SOURCES.json).
+On 2026-12-08, the ANNS project selected only the required declarations, split the modules, changed namespaces/imports, removed Stacks registration attributes, exposed the colimit-preservation instance and checked the proofs against ANNS's fixed mathlib. The whole Stacks repository is not imported. These portions retain their original Apache-2.0 license. [Source and validation record](CHAPTER_II_REUSE_SOURCES.json).

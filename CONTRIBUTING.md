@@ -1,16 +1,23 @@
 # Contributing
 
-Use the fixed toolchain and mathlib revision. Keep reusable mathematics in descriptive modules and provide an entry point under `ANNS.ChapterI`, `ANNS.ChapterII`, or `ANNS.ChapterIII` with the source number. Give clauses descriptive suffixes when a single theorem does not express the whole result.
+## Report a discrepancy
 
-Before marking an item `proved`, compare every hypothesis and conclusion with the recorded ANNS version. Document changed representations, universe restrictions, and weaker or stronger assumptions. Use `partial` for omitted clauses or other scope limitations. Use `conditional` only for a registered, source-approved external result passed explicitly as a theorem parameter; keep every use visible in the index. Do not replace absent proofs with placeholders or global axioms.
+Give the number in ANNS v1.2, the fully qualified Lean declaration name and the Git commit. Identify the hypothesis, conclusion or proof step that needs review. A minimal Lean example helps reproduce a build problem.
 
-Edit `docs/coverage.json`, then run:
+## Update the library
+
+Use the [fixed toolchain](lean-toolchain) and [pinned dependencies](lake-manifest.json). Keep reusable mathematics in descriptive modules and provide an entry point under `ANNS.ChapterI`, `ANNS.ChapterII` or `ANNS.ChapterIII` with the source number. Give clauses descriptive suffixes when a single theorem does not express the whole result.
+
+Before marking an item `proved` (displayed as **Lean-checked**), compare every hypothesis and conclusion with the recorded ANNS version. Document changes of representation, universe restrictions and stronger or weaker assumptions. Use `partial` for omitted clauses or other scope limitations. Register any external mathematical inputs under the [assumptions policy](docs/ASSUMPTIONS.md). Use `conditional` only when a registered, source-approved result is passed explicitly as a theorem parameter. List every use on the dependent entries. Do not replace absent proofs with placeholders or global axioms.
+
+Update [coverage](docs/coverage.json) and the [selected declarations](docs/entrypoints.json) as appropriate. When the numbered scope changes, update the English and Japanese topic labels, the linked tables, the search generator and the example tests together. Run the following checks from the repository root.
 
 ```sh
 python3 scripts/build_index.py
+python3 scripts/search_index.py
+python3 scripts/build_index.py --check
+python3 scripts/search_index.py --check
 python3 scripts/verify.py
 ```
 
-The inventory is generated from the source PDF independently of coverage. A PDF is needed only when changing the inventory, not when building the Lean library. The optional extraction command requires `pypdf` and `pdftotext`; all other Python tools use the standard library.
-
-New external mathematical inputs require the explicit policy in [ASSUMPTIONS.md](docs/ASSUMPTIONS.md), including a visible list on dependent entries. A newly admitted conclusion must never silently replace a previously proved theorem.
+The numbered inventory is generated independently of coverage. Only the optional inventory extraction step requires the source PDF, `pypdf` and `pdftotext`. The library builds and the catalog checks run without the PDF.

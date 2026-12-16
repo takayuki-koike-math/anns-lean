@@ -1,13 +1,34 @@
-# Verification record
+# Verification of ANNS Lean v0.52.0
 
-## Current local release v0.49.0, 2026-12-14
+The release covers [Chapter I](CHAPTER_I_LOOKUP.en.md) and [Chapter II §§2–3 and its end exercises](CHAPTER_II_LOOKUP.en.md). The seven Siegel entries in Chapter II §1 belong to a separate project. Lean checks the formal statements under their hypotheses. Please review [the assumptions](ASSUMPTIONS.md) and the correspondence with the lecture notes before reuse.
 
-A separate WSL verification directory uses the pinned dependencies and a copy of the v0.48.0 build cache. New and changed modules were built incrementally. The final run checks the complete library, 16,213 documented declarations, the 945 short lookups for 243 Chapter I items, all 189 examples and the transitive axiom allowlist. Compiler warnings fail the checks. The tested source hashes cover the catalog and examples.
+## Source verification on 16 December 2026
 
-See the [report](../Verification/v0.49.0-2026-12-14.json), [build](../Verification/v0.49.0-build.log), [checks](../Verification/v0.49.0-checks.log), [audit](../Verification/v0.49.0-axioms.log) and [Chapter I guide](CHAPTER_I.md). This was a local run using the project cache. The original run predated the private repository.
+| Local check | Result |
+| --- | ---: |
+| Library modules under `ANNS/` | 4,115 |
+| Documented declarations in the catalog | 24,626 |
+| Short citations in Chapters I and II | 945 + 2,955 |
+| Example files checked | 264 |
+| ANNS declarations audited for transitive axiom dependencies | 62,451 |
+| Axioms beyond the allowlist | 0 |
 
-## Source snapshot
+[Report](../Verification/v0.52.0-2026-12-16.json) · [Build log](../Verification/v0.52.0-build.log) · [Checks](../Verification/v0.52.0-checks.log) · [Axiom audit](../Verification/v0.52.0-axioms.log)
 
-The original ZIP has SHA-256 c80abd8ca3389e0670e9f4a5f311035a5ee6a31cae14d4bd563693d53bdc66cd. All 2,841 files in the original hash table matched before publication preparation. Git normalizes CRLF line endings to LF, affecting 31 Lean files and one JSON file. The mathematical source text, toolchain and dependency versions are preserved. Documentation, license and citation metadata, index generators, search files and CI configuration are maintained separately. Only the verification records for v0.49.0 are included.
+The original run used an incremental WSL build. A second run started without ANNS build products, shared the pinned dependencies and rebuilt subsequent additions incrementally. The report records both runs. The audit permits `propext`, `Classical.choice` and `Quot.sound`. Additional hypotheses in a theorem's type are distinct from global axioms.
 
-The original report covers the local snapshot. It does not certify the packaging changes or a fresh GitHub build.
+The report's 4,445 source hashes identify the original development package. Its ZIP has SHA-256 `1399d696d121974e0573e0df7d54422072ea0630b96fd3c923af741a36b86c7b`. All Lean sources, examples, Lean verification files, toolchain and Lake configuration agree with that snapshot after LF normalization. The GitHub edition updates the documentation, English and Japanese search, catalog scripts, citation and license files, and workflow. The report's historical filenames and hashes refer to the development snapshot. Only verification logs for this version are included.
+
+## Reproduce the checks
+
+Use a clean checkout with Git, Elan and Python 3.11 or later. The [toolchain](../lean-toolchain) selects Lean 4.37.0-rc1. The [manifest](../lake-manifest.json) pins all nine dependencies. Run the following commands from the repository root.
+
+```sh
+python3 scripts/verify.py --metadata-only
+python3 scripts/search_index.py --check
+lake exe cache get
+lake build --wfail
+python3 scripts/verify.py --skip-build --jobs 3
+```
+
+The metadata check regenerates the catalog in memory, checks entry points and scans the source for proof shortcuts. Use `--skip-build` only immediately after a successful build. The last command checks the catalog declarations, the chapter citations and the examples with warnings treated as errors, then audits axiom dependencies. Reduce `--jobs` on machines with limited memory. Local results are independent of any hosted CI run.

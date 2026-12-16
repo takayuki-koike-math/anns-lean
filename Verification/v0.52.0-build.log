@@ -1,0 +1,12 @@
+✔ [21523/26523] Built ANNS.ChapterII.RingedCompatibleIso (765ms)
+✔ [26503/26523] Built ANNS.ChapterII.CechRefinementCriterion (5.4s)
+✔ [26505/26523] Built ANNS.ChapterII.CechLerayRetraction (16s)
+✔ [26507/26523] Built ANNS.ChapterII.CechLeraySummands (13s)
+✔ [26509/26523] Built ANNS.ChapterII.CechLerayObstruction (7.4s)
+✔ [26511/26523] Built ANNS.ChapterII.ThreeArcsLeray (1.7s)
+✔ [26513/26523] Built ANNS.ChapterII.CechLerayRecovery (15s)
+✔ [26515/26523] Built ANNS.ChapterII.ThreeArcsRefinedPeriod (5.2s)
+✔ [26517/26523] Built ANNS.ChapterII.ThreeArcsExponential (5.9s)
+✔ [26519/26523] Built ANNS.ChapterII.ThreeArcsLogarithm (4.3s)
+✔ [26521/26523] Built ANNS (1.6s)
+Build completed successfully (26523 jobs).

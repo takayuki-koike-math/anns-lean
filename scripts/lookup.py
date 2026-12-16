@@ -6,10 +6,9 @@ import json
 import re
 import sys
 
-ROOT = Path(__file__).resolve().parents[1]
-
-
 from build_index import status_label
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
@@ -23,10 +22,24 @@ def main():
     output.add_argument('--json', action='store_true')
     output.add_argument('--lean', action='store_true',
                         help='emit import and #check lines for an exact number, selecting key APIs where available')
+    parser.add_argument('--all', action='store_true',
+                        help='with --lean, include every indexed declaration, selected names first')
+    parser.add_argument('--match', metavar='TEXT',
+                        help='with --lean, filter all declarations by name or module (case insensitive)')
+    parser.add_argument('--limit', type=int, metavar='N',
+                        help='with --lean, emit at most N declarations')
     args = parser.parse_args()
+    if (args.all or args.match is not None or args.limit is not None) and not args.lean:
+        parser.error('--all, --match and --limit require --lean')
+    if args.limit is not None and args.limit < 1:
+        parser.error('--limit must be positive')
+    if args.match is not None and not args.match.strip():
+        parser.error('--match needs a nonempty search term')
     rows = json.loads((ROOT/'docs/catalog.json').read_text(encoding='utf-8'))
     labels = json.loads((ROOT/'docs/chapter-i-ja.json').read_text(encoding='utf-8'))
-    english = json.loads((ROOT/'docs/chapter-i-en.json').read_text(encoding='utf-8'))
+    labels.update(json.loads((ROOT/'docs/chapter-ii-ja.json').read_text(encoding='utf-8')))
+    english = {key: text for chapter in ('i', 'ii')
+               for key, text in json.loads((ROOT/f'docs/chapter-{chapter}-en.json').read_text(encoding='utf-8')).items()}
     query = args.query.casefold().strip().removeprefix('anns ').rstrip('.')
     query = re.sub(r'^(?:mini[ -]exercise|lemma|theorem|remark|corollary|example|definition|proposition)\s+(?=i{1,3}\.)', '', query)
     match = re.fullmatch(r'exercise\s+(i{1,3})\.(\d+)', query)
@@ -45,6 +58,16 @@ def main():
         names = preferred.get(row['id'], list(by_name))
         if not names:
             parser.error(f"{row['id']} has no Lean declarations in this package")
+        if args.all or args.match:
+            names = list(dict.fromkeys([*names, *by_name]))
+        if args.match:
+            part = args.match.casefold().strip()
+            names = [n for n in names if part in n.casefold() or part in by_name[n]['module'].casefold()]
+            # Prefer a whole declaration or suffix over partial and module matches.
+            names.sort(key=lambda n: (not ('.'+n).casefold().endswith('.'+part), part not in n.casefold()))
+            if not names:
+                parser.error(f"{row['id']} has no declaration or module matching {args.match!r}")
+        names = names[:args.limit]
         for module in dict.fromkeys(by_name[name]['module'] for name in names):
             print('import ' + module)
         print(f"\n-- ANNS {row['id']} [{status_label(row['status'])}]")

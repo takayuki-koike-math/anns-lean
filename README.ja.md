@@ -2,7 +2,19 @@
 
 小池貴之の[講義ノート ANNS v1.2](https://tkoike.com/lecture/komaba2026/#notes) の番号から、対応する Lean 4 の定理、仮定、使い方を調べられます。
 
-[English](README.md) · [第I章の番号別早見表](docs/CHAPTER_I_LOOKUP.md) · [証明の範囲と仮定](docs/CHAPTER_I.md) · [検証記録](docs/VERIFICATION.md)
+[English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
+
+## v0.52.0 の収録範囲
+
+| ANNS v1.2 | Lean検証済み | 定義・記法 | 合計 |
+| --- | ---: | ---: | ---: |
+| [第I章](docs/CHAPTER_I.md) | 230 | 13 | 243 |
+| [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 27 | 127 |
+| **合計** | **330** | **40** | **370** |
+
+第I章の小問77題と章末問題7題、第II章の小問8題と章末問題3題を含みます。第II章 §1 の Siegel 関係7項目は別プロジェクトで、今回の検証対象外です。[第III章](docs/ROADMAP.md)は作業中です。
+
+**Lean検証済み**は、Lean 上の命題に対する証明が検査を通ったことを示します。原文との対応は別途確認が必要です。形式化の過程で補った議論や別証明もあります。相違にお気づきの際は番号と宣言名をお知らせください。
 
 ## まず一つの証明を読む
 
@@ -17,23 +29,33 @@ import ANNS.ChapterI.PositiveHarmonic
 
 [実際の使用例](Examples/OneSidedLiouville.lean) や、[I.7.37 位相的複素線束の分類](Examples/LineChern.lean)、[I.9.5 Lelong–Poincaré 公式](Examples/LelongPoincare.lean) も参照できます。
 
+## 第II章の定理を使う
+
+[Example II.3.65](Examples/FlatSheafResolutions.lean) では平坦係数の微分形式とカレントによる分解を、[Example II.3.73](Examples/CompactIntegrationFormula.lean) ではコンパクト台付きの比較同型を扱います。後者の代表元についての式は次のように確認できます。
+
+```lean
+import ANNS.ChapterII.LocalDRIntegrationClass
+
+#check ANNS.ChapterII.LocalDeRham.Supported.formula73_representative
+```
+
+この定理では向き付けられたアトラスとコンパクト集合の増大列を指定します。第I章の I.7.37 では三角形分割可能性を仮定します。利用の際は各宣言の型と[仮定](docs/ASSUMPTIONS.md)を確認してください。収録範囲は番号ごとに定めており、番号のない記述やすべての別証明を網羅するものではありません。
+
+[章末問題 II.Ex.2 の利用例](Examples/RefinedWinding.lean) では、巻数と正則な対数の存在を調べられます。
+
 ## 番号・用語から探す
 
-[早見表](docs/CHAPTER_I_LOOKUP.md) はブラウザのページ内検索で使えます。[検索用 HTML](docs/search.html) は GitHub の **Download raw file** から保存して開いてください。初期表示は英語です。画面上部の「日本語」で表示を切り替えられます。番号、日英の見出し、Lean の宣言名を入力すると、仮定、原文のページ、ソースの該当行、引用例を確認できます。検索はオフラインで動きます。
+[検索用 HTML](docs/search.html) は GitHub の **Download raw file** から保存して開いてください。初期表示は英語です。「日本語」で表示を切り替えられます。番号、日英の見出し、Lean の宣言名から検索できます。検索はオフラインで動作します。講義ノートや GitHub へのリンクを開くにはインターネット接続が必要です。
 
-Python 3.11 以降では、プロジェクト直下で次のコマンドを実行できます。
+Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
 python3 scripts/lookup.py I.7.37
 python3 scripts/lookup.py I.9.3 --lean
-python3 scripts/lookup.py I.Ex.6 --lean
+python3 scripts/lookup.py II.3.65 --lean --limit 3
+python3 scripts/lookup.py II.3.73 --lean --match formula73_representative
+python3 scripts/lookup.py II.Ex.2 --lean --match contour
 ```
-
-## 収録範囲
-
-v0.49.0 は第I章の本文の番号付き236項目と章末7問に対応します。計243項目の内訳はLean検証済み230項目と定義・記号13項目です。mini-exercise 全77問を含みます。各番号の仮定や範囲は[第I章の案内](docs/CHAPTER_I.md)を参照してください。例えば I.7.37 では三角形分割可能性を仮定します。番号のない記述やすべての別証明は対象外です。
-
-第II・III章は作業中です。[全体の集計](docs/coverage-summary.json)では部分対応、未着手、別プロジェクトを区別しています。[今後の作業](docs/ROADMAP.md)もご覧ください。
 
 ## ビルドと検証
 
@@ -50,10 +72,8 @@ python3 scripts/verify.py
 
 本版の作成時点で小池はまだ独力で Lean コードを読めないため、形式化した命題や証明、検証結果については Codex の説明を通じて把握しています。
 
-**Lean検証済み**は、Lean 上の命題に対する証明が検査を通ったことを示します。原文との対応は別途確認が必要です。形式化の過程で補った議論や別証明もあります。相違にお気づきの際は番号と宣言名をお知らせください。
-
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.49.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.52.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

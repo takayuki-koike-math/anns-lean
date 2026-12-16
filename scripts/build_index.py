@@ -71,6 +71,9 @@ def declaration_index():
             if namespace and line.strip() == 'end '+namespace[-1]:
                 namespace.pop()
             match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(theorem|lemma|def|abbrev|structure|class) ([^\s(:]+)', line)
+            # A named exercise can itself be an instance, e.g. the category in II.3.94.
+            if match is None:
+                match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(instance) ((?:mini_)?exercise_[^\s(:]+)', line)
             if match:
                 name = '.'.join(namespace+[match.group(2)])
                 if name in result:
@@ -81,28 +84,42 @@ def declaration_index():
     return result
 
 
-def chapter_i_products(rows):
-    """Render short, typechecked citations in both subject indexes."""
-    labels = read_json('chapter-i-ja.json')
-    english = read_json('chapter-i-en.json')
+def chapter_products(rows, number):
+    """Render short, typechecked citations alongside both subject indexes."""
+    labels = read_json(f'chapter-{number.lower()}-ja.json')
+    english = read_json(f'chapter-{number.lower()}-en.json')
     selected = read_json('entrypoints.json')
-    chapter = [r for r in rows if r['chapter'] == 'I']
+    chapter = [r for r in rows if r['chapter'] == number and
+               (number == 'I' or r['status'] in ('proved', 'definition', 'partial'))]
     expected = {r['id'] for r in chapter}
     if set(english) != expected or set(labels) != expected or not expected.issubset(selected):
-        raise ValueError('Missing or unexpected item in Chapter I lookup')
-    title = '# Chapter I　番号別早見表'
+        raise ValueError(f'Missing or unexpected item in Chapter {number} lookup')
+    sample = 'I.7.37' if number == 'I' else 'II.3.65'
+    guide = 'CHAPTER_I.md' if number == 'I' else 'CHAPTER_II_052.md'
+    title = f'# Chapter {number}　番号別早見表'
     body = [title, '',
             '番号から証明の範囲へ、宣言名から Lean の該当行へ移動できます。列の数字は印刷ページです。',
             '演習には Appendix の解答開始ページを載せています。定義・記号には「定義」を付けました。',
             '各行に一つの宣言を示しています。関連する主要な宣言は '
-            '`python3 scripts/lookup.py I.7.37 --lean` のように検索できます。',
-            '', '[使い方と適用範囲](CHAPTER_I.md) ・ [全章の索引](THEOREM_INDEX.md)', '']
-    body += ['[English](CHAPTER_I_LOOKUP.en.md)', '']
-    en = ['# Chapter I by number', '', '[日本語](CHAPTER_I_LOOKUP.md) · [All chapters](THEOREM_INDEX.md)', '',
-          'Select a number for the scope and a declaration for its source. Pages refer to the printed notes.',
-          'The headings summarize each topic. The Appendix column points to solutions.', '',
-          'Lean checked the proofs for 230 entries. The other 13 record definitions or conventions.',
-          'Check the match with the original statement separately.', '']
+            f'`python3 scripts/lookup.py {sample} --lean` のように検索できます。',
+            '', f'[使い方と適用範囲]({guide}) ・ [全章の索引](THEOREM_INDEX.md)', '']
+    if number == 'II':
+        body.extend(['§1 の Siegel は別プロジェクトです。ここには §2、§3 と章末問題を掲載しています。',
+                     '宣言が多いときは `--limit 3` で先頭の 3 件を、`--match formula73` で関連する宣言を選べます。', ''])
+        if any(r['status'] == 'partial' for r in chapter):
+            body.extend(['「部分」の残件は `--lean` のコメントにも表示されます。', ''])
+    body += [f'[English](CHAPTER_{number}_LOOKUP.en.md)', '']
+    total = len(chapter)
+    definitions = sum(r['status'] == 'definition' for r in chapter)
+    en = [f'# Chapter {number} by number', '',
+             f'[日本語](CHAPTER_{number}_LOOKUP.md) · [All chapters](THEOREM_INDEX.md)', '',
+             'Select a number for the scope and a declaration for its source. Pages refer to the printed notes.',
+             'The headings summarize each topic. The Appendix column points to solutions.', '',
+             f'Lean checked the proofs for {total - definitions} entries. The other {definitions} record definitions or conventions.',
+             'Check the match with the original statement separately.', '']
+    if number == 'II':
+        en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
+                  'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     imports, checks, section = {}, [], None
     for row in chapter:
         ident = row['id']
@@ -111,35 +128,35 @@ def chapter_i_products(rows):
             if section is not None:
                 body.append('')
             section = current
+            body.extend(['## ' + ('章末問題' if section == 'Ex' else '§' + section), '',
+                         '| ANNS | 内容 | 本文 | Appendix | 宣言の例 |', '| --- | --- | ---: | ---: | --- |'])
             en.extend(['', '## ' + ('Exercises' if section == 'Ex' else '§' + section), '',
                        '| ANNS | Topic | Page | Appendix | Example declaration |',
                        '| --- | --- | ---: | ---: | --- |'])
-            body.extend(['## ' + ('章末問題' if section == 'Ex' else '§' + section), '',
-                         '| ANNS | 内容 | 本文 | Appendix | 宣言の例 |', '| --- | --- | ---: | ---: | --- |'])
         entries = selected[ident]
         by_name = {x['name']: x for x in row['lean_locations']}
         if not entries or len(set(entries)) != len(entries) or not set(entries).issubset(by_name):
-            raise ValueError('Invalid Chapter I declarations for ' + ident)
+            raise ValueError(f'Invalid Chapter {number} declarations for ' + ident)
         solution = row.get('appendix_solution')
         if row['kind'] in {'Mini-Exercise', 'Exercise'} and not solution:
             raise ValueError('Missing Appendix reference for ' + ident)
         page = solution['printed_page'] if solution else '—'
-        tag = {'definition': '定義　', 'proved': ''}.get(row['status'], row['status'] + '　')
+        tag = {'definition': '定義　', 'partial': '部分　', 'proved': ''}.get(row['status'], row['status'] + '　')
         link = 'THEOREM_INDEX.md#' + ident.replace('.', '-').lower()
         lead = by_name[entries[0]]
         body.append(f'| [{ident}]({link}) | {tag}{labels[ident]} | {row["printed_page"]} | {page} | '
                     f'[`{lead["name"]}`](../{lead["file"]}#L{lead["line"]}) |')
         label = 'Definition · ' if row['status'] == 'definition' else ''
-        en.append(body[-1].replace(tag + labels[ident], label + english[ident]))
+        en.append(body[-1].replace(tag + labels[ident], label + english[ident], 1))
         checks.extend(['', '-- ANNS ' + ident])
         for name in entries:
             imports[by_name[name]['module']] = None
             checks.append('#check ' + name)
-    source = ['-- Generated by scripts/build_index.py from the Chapter I short citations.']
+    source = [f'-- Generated by scripts/build_index.py from the Chapter {number} short citations.']
     source += ['import ' + mod for mod in imports]
-    return {'docs/CHAPTER_I_LOOKUP.en.md': '\n'.join(en) + '\n',
-            'docs/CHAPTER_I_LOOKUP.md': '\n'.join(body) + '\n',
-            'Verification/ChapterICheck.lean': '\n'.join(source + checks) + '\n'}
+    return {f'docs/CHAPTER_{number}_LOOKUP.md': '\n'.join(body) + '\n',
+            f'docs/CHAPTER_{number}_LOOKUP.en.md': '\n'.join(en) + '\n',
+            f'Verification/Chapter{number}Check.lean': '\n'.join(source + checks) + '\n'}
 
 
 def products():
@@ -223,7 +240,6 @@ def products():
     exercise_counts = dict(collections.Counter(r['status'] for r in rows if r['kind'] in {'Exercise', 'Mini-Exercise'}))
     lines = ['# ANNS 1.2 theorem index', '',
              'Generated by `python scripts/build_index.py`. Edit `coverage.json`, not this file.', '',
-             '**This is an initial partial formalization, not a formalization of all three chapters.**', '',
              '**Lean-checked** means Lean verified proofs of the formal statements under the documented assumptions.',
              'Check correspondence with the notes separately. A partial entry covers a limited scope.',
              'A definition records a convention. Conditional results require the stated external inputs.',
@@ -270,7 +286,8 @@ def products():
     checks += ['', '-- Documented upstream basis.']
     checks += [f'#check {name}' for name in sorted({n for r in rows for n in r['mathlib_basis']})]
     return {
-        **chapter_i_products(rows),
+        **chapter_products(rows, 'I'),
+        **chapter_products(rows, 'II'),
         'docs/catalog.json': json.dumps(rows, ensure_ascii=False, indent=2)+'\n',
         'docs/api.json': json.dumps(list(api.values()), ensure_ascii=False, indent=2)+'\n',
         'docs/coverage-summary.json': json.dumps(dict(catalog_items=len(rows), numbered_items=651,
