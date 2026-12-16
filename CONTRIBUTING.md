@@ -10,6 +10,8 @@ Use the [fixed toolchain](lean-toolchain) and [pinned dependencies](lake-manifes
 
 Before marking an item `proved` (displayed as **Lean-checked**), compare every hypothesis and conclusion with the recorded ANNS version. Document changes of representation, universe restrictions and stronger or weaker assumptions. Use `partial` for omitted clauses or other scope limitations. Register any external mathematical inputs under the [assumptions policy](docs/ASSUMPTIONS.md). Use `conditional` only when a registered, source-approved result is passed explicitly as a theorem parameter. List every use on the dependent entries. Do not replace absent proofs with placeholders or global axioms.
 
+The `mathematics` status is used for the mathematical statements of III.1.37. Keep its narrower scope visible in both languages. For the bundled Oka sources, keep the [source record](docs/CHAPTER_III_SOURCES.json), [attribution](docs/THIRD_PARTY_NOTICES.md) and [import list](Oka.lean) in sync. Check for an existing Oka result before adding a new proof.
+
 Update [coverage](docs/coverage.json) and the [selected declarations](docs/entrypoints.json) as appropriate. When the numbered scope changes, update the English and Japanese topic labels, the linked tables, the search generator and the example tests together. Run the following checks from the repository root.
 
 ```sh

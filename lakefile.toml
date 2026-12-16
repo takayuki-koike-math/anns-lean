@@ -1,6 +1,6 @@
 name = "anns"
-version = "0.52.0"
-defaultTargets = ["ANNS"]
+version = "0.53.0"
+defaultTargets = ["ANNS", "Oka"]
 
 [leanOptions]
 autoImplicit = false
@@ -12,3 +12,6 @@ rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
 
 [[lean_lib]]
 name = "ANNS"
+
+[[lean_lib]]
+name = "Oka"

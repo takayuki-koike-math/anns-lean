@@ -8,18 +8,19 @@
     "not-started": 26
   },
   "status_counts": {
-    "proved": 330,
-    "definition": 40,
+    "proved": 347,
+    "definition": 43,
     "external-project": 7,
-    "not-started": 285,
-    "partial": 2
+    "not-started": 264,
+    "partial": 2,
+    "mathematics": 1
   },
   "mathematical_statements": 258,
   "mathematical_status_counts": {
-    "proved": 113,
+    "proved": 126,
     "external-project": 5,
-    "not-started": 138,
+    "not-started": 125,
     "partial": 2
   },
-  "explicit_declarations": 24626
+  "explicit_declarations": 25328
 }

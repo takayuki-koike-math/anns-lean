@@ -2,19 +2,43 @@
 
 小池貴之の[講義ノート ANNS v1.2](https://tkoike.com/lecture/komaba2026/#notes) の番号から、対応する Lean 4 の定理、仮定、使い方を調べられます。
 
-[English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
+[English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
-## v0.52.0 の収録範囲
+## v0.53.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: |
 | [第I章](docs/CHAPTER_I.md) | 230 | 13 | 243 |
 | [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 27 | 127 |
-| **合計** | **330** | **40** | **370** |
+| [第III章 III.1.24、III.1.26–45](docs/CHAPTER_III.ja.md) | 18 | 3 | 21 |
+| **合計** | **348** | **43** | **391** |
 
-第I章の小問77題と章末問題7題、第II章の小問8題と章末問題3題を含みます。第II章 §1 の Siegel 関係7項目は別プロジェクトで、今回の検証対象外です。[第III章](docs/ROADMAP.md)は作業中です。
+第I章の小問77題と章末問題7題、第II章の小問8題と章末問題3題を含みます。第II章 §1 の Siegel 関係7項目は別プロジェクトで、今回の検証対象外です。第III章は上記の範囲で、III.1.37 は式 (135) など数学的内容のみを数えています。III.1.25 と [ほかの未収録項目](docs/ROADMAP.md)は合計に含めていません。
 
 **Lean検証済み**は、Lean 上の命題に対する証明が検査を通ったことを示します。原文との対応は別途確認が必要です。形式化の過程で補った議論や別証明もあります。相違にお気づきの際は番号と宣言名をお知らせください。
+
+## 第III章で岡の第一連接定理を使う
+
+リポジトリのルートで次を実行すると、岡の第一連接定理に必要なモジュールだけをビルドし、短い利用例を確認できます。Git と Elan を使用します。
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.OkaFirst
+lake env lean Examples/FirstCoherence.lean
+```
+
+[定理 III.1.41（本文 p.388）](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=406) は、任意の次元の複素数空間の開集合上で、正則関数の構造層が連接であることを述べます。
+
+```lean
+import ANNS.ChapterIII.OkaFirst
+
+open TopologicalSpace ANNS.ChapterIII ANNS.ChapterIII.Coherence
+
+example (n : ℕ) (Ω : Opens (Fin n → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
+  theorem_1_41 n Ω
+```
+
+[連接性の定義の比較](docs/COHERENCE.ja.md)から、同梱した Oka の定理を ANNS の形で使えます。[Weierstrass の除法と準備定理](docs/LOCAL_ALGEBRA.ja.md)、[球面ノルムと完備化](docs/SELECTED_VARIABLES.ja.md)、[強 Noether 性](Examples/CoherentSheaves.lean)にも利用例があります。
 
 ## まず一つの証明を読む
 
@@ -45,11 +69,13 @@ import ANNS.ChapterII.LocalDRIntegrationClass
 
 ## 番号・用語から探す
 
-[検索用 HTML](docs/search.html) は GitHub の **Download raw file** から保存して開いてください。初期表示は英語です。「日本語」で表示を切り替えられます。番号、日英の見出し、Lean の宣言名から検索できます。検索はオフラインで動作します。講義ノートや GitHub へのリンクを開くにはインターネット接続が必要です。
+[講義ページ](https://tkoike.com/lecture/komaba2026/?lang=ja#lean)ではブラウザから検索できます。この版の[検索用 HTML](docs/search.html) は GitHub の **Download raw file** から保存して開いてください。初期表示は英語です。「日本語」で表示を切り替えられます。番号、日英の見出し、Lean の宣言名から検索できます。検索はオフラインで動作します。講義ノートや GitHub へのリンクを開くにはインターネット接続が必要です。
 
 Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
+python3 scripts/lookup.py III.1.41 --lean --limit 3
+python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 python3 scripts/lookup.py I.7.37
 python3 scripts/lookup.py I.9.3 --lean
 python3 scripts/lookup.py II.3.65 --lean --limit 3
@@ -59,7 +85,7 @@ python3 scripts/lookup.py II.Ex.2 --lean --match contour
 
 ## ビルドと検証
 
-Git、Elan、Python 3.11 以降を用意し、プロジェクト直下で実行します。Lean 4.37.0-rc1 と mathlib の版は固定しています。[別プロジェクトからの利用例](README.md#build-and-reuse)もあります。
+必要な Oka のソースを含むため、別の Oka パッケージや手元の ZIP は不要です。Git、Elan、Python 3.11 以降を用意し、プロジェクト直下で実行します。Lean 4.37.0-rc1 と mathlib の版は固定しています。[別プロジェクトからの利用例](README.md#build-and-reuse)もあります。
 
 ```sh
 lake exe cache get
@@ -74,6 +100,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.52.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.53.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

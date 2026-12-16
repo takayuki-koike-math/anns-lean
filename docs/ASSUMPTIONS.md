@@ -1,5 +1,7 @@
 # Assumptions and trust boundaries
 
+**v0.53.0 incorporates the selected Oka proofs as Lean source.** The proof of III.1.41 applies the included `Oka.AnalyticSheaf.oka_first` through the equivalence of coherence conditions in III.1.36. The [Chapter III guide](CHAPTER_III.md) distinguishes results about germs from estimates on a fixed domain. No external mathematical proposition is added as an assumption in this selection. For III.1.37 the scope covers the mathematical statements only.
+
 **v0.52.0 adds no external mathematical inputs.** II.3.65 and II.3.73 use the actual sheaves of forms and currents in the setting of Chapter I. The theorems take the manifold and flat cocycle as parameters. The current statements use an oriented atlas, and those involving LF stages use a compact exhaustion. The [scope guide](CHAPTER_II_052.md) lists the comparisons and their hypotheses. Neither a triangulation theorem nor an assumed comparison theorem is used to obtain these resolutions. The paragraphs below record earlier stages.
 
 **v0.51.0 uses no external mathematical inputs.** The comparison and Leray theorems are proved in the library. II.3.80 identifies the connecting map on lifts, including lifts after refinement. The neighborhood theorem in II.3.113 requires only compactness and pairwise ambient separation on the subset. The [scope guide](CHAPTER_II_051.md) distinguishes incomplete geometric applications from these theorems. Older paragraphs record the situation at each release.
@@ -20,7 +22,7 @@ The latest I.8 trust boundary is recorded in [v0.45.0 scope and remaining hypoth
 
 There are **no active external mathematical inputs**. Smooth triangulability is explicitly authorized but not instantiated; see [its exact status](#smooth-triangulation-status). The former Lee D.5 premise is proved in the positive finite-order autonomous form required by ANNS, and I.4.17–I.4.19 no longer take it as a parameter. The machine-readable registry [external-inputs.json](external-inputs.json) retains its source provenance and former uses under `discharged_inputs`. Standard assumptions such as completeness, graph connectivity and Noetherianity remain ordinary explicit theorem hypotheses.
 
-`Verification/AxiomAudit.lean` checks every exported declaration in the `ANNS` namespace, including definitions and generated auxiliaries, with Lean's `collectAxioms`. Its allowlist is exactly:
+`Verification/AxiomAudit.lean` checks every exported declaration in the `ANNS` and `Oka` namespaces, including definitions and generated auxiliaries, with Lean's `collectAxioms`. Its allowlist is exactly:
 
 - `propext`;
 - `Classical.choice`;

@@ -2,19 +2,43 @@
 
 Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces*](https://tkoike.com/lecture/komaba2026/?lang=en#notes) (ANNS, v1.2).
 
-[日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
+[日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
-## Coverage in v0.52.0
+## Coverage in v0.53.0
 
 | ANNS v1.2 | Lean-checked | Definitions and notation | Total |
 | --- | ---: | ---: | ---: |
 | [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 13 | 243 |
 | [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 27 | 127 |
-| **Total** | **330** | **40** | **370** |
+| [Chapter III, III.1.24 and III.1.26–45](docs/CHAPTER_III.md) | 18 | 3 | 21 |
+| **Total** | **348** | **43** | **391** |
 
-These counts include 77 mini-exercises and 7 end exercises in Chapter I, and 8 mini-exercises and 3 end exercises in Chapter II. The seven Siegel entries in Chapter II §1 belong to a separate project and have not been checked here. [Chapter III](docs/ROADMAP.md) is in progress.
+These counts include 77 mini-exercises and 7 end exercises in Chapter I, and 8 mini-exercises and 3 end exercises in Chapter II. The seven Siegel entries in Chapter II §1 belong to a separate project and have not been checked here. The Chapter III count includes only the mathematical statements of Remark III.1.37, including (135). III.1.25 and [the rest of Chapter III](docs/ROADMAP.md) are outside this selection.
 
 **Lean-checked** means Lean verified a proof of the formal statement. Its correspondence with the notes requires separate review. Some proofs use additional arguments or follow a different route. Please report discrepancies with the ANNS number and Lean declaration.
+
+## Use Oka’s first coherence theorem
+
+With Git and Elan installed, run these commands from the repository root to build the modules needed for this theorem and check a short example.
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.OkaFirst
+lake env lean Examples/FirstCoherence.lean
+```
+
+[Theorem III.1.41, p. 388](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=406) gives coherence of the structure sheaf on any open subset of ℂⁿ. This example works in dimension zero as well.
+
+```lean
+import ANNS.ChapterIII.OkaFirst
+
+open TopologicalSpace ANNS.ChapterIII ANNS.ChapterIII.Coherence
+
+example (n : ℕ) (Ω : Opens (Fin n → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
+  theorem_1_41 n Ω
+```
+
+[Chapter III](docs/CHAPTER_III.md) explains how the definition in III.1.36 connects to Oka’s theorem. All required Oka modules are included. You can also try [Weierstrass division and preparation](Examples/LocalAlgebra.lean), [spherical norms](Examples/SelectedVariables.lean) and [the strong Noetherian property](Examples/CoherentSheaves.lean).
 
 ## Examples
 
@@ -48,11 +72,13 @@ Check each declaration’s type and [assumptions](docs/ASSUMPTIONS.md) before re
 
 ## Search
 
-Download [the standalone index](docs/search.html) with GitHub’s **Download raw file** button and open it locally. Search by ANNS number, English or Japanese topic, or Lean declaration. The index opens in English. Select **日本語** to switch languages. Search works offline. Links to the PDF and GitHub require a connection.
+Search online on the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=en#lean). For this exact version, download [the standalone index](docs/search.html) with GitHub’s **Download raw file** button and open it locally. Search by ANNS number, English or Japanese topic, or Lean declaration. The index opens in English. Select **日本語** to switch languages. Search works offline. Links to the PDF and GitHub require a connection.
 
 With Python 3.11 or later, run these commands from the project root to find statements, source locations and usage examples before building Lean.
 
 ```sh
+python3 scripts/lookup.py III.1.41 --lean --limit 3
+python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 python3 scripts/lookup.py I.7.37
 python3 scripts/lookup.py I.9.3 --lean
 python3 scripts/lookup.py II.3.65 --lean --limit 3
@@ -69,13 +95,13 @@ lake exe cache get
 python3 scripts/verify.py
 ```
 
-To use ANNS in another Lake project, match the toolchain and add this dependency to its `lakefile.toml`. Replace the placeholder with the full commit ID of the version you checked. Run `lake update anns` and import the module you need.
+To use ANNS in another Lake project, match the toolchain and add this dependency to its `lakefile.toml`. The version tag below selects this release. You can also pin the full commit ID. Run `lake update anns` and import the module you need.
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "<full commit ID>"
+rev = "v0.53.0"
 ```
 
 ## About this project
@@ -86,6 +112,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.52.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.53.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

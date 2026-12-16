@@ -7,11 +7,11 @@ Check correspondence with the notes separately. A partial entry covers a limited
 A definition records a convention. Conditional results require the stated external inputs.
 External projects are separate. Pending entries await verification. Unstarted entries are listed for reference.
 
-All 664 catalog entries include definition (40), external-project (7), not-started (285), partial (2), Lean-checked (330).
+All 664 catalog entries include definition (43), external-project (7), Lean-checked (mathematical content only) (1), not-started (264), partial (2), Lean-checked (347).
 
 Exercises and mini-exercises include not-started (26), Lean-checked (95).
 
-Theorems, lemmas, propositions and corollaries include external-project (5), not-started (138), partial (2), Lean-checked (113).
+Theorems, lemmas, propositions and corollaries include external-project (5), not-started (125), partial (2), Lean-checked (126).
 
 Printed page numbers are in ANNS; PDF page numbers count from the first PDF page.
 Citation mentions are automatically extracted from the text up to the next numbered item;
@@ -431,28 +431,28 @@ they are not a dependency graph. See [assumptions](ASSUMPTIONS.md) and [source](
 | [III.1.21](#iii-1-21) | Mini-Exercise | 358 (376) | 897 (915) | not-started | — | — |
 | [III.1.22](#iii-1-22) | Remark | 358 (376) | — | not-started | — | — |
 | [III.1.23](#iii-1-23) | Remark | 358 (376) | — | not-started | — | — |
-| [III.1.24](#iii-1-24) | Remark | 361 (379) | — | not-started | — | — |
+| [III.1.24](#iii-1-24) | Remark | 361 (379) | — | Lean-checked | — | [`ANNS.ChapterIII.Hardy.remark_1_24`](../ANNS/ChapterIII/HardyDiscNorm.lean#L22)<br>[`ANNS.ChapterIII.Hardy.hasSum_tail`](../ANNS/ChapterIII/HardyDiscNorm.lean#L34)<br>[`ANNS.ChapterIII.Hardy.formula_113`](../ANNS/ChapterIII/HardySlices.lean#L41)<br>[`ANNS.ChapterIII.Hardy.norm_unitary`](../ANNS/ChapterIII/HardyParameter.lean#L32)<br>[`ANNS.ChapterIII.Hardy.analytic_coefficients`](../ANNS/ChapterIII/HardyParameter.lean#L73)<br>[`ANNS.ChapterIII.Hardy.formula_114`](../ANNS/ChapterIII/HardySeries.lean#L69)<br>[`ANNS.ChapterIII.Hardy.formula_115`](../ANNS/ChapterIII/HardySurface.lean#L97)<br>[`ANNS.ChapterIII.Hardy.sphereArea_eq`](../ANNS/ChapterIII/HardySurface.lean#L61)<br>[`ANNS.ChapterIII.Hardy.energy_rotate`](../ANNS/ChapterIII/HardySurface.lean#L30)<br>[`ANNS.ChapterIII.Hardy.formula_116`](../ANNS/ChapterIII/HardyBlocks.lean#L54)<br>[`ANNS.ChapterIII.Hardy.formula_117`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L58)<br>[`ANNS.ChapterIII.Hardy.hasSum_blocks`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L24)<br>[`ANNS.ChapterIII.Hardy.formula_117_sup`](../ANNS/ChapterIII/HardySup.lean#L39)<br>[`ANNS.ChapterIII.Hardy.formula_118`](../ANNS/ChapterIII/HardyMultiplication.lean#L95)<br>[`ANNS.ChapterIII.Hardy.formula_118_sup`](../ANNS/ChapterIII/HardyMultiplication.lean#L100)<br>[`ANNS.ChapterIII.Hardy.taylor_coeff`](../ANNS/ChapterIII/HardyDiscTail.lean#L28)<br>[`ANNS.ChapterIII.Hardy.decomposition`](../ANNS/ChapterIII/HardyDiscTail.lean#L61)<br>[`ANNS.ChapterIII.Hardy.taylor_divided`](../ANNS/ChapterIII/HardyDiscTail.lean#L41)<br>[`ANNS.ChapterIII.Hardy.taylor_regular`](../ANNS/ChapterIII/HardyDiscRegular.lean#L52)<br>[`ANNS.ChapterIII.Hardy.tail_regular`](../ANNS/ChapterIII/HardyDiscRegular.lean#L43)<br>[`ANNS.ChapterIII.Hardy.projection_bounds`](../ANNS/ChapterIII/HardyProjectionBound.lean#L58)<br>[`ANNS.ChapterIII.Hardy.formula_119`](../ANNS/ChapterIII/HardyTailCompletion.lean#L58)<br>[`ANNS.ChapterIII.Hardy.norm_PX`](../ANNS/ChapterIII/HardyTailCompletion.lean#L53)<br>[`ANNS.ChapterIII.Hardy.norm_MX`](../ANNS/ChapterIII/HardyTailCompletion.lean#L63)<br>[`ANNS.ChapterIII.Hardy.P_ofAnalytic`](../ANNS/ChapterIII/HardyTailCompletion.lean#L27)<br>[`ANNS.ChapterIII.Hardy.Q_ofAnalytic`](../ANNS/ChapterIII/HardyTailCompletion.lean#L35) |
 | [III.1.25](#iii-1-25) | Remark | 376 (394) | — | not-started | — | — |
-| [III.1.26](#iii-1-26) | Definition | 377 (395) | — | not-started | — | — |
-| [III.1.27](#iii-1-27) | Remark | 377 (395) | — | not-started | — | — |
-| [III.1.28](#iii-1-28) | Theorem | 379 (397) | — | not-started | — | — |
-| [III.1.29](#iii-1-29) | Theorem | 380 (398) | — | not-started | — | — |
-| [III.1.30](#iii-1-30) | Lemma | 381 (399) | — | not-started | — | — |
-| [III.1.31](#iii-1-31) | Proposition | 382 (400) | — | not-started | — | — |
-| [III.1.32](#iii-1-32) | Theorem | 382 (400) | — | not-started | — | — |
-| [III.1.33](#iii-1-33) | Theorem | 383 (401) | — | not-started | — | — |
-| [III.1.34](#iii-1-34) | Remark | 384 (402) | — | not-started | — | — |
-| [III.1.35](#iii-1-35) | Remark | 384 (402) | — | not-started | — | — |
-| [III.1.36](#iii-1-36) | Definition | 384 (402) | — | not-started | — | — |
-| [III.1.37](#iii-1-37) | Remark | 384 (402) | — | not-started | — | — |
-| [III.1.38](#iii-1-38) | Example | 386 (404) | — | not-started | — | — |
-| [III.1.39](#iii-1-39) | Proposition | 387 (405) | — | not-started | — | — |
-| [III.1.40](#iii-1-40) | Lemma | 387 (405) | — | not-started | — | — |
-| [III.1.41](#iii-1-41) | Theorem | 388 (406) | — | not-started | — | — |
-| [III.1.42](#iii-1-42) | Lemma | 388 (406) | — | not-started | — | — |
-| [III.1.43](#iii-1-43) | Proposition | 392 (410) | — | not-started | — | — |
-| [III.1.44](#iii-1-44) | Theorem | 392 (410) | — | not-started | — | — |
-| [III.1.45](#iii-1-45) | Corollary | 395 (413) | — | not-started | — | — |
+| [III.1.26](#iii-1-26) | Definition | 377 (395) | — | definition | — | [`ANNS.ChapterIII.Weierstrass.Regular`](../ANNS/ChapterIII/RegularOrder.lean#L79)<br>[`ANNS.ChapterIII.Weierstrass.regular_iff`](../ANNS/ChapterIII/RegularOrder.lean#L81)<br>[`ANNS.ChapterIII.Weierstrass.leading_iff`](../ANNS/ChapterIII/RegularOrder.lean#L39)<br>[`ANNS.ChapterIII.Weierstrass.regular_ofFun_iff`](../ANNS/ChapterIII/RegularOrder.lean#L86)<br>[`ANNS.ChapterIII.Weierstrass.regular_zero_iff`](../ANNS/ChapterIII/RegularOrder.lean#L94)<br>[`ANNS.ChapterIII.Weierstrass.Distinguished`](../ANNS/ChapterIII/DistinguishedPolynomial.lean#L26)<br>[`ANNS.ChapterIII.Weierstrass.distinguished_iff`](../ANNS/ChapterIII/DistinguishedPolynomial.lean#L68)<br>[`ANNS.ChapterIII.Weierstrass.distinguished_zero_iff`](../ANNS/ChapterIII/DistinguishedPolynomial.lean#L78)<br>[`ANNS.ChapterIII.Weierstrass.distinguished_point_iff`](../ANNS/ChapterIII/DistinguishedPolynomial.lean#L96) |
+| [III.1.27](#iii-1-27) | Remark | 377 (395) | — | Lean-checked | — | [`ANNS.ChapterIII.Hardy.remark_1_27`](../ANNS/ChapterIII/HardyIdentification.lean#L100)<br>[`ANNS.ChapterIII.Hardy.function_injective_on`](../ANNS/ChapterIII/HardyIdentification.lean#L91)<br>[`ANNS.ChapterIII.Hardy.coefficient_function`](../ANNS/ChapterIII/HardyIdentification.lean#L55)<br>[`ANNS.ChapterIII.Hardy.trace_interior`](../ANNS/ChapterIII/HardyIdentification.lean#L30)<br>[`ANNS.ChapterIII.Hardy.formula_130`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L79)<br>[`ANNS.ChapterIII.Hardy.formula_130_sq`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L65)<br>[`ANNS.ChapterIII.Hardy.evalBoundSq_eq`](../ANNS/ChapterIII/HardyEvaluationBound.lean#L36)<br>[`ANNS.ChapterIII.Hardy.hilbert`](../ANNS/ChapterIII/HardyHilbert.lean#L30)<br>[`ANNS.ChapterIII.Hardy.coefficient`](../ANNS/ChapterIII/HardyHilbert.lean#L68)<br>[`ANNS.ChapterIII.Hardy.hilbert_ext_zero`](../ANNS/ChapterIII/HardyHilbert.lean#L79)<br>[`ANNS.ChapterIII.Hardy.trace_mem`](../ANNS/ChapterIII/HardyTrace.lean#L57)<br>[`ANNS.ChapterIII.Hardy.trace_coefficient`](../ANNS/ChapterIII/HardyTrace.lean#L64)<br>[`ANNS.ChapterIII.Hardy.A`](../ANNS/ChapterIII/HardyExtendible.lean#L71)<br>[`ANNS.ChapterIII.Hardy.ofAnalytic`](../ANNS/ChapterIII/HardyExtendible.lean#L73)<br>[`ANNS.ChapterIII.Hardy.X`](../ANNS/ChapterIII/HardySlices.lean#L52)<br>[`ANNS.ChapterIII.Hardy.norm_completion`](../ANNS/ChapterIII/HardySlices.lean#L76)<br>[`ANNS.ChapterIII.Hardy.slices_uniform`](../ANNS/ChapterIII/HardySlices.lean#L87)<br>[`ANNS.ChapterIII.Hardy.slices_mem`](../ANNS/ChapterIII/HardySlices.lean#L80)<br>[`ANNS.ChapterIII.Hardy.function`](../ANNS/ChapterIII/HardyFunction.lean#L28)<br>[`ANNS.ChapterIII.Hardy.function_ofAnalytic`](../ANNS/ChapterIII/HardyFunction.lean#L34)<br>[`ANNS.ChapterIII.Hardy.function_uniform`](../ANNS/ChapterIII/HardyFunction.lean#L44)<br>[`ANNS.ChapterIII.Hardy.function_bound`](../ANNS/ChapterIII/HardyFunction.lean#L39)<br>[`ANNS.ChapterIII.Hardy.function_analytic`](../ANNS/ChapterIII/HardyFunction.lean#L64)<br>[`ANNS.ChapterIII.Hardy.remark_1_27_extension`](../ANNS/ChapterIII/HardyCompletion.lean#L26)<br>[`ANNS.ChapterIII.Hardy.remark_1_27_fixedPoint`](../ANNS/ChapterIII/HardyCompletion.lean#L34)<br>[`ANNS.ChapterIII.Hardy.multiply_function`](../ANNS/ChapterIII/HardyMultiplication.lean#L84)<br>[`ANNS.ChapterIII.Hardy.decomposition_X`](../ANNS/ChapterIII/HardyTailCompletion.lean#L73)<br>[`ANNS.ChapterIII.Hardy.QX_eq_zero_iff`](../ANNS/ChapterIII/HardyTailCompletion.lean#L77)<br>[`ANNS.ChapterIII.Hardy.coeffX_function`](../ANNS/ChapterIII/HardyTaylorCompletion.lean#L41)<br>[`ANNS.ChapterIII.Hardy.coeffX_QX`](../ANNS/ChapterIII/HardyTaylorCompletion.lean#L48)<br>[`ANNS.ChapterIII.Hardy.function_PX`](../ANNS/ChapterIII/HardyTailFunction.lean#L31)<br>[`ANNS.ChapterIII.Hardy.function_QX`](../ANNS/ChapterIII/HardyTailFunction.lean#L51)<br>[`ANNS.ChapterIII.Hardy.function_MX`](../ANNS/ChapterIII/HardyTailFunction.lean#L25)<br>[`ANNS.ChapterIII.Hardy.shifted_series`](../ANNS/ChapterIII/HardyTailFunction.lean#L38)<br>[`ANNS.ChapterIII.Hardy.polynomial_of_QX_eq_zero`](../ANNS/ChapterIII/HardyTailFunction.lean#L63) |
+| [III.1.28](#iii-1-28) | Theorem | 379 (397) | — | Lean-checked | — | [`ANNS.ChapterIII.Weierstrass.theorem_1_28`](../ANNS/ChapterIII/WeierstrassDivision.lean#L80)<br>[`ANNS.ChapterIII.Weierstrass.division`](../ANNS/ChapterIII/WeierstrassDivision.lean#L63)<br>[`ANNS.ChapterIII.Weierstrass.division_unique`](../ANNS/ChapterIII/WeierstrassDivision.lean#L50)<br>[`ANNS.ChapterIII.Weierstrass.Regular.remainder_zero`](../ANNS/ChapterIII/WeierstrassDivision.lean#L42)<br>[`ANNS.ChapterIII.Hardy.division_fixed_point`](../ANNS/ChapterIII/HardyFixedPoint.lean#L37)<br>[`ANNS.ChapterIII.Hardy.division_X`](../ANNS/ChapterIII/HardyDivision.lean#L39)<br>[`ANNS.ChapterIII.Hardy.division_on_cylinder`](../ANNS/ChapterIII/HardyCylinder.lean#L27) |
+| [III.1.29](#iii-1-29) | Theorem | 380 (398) | — | Lean-checked | — | [`ANNS.ChapterIII.Weierstrass.theorem_1_29`](../ANNS/ChapterIII/Preparation.lean#L72)<br>[`ANNS.ChapterIII.Weierstrass.preparation_unique`](../ANNS/ChapterIII/Preparation.lean#L62)<br>[`ANNS.ChapterIII.Weierstrass.regular_of_factor`](../ANNS/ChapterIII/Preparation.lean#L44)<br>[`ANNS.ChapterIII.Weierstrass.Distinguished.dvd_iff`](../ANNS/ChapterIII/Preparation.lean#L58)<br>[`ANNS.ChapterIII.Weierstrass.axis_polynomial`](../ANNS/ChapterIII/Preparation.lean#L27) |
+| [III.1.30](#iii-1-30) | Lemma | 381 (399) | — | Lean-checked | — | [`ANNS.ChapterIII.Weierstrass.lemma_1_30`](../ANNS/ChapterIII/RegularCoordinates.lean#L38)<br>[`ANNS.ChapterIII.Weierstrass.lemma_1_30_family`](../ANNS/ChapterIII/RegularCoordinates.lean#L44)<br>[`ANNS.ChapterIII.Weierstrass.linearEquiv_axis`](../ANNS/ChapterIII/RegularCoordinates.lean#L22)<br>[`ANNS.ChapterIII.Weierstrass.localGerms`](../ANNS/ChapterIII/LocalGerms.lean#L26)<br>[`ANNS.ChapterIII.Weierstrass.pointEquiv`](../ANNS/ChapterIII/LocalGerms.lean#L31)<br>[`ANNS.ChapterIII.Weierstrass.mem_maximal`](../ANNS/ChapterIII/LocalGerms.lean#L34)<br>[`ANNS.ChapterIII.Weierstrass.maximal_eq_coordinates`](../ANNS/ChapterIII/LocalGerms.lean#L58)<br>[`ANNS.ChapterIII.Weierstrass.residueEquiv`](../ANNS/ChapterIII/LocalGerms.lean#L43)<br>[`ANNS.ChapterIII.Weierstrass.residueEquiv_apply`](../ANNS/ChapterIII/LocalGerms.lean#L47) |
+| [III.1.31](#iii-1-31) | Proposition | 382 (400) | — | Lean-checked | — | [`ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L84)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra_mk`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L87)<br>[`ANNS.ChapterIII.Weierstrass.polynomialAlg_injective`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L32)<br>[`ANNS.ChapterIII.Weierstrass.classOf`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L41)<br>[`ANNS.ChapterIII.Weierstrass.remainder_exists`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L68)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_module`](../ANNS/ChapterIII/WeierstrassBasis.lean#L48)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_module_apply`](../ANNS/ChapterIII/WeierstrassBasis.lean#L52)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm`](../ANNS/ChapterIII/WeierstrassBasis.lean#L59)<br>[`ANNS.ChapterIII.Weierstrass.powerBasis_apply`](../ANNS/ChapterIII/WeierstrassBasis.lean#L69)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_free`](../ANNS/ChapterIII/WeierstrassBasis.lean#L78)<br>[`ANNS.ChapterIII.Weierstrass.proposition_1_31_finite`](../ANNS/ChapterIII/WeierstrassBasis.lean#L81) |
+| [III.1.32](#iii-1-32) | Theorem | 382 (400) | — | Lean-checked | — | [`ANNS.ChapterIII.theorem_1_32`](../ANNS/ChapterIII/StalkAlgebra.lean#L45)<br>[`ANNS.ChapterIII.HolStalk`](../ANNS/ChapterIII/StalkAlgebra.lean#L24)<br>[`ANNS.ChapterIII.HolStalk.localRing`](../ANNS/ChapterIII/StalkAlgebra.lean#L35)<br>[`ANNS.ChapterIII.HolStalk.domain`](../ANNS/ChapterIII/StalkAlgebra.lean#L38)<br>[`ANNS.ChapterIII.Weierstrass.theorem_1_32`](../ANNS/ChapterIII/GermFactorization.lean#L29) |
+| [III.1.33](#iii-1-33) | Theorem | 383 (401) | — | Lean-checked | — | [`ANNS.ChapterIII.theorem_1_33`](../ANNS/ChapterIII/StalkAlgebra.lean#L50)<br>[`ANNS.ChapterIII.theorem_1_33_factors`](../ANNS/ChapterIII/StalkAlgebra.lean#L55)<br>[`ANNS.ChapterIII.theorem_1_33_unique`](../ANNS/ChapterIII/StalkAlgebra.lean#L60)<br>[`ANNS.ChapterIII.Weierstrass.theorem_1_33`](../ANNS/ChapterIII/GermFactorization.lean#L54)<br>[`ANNS.ChapterIII.Weierstrass.factor_associated`](../ANNS/ChapterIII/GermFactorization.lean#L32)<br>[`ANNS.ChapterIII.Weierstrass.prime_of_irreducible`](../ANNS/ChapterIII/GermFactorization.lean#L39)<br>[`ANNS.ChapterIII.Weierstrass.irreducible_polynomial_iff`](../ANNS/ChapterIII/GermFactorization.lean#L70)<br>[`ANNS.ChapterIII.Weierstrass.Distinguished.unit_iff_of_dvd`](../ANNS/ChapterIII/PolynomialFactors.lean#L26)<br>[`ANNS.ChapterIII.Weierstrass.Distinguished.prime_iff`](../ANNS/ChapterIII/PolynomialFactors.lean#L50) |
+| [III.1.34](#iii-1-34) | Remark | 384 (402) | — | Lean-checked | — | [`ANNS.ChapterIII.remark_1_34`](../ANNS/ChapterIII/StalkAlgebra.lean#L66)<br>[`ANNS.ChapterIII.Weierstrass.remark_1_34`](../ANNS/ChapterIII/LocalGerms.lean#L81)<br>[`ANNS.ChapterIII.Weierstrass.w`](../ANNS/ChapterIII/LocalGerms.lean#L87)<br>[`ANNS.ChapterIII.Weierstrass.doublePoint`](../ANNS/ChapterIII/LocalGerms.lean#L95)<br>[`ANNS.ChapterIII.Weierstrass.remark_1_34_double_point`](../ANNS/ChapterIII/LocalGerms.lean#L97)<br>[`ANNS.ChapterIII.Weierstrass.double_point_not_domain`](../ANNS/ChapterIII/LocalGerms.lean#L107) |
+| [III.1.35](#iii-1-35) | Remark | 384 (402) | — | definition | — | [`ANNS.ChapterIII.Coherence.Relations`](../ANNS/ChapterIII/Relations.lean#L61)<br>[`ANNS.ChapterIII.Coherence.tupleEquiv`](../ANNS/ChapterIII/Relations.lean#L52)<br>[`ANNS.ChapterIII.Coherence.relationSections`](../ANNS/ChapterIII/Relations.lean#L81)<br>[`ANNS.ChapterIII.Coherence.relationCoordinates`](../ANNS/ChapterIII/RelationCoordinates.lean#L67)<br>[`ANNS.ChapterIII.Coherence.relationsOn`](../ANNS/ChapterIII/RelationCoordinates.lean#L80)<br>[`ANNS.ChapterIII.Coherence.relationCoordinates_germ`](../ANNS/ChapterIII/RelationCoordinates.lean#L86) |
+| [III.1.36](#iii-1-36) | Definition | 384 (402) | — | definition | — | [`ANNS.ChapterIII.definition_1_36`](../ANNS/ChapterIII/CoherentDefinition.lean#L85)<br>[`ANNS.ChapterIII.Coherence.Coherent`](../ANNS/ChapterIII/CoherentDefinition.lean#L24)<br>[`ANNS.ChapterIII.Coherence.coherentRing_iff_oka`](../ANNS/ChapterIII/CoherentDefinition.lean#L53)<br>[`ANNS.ChapterIII.Coherence.empty_spans`](../ANNS/ChapterIII/CoherentDefinition.lean#L65)<br>[`ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated`](../ANNS/ChapterIII/GermGeneration.lean#L78)<br>[`ANNS.ChapterIII.Coherence.Spans`](../ANNS/ChapterIII/GermGeneration.lean#L72)<br>[`ANNS.ChapterIII.Coherence.locallyFinitelyGenerated_iff`](../ANNS/ChapterIII/LocalFiniteType.lean#L95)<br>[`ANNS.ChapterIII.Coherence.Slice.locallyFinitelyGenerated_iff`](../ANNS/ChapterIII/SliceGeneration.lean#L103)<br>[`ANNS.ChapterIII.Coherence.relations_iff_uniform`](../ANNS/ChapterIII/UniformRelations.lean#L90)<br>[`ANNS.ChapterIII.Coherence.relations_iff_coordinates`](../ANNS/ChapterIII/StalkGenerators.lean#L64) |
+| [III.1.37](#iii-1-37) | Remark | 384 (402) | — | Lean-checked (mathematical content only) | — | [`ANNS.ChapterIII.remark_1_37`](../ANNS/ChapterIII/GenerationEpi.lean#L93)<br>[`ANNS.ChapterIII.Coherence.spans_iff_epi`](../ANNS/ChapterIII/GenerationEpi.lean#L65)<br>[`ANNS.ChapterIII.Coherence.spans_iff_local_lifts`](../ANNS/ChapterIII/GenerationEpi.lean#L79)<br>[`ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated.finite`](../ANNS/ChapterIII/StalkGenerators.lean#L27)<br>[`ANNS.ChapterIII.Coherence.Coherent.finite_relations`](../ANNS/ChapterIII/StalkGenerators.lean#L39) |
+| [III.1.38](#iii-1-38) | Example | 386 (404) | — | Lean-checked | — | [`ANNS.ChapterIII.example_1_38`](../ANNS/ChapterIII/NoncoherentIdeals.lean#L67)<br>[`ANNS.ChapterIII.Vanishing.idealAt_principal`](../ANNS/ChapterIII/NoncoherentIdeals.lean#L24)<br>[`ANNS.ChapterIII.Vanishing.cyclic`](../ANNS/ChapterIII/NoncoherentIdeals.lean#L37)<br>[`ANNS.ChapterIII.example_1_38_i`](../ANNS/ChapterIII/SequenceIdeal.lean#L118)<br>[`ANNS.ChapterIII.Vanishing.sequenceSet_eq`](../ANNS/ChapterIII/SequenceIdeal.lean#L27)<br>[`ANNS.ChapterIII.Vanishing.sequence_zero`](../ANNS/ChapterIII/SequenceIdeal.lean#L96)<br>[`ANNS.ChapterIII.Vanishing.sequence_simple`](../ANNS/ChapterIII/SequenceIdeal.lean#L99)<br>[`ANNS.ChapterIII.Vanishing.sequence_outside`](../ANNS/ChapterIII/SequenceIdeal.lean#L103)<br>[`ANNS.ChapterIII.Vanishing.sequence_not_finite`](../ANNS/ChapterIII/SequenceIdeal.lean#L107)<br>[`ANNS.ChapterIII.Vanishing.sequence_entire_zero`](../ANNS/ChapterIII/SequenceIdeal.lean#L110)<br>[`ANNS.ChapterIII.example_1_38_ii`](../ANNS/ChapterIII/DiskIdeal.lean#L69)<br>[`ANNS.ChapterIII.Vanishing.disk_inside`](../ANNS/ChapterIII/DiskIdeal.lean#L51)<br>[`ANNS.ChapterIII.Vanishing.disk_outside`](../ANNS/ChapterIII/DiskIdeal.lean#L54)<br>[`ANNS.ChapterIII.Vanishing.disk_not_finite`](../ANNS/ChapterIII/DiskIdeal.lean#L58)<br>[`ANNS.ChapterIII.Vanishing.disk_entire_zero`](../ANNS/ChapterIII/DiskIdeal.lean#L61)<br>[`ANNS.ChapterIII.Vanishing.mem_idealAt_iff`](../ANNS/ChapterIII/VanishingIdeal.lean#L101)<br>[`ANNS.ChapterIII.Coherence.FiniteAt.zero_near`](../ANNS/ChapterIII/VanishingStalk.lean#L41) |
+| [III.1.39](#iii-1-39) | Proposition | 387 (405) | — | Lean-checked | — | [`ANNS.ChapterIII.proposition_1_39`](../ANNS/ChapterIII/ThreeLemma.lean#L69)<br>[`ANNS.ChapterIII.Coherence.Coherent.sub`](../ANNS/ChapterIII/ThreeLemma.lean#L26)<br>[`ANNS.ChapterIII.Coherence.coherent_right`](../ANNS/ChapterIII/ThreeLemma.lean#L54)<br>[`ANNS.ChapterIII.Coherence.coherent_of_zero`](../ANNS/ChapterIII/ZeroCoherent.lean#L37)<br>[`ANNS.ChapterIII.Coherence.coherent_directSum`](../ANNS/ChapterIII/FiniteDirectSums.lean#L55)<br>[`ANNS.ChapterIII.Coherence.coherent_coproduct`](../ANNS/ChapterIII/FiniteDirectSums.lean#L48)<br>[`ANNS.ChapterIII.Coherence.coherent_free`](../ANNS/ChapterIII/FiniteDirectSums.lean#L59) |
+| [III.1.40](#iii-1-40) | Lemma | 387 (405) | — | Lean-checked | — | [`ANNS.ChapterIII.lemma_1_40`](../ANNS/ChapterIII/MatrixKernel.lean#L96)<br>[`ANNS.ChapterIII.Coherence.matrixMap_apply`](../ANNS/ChapterIII/MatrixKernel.lean#L62)<br>[`ANNS.ChapterIII.Coherence.matrixMap_mulVec`](../ANNS/ChapterIII/MatrixKernel.lean#L78)<br>[`ANNS.ChapterIII.lemma_1_40_coherent`](../ANNS/ChapterIII/RestrictionCoherent.lean#L56)<br>[`ANNS.ChapterIII.Coherence.Coherent.relationSheaf`](../ANNS/ChapterIII/RestrictionCoherent.lean#L40)<br>[`ANNS.ChapterIII.Coherence.freeOverIso`](../ANNS/ChapterIII/FreeRestriction.lean#L29)<br>[`ANNS.ChapterIII.Coherence.kernel_free`](../ANNS/ChapterIII/FreeRestriction.lean#L50) |
+| [III.1.41](#iii-1-41) | Theorem | 388 (406) | — | Lean-checked | — | [`ANNS.ChapterIII.theorem_1_41`](../ANNS/ChapterIII/OkaFirst.lean#L27)<br>[`ANNS.ChapterIII.theorem_1_41_zero`](../ANNS/ChapterIII/OkaFirst.lean#L31)<br>[`ANNS.ChapterIII.theorem_1_41_relations`](../ANNS/ChapterIII/OkaFirst.lean#L35)<br>[`ANNS.ChapterIII.holomorphicSheaf`](../ANNS/ChapterIII/OkaFirst.lean#L22)<br>[`ANNS.ChapterIII.theorem_1_41_stalk_relations`](../ANNS/ChapterIII/StalkGenerators.lean#L89)<br>[`ANNS.ChapterIII.theorem_1_41_uniform`](../ANNS/ChapterIII/StalkGenerators.lean#L95)<br>[`ANNS.ChapterIII.theorem_1_41_functions`](../ANNS/ChapterIII/FunctionRelations.lean#L79)<br>[`ANNS.ChapterIII.Holomorphic.sections`](../ANNS/ChapterIII/HolomorphicSections.lean#L78)<br>[`ANNS.ChapterIII.Holomorphic.sections_restrict`](../ANNS/ChapterIII/HolomorphicSections.lean#L114)<br>[`ANNS.ChapterIII.Holomorphic.mem_iff`](../ANNS/ChapterIII/HolomorphicSections.lean#L70)<br>[`ANNS.ChapterIII.Holomorphic.stalkEquiv`](../ANNS/ChapterIII/HolomorphicStalk.lean#L114)<br>[`ANNS.ChapterIII.Holomorphic.stalkEquiv_germ`](../ANNS/ChapterIII/HolomorphicStalk.lean#L116) |
+| [III.1.42](#iii-1-42) | Lemma | 388 (406) | — | Lean-checked | — | [`ANNS.ChapterIII.lemma_1_42`](../ANNS/ChapterIII/PolynomialRelations.lean#L108)<br>[`ANNS.ChapterIII.Holomorphic.span_polynomial_relations`](../ANNS/ChapterIII/PolynomialRelations.lean#L79)<br>[`ANNS.ChapterIII.Holomorphic.mem_boundedRelations_iff`](../ANNS/ChapterIII/PolynomialRelations.lean#L68)<br>[`ANNS.ChapterIII.Holomorphic.polynomialGerm_eq`](../ANNS/ChapterIII/PolynomialRelations.lean#L59)<br>[`ANNS.ChapterIII.Holomorphic.span_on_product`](../ANNS/ChapterIII/ProductRelations.lean#L97)<br>[`ANNS.ChapterIII.Holomorphic.polynomialSection_germ`](../ANNS/ChapterIII/ProductRelations.lean#L86) |
+| [III.1.43](#iii-1-43) | Proposition | 392 (410) | — | Lean-checked | — | [`ANNS.ChapterIII.proposition_1_43`](../ANNS/ChapterIII/AnalyticIdeals.lean#L37)<br>[`ANNS.ChapterIII.proposition_1_43_of_mono`](../ANNS/ChapterIII/AnalyticIdeals.lean#L31)<br>[`ANNS.ChapterIII.proposition_1_43_ideal`](../ANNS/ChapterIII/AnalyticIdeals.lean#L41)<br>[`ANNS.ChapterIII.ideal_coherent_iff`](../ANNS/ChapterIII/AnalyticIdeals.lean#L45)<br>[`ANNS.ChapterIII.analyticQuotient_coherent`](../ANNS/ChapterIII/AnalyticIdeals.lean#L49)<br>[`ANNS.ChapterIII.analyticMatrixKernel`](../ANNS/ChapterIII/AnalyticIdeals.lean#L55) |
+| [III.1.44](#iii-1-44) | Theorem | 392 (410) | — | Lean-checked | — | [`ANNS.ChapterIII.theorem_1_44`](../ANNS/ChapterIII/StrongNoetherian.lean#L67)<br>[`ANNS.ChapterIII.theorem_1_44_ideal`](../ANNS/ChapterIII/StrongNoetherian.lean#L80)<br>[`ANNS.ChapterIII.Strong.directed`](../ANNS/ChapterIII/StrongNoetherian.lean#L50)<br>[`ANNS.ChapterIII.Strong.finite_sum`](../ANNS/ChapterIII/StrongNoetherian.lean#L42)<br>[`ANNS.ChapterIII.Strong.chain`](../ANNS/ChapterIII/StrongNoetherian.lean#L58)<br>[`ANNS.ChapterIII.AgreeOn`](../ANNS/ChapterIII/StrongNoetherian.lean#L26) |
+| [III.1.45](#iii-1-45) | Corollary | 395 (413) | — | Lean-checked | — | [`ANNS.ChapterIII.corollary_1_45`](../ANNS/ChapterIII/GeneratedIdeal.lean#L102)<br>[`ANNS.ChapterIII.corollary_1_45_tuple`](../ANNS/ChapterIII/GeneratedIdeal.lean#L122)<br>[`ANNS.ChapterIII.corollary_1_45_zero`](../ANNS/ChapterIII/GeneratedIdeal.lean#L113)<br>[`ANNS.ChapterIII.generatedIdeal`](../ANNS/ChapterIII/GeneratedIdeal.lean#L97)<br>[`ANNS.ChapterIII.Strong.generated_eq_sum`](../ANNS/ChapterIII/GeneratedIdeal.lean#L59)<br>[`ANNS.ChapterIII.Strong.mem_generated`](../ANNS/ChapterIII/GeneratedIdeal.lean#L31)<br>[`ANNS.ChapterIII.Strong.generated_finite_near`](../ANNS/ChapterIII/GeneratedIdeal.lean#L76) |
 | [III.2.1](#iii-2-1) | Definition | 396 (414) | — | not-started | — | — |
 | [III.2.2](#iii-2-2) | Definition | 397 (415) | — | not-started | — | — |
 | [III.2.3](#iii-2-3) | Example | 398 (416) | — | not-started | — | — |
@@ -3608,6 +3608,132 @@ Remaining: Several-variable separate holomorphicity, comparison with the printed
 
 mathlib: `AnalyticOnNhd.contDiffOn`, `Complex.analyticOnNhd_iff_differentiableOn`.
 
+<a id="iii-1-24"></a>
+
+### III.1.24
+
+**Lean-checked** — Equations (113)–(118) cover sphere integrals, unitary invariance, coefficient formulas and supremum bounds in positive dimension. In one variable, (119) includes the coefficient norm, truncation and divided differences, including order zero.
+
+<a id="iii-1-26"></a>
+
+### III.1.26
+
+**definition** — The big-O condition on a representative agrees with the analytic order on the last axis. The polynomial condition has a finite-sum description. Both include order zero and the one-variable case.
+
+<a id="iii-1-27"></a>
+
+### III.1.27
+
+**Lean-checked** — Taylor coefficients give injectivity of the realization. This includes the evaluation bound (130), Lipschitz extension, the contraction, multiplication, truncation, division and the polynomial description of the kernel.
+
+<a id="iii-1-28"></a>
+
+### III.1.28
+
+**Lean-checked** — For a germ regular of order N in the last variable, the quotient and the N coefficients of the remainder in (131) are unique. This includes N = 0. A separate fixed-domain result gives a norm bound for division on a cylinder under a smallness hypothesis.
+
+<a id="iii-1-29"></a>
+
+### III.1.29
+
+**Lean-checked** — Existence and uniqueness of the unit and monic polynomial of degree exactly N in (132). The proof uses the Oka preparation result independently of the general division theorem III.1.28.
+
+<a id="iii-1-30"></a>
+
+### III.1.30
+
+**Lean-checked** — Pullback gives a ring automorphism of holomorphic germs on V × ℂ. The results include finite families, the maximal ideal and the residue field.
+
+<a id="iii-1-31"></a>
+
+### III.1.31
+
+**Lean-checked** — Inclusion induces the algebra isomorphism (133). The linear isomorphism (134) has an inverse given by remainder coefficients. The power basis and the case N = 0 are included.
+
+<a id="iii-1-32"></a>
+
+### III.1.32
+
+**Lean-checked** — The Noetherian property transfers to each stalk of the structure sheaf on an arbitrary open subset of a finite-dimensional complex space, including dimension zero.
+
+<a id="iii-1-33"></a>
+
+### III.1.33
+
+**Lean-checked** — The result includes a nonempty finite factorization of every nonzero nonunit and uniqueness up to associates and order, also in dimension zero.
+
+<a id="iii-1-34"></a>
+
+### III.1.34
+
+**Lean-checked** — Every quotient of the local ring by an ideal is Noetherian. The class of w in ℂ{w}/(w²) is nonzero with square zero, so this ring is not a domain.
+
+<a id="iii-1-35"></a>
+
+### III.1.35
+
+**definition** — The notation distinguishes the ring from the sheaf of relations. The accompanying kernel calculations describe sections and stalks.
+
+<a id="iii-1-36"></a>
+
+### III.1.36
+
+**definition** — For sheaves of modules over a sheaf of rings on a topological space, the common-neighborhood condition on stalks agrees with the Oka finite-type and kernel conditions. Empty tuples are allowed.
+
+<a id="iii-1-37"></a>
+
+### III.1.37
+
+**Lean-checked (mathematical content only)** — Only the mathematical statements on pp. 384–386 are included. These cover (135), epimorphisms of sheaves, local lifts and finite generation of stalks. The historical and terminological discussion is outside the formalization.
+
+<a id="iii-1-38"></a>
+
+### III.1.38
+
+**Lean-checked** — The examples treat stalks at isolated, accumulation and exterior points, failure of local finite generation and vanishing of global sections on the plane. For any closed subset of the plane each stalk is principal.
+
+<a id="iii-1-39"></a>
+
+### III.1.39
+
+**Lean-checked** — All three implications for a short exact sequence, finite direct sums and locally finitely generated subsheaves. No coherence assumption on the structure sheaf is required.
+
+<a id="iii-1-40"></a>
+
+### III.1.40
+
+**Lean-checked** — Both dimensions may be zero. The left-module convention agrees with the usual matrix product in the commutative case. The kernel is also shown to be coherent.
+
+<a id="iii-1-41"></a>
+
+### III.1.41
+
+**Lean-checked** — On any open subset of ℂⁿ, including dimension zero and the empty set. Empty families of sections are allowed. The results identify sections with holomorphic functions and stalks with germs, and give a version stated directly for functions.
+
+<a id="iii-1-42"></a>
+
+### III.1.42
+
+**Lean-checked** — The ambient space is ℂⁿ × ℂ with base ℂⁿ, shifting the dimension index by one. Relations are compared with the actual stalks over an arbitrary open subset of ℂ. N = 0 is included.
+
+<a id="iii-1-43"></a>
+
+### III.1.43
+
+**Lean-checked** — Formulations for injections into a finite free sheaf, subsheaves and ideal sheaves, including rank zero.
+
+<a id="iii-1-44"></a>
+
+### III.1.44
+
+**Lean-checked** — A sequence increasing from index 1 stabilizes on one neighborhood of a compact set. Equality holds on all open subsets of that neighborhood. The term at index zero is unrestricted.
+
+<a id="iii-1-45"></a>
+
+### III.1.45
+
+**Lean-checked** — On each relatively compact open set, a finite subfamily of the given sections suffices. The sum of sheaves is identified with local linear combinations. The empty family covers the zero ideal.
+
 <a id="iii-3-2"></a>
 
 ### III.3.2
@@ -3651,28 +3777,7 @@ mathlib: `AddCircle.homeomorphCircle`, `AddCircle.norm_coe_eq_abs_iff`, `CircleD
 <a id="iii-1-21"></a>
 <a id="iii-1-22"></a>
 <a id="iii-1-23"></a>
-<a id="iii-1-24"></a>
 <a id="iii-1-25"></a>
-<a id="iii-1-26"></a>
-<a id="iii-1-27"></a>
-<a id="iii-1-28"></a>
-<a id="iii-1-29"></a>
-<a id="iii-1-30"></a>
-<a id="iii-1-31"></a>
-<a id="iii-1-32"></a>
-<a id="iii-1-33"></a>
-<a id="iii-1-34"></a>
-<a id="iii-1-35"></a>
-<a id="iii-1-36"></a>
-<a id="iii-1-37"></a>
-<a id="iii-1-38"></a>
-<a id="iii-1-39"></a>
-<a id="iii-1-40"></a>
-<a id="iii-1-41"></a>
-<a id="iii-1-42"></a>
-<a id="iii-1-43"></a>
-<a id="iii-1-44"></a>
-<a id="iii-1-45"></a>
 <a id="iii-2-1"></a>
 <a id="iii-2-2"></a>
 <a id="iii-2-3"></a>

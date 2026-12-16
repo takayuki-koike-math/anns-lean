@@ -4638,5 +4638,144 @@
     "ANNS.ChapterII.OrderedCech.Comparison.Towers.towerClassesIso",
     "ANNS.ChapterII.OrderedCech.Comparison.Towers.towerMiddleIso",
     "ANNS.ChapterII.OrderedCech.Comparison.Towers.comparison_transport"
+  ],
+  "III.1.24": [
+    "ANNS.ChapterIII.Hardy.remark_1_24",
+    "ANNS.ChapterIII.Hardy.formula_113",
+    "ANNS.ChapterIII.Hardy.formula_115",
+    "ANNS.ChapterIII.Hardy.formula_116",
+    "ANNS.ChapterIII.Hardy.formula_117_sup",
+    "ANNS.ChapterIII.Hardy.formula_118_sup",
+    "ANNS.ChapterIII.Hardy.formula_119"
+  ],
+  "III.1.26": [
+    "ANNS.ChapterIII.Weierstrass.Regular",
+    "ANNS.ChapterIII.Weierstrass.regular_iff",
+    "ANNS.ChapterIII.Weierstrass.Distinguished",
+    "ANNS.ChapterIII.Weierstrass.distinguished_iff"
+  ],
+  "III.1.27": [
+    "ANNS.ChapterIII.Hardy.remark_1_27",
+    "ANNS.ChapterIII.Hardy.function_injective_on",
+    "ANNS.ChapterIII.Hardy.coefficient_function",
+    "ANNS.ChapterIII.Hardy.formula_130",
+    "ANNS.ChapterIII.Hardy.X",
+    "ANNS.ChapterIII.Hardy.decomposition_X",
+    "ANNS.ChapterIII.Hardy.polynomial_of_QX_eq_zero"
+  ],
+  "III.1.28": [
+    "ANNS.ChapterIII.Weierstrass.theorem_1_28",
+    "ANNS.ChapterIII.Weierstrass.division",
+    "ANNS.ChapterIII.Weierstrass.division_unique",
+    "ANNS.ChapterIII.Hardy.division_X",
+    "ANNS.ChapterIII.Hardy.division_on_cylinder"
+  ],
+  "III.1.29": [
+    "ANNS.ChapterIII.Weierstrass.theorem_1_29",
+    "ANNS.ChapterIII.Weierstrass.preparation_unique",
+    "ANNS.ChapterIII.Weierstrass.regular_of_factor"
+  ],
+  "III.1.30": [
+    "ANNS.ChapterIII.Weierstrass.lemma_1_30",
+    "ANNS.ChapterIII.Weierstrass.lemma_1_30_family",
+    "ANNS.ChapterIII.Weierstrass.localGerms",
+    "ANNS.ChapterIII.Weierstrass.maximal_eq_coordinates",
+    "ANNS.ChapterIII.Weierstrass.residueEquiv"
+  ],
+  "III.1.31": [
+    "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra",
+    "ANNS.ChapterIII.Weierstrass.proposition_1_31_module",
+    "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm",
+    "ANNS.ChapterIII.Weierstrass.powerBasis_apply",
+    "ANNS.ChapterIII.Weierstrass.proposition_1_31_free",
+    "ANNS.ChapterIII.Weierstrass.proposition_1_31_finite"
+  ],
+  "III.1.32": [
+    "ANNS.ChapterIII.theorem_1_32",
+    "ANNS.ChapterIII.HolStalk",
+    "ANNS.ChapterIII.Weierstrass.theorem_1_32"
+  ],
+  "III.1.33": [
+    "ANNS.ChapterIII.theorem_1_33",
+    "ANNS.ChapterIII.theorem_1_33_factors",
+    "ANNS.ChapterIII.theorem_1_33_unique"
+  ],
+  "III.1.34": [
+    "ANNS.ChapterIII.remark_1_34",
+    "ANNS.ChapterIII.Weierstrass.doublePoint",
+    "ANNS.ChapterIII.Weierstrass.remark_1_34_double_point"
+  ],
+  "III.1.35": [
+    "ANNS.ChapterIII.Coherence.Relations",
+    "ANNS.ChapterIII.Coherence.tupleEquiv",
+    "ANNS.ChapterIII.Coherence.relationCoordinates",
+    "ANNS.ChapterIII.Coherence.relationsOn"
+  ],
+  "III.1.36": [
+    "ANNS.ChapterIII.definition_1_36",
+    "ANNS.ChapterIII.Coherence.Coherent",
+    "ANNS.ChapterIII.Coherence.coherentRing_iff_oka",
+    "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated"
+  ],
+  "III.1.37": [
+    "ANNS.ChapterIII.remark_1_37",
+    "ANNS.ChapterIII.Coherence.spans_iff_epi",
+    "ANNS.ChapterIII.Coherence.spans_iff_local_lifts",
+    "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated.finite",
+    "ANNS.ChapterIII.Coherence.Coherent.finite_relations"
+  ],
+  "III.1.38": [
+    "ANNS.ChapterIII.example_1_38",
+    "ANNS.ChapterIII.Vanishing.idealAt_principal",
+    "ANNS.ChapterIII.example_1_38_i",
+    "ANNS.ChapterIII.Vanishing.sequence_outside",
+    "ANNS.ChapterIII.example_1_38_ii"
+  ],
+  "III.1.39": [
+    "ANNS.ChapterIII.proposition_1_39",
+    "ANNS.ChapterIII.Coherence.Coherent.sub",
+    "ANNS.ChapterIII.Coherence.coherent_right",
+    "ANNS.ChapterIII.Coherence.coherent_directSum",
+    "ANNS.ChapterIII.Coherence.coherent_free"
+  ],
+  "III.1.40": [
+    "ANNS.ChapterIII.lemma_1_40",
+    "ANNS.ChapterIII.Coherence.matrixMap_mulVec",
+    "ANNS.ChapterIII.lemma_1_40_coherent",
+    "ANNS.ChapterIII.Coherence.kernel_free"
+  ],
+  "III.1.41": [
+    "ANNS.ChapterIII.theorem_1_41",
+    "ANNS.ChapterIII.theorem_1_41_zero",
+    "ANNS.ChapterIII.theorem_1_41_relations",
+    "ANNS.ChapterIII.theorem_1_41_stalk_relations",
+    "ANNS.ChapterIII.theorem_1_41_uniform",
+    "ANNS.ChapterIII.theorem_1_41_functions",
+    "ANNS.ChapterIII.Holomorphic.stalkEquiv"
+  ],
+  "III.1.42": [
+    "ANNS.ChapterIII.lemma_1_42",
+    "ANNS.ChapterIII.Holomorphic.span_polynomial_relations",
+    "ANNS.ChapterIII.Holomorphic.mem_boundedRelations_iff",
+    "ANNS.ChapterIII.Holomorphic.span_on_product"
+  ],
+  "III.1.43": [
+    "ANNS.ChapterIII.proposition_1_43",
+    "ANNS.ChapterIII.proposition_1_43_of_mono",
+    "ANNS.ChapterIII.proposition_1_43_ideal",
+    "ANNS.ChapterIII.ideal_coherent_iff"
+  ],
+  "III.1.44": [
+    "ANNS.ChapterIII.theorem_1_44",
+    "ANNS.ChapterIII.theorem_1_44_ideal",
+    "ANNS.ChapterIII.Strong.directed",
+    "ANNS.ChapterIII.Strong.chain"
+  ],
+  "III.1.45": [
+    "ANNS.ChapterIII.corollary_1_45",
+    "ANNS.ChapterIII.corollary_1_45_tuple",
+    "ANNS.ChapterIII.corollary_1_45_zero",
+    "ANNS.ChapterIII.Strong.mem_generated",
+    "ANNS.ChapterIII.Strong.generated_finite_near"
   ]
 }

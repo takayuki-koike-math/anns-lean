@@ -7,10 +7,12 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-STATUSES = {'proved', 'conditional', 'partial', 'definition', 'external-project', 'not-started', 'pending-verification'}
+STATUSES = {'proved', 'mathematics', 'conditional', 'partial', 'definition', 'external-project', 'not-started', 'pending-verification'}
 
 
 def status_label(code):
+    if code == 'mathematics':
+        return 'Lean-checked (mathematical content only)'
     return 'Lean-checked' if code == 'proved' else code
 
 
@@ -74,6 +76,9 @@ def declaration_index():
             # A named exercise can itself be an instance, e.g. the category in II.3.94.
             if match is None:
                 match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(instance) ((?:mini_)?exercise_[^\s(:]+)', line)
+            if match is None:
+                # A scoped local-ring instance is an entry point in III.1.30.
+                match = re.match(r'^scoped (instance) ([^\s(:\[]+)\s*:', line)
             if match:
                 name = '.'.join(namespace+[match.group(2)])
                 if name in result:
@@ -90,12 +95,14 @@ def chapter_products(rows, number):
     english = read_json(f'chapter-{number.lower()}-en.json')
     selected = read_json('entrypoints.json')
     chapter = [r for r in rows if r['chapter'] == number and
-               (number == 'I' or r['status'] in ('proved', 'definition', 'partial'))]
+               r['status'] in ('proved', 'definition', 'mathematics')]
     expected = {r['id'] for r in chapter}
     if set(english) != expected or set(labels) != expected or not expected.issubset(selected):
         raise ValueError(f'Missing or unexpected item in Chapter {number} lookup')
     sample = 'I.7.37' if number == 'I' else 'II.3.65'
     guide = 'CHAPTER_I.md' if number == 'I' else 'CHAPTER_II_052.md'
+    if number == 'III':
+        sample, guide = 'III.1.41', 'CHAPTER_III.ja.md'
     title = f'# Chapter {number}　番号別早見表'
     body = [title, '',
             '番号から証明の範囲へ、宣言名から Lean の該当行へ移動できます。列の数字は印刷ページです。',
@@ -120,6 +127,11 @@ def chapter_products(rows, number):
     if number == 'II':
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
+    if number == 'III':
+        body.extend(['III.1.24 と III.1.26–45 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     'III.1.25 と §1 前半は今回の対象外です。', ''])
+        en.extend(['Selected entries III.1.24 and III.1.26–45. For III.1.37 only the mathematical content is included.',
+                   'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
         ident = row['id']
@@ -141,12 +153,14 @@ def chapter_products(rows, number):
         if row['kind'] in {'Mini-Exercise', 'Exercise'} and not solution:
             raise ValueError('Missing Appendix reference for ' + ident)
         page = solution['printed_page'] if solution else '—'
-        tag = {'definition': '定義　', 'partial': '部分　', 'proved': ''}.get(row['status'], row['status'] + '　')
+        tag = {'definition': '定義　', 'partial': '部分　', 'mathematics': '数学的内容　', 'proved': ''}.get(row['status'], row['status'] + '　')
         link = 'THEOREM_INDEX.md#' + ident.replace('.', '-').lower()
         lead = by_name[entries[0]]
         body.append(f'| [{ident}]({link}) | {tag}{labels[ident]} | {row["printed_page"]} | {page} | '
                     f'[`{lead["name"]}`](../{lead["file"]}#L{lead["line"]}) |')
         label = 'Definition · ' if row['status'] == 'definition' else ''
+        if row['status'] == 'mathematics':
+            label = 'Mathematical content · '
         en.append(body[-1].replace(tag + labels[ident], label + english[ident], 1))
         checks.extend(['', '-- ANNS ' + ident])
         for name in entries:
@@ -216,9 +230,9 @@ def products():
         row.update(coverage.get(item['id'], {}))
         if row['status'] not in STATUSES:
             raise ValueError(f'Invalid status: {row["id"]}')
-        if row['status'] in {'proved', 'conditional', 'partial', 'definition', 'pending-verification'} and not row['lean_declarations']:
+        if row['status'] in {'proved', 'mathematics', 'conditional', 'partial', 'definition', 'pending-verification'} and not row['lean_declarations']:
             raise ValueError(f'Missing implementation: {row["id"]}')
-        if row['status'] == 'proved' and row['remaining']:
+        if row['status'] in {'proved', 'mathematics'} and row['remaining']:
             raise ValueError(f'A proved item cannot have an unimplemented clause: {row["id"]}')
         if bool(row['external_inputs']) != (row['status'] == 'conditional'):
             raise ValueError(f'External inputs must be displayed as conditional: {row["id"]}')
@@ -288,6 +302,7 @@ def products():
     return {
         **chapter_products(rows, 'I'),
         **chapter_products(rows, 'II'),
+        **chapter_products(rows, 'III'),
         'docs/catalog.json': json.dumps(rows, ensure_ascii=False, indent=2)+'\n',
         'docs/api.json': json.dumps(list(api.values()), ensure_ascii=False, indent=2)+'\n',
         'docs/coverage-summary.json': json.dumps(dict(catalog_items=len(rows), numbered_items=651,

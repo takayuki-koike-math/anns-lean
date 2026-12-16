@@ -1,34 +1,40 @@
-# Verification of ANNS Lean v0.52.0
+# Verification of ANNS Lean v0.53.0
 
-The release covers [Chapter I](CHAPTER_I_LOOKUP.en.md) and [Chapter II §§2–3 and its end exercises](CHAPTER_II_LOOKUP.en.md). The seven Siegel entries in Chapter II §1 belong to a separate project. Lean checks the formal statements under their hypotheses. Please review [the assumptions](ASSUMPTIONS.md) and the correspondence with the lecture notes before reuse.
+Local verification on 17 December 2026 used Lean 4.37.0-rc1 with the [pinned dependencies](../lake-manifest.json). The [previous verification](VERIFICATION_052.md) records the v0.52.0 baseline.
 
-## Source verification on 16 December 2026
-
-| Local check | Result |
+| Check | Result |
 | --- | ---: |
-| Library modules under `ANNS/` | 4,115 |
-| Documented declarations in the catalog | 24,626 |
-| Short citations in Chapters I and II | 945 + 2,955 |
-| Example files checked | 264 |
-| ANNS declarations audited for transitive axiom dependencies | 62,451 |
-| Axioms beyond the allowlist | 0 |
+| Compiled library modules, including both roots | 5,109 |
+| Oka and Chapter III modules replayed by the kernel checker | 996 |
+| Indexed ANNS declarations typechecked | 25,328 |
+| Chapter III declarations at 21 numbers | 211 |
+| Example files checked | 268 |
+| ANNS declarations audited | 63,519 |
+| Oka declarations audited | 10,979 |
+| Additional axioms | 0 |
 
-[Report](../Verification/v0.52.0-2026-12-16.json) · [Build log](../Verification/v0.52.0-build.log) · [Checks](../Verification/v0.52.0-checks.log) · [Axiom audit](../Verification/v0.52.0-axioms.log)
+[Verification report](../Verification/v0.53.0-2026-12-17.json) · [Build](../Verification/v0.53.0-build.log) · [Checks](../Verification/v0.53.0-checks.log) · [Kernel replay](../Verification/v0.53.0-replay.log)
 
-The original run used an incremental WSL build. A second run started without ANNS build products, shared the pinned dependencies and rebuilt subsequent additions incrementally. The report records both runs. The audit permits `propext`, `Classical.choice` and `Quot.sound`. Additional hypotheses in a theorem's type are distinct from global axioms.
+## What was tested
 
-The report's 4,445 source hashes identify the original development package. Its ZIP has SHA-256 `1399d696d121974e0573e0df7d54422072ea0630b96fd3c923af741a36b86c7b`. All Lean sources, examples, Lean verification files, toolchain and Lake configuration agree with that snapshot after LF normalization. The GitHub edition updates the documentation, English and Japanese search, catalog scripts, citation and license files, and workflow. The report's historical filenames and hashes refer to the development snapshot. Only verification logs for this version are included.
+The full build ran in a separate directory. It reused the pinned dependency packages and build products for 4,115 unchanged ANNS modules after matching their sources with the clean v0.52.0 build. The 92 new ANNS modules, 900 Oka modules and two library roots started without compiled outputs. All 994 were built with warnings treated as errors. `lake env leanchecker -v Oka ANNS.ChapterIII` then replayed all 901 Oka modules (including the root) and all 95 Chapter III modules (including the three previously published modules). The top-level `ANNS` import list was checked by the build and the external project.
+
+A second directory started with no compiled ANNS or Oka files. With the pinned third-party dependency cache, the [first coherence example](../Examples/FirstCoherence.lean) required only 11 ANNS modules and 29 Oka modules. The local algebra and selected-variable examples then passed in that directory.
+
+A separate Lake project used a local path dependency on this source version, with matching compiled modules and pinned dependencies. It tested the README and guide examples, both root imports and the short snippets from all 21 Chapter III numbers plus five earlier entries. The CLI and offline finder agreed on all 211 new declaration names.
+
+The [axiom audit](../Verification/AxiomAudit.lean) permits `propext`, `Classical.choice` and `Quot.sound`. [Chapter III](../Verification/ClosureAudit.lean) also checks the dependencies of proofs, definitions and inductive constructors. The formal statements use the hypotheses in their types. Their correspondence with [ANNS](source.json) requires separate mathematical review.
 
 ## Reproduce the checks
 
-Use a clean checkout with Git, Elan and Python 3.11 or later. The [toolchain](../lean-toolchain) selects Lean 4.37.0-rc1. The [manifest](../lake-manifest.json) pins all nine dependencies. Run the following commands from the repository root.
+Use Git, Elan and Python 3.11 or later. In a fresh checkout, run
 
 ```sh
 python3 scripts/verify.py --metadata-only
 python3 scripts/search_index.py --check
 lake exe cache get
 lake build --wfail
-python3 scripts/verify.py --skip-build --jobs 3
+python3 scripts/verify.py --skip-build --jobs 4
 ```
 
-The metadata check regenerates the catalog in memory, checks entry points and scans the source for proof shortcuts. Use `--skip-build` only immediately after a successful build. The last command checks the catalog declarations, the chapter citations and the examples with warnings treated as errors, then audits axiom dependencies. Reduce `--jobs` on machines with limited memory. Local results are independent of any hosted CI run.
+For a smaller test, see [the targeted builds](CHAPTER_III.md). To replay an individual module after building, run `lake env leanchecker -v ANNS.ChapterIII.OkaFirst`. Hosted CI has its own status.

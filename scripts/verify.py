@@ -30,7 +30,7 @@ def metadata_checks():
         out = subprocess.check_output([sys.executable, 'scripts/lookup.py', item, '--lean', *options],
                                       cwd=ROOT, encoding='utf-8')
         return [s[7:] for s in out.splitlines() if s.startswith('#check ')]
-    for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2'):
+    for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2', 'III.1.28', 'III.1.37', 'III.1.41', 'III.1.44'):
         if lookup(item, '--limit', '3') != entries[item][:3]:
             raise ValueError(f'Wrong order for selected citations of {item}')
         items = lookup(item, '--all')
@@ -39,8 +39,37 @@ def metadata_checks():
     if lookup('II.3.73', '--match', 'FORMULA73_REPRESENTATIVE', '--limit', '1') != [
             'ANNS.ChapterII.LocalDeRham.Supported.formula73_representative']:
         raise ValueError('Filtering declarations by suffix failed')
+    # Check that the distributed Oka files are exactly the import closure used by ANNS.
+    provenance = json.loads((ROOT/'docs/CHAPTER_III_SOURCES.json').read_text(encoding='utf-8'))
+    implementations = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                       for p in (ROOT/'Oka').rglob('*.lean')}
+    if implementations != provenance['oka_sources']:
+        raise ValueError('Oka sources do not match the recorded snapshot')
+    def imports(path):
+        text = without_comments_and_strings(path.read_text(encoding='utf-8'))
+        return set(re.findall(r'^(?:public )?import (Oka\.[\w.]+)', text, re.M))
+    start = set().union(*(imports(path) for path in (ROOT/'ANNS/ChapterIII').rglob('*.lean')))
+    if sorted(start) != provenance['direct_imports'] or imports(ROOT/'Oka.lean') != start:
+        raise ValueError('Oka entry modules do not match Chapter III imports')
+    seen, pending = set(), list(start)
+    while pending:
+        name = pending.pop()
+        path = name.replace('.', '/')+'.lean'
+        if path not in seen:
+            seen.add(path)
+            pending.extend(imports(ROOT/path))
+    if seen != set(implementations):
+        raise ValueError('Unexpected Oka import closure')
+    chapter = {item for item in entries if item.startswith('III.')}
+    if set(provenance['entries']) != chapter or len(chapter) != 21:
+        raise ValueError('Chapter III coverage is out of sync')
+    declared = [name for item in chapter for name in rows[item]['lean_declarations']]
+    sample = (ROOT/'Verification/Catalog.lean').read_text(encoding='utf-8')
+    if sorted(declared) != sorted(re.findall(r'^#check (\S+)', sample, re.M)) or len(set(declared)) != 211:
+        raise ValueError('Chapter III citation check is out of sync')
+    print(f'OKA_OK: {len(start)} direct imports, {len(seen)} modules. Chapter III has {len(declared)} citations.')
     forbidden = re.compile(r'\b(sorry|admit|axiom|unsafe|native_decide)\b')
-    lean_files = [ROOT/'ANNS.lean', *sorted((ROOT/'ANNS').rglob('*.lean')),
+    lean_files = [ROOT/'ANNS.lean', ROOT/'Oka.lean', *sorted((ROOT/'Oka').rglob('*.lean')), *sorted((ROOT/'ANNS').rglob('*.lean')),
                   *sorted((ROOT/'Examples').rglob('*.lean'))]
     for path in lean_files:
         code = without_comments_and_strings(path.read_text(encoding='utf-8'))
@@ -95,11 +124,14 @@ def main():
         (logs/'build.log').write_text(output, encoding='utf-8')
         print('BUILD_OK')
     checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
-              'Verification/ChapterIICheck.lean']
+              'Verification/ChapterIICheck.lean', 'Verification/ChapterIIICheck.lean',
+              'Verification/Integration.lean', 'Verification/FirstCoherenceAudit.lean',
+              'Verification/CoherentSheavesAudit.lean', 'Verification/LocalAlgebraAudit.lean',
+              'Verification/SelectedVariablesAudit.lean', 'Verification/ClosureAudit.lean']
     checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Examples').glob('*.lean'))]
     checks += ['Verification/AxiomAudit.lean']
     def typecheck(name):
-        return run(['lake', 'env', 'lean', '-DwarningAsError=true', name])
+        return run(['lake', 'env', 'lean', '-DautoImplicit=false', '-DwarningAsError=true', name])
 
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
@@ -110,6 +142,14 @@ def main():
                 if not match or int(match.group(1)) < 1:
                     raise ValueError('Axiom audit did not report success')
                 print(match.group(0))
+                oka = re.search(r'OKA_AUDIT_OK: (\d+) Oka declarations; no additional axioms', output)
+                if not oka or int(oka.group(1)) < 1:
+                    raise ValueError('Oka axiom audit did not report success')
+                print(oka.group(0))
+            elif name.endswith('ClosureAudit.lean'):
+                if not re.search(r'^CLOSURE_OK .*differences=0$', output, re.M):
+                    raise ValueError('Chapter III axiom dependency comparison failed')
+                print(f'CHECK_OK: {name}')
             else:
                 print(f'CHECK_OK: {name}')
     print('VERIFIED: build, public API, examples, metadata, and axiom allowlist.')

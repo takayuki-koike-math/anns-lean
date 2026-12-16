@@ -251045,13 +251045,224 @@
       "III.1.9"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Hardy.remark_1_24",
+      "ANNS.ChapterIII.Hardy.hasSum_tail",
+      "ANNS.ChapterIII.Hardy.formula_113",
+      "ANNS.ChapterIII.Hardy.norm_unitary",
+      "ANNS.ChapterIII.Hardy.analytic_coefficients",
+      "ANNS.ChapterIII.Hardy.formula_114",
+      "ANNS.ChapterIII.Hardy.formula_115",
+      "ANNS.ChapterIII.Hardy.sphereArea_eq",
+      "ANNS.ChapterIII.Hardy.energy_rotate",
+      "ANNS.ChapterIII.Hardy.formula_116",
+      "ANNS.ChapterIII.Hardy.formula_117",
+      "ANNS.ChapterIII.Hardy.hasSum_blocks",
+      "ANNS.ChapterIII.Hardy.formula_117_sup",
+      "ANNS.ChapterIII.Hardy.formula_118",
+      "ANNS.ChapterIII.Hardy.formula_118_sup",
+      "ANNS.ChapterIII.Hardy.taylor_coeff",
+      "ANNS.ChapterIII.Hardy.decomposition",
+      "ANNS.ChapterIII.Hardy.taylor_divided",
+      "ANNS.ChapterIII.Hardy.taylor_regular",
+      "ANNS.ChapterIII.Hardy.tail_regular",
+      "ANNS.ChapterIII.Hardy.projection_bounds",
+      "ANNS.ChapterIII.Hardy.formula_119",
+      "ANNS.ChapterIII.Hardy.norm_PX",
+      "ANNS.ChapterIII.Hardy.norm_MX",
+      "ANNS.ChapterIII.Hardy.P_ofAnalytic",
+      "ANNS.ChapterIII.Hardy.Q_ofAnalytic"
+    ],
+    "scope": "Equations (113)–(118) cover sphere integrals, unitary invariance, coefficient formulas and supremum bounds in positive dimension. In one variable, (119) includes the coefficient norm, truncation and divided differences, including order zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "pp.359–362。式 (113)–(118) の球面積分、ユニタリ不変性、係数表示、上限ノルムでの評価は任意の正次元。m = 1 では係数の平方和、切り詰め、差商と式 (119) を N = 0 を含めて扱う。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Hardy.remark_1_24",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscNorm",
+        "file": "ANNS/ChapterIII/HardyDiscNorm.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.hasSum_tail",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscNorm",
+        "file": "ANNS/ChapterIII/HardyDiscNorm.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_113",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySlices",
+        "file": "ANNS/ChapterIII/HardySlices.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.norm_unitary",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyParameter",
+        "file": "ANNS/ChapterIII/HardyParameter.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.analytic_coefficients",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyParameter",
+        "file": "ANNS/ChapterIII/HardyParameter.lean",
+        "line": 73
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_114",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySeries",
+        "file": "ANNS/ChapterIII/HardySeries.lean",
+        "line": 69
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_115",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySurface",
+        "file": "ANNS/ChapterIII/HardySurface.lean",
+        "line": 97
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.sphereArea_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySurface",
+        "file": "ANNS/ChapterIII/HardySurface.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.energy_rotate",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySurface",
+        "file": "ANNS/ChapterIII/HardySurface.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_116",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyBlocks",
+        "file": "ANNS/ChapterIII/HardyBlocks.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_117",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyAnalyticBound",
+        "file": "ANNS/ChapterIII/HardyAnalyticBound.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.hasSum_blocks",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyAnalyticBound",
+        "file": "ANNS/ChapterIII/HardyAnalyticBound.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_117_sup",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySup",
+        "file": "ANNS/ChapterIII/HardySup.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_118",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyMultiplication",
+        "file": "ANNS/ChapterIII/HardyMultiplication.lean",
+        "line": 95
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_118_sup",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyMultiplication",
+        "file": "ANNS/ChapterIII/HardyMultiplication.lean",
+        "line": 100
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.taylor_coeff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscTail",
+        "file": "ANNS/ChapterIII/HardyDiscTail.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.decomposition",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscTail",
+        "file": "ANNS/ChapterIII/HardyDiscTail.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.taylor_divided",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscTail",
+        "file": "ANNS/ChapterIII/HardyDiscTail.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.taylor_regular",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscRegular",
+        "file": "ANNS/ChapterIII/HardyDiscRegular.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.tail_regular",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDiscRegular",
+        "file": "ANNS/ChapterIII/HardyDiscRegular.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.projection_bounds",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyProjectionBound",
+        "file": "ANNS/ChapterIII/HardyProjectionBound.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_119",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.norm_PX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 53
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.norm_MX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.P_ofAnalytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.Q_ofAnalytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 35
+      }
+    ]
   },
   {
     "id": "III.1.25",
@@ -251096,13 +251307,88 @@
     "references_mentioned": [],
     "cross_references_mentioned": [],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "definition",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.Regular",
+      "ANNS.ChapterIII.Weierstrass.regular_iff",
+      "ANNS.ChapterIII.Weierstrass.leading_iff",
+      "ANNS.ChapterIII.Weierstrass.regular_ofFun_iff",
+      "ANNS.ChapterIII.Weierstrass.regular_zero_iff",
+      "ANNS.ChapterIII.Weierstrass.Distinguished",
+      "ANNS.ChapterIII.Weierstrass.distinguished_iff",
+      "ANNS.ChapterIII.Weierstrass.distinguished_zero_iff",
+      "ANNS.ChapterIII.Weierstrass.distinguished_point_iff"
+    ],
+    "scope": "The big-O condition on a representative agrees with the analytic order on the last axis. The polynomial condition has a finite-sum description. Both include order zero and the one-variable case.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "代表元の Big O と中心での解析的位数が同値。係数が消える有限和との同値、N = 0 と変数が一つだけの場合も含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Regular",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.RegularOrder",
+        "file": "ANNS/ChapterIII/RegularOrder.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.regular_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularOrder",
+        "file": "ANNS/ChapterIII/RegularOrder.lean",
+        "line": 81
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.leading_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularOrder",
+        "file": "ANNS/ChapterIII/RegularOrder.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.regular_ofFun_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularOrder",
+        "file": "ANNS/ChapterIII/RegularOrder.lean",
+        "line": 86
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.regular_zero_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularOrder",
+        "file": "ANNS/ChapterIII/RegularOrder.lean",
+        "line": 94
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Distinguished",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.DistinguishedPolynomial",
+        "file": "ANNS/ChapterIII/DistinguishedPolynomial.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.distinguished_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DistinguishedPolynomial",
+        "file": "ANNS/ChapterIII/DistinguishedPolynomial.lean",
+        "line": 68
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.distinguished_zero_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DistinguishedPolynomial",
+        "file": "ANNS/ChapterIII/DistinguishedPolynomial.lean",
+        "line": 78
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.distinguished_point_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DistinguishedPolynomial",
+        "file": "ANNS/ChapterIII/DistinguishedPolynomial.lean",
+        "line": 96
+      }
+    ]
   },
   {
     "id": "III.1.27",
@@ -251119,13 +251405,296 @@
       "III.1.24"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Hardy.remark_1_27",
+      "ANNS.ChapterIII.Hardy.function_injective_on",
+      "ANNS.ChapterIII.Hardy.coefficient_function",
+      "ANNS.ChapterIII.Hardy.trace_interior",
+      "ANNS.ChapterIII.Hardy.formula_130",
+      "ANNS.ChapterIII.Hardy.formula_130_sq",
+      "ANNS.ChapterIII.Hardy.evalBoundSq_eq",
+      "ANNS.ChapterIII.Hardy.hilbert",
+      "ANNS.ChapterIII.Hardy.coefficient",
+      "ANNS.ChapterIII.Hardy.hilbert_ext_zero",
+      "ANNS.ChapterIII.Hardy.trace_mem",
+      "ANNS.ChapterIII.Hardy.trace_coefficient",
+      "ANNS.ChapterIII.Hardy.A",
+      "ANNS.ChapterIII.Hardy.ofAnalytic",
+      "ANNS.ChapterIII.Hardy.X",
+      "ANNS.ChapterIII.Hardy.norm_completion",
+      "ANNS.ChapterIII.Hardy.slices_uniform",
+      "ANNS.ChapterIII.Hardy.slices_mem",
+      "ANNS.ChapterIII.Hardy.function",
+      "ANNS.ChapterIII.Hardy.function_ofAnalytic",
+      "ANNS.ChapterIII.Hardy.function_uniform",
+      "ANNS.ChapterIII.Hardy.function_bound",
+      "ANNS.ChapterIII.Hardy.function_analytic",
+      "ANNS.ChapterIII.Hardy.remark_1_27_extension",
+      "ANNS.ChapterIII.Hardy.remark_1_27_fixedPoint",
+      "ANNS.ChapterIII.Hardy.multiply_function",
+      "ANNS.ChapterIII.Hardy.decomposition_X",
+      "ANNS.ChapterIII.Hardy.QX_eq_zero_iff",
+      "ANNS.ChapterIII.Hardy.coeffX_function",
+      "ANNS.ChapterIII.Hardy.coeffX_QX",
+      "ANNS.ChapterIII.Hardy.function_PX",
+      "ANNS.ChapterIII.Hardy.function_QX",
+      "ANNS.ChapterIII.Hardy.function_MX",
+      "ANNS.ChapterIII.Hardy.shifted_series",
+      "ANNS.ChapterIII.Hardy.polynomial_of_QX_eq_zero"
+    ],
+    "scope": "Taylor coefficients give injectivity of the realization. This includes the evaluation bound (130), Lipschitz extension, the contraction, multiplication, truncation, division and the polynomial description of the kernel.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "pp.377–379。Taylor 係数によって正則関数表示の単射性を証明。式 (130) の定数、Lipschitz 延長、縮小写像、乗算、続く一変数の三作用素と核の多項式表示を含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Hardy.remark_1_27",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyIdentification",
+        "file": "ANNS/ChapterIII/HardyIdentification.lean",
+        "line": 100
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_injective_on",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyIdentification",
+        "file": "ANNS/ChapterIII/HardyIdentification.lean",
+        "line": 91
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.coefficient_function",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyIdentification",
+        "file": "ANNS/ChapterIII/HardyIdentification.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.trace_interior",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyIdentification",
+        "file": "ANNS/ChapterIII/HardyIdentification.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_130",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyAnalyticBound",
+        "file": "ANNS/ChapterIII/HardyAnalyticBound.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.formula_130_sq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyAnalyticBound",
+        "file": "ANNS/ChapterIII/HardyAnalyticBound.lean",
+        "line": 65
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.evalBoundSq_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyEvaluationBound",
+        "file": "ANNS/ChapterIII/HardyEvaluationBound.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.hilbert",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HardyHilbert",
+        "file": "ANNS/ChapterIII/HardyHilbert.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.coefficient",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HardyHilbert",
+        "file": "ANNS/ChapterIII/HardyHilbert.lean",
+        "line": 68
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.hilbert_ext_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyHilbert",
+        "file": "ANNS/ChapterIII/HardyHilbert.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.trace_mem",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTrace",
+        "file": "ANNS/ChapterIII/HardyTrace.lean",
+        "line": 57
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.trace_coefficient",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTrace",
+        "file": "ANNS/ChapterIII/HardyTrace.lean",
+        "line": 64
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.A",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.HardyExtendible",
+        "file": "ANNS/ChapterIII/HardyExtendible.lean",
+        "line": 71
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.ofAnalytic",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HardyExtendible",
+        "file": "ANNS/ChapterIII/HardyExtendible.lean",
+        "line": 73
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.X",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.HardySlices",
+        "file": "ANNS/ChapterIII/HardySlices.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.norm_completion",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySlices",
+        "file": "ANNS/ChapterIII/HardySlices.lean",
+        "line": 76
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.slices_uniform",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySlices",
+        "file": "ANNS/ChapterIII/HardySlices.lean",
+        "line": 87
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.slices_mem",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardySlices",
+        "file": "ANNS/ChapterIII/HardySlices.lean",
+        "line": 80
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HardyFunction",
+        "file": "ANNS/ChapterIII/HardyFunction.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_ofAnalytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyFunction",
+        "file": "ANNS/ChapterIII/HardyFunction.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_uniform",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyFunction",
+        "file": "ANNS/ChapterIII/HardyFunction.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_bound",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyFunction",
+        "file": "ANNS/ChapterIII/HardyFunction.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_analytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyFunction",
+        "file": "ANNS/ChapterIII/HardyFunction.lean",
+        "line": 64
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.remark_1_27_extension",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyCompletion",
+        "file": "ANNS/ChapterIII/HardyCompletion.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.remark_1_27_fixedPoint",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyCompletion",
+        "file": "ANNS/ChapterIII/HardyCompletion.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.multiply_function",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyMultiplication",
+        "file": "ANNS/ChapterIII/HardyMultiplication.lean",
+        "line": 84
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.decomposition_X",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 73
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.QX_eq_zero_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailCompletion",
+        "file": "ANNS/ChapterIII/HardyTailCompletion.lean",
+        "line": 77
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.coeffX_function",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTaylorCompletion",
+        "file": "ANNS/ChapterIII/HardyTaylorCompletion.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.coeffX_QX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTaylorCompletion",
+        "file": "ANNS/ChapterIII/HardyTaylorCompletion.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_PX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailFunction",
+        "file": "ANNS/ChapterIII/HardyTailFunction.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_QX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailFunction",
+        "file": "ANNS/ChapterIII/HardyTailFunction.lean",
+        "line": 51
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.function_MX",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailFunction",
+        "file": "ANNS/ChapterIII/HardyTailFunction.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.shifted_series",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailFunction",
+        "file": "ANNS/ChapterIII/HardyTailFunction.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.polynomial_of_QX_eq_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyTailFunction",
+        "file": "ANNS/ChapterIII/HardyTailFunction.lean",
+        "line": 63
+      }
+    ]
   },
   {
     "id": "III.1.28",
@@ -251143,13 +251712,72 @@
       "III.1.27"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.theorem_1_28",
+      "ANNS.ChapterIII.Weierstrass.division",
+      "ANNS.ChapterIII.Weierstrass.division_unique",
+      "ANNS.ChapterIII.Weierstrass.Regular.remainder_zero",
+      "ANNS.ChapterIII.Hardy.division_fixed_point",
+      "ANNS.ChapterIII.Hardy.division_X",
+      "ANNS.ChapterIII.Hardy.division_on_cylinder"
+    ],
+    "scope": "For a germ regular of order N in the last variable, the quotient and the N coefficients of the remainder in (131) are unique. This includes N = 0. A separate fixed-domain result gives a norm bound for division on a cylinder under a smallness hypothesis.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "式 (131) の商と Fin N で添字付けた剰余係数が一意。多項式版は degree < N とし、N = 0 の零多項式も扱う。 固定領域での縮小写像による除法と商のノルム評価も別に証明。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.theorem_1_28",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassDivision",
+        "file": "ANNS/ChapterIII/WeierstrassDivision.lean",
+        "line": 80
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.division",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassDivision",
+        "file": "ANNS/ChapterIII/WeierstrassDivision.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.division_unique",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassDivision",
+        "file": "ANNS/ChapterIII/WeierstrassDivision.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Regular.remainder_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassDivision",
+        "file": "ANNS/ChapterIII/WeierstrassDivision.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.division_fixed_point",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyFixedPoint",
+        "file": "ANNS/ChapterIII/HardyFixedPoint.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.division_X",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyDivision",
+        "file": "ANNS/ChapterIII/HardyDivision.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Hardy.division_on_cylinder",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HardyCylinder",
+        "file": "ANNS/ChapterIII/HardyCylinder.lean",
+        "line": 27
+      }
+    ]
   },
   {
     "id": "III.1.29",
@@ -251165,13 +251793,56 @@
       "III.1.28"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.theorem_1_29",
+      "ANNS.ChapterIII.Weierstrass.preparation_unique",
+      "ANNS.ChapterIII.Weierstrass.regular_of_factor",
+      "ANNS.ChapterIII.Weierstrass.Distinguished.dvd_iff",
+      "ANNS.ChapterIII.Weierstrass.axis_polynomial"
+    ],
+    "scope": "Existence and uniqueness of the unit and monic polynomial of degree exactly N in (132). The proof uses the Oka preparation result independently of the general division theorem III.1.28.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "式 (132) の単元と次数がちょうど N の多項式の組について存在と一意性を証明。準備定理の証明は上の一般の除法に依存しない。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.theorem_1_29",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.Preparation",
+        "file": "ANNS/ChapterIII/Preparation.lean",
+        "line": 72
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.preparation_unique",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.Preparation",
+        "file": "ANNS/ChapterIII/Preparation.lean",
+        "line": 62
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.regular_of_factor",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.Preparation",
+        "file": "ANNS/ChapterIII/Preparation.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Distinguished.dvd_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.Preparation",
+        "file": "ANNS/ChapterIII/Preparation.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.axis_polynomial",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.Preparation",
+        "file": "ANNS/ChapterIII/Preparation.lean",
+        "line": 27
+      }
+    ]
   },
   {
     "id": "III.1.30",
@@ -251188,13 +251859,88 @@
     ],
     "cross_references_mentioned": [],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.lemma_1_30",
+      "ANNS.ChapterIII.Weierstrass.lemma_1_30_family",
+      "ANNS.ChapterIII.Weierstrass.linearEquiv_axis",
+      "ANNS.ChapterIII.Weierstrass.localGerms",
+      "ANNS.ChapterIII.Weierstrass.pointEquiv",
+      "ANNS.ChapterIII.Weierstrass.mem_maximal",
+      "ANNS.ChapterIII.Weierstrass.maximal_eq_coordinates",
+      "ANNS.ChapterIII.Weierstrass.residueEquiv",
+      "ANNS.ChapterIII.Weierstrass.residueEquiv_apply"
+    ],
+    "scope": "Pullback gives a ring automorphism of holomorphic germs on V × ℂ. The results include finite families, the maximal ideal and the residue field.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "最後の変数を分けた V × ℂ 上の正則関数芽を引き戻す環自己同型。有限族への拡張と直前の本文の極大イデアル・剰余体も収録。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.lemma_1_30",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularCoordinates",
+        "file": "ANNS/ChapterIII/RegularCoordinates.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.lemma_1_30_family",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularCoordinates",
+        "file": "ANNS/ChapterIII/RegularCoordinates.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.linearEquiv_axis",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RegularCoordinates",
+        "file": "ANNS/ChapterIII/RegularCoordinates.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.localGerms",
+        "kind": "instance",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.pointEquiv",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.mem_maximal",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.maximal_eq_coordinates",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.residueEquiv",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.residueEquiv_apply",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 47
+      }
+    ]
   },
   {
     "id": "III.1.31",
@@ -251210,13 +251956,104 @@
       "III.1.28"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra_mk",
+      "ANNS.ChapterIII.Weierstrass.polynomialAlg_injective",
+      "ANNS.ChapterIII.Weierstrass.classOf",
+      "ANNS.ChapterIII.Weierstrass.remainder_exists",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_apply",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm",
+      "ANNS.ChapterIII.Weierstrass.powerBasis_apply",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_free",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_finite"
+    ],
+    "scope": "Inclusion induces the algebra isomorphism (133). The linear isomorphism (134) has an inverse given by remainder coefficients. The power basis and the case N = 0 are included.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "式 (133) は包含から誘導される A 代数同型。式 (134) は A 線形同型で、剰余係数を返す逆写像と冪基底を計算。N = 0 も許す。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.WeierstrassQuotient",
+        "file": "ANNS/ChapterIII/WeierstrassQuotient.lean",
+        "line": 84
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra_mk",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassQuotient",
+        "file": "ANNS/ChapterIII/WeierstrassQuotient.lean",
+        "line": 87
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.polynomialAlg_injective",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassQuotient",
+        "file": "ANNS/ChapterIII/WeierstrassQuotient.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.classOf",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.WeierstrassQuotient",
+        "file": "ANNS/ChapterIII/WeierstrassQuotient.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.remainder_exists",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassQuotient",
+        "file": "ANNS/ChapterIII/WeierstrassQuotient.lean",
+        "line": 68
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_module",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_apply",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 59
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.powerBasis_apply",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 69
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_free",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 78
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.proposition_1_31_finite",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.WeierstrassBasis",
+        "file": "ANNS/ChapterIII/WeierstrassBasis.lean",
+        "line": 81
+      }
+    ]
   },
   {
     "id": "III.1.32",
@@ -251240,13 +252077,56 @@
       "III.1.31"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.theorem_1_32",
+      "ANNS.ChapterIII.HolStalk",
+      "ANNS.ChapterIII.HolStalk.localRing",
+      "ANNS.ChapterIII.HolStalk.domain",
+      "ANNS.ChapterIII.Weierstrass.theorem_1_32"
+    ],
+    "scope": "The Noetherian property transfers to each stalk of the structure sheaf on an arbitrary open subset of a finite-dimensional complex space, including dimension zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "有限次元複素空間の任意の開集合とその点で、構造層の茎まで移送。次元 0 を含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.theorem_1_32",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.HolStalk",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.HolStalk.localRing",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.HolStalk.domain",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.theorem_1_32",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GermFactorization",
+        "file": "ANNS/ChapterIII/GermFactorization.lean",
+        "line": 29
+      }
+    ]
   },
   {
     "id": "III.1.33",
@@ -251267,13 +252147,88 @@
       "III.1.30"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.theorem_1_33",
+      "ANNS.ChapterIII.theorem_1_33_factors",
+      "ANNS.ChapterIII.theorem_1_33_unique",
+      "ANNS.ChapterIII.Weierstrass.theorem_1_33",
+      "ANNS.ChapterIII.Weierstrass.factor_associated",
+      "ANNS.ChapterIII.Weierstrass.prime_of_irreducible",
+      "ANNS.ChapterIII.Weierstrass.irreducible_polynomial_iff",
+      "ANNS.ChapterIII.Weierstrass.Distinguished.unit_iff_of_dvd",
+      "ANNS.ChapterIII.Weierstrass.Distinguished.prime_iff"
+    ],
+    "scope": "The result includes a nonempty finite factorization of every nonzero nonunit and uniqueness up to associates and order, also in dimension zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "任意の点での UFD 構造に加え、非零非単元の空でない有限積と、順序と同伴を除く一意性を明示。次元 0 も含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.theorem_1_33",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_33_factors",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_33_unique",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 60
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.theorem_1_33",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GermFactorization",
+        "file": "ANNS/ChapterIII/GermFactorization.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.factor_associated",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GermFactorization",
+        "file": "ANNS/ChapterIII/GermFactorization.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.prime_of_irreducible",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GermFactorization",
+        "file": "ANNS/ChapterIII/GermFactorization.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.irreducible_polynomial_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GermFactorization",
+        "file": "ANNS/ChapterIII/GermFactorization.lean",
+        "line": 70
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Distinguished.unit_iff_of_dvd",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialFactors",
+        "file": "ANNS/ChapterIII/PolynomialFactors.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.Distinguished.prime_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialFactors",
+        "file": "ANNS/ChapterIII/PolynomialFactors.lean",
+        "line": 50
+      }
+    ]
   },
   {
     "id": "III.1.34",
@@ -251290,13 +252245,64 @@
       "II.3.89"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.remark_1_34",
+      "ANNS.ChapterIII.Weierstrass.remark_1_34",
+      "ANNS.ChapterIII.Weierstrass.w",
+      "ANNS.ChapterIII.Weierstrass.doublePoint",
+      "ANNS.ChapterIII.Weierstrass.remark_1_34_double_point",
+      "ANNS.ChapterIII.Weierstrass.double_point_not_domain"
+    ],
+    "scope": "Every quotient of the local ring by an ideal is Noetherian. The class of w in ℂ{w}/(w²) is nonzero with square zero, so this ring is not a domain.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "全イデアルによる商が Noether 環。ℂ{w}/(w²) で w の類が非零かつ二乗零であることから整域性を否定。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.remark_1_34",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkAlgebra",
+        "file": "ANNS/ChapterIII/StalkAlgebra.lean",
+        "line": 66
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.remark_1_34",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 81
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.w",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 87
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.doublePoint",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 95
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.remark_1_34_double_point",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 97
+      },
+      {
+        "name": "ANNS.ChapterIII.Weierstrass.double_point_not_domain",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalGerms",
+        "file": "ANNS/ChapterIII/LocalGerms.lean",
+        "line": 107
+      }
+    ]
   },
   {
     "id": "III.1.35",
@@ -251310,13 +252316,64 @@
     "references_mentioned": [],
     "cross_references_mentioned": [],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "definition",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Coherence.Relations",
+      "ANNS.ChapterIII.Coherence.tupleEquiv",
+      "ANNS.ChapterIII.Coherence.relationSections",
+      "ANNS.ChapterIII.Coherence.relationCoordinates",
+      "ANNS.ChapterIII.Coherence.relationsOn",
+      "ANNS.ChapterIII.Coherence.relationCoordinates_germ"
+    ],
+    "scope": "The notation distinguishes the ring from the sheaf of relations. The accompanying kernel calculations describe sections and stalks.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "直前の本文にある核を切断と茎の両方で計算。記号の注意は名前で区別。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Coherence.Relations",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.Relations",
+        "file": "ANNS/ChapterIII/Relations.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.tupleEquiv",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.Relations",
+        "file": "ANNS/ChapterIII/Relations.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relationSections",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.Relations",
+        "file": "ANNS/ChapterIII/Relations.lean",
+        "line": 81
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relationCoordinates",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.RelationCoordinates",
+        "file": "ANNS/ChapterIII/RelationCoordinates.lean",
+        "line": 67
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relationsOn",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.RelationCoordinates",
+        "file": "ANNS/ChapterIII/RelationCoordinates.lean",
+        "line": 80
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relationCoordinates_germ",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RelationCoordinates",
+        "file": "ANNS/ChapterIII/RelationCoordinates.lean",
+        "line": 86
+      }
+    ]
   },
   {
     "id": "III.1.36",
@@ -251332,13 +252389,96 @@
     ],
     "cross_references_mentioned": [],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "definition",
+    "lean_declarations": [
+      "ANNS.ChapterIII.definition_1_36",
+      "ANNS.ChapterIII.Coherence.Coherent",
+      "ANNS.ChapterIII.Coherence.coherentRing_iff_oka",
+      "ANNS.ChapterIII.Coherence.empty_spans",
+      "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated",
+      "ANNS.ChapterIII.Coherence.Spans",
+      "ANNS.ChapterIII.Coherence.locallyFinitelyGenerated_iff",
+      "ANNS.ChapterIII.Coherence.Slice.locallyFinitelyGenerated_iff",
+      "ANNS.ChapterIII.Coherence.relations_iff_uniform",
+      "ANNS.ChapterIII.Coherence.relations_iff_coordinates"
+    ],
+    "scope": "For sheaves of modules over a sheaf of rings on a topological space, the common-neighborhood condition on stalks agrees with the Oka finite-type and kernel conditions. Empty tuples are allowed.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "任意の位相空間と環の層上で、近傍を先に固定する茎の条件と Oka 0.64.0 の有限型・核条件が同値。長さ0を含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.definition_1_36",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CoherentDefinition",
+        "file": "ANNS/ChapterIII/CoherentDefinition.lean",
+        "line": 85
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Coherent",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CoherentDefinition",
+        "file": "ANNS/ChapterIII/CoherentDefinition.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherentRing_iff_oka",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CoherentDefinition",
+        "file": "ANNS/ChapterIII/CoherentDefinition.lean",
+        "line": 53
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.empty_spans",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CoherentDefinition",
+        "file": "ANNS/ChapterIII/CoherentDefinition.lean",
+        "line": 65
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.GermGeneration",
+        "file": "ANNS/ChapterIII/GermGeneration.lean",
+        "line": 78
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Spans",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.GermGeneration",
+        "file": "ANNS/ChapterIII/GermGeneration.lean",
+        "line": 72
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.locallyFinitelyGenerated_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.LocalFiniteType",
+        "file": "ANNS/ChapterIII/LocalFiniteType.lean",
+        "line": 95
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Slice.locallyFinitelyGenerated_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SliceGeneration",
+        "file": "ANNS/ChapterIII/SliceGeneration.lean",
+        "line": 103
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relations_iff_uniform",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.UniformRelations",
+        "file": "ANNS/ChapterIII/UniformRelations.lean",
+        "line": 90
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.relations_iff_coordinates",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkGenerators",
+        "file": "ANNS/ChapterIII/StalkGenerators.lean",
+        "line": 64
+      }
+    ]
   },
   {
     "id": "III.1.37",
@@ -251365,13 +252505,56 @@
       "III.1.7"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "mathematics",
+    "lean_declarations": [
+      "ANNS.ChapterIII.remark_1_37",
+      "ANNS.ChapterIII.Coherence.spans_iff_epi",
+      "ANNS.ChapterIII.Coherence.spans_iff_local_lifts",
+      "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated.finite",
+      "ANNS.ChapterIII.Coherence.Coherent.finite_relations"
+    ],
+    "scope": "Only the mathematical statements on pp. 384–386 are included. These cover (135), epimorphisms of sheaves, local lifts and finite generation of stalks. The historical and terminological discussion is outside the formalization.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "pp.384–386 の数式 (135) と層の全射性、局所的な持ち上げ、各茎の有限生成。歴史や用語の解説は対象外。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.remark_1_37",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GenerationEpi",
+        "file": "ANNS/ChapterIII/GenerationEpi.lean",
+        "line": 93
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.spans_iff_epi",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GenerationEpi",
+        "file": "ANNS/ChapterIII/GenerationEpi.lean",
+        "line": 65
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.spans_iff_local_lifts",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GenerationEpi",
+        "file": "ANNS/ChapterIII/GenerationEpi.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.LocallyFinitelyGenerated.finite",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkGenerators",
+        "file": "ANNS/ChapterIII/StalkGenerators.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Coherent.finite_relations",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkGenerators",
+        "file": "ANNS/ChapterIII/StalkGenerators.lean",
+        "line": 39
+      }
+    ]
   },
   {
     "id": "III.1.38",
@@ -251389,13 +252572,152 @@
       "III.1.41"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.example_1_38",
+      "ANNS.ChapterIII.Vanishing.idealAt_principal",
+      "ANNS.ChapterIII.Vanishing.cyclic",
+      "ANNS.ChapterIII.example_1_38_i",
+      "ANNS.ChapterIII.Vanishing.sequenceSet_eq",
+      "ANNS.ChapterIII.Vanishing.sequence_zero",
+      "ANNS.ChapterIII.Vanishing.sequence_simple",
+      "ANNS.ChapterIII.Vanishing.sequence_outside",
+      "ANNS.ChapterIII.Vanishing.sequence_not_finite",
+      "ANNS.ChapterIII.Vanishing.sequence_entire_zero",
+      "ANNS.ChapterIII.example_1_38_ii",
+      "ANNS.ChapterIII.Vanishing.disk_inside",
+      "ANNS.ChapterIII.Vanishing.disk_outside",
+      "ANNS.ChapterIII.Vanishing.disk_not_finite",
+      "ANNS.ChapterIII.Vanishing.disk_entire_zero",
+      "ANNS.ChapterIII.Vanishing.mem_idealAt_iff",
+      "ANNS.ChapterIII.Coherence.FiniteAt.zero_near"
+    ],
+    "scope": "The examples treat stalks at isolated, accumulation and exterior points, failure of local finite generation and vanishing of global sections on the plane. For any closed subset of the plane each stalk is principal.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "孤立点・集積点・外部の茎、局所有限生成の失敗、全平面の切断の消滅。任意の閉集合について各茎の単項性を証明。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.example_1_38",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.NoncoherentIdeals",
+        "file": "ANNS/ChapterIII/NoncoherentIdeals.lean",
+        "line": 67
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.idealAt_principal",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.NoncoherentIdeals",
+        "file": "ANNS/ChapterIII/NoncoherentIdeals.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.cyclic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.NoncoherentIdeals",
+        "file": "ANNS/ChapterIII/NoncoherentIdeals.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.example_1_38_i",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 118
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequenceSet_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequence_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 96
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequence_simple",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 99
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequence_outside",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 103
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequence_not_finite",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 107
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.sequence_entire_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.SequenceIdeal",
+        "file": "ANNS/ChapterIII/SequenceIdeal.lean",
+        "line": 110
+      },
+      {
+        "name": "ANNS.ChapterIII.example_1_38_ii",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DiskIdeal",
+        "file": "ANNS/ChapterIII/DiskIdeal.lean",
+        "line": 69
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.disk_inside",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DiskIdeal",
+        "file": "ANNS/ChapterIII/DiskIdeal.lean",
+        "line": 51
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.disk_outside",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DiskIdeal",
+        "file": "ANNS/ChapterIII/DiskIdeal.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.disk_not_finite",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DiskIdeal",
+        "file": "ANNS/ChapterIII/DiskIdeal.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.disk_entire_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.DiskIdeal",
+        "file": "ANNS/ChapterIII/DiskIdeal.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Vanishing.mem_idealAt_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.VanishingIdeal",
+        "file": "ANNS/ChapterIII/VanishingIdeal.lean",
+        "line": 101
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.FiniteAt.zero_near",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.VanishingStalk",
+        "file": "ANNS/ChapterIII/VanishingStalk.lean",
+        "line": 41
+      }
+    ]
   },
   {
     "id": "III.1.39",
@@ -251411,13 +252733,72 @@
     ],
     "cross_references_mentioned": [],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.proposition_1_39",
+      "ANNS.ChapterIII.Coherence.Coherent.sub",
+      "ANNS.ChapterIII.Coherence.coherent_right",
+      "ANNS.ChapterIII.Coherence.coherent_of_zero",
+      "ANNS.ChapterIII.Coherence.coherent_directSum",
+      "ANNS.ChapterIII.Coherence.coherent_coproduct",
+      "ANNS.ChapterIII.Coherence.coherent_free"
+    ],
+    "scope": "All three implications for a short exact sequence, finite direct sums and locally finitely generated subsheaves. No coherence assumption on the structure sheaf is required.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "構造層の連接性の仮定は不要。短完全列の三方向、有限直和、局所有限生成部分層。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.proposition_1_39",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ThreeLemma",
+        "file": "ANNS/ChapterIII/ThreeLemma.lean",
+        "line": 69
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Coherent.sub",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ThreeLemma",
+        "file": "ANNS/ChapterIII/ThreeLemma.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherent_right",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ThreeLemma",
+        "file": "ANNS/ChapterIII/ThreeLemma.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherent_of_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ZeroCoherent",
+        "file": "ANNS/ChapterIII/ZeroCoherent.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherent_directSum",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.FiniteDirectSums",
+        "file": "ANNS/ChapterIII/FiniteDirectSums.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherent_coproduct",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.FiniteDirectSums",
+        "file": "ANNS/ChapterIII/FiniteDirectSums.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.coherent_free",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.FiniteDirectSums",
+        "file": "ANNS/ChapterIII/FiniteDirectSums.lean",
+        "line": 59
+      }
+    ]
   },
   {
     "id": "III.1.40",
@@ -251433,13 +252814,72 @@
       "III.1.39"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.lemma_1_40",
+      "ANNS.ChapterIII.Coherence.matrixMap_apply",
+      "ANNS.ChapterIII.Coherence.matrixMap_mulVec",
+      "ANNS.ChapterIII.lemma_1_40_coherent",
+      "ANNS.ChapterIII.Coherence.Coherent.relationSheaf",
+      "ANNS.ChapterIII.Coherence.freeOverIso",
+      "ANNS.ChapterIII.Coherence.kernel_free"
+    ],
+    "scope": "Both dimensions may be zero. The left-module convention agrees with the usual matrix product in the commutative case. The kernel is also shown to be coherent.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "p, q ともに0を許す。左加群の流儀で計算し、可換な場合に通常の行列積と照合。核の連接性まで証明。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.lemma_1_40",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.MatrixKernel",
+        "file": "ANNS/ChapterIII/MatrixKernel.lean",
+        "line": 96
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.matrixMap_apply",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.MatrixKernel",
+        "file": "ANNS/ChapterIII/MatrixKernel.lean",
+        "line": 62
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.matrixMap_mulVec",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.MatrixKernel",
+        "file": "ANNS/ChapterIII/MatrixKernel.lean",
+        "line": 78
+      },
+      {
+        "name": "ANNS.ChapterIII.lemma_1_40_coherent",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RestrictionCoherent",
+        "file": "ANNS/ChapterIII/RestrictionCoherent.lean",
+        "line": 56
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.Coherent.relationSheaf",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.RestrictionCoherent",
+        "file": "ANNS/ChapterIII/RestrictionCoherent.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.freeOverIso",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.FreeRestriction",
+        "file": "ANNS/ChapterIII/FreeRestriction.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Coherence.kernel_free",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.FreeRestriction",
+        "file": "ANNS/ChapterIII/FreeRestriction.lean",
+        "line": 50
+      }
+    ]
   },
   {
     "id": "III.1.41",
@@ -251455,13 +252895,112 @@
       "III.1.40"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.theorem_1_41",
+      "ANNS.ChapterIII.theorem_1_41_zero",
+      "ANNS.ChapterIII.theorem_1_41_relations",
+      "ANNS.ChapterIII.holomorphicSheaf",
+      "ANNS.ChapterIII.theorem_1_41_stalk_relations",
+      "ANNS.ChapterIII.theorem_1_41_uniform",
+      "ANNS.ChapterIII.theorem_1_41_functions",
+      "ANNS.ChapterIII.Holomorphic.sections",
+      "ANNS.ChapterIII.Holomorphic.sections_restrict",
+      "ANNS.ChapterIII.Holomorphic.mem_iff",
+      "ANNS.ChapterIII.Holomorphic.stalkEquiv",
+      "ANNS.ChapterIII.Holomorphic.stalkEquiv_germ"
+    ],
+    "scope": "On any open subset of ℂⁿ, including dimension zero and the empty set. Empty families of sections are allowed. The results identify sections with holomorphic functions and stalks with germs, and give a version stated directly for functions.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "任意の開集合 Ω ⊆ ℂⁿ。n=0、空開集合、空の切断族も許す。正則関数の環・芽との同型と通常の関数による利用形を含む。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.OkaFirst",
+        "file": "ANNS/ChapterIII/OkaFirst.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.OkaFirst",
+        "file": "ANNS/ChapterIII/OkaFirst.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41_relations",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.OkaFirst",
+        "file": "ANNS/ChapterIII/OkaFirst.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.holomorphicSheaf",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.OkaFirst",
+        "file": "ANNS/ChapterIII/OkaFirst.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41_stalk_relations",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkGenerators",
+        "file": "ANNS/ChapterIII/StalkGenerators.lean",
+        "line": 89
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41_uniform",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StalkGenerators",
+        "file": "ANNS/ChapterIII/StalkGenerators.lean",
+        "line": 95
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_41_functions",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.FunctionRelations",
+        "file": "ANNS/ChapterIII/FunctionRelations.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.sections",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HolomorphicSections",
+        "file": "ANNS/ChapterIII/HolomorphicSections.lean",
+        "line": 78
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.sections_restrict",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HolomorphicSections",
+        "file": "ANNS/ChapterIII/HolomorphicSections.lean",
+        "line": 114
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.mem_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HolomorphicSections",
+        "file": "ANNS/ChapterIII/HolomorphicSections.lean",
+        "line": 70
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.stalkEquiv",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.HolomorphicStalk",
+        "file": "ANNS/ChapterIII/HolomorphicStalk.lean",
+        "line": 114
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.stalkEquiv_germ",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.HolomorphicStalk",
+        "file": "ANNS/ChapterIII/HolomorphicStalk.lean",
+        "line": 116
+      }
+    ]
   },
   {
     "id": "III.1.42",
@@ -251484,13 +253023,64 @@
       "III.1.41"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.lemma_1_42",
+      "ANNS.ChapterIII.Holomorphic.span_polynomial_relations",
+      "ANNS.ChapterIII.Holomorphic.mem_boundedRelations_iff",
+      "ANNS.ChapterIII.Holomorphic.polynomialGerm_eq",
+      "ANNS.ChapterIII.Holomorphic.span_on_product",
+      "ANNS.ChapterIII.Holomorphic.polynomialSection_germ"
+    ],
+    "scope": "The ambient space is ℂⁿ × ℂ with base ℂⁿ, shifting the dimension index by one. Relations are compared with the actual stalks over an arbitrary open subset of ℂ. N = 0 is included.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "基底は ℂⁿ、全体は ℂⁿ × ℂ と置いて原文の次元と添字を1ずらす。任意の開集合 D ⊆ ℂ で各点の実際の茎と照合。N=0も可。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.lemma_1_42",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialRelations",
+        "file": "ANNS/ChapterIII/PolynomialRelations.lean",
+        "line": 108
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.span_polynomial_relations",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialRelations",
+        "file": "ANNS/ChapterIII/PolynomialRelations.lean",
+        "line": 79
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.mem_boundedRelations_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialRelations",
+        "file": "ANNS/ChapterIII/PolynomialRelations.lean",
+        "line": 68
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.polynomialGerm_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PolynomialRelations",
+        "file": "ANNS/ChapterIII/PolynomialRelations.lean",
+        "line": 59
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.span_on_product",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ProductRelations",
+        "file": "ANNS/ChapterIII/ProductRelations.lean",
+        "line": 97
+      },
+      {
+        "name": "ANNS.ChapterIII.Holomorphic.polynomialSection_germ",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.ProductRelations",
+        "file": "ANNS/ChapterIII/ProductRelations.lean",
+        "line": 86
+      }
+    ]
   },
   {
     "id": "III.1.43",
@@ -251507,13 +253097,64 @@
       "III.1.41"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.proposition_1_43",
+      "ANNS.ChapterIII.proposition_1_43_of_mono",
+      "ANNS.ChapterIII.proposition_1_43_ideal",
+      "ANNS.ChapterIII.ideal_coherent_iff",
+      "ANNS.ChapterIII.analyticQuotient_coherent",
+      "ANNS.ChapterIII.analyticMatrixKernel"
+    ],
+    "scope": "Formulations for injections into a finite free sheaf, subsheaves and ideal sheaves, including rank zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "有限自由層への単射、部分層、イデアル層の各形式。階数0も許す。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.proposition_1_43",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.proposition_1_43_of_mono",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.proposition_1_43_ideal",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.ideal_coherent_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.analyticQuotient_coherent",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 49
+      },
+      {
+        "name": "ANNS.ChapterIII.analyticMatrixKernel",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.AnalyticIdeals",
+        "file": "ANNS/ChapterIII/AnalyticIdeals.lean",
+        "line": 55
+      }
+    ]
   },
   {
     "id": "III.1.44",
@@ -251536,13 +253177,64 @@
       "III.1.43"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.theorem_1_44",
+      "ANNS.ChapterIII.theorem_1_44_ideal",
+      "ANNS.ChapterIII.Strong.directed",
+      "ANNS.ChapterIII.Strong.finite_sum",
+      "ANNS.ChapterIII.Strong.chain",
+      "ANNS.ChapterIII.AgreeOn"
+    ],
+    "scope": "A sequence increasing from index 1 stabilizes on one neighborhood of a compact set. Equality holds on all open subsets of that neighborhood. The term at index zero is unrestricted.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "1番以降で増大する列がコンパクト集合のひとつの近傍で停留。近傍内の全開集合で等しい。添字0は任意。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.theorem_1_44",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 67
+      },
+      {
+        "name": "ANNS.ChapterIII.theorem_1_44_ideal",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 80
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.directed",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.finite_sum",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.chain",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.AgreeOn",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.StrongNoetherian",
+        "file": "ANNS/ChapterIII/StrongNoetherian.lean",
+        "line": 26
+      }
+    ]
   },
   {
     "id": "III.1.45",
@@ -251561,13 +253253,72 @@
       "III.1.44"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.corollary_1_45",
+      "ANNS.ChapterIII.corollary_1_45_tuple",
+      "ANNS.ChapterIII.corollary_1_45_zero",
+      "ANNS.ChapterIII.generatedIdeal",
+      "ANNS.ChapterIII.Strong.generated_eq_sum",
+      "ANNS.ChapterIII.Strong.mem_generated",
+      "ANNS.ChapterIII.Strong.generated_finite_near"
+    ],
+    "scope": "On each relatively compact open set, a finite subfamily of the given sections suffices. The sum of sheaves is identified with local linear combinations. The empty family covers the zero ideal.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "与えた集合の有限部分集合を相対コンパクトな開集合ごとに選ぶ。層の和を局所線形結合で同定し、零の場合の空族を明記。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.corollary_1_45",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 102
+      },
+      {
+        "name": "ANNS.ChapterIII.corollary_1_45_tuple",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 122
+      },
+      {
+        "name": "ANNS.ChapterIII.corollary_1_45_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 113
+      },
+      {
+        "name": "ANNS.ChapterIII.generatedIdeal",
+        "kind": "abbrev",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 97
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.generated_eq_sum",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 59
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.mem_generated",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Strong.generated_finite_near",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.GeneratedIdeal",
+        "file": "ANNS/ChapterIII/GeneratedIdeal.lean",
+        "line": 76
+      }
+    ]
   },
   {
     "id": "III.2.1",

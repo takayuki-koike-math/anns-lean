@@ -17,3 +17,9 @@ Copyright (c) 2021 Joël Riou. All rights reserved. The upstream authors are Jo�
 Both are from AxiomMath/Stacks commit `0fda22615cc667db43a1f335ab21abba659c976e`, licensed by that repository under [Apache License 2.0](../ThirdPartyLicenses/mathlib-Apache-2.0.txt). Upstream attribution is to the AxiomMath/Stacks project and its contributors. These source files carry no additional per-file author/copyright notice. The repository LICENSE blob is `261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64`. No root NOTICE file was returned at this commit.
 
 On 2026-12-08, the ANNS project selected only the required declarations, split the modules, changed namespaces/imports, removed Stacks registration attributes, exposed the colimit-preservation instance and checked the proofs against ANNS's fixed mathlib. The whole Stacks repository is not imported. These portions retain their original Apache-2.0 license. [Source and validation record](CHAPTER_II_REUSE_SOURCES.json).
+
+## Oka and Ueda-type linearization
+
+Takayuki Koike’s Oka development supplies the 900 [Oka](../Oka) source modules required here. ANNS includes the selected files unchanged from Oka 0.64.0 and provides a new [root module](../Oka.lean). See the [pinned source hashes](CHAPTER_III_SOURCES.json).
+
+Parts of Oka adapt work from Takayuki Koike’s [Ueda-type linearization for singular curves](https://github.com/takayuki-koike-math/ueda-type-linearization-for-singular-curves), distributed under [Apache License 2.0](../LICENSE). The adaptations use a development snapshot (Round 84). They generalize arguments about analytic germs, parameterized Cauchy integrals, Weierstrass division and relations among holomorphic functions to finite-dimensional spaces. The [porting notes](OKA_PORTING.ja.md) list the original modules and changes, with [source hashes](Round84.sha256). The Ueda project is not a build dependency.

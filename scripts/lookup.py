@@ -17,7 +17,7 @@ def main():
         sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('query', nargs='?', default='')
-    parser.add_argument('--status', choices=['proved', 'conditional', 'partial', 'definition', 'external-project', 'not-started', 'pending-verification'])
+    parser.add_argument('--status', choices=['proved', 'mathematics', 'conditional', 'partial', 'definition', 'external-project', 'not-started', 'pending-verification'])
     output = parser.add_mutually_exclusive_group()
     output.add_argument('--json', action='store_true')
     output.add_argument('--lean', action='store_true',
@@ -38,7 +38,8 @@ def main():
     rows = json.loads((ROOT/'docs/catalog.json').read_text(encoding='utf-8'))
     labels = json.loads((ROOT/'docs/chapter-i-ja.json').read_text(encoding='utf-8'))
     labels.update(json.loads((ROOT/'docs/chapter-ii-ja.json').read_text(encoding='utf-8')))
-    english = {key: text for chapter in ('i', 'ii')
+    labels.update(json.loads((ROOT/'docs/chapter-iii-ja.json').read_text(encoding='utf-8')))
+    english = {key: text for chapter in ('i', 'ii', 'iii')
                for key, text in json.loads((ROOT/f'docs/chapter-{chapter}-en.json').read_text(encoding='utf-8')).items()}
     query = args.query.casefold().strip().removeprefix('anns ').rstrip('.')
     query = re.sub(r'^(?:mini[ -]exercise|lemma|theorem|remark|corollary|example|definition|proposition)\s+(?=i{1,3}\.)', '', query)
@@ -46,7 +47,7 @@ def main():
     if match:
         query = f'{match[1]}.ex.{match[2]}'
     exact = [r for r in rows if r['id'].casefold() == query]
-    found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
+    found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
     if args.status:
         found = [r for r in found if r['status'] == args.status]
     if args.lean:
