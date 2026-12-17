@@ -1,5 +1,7 @@
 # Assumptions and trust boundaries
 
+**v0.54.0 covers the numbered entries of Chapter III §1.** For III.1.18–19 the weak condition is local square integrability with vanishing weak antiholomorphic derivatives. The conclusion gives a unique holomorphic representative. Equality everywhere with the original function follows under continuity. III.1.6 compares positivity at the two endpoint degrees. See the [scope of each entry](CHAPTER_III_LOOKUP.en.md). No new external mathematical hypothesis is registered for this release.
+
 **v0.53.0 incorporates the selected Oka proofs as Lean source.** The proof of III.1.41 applies the included `Oka.AnalyticSheaf.oka_first` through the equivalence of coherence conditions in III.1.36. The [Chapter III guide](CHAPTER_III.md) distinguishes results about germs from estimates on a fixed domain. No external mathematical proposition is added as an assumption in this selection. For III.1.37 the scope covers the mathematical statements only.
 
 **v0.52.0 adds no external mathematical inputs.** II.3.65 and II.3.73 use the actual sheaves of forms and currents in the setting of Chapter I. The theorems take the manifold and flat cocycle as parameters. The current statements use an oriented atlas, and those involving LF stages use a compact exhaustion. The [scope guide](CHAPTER_II_052.md) lists the comparisons and their hypotheses. Neither a triangulation theorem nor an assumed comparison theorem is used to obtain these resolutions. The paragraphs below record earlier stages.

@@ -30,7 +30,7 @@ def metadata_checks():
         out = subprocess.check_output([sys.executable, 'scripts/lookup.py', item, '--lean', *options],
                                       cwd=ROOT, encoding='utf-8')
         return [s[7:] for s in out.splitlines() if s.startswith('#check ')]
-    for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2', 'III.1.28', 'III.1.37', 'III.1.41', 'III.1.44'):
+    for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2', 'III.1.5', 'III.1.18', 'III.1.25', 'III.1.28', 'III.1.37', 'III.1.41', 'III.1.44'):
         if lookup(item, '--limit', '3') != entries[item][:3]:
             raise ValueError(f'Wrong order for selected citations of {item}')
         items = lookup(item, '--all')
@@ -61,13 +61,25 @@ def metadata_checks():
     if seen != set(implementations):
         raise ValueError('Unexpected Oka import closure')
     chapter = {item for item in entries if item.startswith('III.')}
-    if set(provenance['entries']) != chapter or len(chapter) != 21:
+    if set(provenance['entries']) != chapter or chapter != {f'III.1.{n}' for n in range(1, 46)}:
         raise ValueError('Chapter III coverage is out of sync')
     declared = [name for item in chapter for name in rows[item]['lean_declarations']]
     sample = (ROOT/'Verification/Catalog.lean').read_text(encoding='utf-8')
-    if sorted(declared) != sorted(re.findall(r'^#check (\S+)', sample, re.M)) or len(set(declared)) != 211:
-        raise ValueError('Chapter III citation check is out of sync')
-    print(f'OKA_OK: {len(start)} direct imports, {len(seen)} modules. Chapter III has {len(declared)} citations.')
+    supplements = json.loads((ROOT/'docs/chapter-iii-supplement.json').read_text(encoding='utf-8'))
+    expected = {f'III.1.({n})' for n in range(120, 129)} | {f'III.1.P{p}' for p in (363, 365, 369, 371, 373)}
+    if set(supplements) != expected or set(provenance['supplemental_ids']) != expected:
+        raise ValueError('Chapter III supplemental references are out of sync')
+    extra = [name for item in supplements.values() for name in item['lean_declarations']]
+    legacy = set(provenance['retained_from_053'])
+    if (len(declared) != 631 or len(set(declared)) != 630 or len(extra) != 224 or len(legacy) != 2
+            or not legacy.issubset(rows['III.1.18']['lean_declarations'])
+            or len(set(extra + declared)) != 854
+            or sorted(set(extra + declared) - legacy) != sorted(re.findall(r'^#check (\S+)', sample, re.M))):
+        raise ValueError('Chapter III declaration check is out of sync')
+    for key, part in supplements.items():
+        if part['pdf_page'] != part['printed_page'] + 18 or lookup(key, '--all') != part['lean_declarations']:
+            raise ValueError(f'Invalid supplemental lookup for {key}')
+    print(f'OKA_OK: {len(start)} direct imports, {len(seen)} modules. Chapter III has {len(set(declared))} distinct declarations and {len(extra)} supplemental declarations.')
     forbidden = re.compile(r'\b(sorry|admit|axiom|unsafe|native_decide)\b')
     lean_files = [ROOT/'ANNS.lean', ROOT/'Oka.lean', *sorted((ROOT/'Oka').rglob('*.lean')), *sorted((ROOT/'ANNS').rglob('*.lean')),
                   *sorted((ROOT/'Examples').rglob('*.lean'))]
@@ -125,9 +137,12 @@ def main():
         print('BUILD_OK')
     checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
               'Verification/ChapterIICheck.lean', 'Verification/ChapterIIICheck.lean',
-              'Verification/Integration.lean', 'Verification/FirstCoherenceAudit.lean',
+              'Verification/Integration.lean', 'Verification/Catalog.lean', 'Verification/FirstCoherenceAudit.lean',
               'Verification/CoherentSheavesAudit.lean', 'Verification/LocalAlgebraAudit.lean',
-              'Verification/SelectedVariablesAudit.lean', 'Verification/ClosureAudit.lean']
+              'Verification/SelectedVariablesAudit.lean', 'Verification/SeparateAnalyticityAudit.lean',
+              'Verification/PositiveFormsAudit.lean', 'Verification/LeviFormsAudit.lean',
+              'Verification/SeveralVariablesAudit.lean', 'Verification/CoordinateInvarianceAudit.lean',
+              'Verification/EndpointCurrentsAudit.lean', 'Verification/ClosureAudit.lean']
     checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Examples').glob('*.lean'))]
     checks += ['Verification/AxiomAudit.lean']
     def typecheck(name):
@@ -149,6 +164,10 @@ def main():
             elif name.endswith('ClosureAudit.lean'):
                 if not re.search(r'^CLOSURE_OK .*differences=0$', output, re.M):
                     raise ValueError('Chapter III axiom dependency comparison failed')
+                print(f'CHECK_OK: {name}')
+            elif name.endswith('Audit.lean'):
+                if 'SOURCE_OK ' not in output:
+                    raise ValueError(f'No source dependencies reported for {name}')
                 print(f'CHECK_OK: {name}')
             else:
                 print(f'CHECK_OK: {name}')

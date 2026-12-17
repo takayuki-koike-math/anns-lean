@@ -4,11 +4,13 @@ public import Oka.Bounded
 public import Oka.CoefficientMatrix
 public import Oka.CoherentExtensions
 public import Oka.CutHadamard
+public import Oka.CutTaylor
 public import Oka.Family
 public import Oka.FiniteModelAtlas
 public import Oka.FirstCoherence
 public import Oka.GlobalConstants
 public import Oka.IdealSheaf
+public import Oka.LocalImmersion
 public import Oka.Noetherian
 public import Oka.OpenRestriction
 public import Oka.PolynomialRelations

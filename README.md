@@ -4,22 +4,50 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
-## Coverage in v0.53.0
+## Coverage in v0.54.0
 
 | ANNS v1.2 | Lean-checked | Definitions and notation | Total |
 | --- | ---: | ---: | ---: |
 | [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 13 | 243 |
 | [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 27 | 127 |
-| [Chapter III, III.1.24 and III.1.26–45](docs/CHAPTER_III.md) | 18 | 3 | 21 |
-| **Total** | **348** | **43** | **391** |
+| [Chapter III, §1 (III.1.1–45)](docs/CHAPTER_III.md) | 41 | 4 | 45 |
+| **Total** | **371** | **44** | **415** |
 
-These counts include 77 mini-exercises and 7 end exercises in Chapter I, and 8 mini-exercises and 3 end exercises in Chapter II. The seven Siegel entries in Chapter II §1 belong to a separate project and have not been checked here. The Chapter III count includes only the mathematical statements of Remark III.1.37, including (135). III.1.25 and [the rest of Chapter III](docs/ROADMAP.md) are outside this selection.
+Chapter III §1 now covers all 45 numbered entries, including six mini-exercises. III.1.5 is listed as a definition with accompanying comparison results. III.1.37 covers the mathematical content around (135). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links to formulas (120)–(128) and five passages by page. They are counted separately.
+
+The seven Siegel entries in Chapter II §1 belong to a separate project. For later sections of Chapter III, see the [roadmap](docs/ROADMAP.md).
 
 **Lean-checked** means Lean verified a proof of the formal statement. Its correspondence with the notes requires separate review. Some proofs use additional arguments or follow a different route. Please report discrepancies with the ANNS number and Lean declaration.
 
+## Try Hartogs’ theorem
+
+[III.1.18–22](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=371) connect separate holomorphy with joint holomorphy, power series and the Cauchy–Riemann equations. The following example derives continuity without assuming it.
+
+```lean
+import ANNS.ChapterIII.SeparateAnalyticity
+
+open ANNS.ChapterIII.Hartogs
+
+example {n : ℕ} {D : Set (Fin n → ℂ)} {f : (Fin n → ℂ) → ℂ}
+    (hD : IsOpen D) (hf : Separate D f) : ContinuousOn f D :=
+  (hf.analytic hD).continuousOn
+```
+
+For a locally square-integrable weak solution, III.1.19 gives a unique holomorphic representative that agrees with the data almost everywhere. If the given function is continuous, it is itself holomorphic. See the [examples](Examples/SeparateAnalyticity.lean) and the [Chapter III guide](docs/CHAPTER_III.md).
+
+To run the examples, install Git and Elan, then run these commands in the repository root.
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.SeparateAnalyticity
+lake env lean Examples/SeparateAnalyticity.lean
+```
+
+For a smaller first build, use `lake build ANNS.ChapterIII.PositiveForms` and `lake env lean Examples/PositiveForms.lean`. The [examples](Examples/PositiveForms.lean) include the volume formula in III.1.25.
+
 ## Use Oka’s first coherence theorem
 
-With Git and Elan installed, run these commands from the repository root to build the modules needed for this theorem and check a short example.
+For III.1.41 alone, build its dependencies and check this example.
 
 ```sh
 lake exe cache get
@@ -77,6 +105,8 @@ Search online on the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=
 With Python 3.11 or later, run these commands from the project root to find statements, source locations and usage examples before building Lean.
 
 ```sh
+python3 scripts/lookup.py III.1.18 --lean --limit 2
+python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
 python3 scripts/lookup.py III.1.41 --lean --limit 3
 python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 python3 scripts/lookup.py I.7.37
@@ -101,7 +131,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.53.0"
+rev = "v0.54.0"
 ```
 
 ## About this project
@@ -112,6 +142,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.53.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.54.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

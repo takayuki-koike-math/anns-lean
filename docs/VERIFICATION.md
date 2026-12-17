@@ -1,27 +1,33 @@
-# Verification of ANNS Lean v0.53.0
+# Verification of ANNS Lean v0.54.0
 
-Local verification on 17 December 2026 used Lean 4.37.0-rc1 with the [pinned dependencies](../lake-manifest.json). The [previous verification](VERIFICATION_052.md) records the v0.52.0 baseline.
+Local verification on 17 December 2026 used Lean 4.37.0-rc1 with the [pinned dependencies](../lake-manifest.json). The [previous verification](VERIFICATION_053.md) records the v0.53.0 baseline.
 
 | Check | Result |
 | --- | ---: |
-| Compiled library modules, including both roots | 5,109 |
-| Oka and Chapter III modules replayed by the kernel checker | 996 |
-| Indexed ANNS declarations typechecked | 25,328 |
-| Chapter III declarations at 21 numbers | 211 |
-| Example files checked | 268 |
-| ANNS declarations audited | 63,519 |
+| Compiled library modules, including both roots | 5,353 |
+| Chapter III modules replayed by the kernel checker | 339 |
+| Indexed ANNS declarations typechecked | 26,823 |
+| Distinct Chapter III declarations at 45 numbers | 630 |
+| Declarations for 14 supplementary references | 224 |
+| Example files checked | 274 |
+| Proof dependency tests | 63 |
+| ANNS declarations audited | 65,936 |
 | Oka declarations audited | 10,979 |
 | Additional axioms | 0 |
 
-[Verification report](../Verification/v0.53.0-2026-12-17.json) · [Build](../Verification/v0.53.0-build.log) · [Checks](../Verification/v0.53.0-checks.log) · [Kernel replay](../Verification/v0.53.0-replay.log)
+[Verification report](../Verification/v0.54.0-2026-12-17.json) · [Build](../Verification/v0.54.0-build.log) · [Checks](../Verification/v0.54.0-checks.log) · [Kernel replay](../Verification/v0.54.0-replay.log)
 
 ## What was tested
 
-The full build ran in a separate directory. It reused the pinned dependency packages and build products for 4,115 unchanged ANNS modules after matching their sources with the clean v0.52.0 build. The 92 new ANNS modules, 900 Oka modules and two library roots started without compiled outputs. All 994 were built with warnings treated as errors. `lake env leanchecker -v Oka ANNS.ChapterIII` then replayed all 901 Oka modules (including the root) and all 95 Chapter III modules (including the three previously published modules). The top-level `ANNS` import list was checked by the build and the external project.
+The build ran in a separate directory with the pinned third-party packages and a copy of earlier build products for 5,106 unchanged modules. Their source files were matched against v0.53.0. The 244 new modules, `ANNS.ChapterIII` and the two library roots started without compiled outputs. Lake compiled 5,353 of the 5,353 library modules from source with warnings treated as errors.
 
-A second directory started with no compiled ANNS or Oka files. With the pinned third-party dependency cache, the [first coherence example](../Examples/FirstCoherence.lean) required only 11 ANNS modules and 29 Oka modules. The local algebra and selected-variable examples then passed in that directory.
+`lake env leanchecker -v ANNS.ChapterIII` replayed all 339 modules under that prefix, including the root. The [previous release](VERIFICATION_053.md) records the kernel replay for the 900 unchanged Oka sources. The revised `Oka.lean` imports 25 of them directly. The current build and the axiom audit include both libraries.
 
-A separate Lake project used a local path dependency on this source version, with matching compiled modules and pinned dependencies. It tested the README and guide examples, both root imports and the short snippets from all 21 Chapter III numbers plus five earlier entries. The CLI and offline finder agreed on all 211 new declaration names.
+A second directory started without any compiled ANNS or Oka files. Using only the pinned dependency cache, the [positive forms example](../Examples/PositiveForms.lean) built with 95 ANNS modules and no Oka modules.
+
+A separate Lake project tested 74 snippets using a local path dependency, the matching compiled libraries and the same toolchain. These cover both root imports, the README and guide examples, all 45 §1 entries, five earlier entries and all 14 supplemental references. The command-line lookup and offline index agreed on all 631 citations at the 45 numbers. III.1.20 and III.1.22 share one declaration.
+
+The [source catalog check](../Verification/Catalog.lean) includes 852 distinct declarations from the §1 snapshot. The numbered index retains two earlier declarations at III.1.18 as well. The 63 source dependency checks examine required and excluded dependencies in specific proofs.
 
 The [axiom audit](../Verification/AxiomAudit.lean) permits `propext`, `Classical.choice` and `Quot.sound`. [Chapter III](../Verification/ClosureAudit.lean) also checks the dependencies of proofs, definitions and inductive constructors. The formal statements use the hypotheses in their types. Their correspondence with [ANNS](source.json) requires separate mathematical review.
 
@@ -34,7 +40,8 @@ python3 scripts/verify.py --metadata-only
 python3 scripts/search_index.py --check
 lake exe cache get
 lake build --wfail
-python3 scripts/verify.py --skip-build --jobs 4
+python3 scripts/verify.py --skip-build --jobs 3
+lake env leanchecker -v ANNS.ChapterIII
 ```
 
 For a smaller test, see [the targeted builds](CHAPTER_III.md). To replay an individual module after building, run `lake env leanchecker -v ANNS.ChapterIII.OkaFirst`. Hosted CI has its own status.

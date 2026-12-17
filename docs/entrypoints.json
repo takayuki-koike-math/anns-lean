@@ -4639,6 +4639,178 @@
     "ANNS.ChapterII.OrderedCech.Comparison.Towers.towerMiddleIso",
     "ANNS.ChapterII.OrderedCech.Comparison.Towers.comparison_transport"
   ],
+  "III.1.1": [
+    "ANNS.ChapterIII.ComplexTangent.remark_1_1",
+    "ANNS.ChapterIII.ComplexTangent.formula_91",
+    "ANNS.ChapterIII.ComplexTangent.decomposition",
+    "ANNS.ChapterIII.ComplexTangent.realIn_T10",
+    "ANNS.ChapterIII.ComplexTangent.dz",
+    "ANNS.ChapterIII.ComplexTangent.dzBar"
+  ],
+  "III.1.2": [
+    "ANNS.ChapterIII.FormConjugation.mini_exercise_1_2",
+    "ANNS.ChapterIII.FormConjugation.bar_wedge",
+    "ANNS.ChapterIII.FormConjugation.induced",
+    "ANNS.ChapterIII.Bidegree.total_decomposition",
+    "ANNS.ChapterIII.Bidegree.formula_93",
+    "ANNS.ChapterIII.Bidegree.coefficientEquiv"
+  ],
+  "III.1.3": [
+    "ANNS.ChapterIII.OneOne.formula_95",
+    "ANNS.ChapterIII.OneOne.omega",
+    "ANNS.ChapterIII.OneOne.h_omega",
+    "ANNS.ChapterIII.OneOne.hC_real",
+    "ANNS.ChapterIII.OneOne.g",
+    "ANNS.ChapterIII.OneOne.g_pos"
+  ],
+  "III.1.4": [
+    "ANNS.ChapterIII.OneOne.mini_exercise_1_4",
+    "ANNS.ChapterIII.OneOne.g_J",
+    "ANNS.ChapterIII.OneOne.axes",
+    "ANNS.ChapterIII.OneOne.gram_block"
+  ],
+  "III.1.5": [
+    "ANNS.ChapterIII.Bidegree.SemipositiveAt",
+    "ANNS.ChapterIII.Bidegree.semipositive_iff",
+    "ANNS.ChapterIII.Bidegree.SemipositiveCurrent",
+    "ANNS.ChapterIII.Bidegree.IsPositiveMeasure",
+    "ANNS.ChapterIII.Bidegree.definition_1_5_regular",
+    "ANNS.ChapterIII.Bidegree.regularCurrent_iff"
+  ],
+  "III.1.6": [
+    "ANNS.ChapterIII.Bidegree.remark_1_6_one",
+    "ANNS.ChapterIII.Bidegree.remark_1_6_top",
+    "ANNS.ChapterIII.Bidegree.StrongAt",
+    "ANNS.ChapterIII.Bidegree.MeasureCoefficients.remark_1_6_current_one",
+    "ANNS.ChapterIII.Bidegree.MeasureCoefficients.StrongDensity",
+    "ANNS.ChapterIII.Bidegree.MeasureCoefficients.remark_1_6_current_top",
+    "ANNS.ChapterIII.Bidegree.MeasureCoefficients.top_measure_iff"
+  ],
+  "III.1.7": [
+    "ANNS.ChapterIII.Bidegree.lemma_1_7_coordinates",
+    "ANNS.ChapterIII.Bidegree.lemma_1_7_iii",
+    "ANNS.ChapterIII.Bidegree.semipositive_minors",
+    "ANNS.ChapterIII.Bidegree.lemma_1_7",
+    "ANNS.ChapterIII.Positivity.lemma_1_7_minors"
+  ],
+  "III.1.8": [
+    "ANNS.ChapterIII.NormalCoordinates.formula_96",
+    "ANNS.ChapterIII.NormalCoordinates.affine",
+    "ANNS.ChapterIII.OneOne.lemma_1_8",
+    "ANNS.ChapterIII.OneOne.formula_97"
+  ],
+  "III.1.9": [
+    "ANNS.ChapterIII.NormalCoordinates.lemma_1_9_pullback",
+    "ANNS.ChapterIII.NormalCoordinates.SmoothNormalChart",
+    "ANNS.ChapterIII.NormalCoordinates.lemma_1_9",
+    "ANNS.ChapterIII.NormalCoordinates.symmetry_of_formula_98",
+    "ANNS.ChapterIII.NormalCoordinates.closed_iff_symmetric"
+  ],
+  "III.1.10": [
+    "ANNS.ChapterIII.Bidegree.mini_exercise_1_10",
+    "ANNS.ChapterIII.Bidegree.mixed_forms",
+    "ANNS.ChapterIII.Bidegree.mixed_currents",
+    "ANNS.ChapterIII.Bidegree.transposed",
+    "ANNS.ChapterIII.Bidegree.onForms",
+    "ANNS.ChapterIII.Bidegree.onTests",
+    "ANNS.ChapterIII.Bidegree.onCurrents"
+  ],
+  "III.1.11": [
+    "ANNS.ChapterIII.Levi.remark_1_11",
+    "ANNS.ChapterIII.Levi.annsLaplacian",
+    "ANNS.ChapterIII.Levi.mathlib_laplacian",
+    "ANNS.ChapterIII.Levi.harmonic_of_zero",
+    "ANNS.ChapterIII.Levi.ddc_harmonic",
+    "ANNS.ChapterIII.Levi.hessian"
+  ],
+  "III.1.12": [
+    "ANNS.ChapterIII.Hypersurface.mini_exercise_1_12_iv",
+    "ANNS.ChapterIII.Defining.factor",
+    "ANNS.ChapterIII.Defining.mini_exercise_1_12_i",
+    "ANNS.ChapterIII.Defining.mini_exercise_1_12_smooth",
+    "ANNS.ChapterIII.Defining.positive_factor",
+    "ANNS.ChapterIII.Defining.comparison"
+  ],
+  "III.1.13": [
+    "ANNS.ChapterIII.Hypersurface.remark_1_13",
+    "ANNS.ChapterIII.Hypersurface.remark_1_13_reverse",
+    "ANNS.ChapterIII.Hypersurface.FlatAt",
+    "ANNS.ChapterIII.Hypersurface.inertia",
+    "ANNS.ChapterIII.Hypersurface.rank_scale"
+  ],
+  "III.1.14": [
+    "ANNS.ChapterIII.Hypersurface.lemma_1_14",
+    "ANNS.ChapterIII.Hypersurface.lemma_1_14_exists",
+    "ANNS.ChapterIII.Hypersurface.NormalForm",
+    "ANNS.ChapterIII.Hypersurface.Adapted.formula_103",
+    "ANNS.ChapterIII.Hypersurface.prescribed_frame"
+  ],
+  "III.1.15": [
+    "ANNS.ChapterIII.Hypersurface.remark_1_15",
+    "ANNS.ChapterIII.Hypersurface.curve_defines",
+    "ANNS.ChapterIII.Hypersurface.remark_1_15_empty",
+    "ANNS.ChapterIII.Hypersurface.tangent_one"
+  ],
+  "III.1.16": [
+    "ANNS.ChapterIII.Hypersurface.mini_exercise_1_16_iv",
+    "ANNS.ChapterIII.Hypersurface.flat_iff_involutive_on",
+    "ANNS.ChapterIII.Hypersurface.flat_iff_involutive",
+    "ANNS.ChapterIII.Hypersurface.flat_C2",
+    "ANNS.ChapterIII.Hypersurface.LeviFlat",
+    "ANNS.ChapterIII.Hypersurface.InvolutiveOn",
+    "ANNS.ChapterIII.Cartesian.mini_exercise_1_16_i"
+  ],
+  "III.1.17": [
+    "ANNS.ChapterIII.Hypersurface.remark_1_17",
+    "ANNS.ChapterIII.Hypersurface.integral_leaf",
+    "ANNS.ChapterIII.Hypersurface.integral_constant",
+    "ANNS.ChapterIII.Hypersurface.singleton_leaf"
+  ],
+  "III.1.18": [
+    "ANNS.ChapterIII.theorem_1_18",
+    "ANNS.ChapterIII.theorem_1_18_continuous",
+    "ANNS.ChapterIII.theorem_1_18_i_iii",
+    "ANNS.ChapterIII.PowerSeries.theorem_1_18_i_ii",
+    "ANNS.ChapterIII.CauchyRiemann.WeakSolution",
+    "ANNS.ChapterIII.CauchyRiemann.weak_iff_smooth_representative",
+    "ANNS.ChapterIII.CauchyRiemann.weak_iff_of_continuous"
+  ],
+  "III.1.19": [
+    "ANNS.ChapterIII.remark_1_19",
+    "ANNS.ChapterIII.aeOn",
+    "ANNS.ChapterIII.CauchyRiemann.remark_1_19",
+    "ANNS.ChapterIII.CauchyRiemann.weak_iff_analytic_representative",
+    "ANNS.ChapterIII.CauchyRiemann.WeakSolution.congr"
+  ],
+  "III.1.20": [
+    "ANNS.ChapterIII.Hartogs.Separate.analytic",
+    "ANNS.ChapterIII.Hartogs.separate_iff_analytic",
+    "ANNS.ChapterIII.Hartogs.separate_iff_differentiable",
+    "ANNS.ChapterIII.Hartogs.product",
+    "ANNS.ChapterIII.Hartogs.bounded_case"
+  ],
+  "III.1.21": [
+    "ANNS.ChapterIII.Hartogs.mini_exercise_1_21",
+    "ANNS.ChapterIII.Hartogs.appendix_1_21_uniform",
+    "ANNS.ChapterIII.Hartogs.coeff",
+    "ANNS.ChapterIII.Hartogs.coeff_hasSum",
+    "ANNS.ChapterIII.Hartogs.formula_109"
+  ],
+  "III.1.22": [
+    "ANNS.ChapterIII.Hartogs.Separate.analytic",
+    "ANNS.ChapterIII.Hartogs.local_bound",
+    "ANNS.ChapterIII.Hartogs.exists_direction",
+    "ANNS.ChapterIII.Hartogs.baire_box",
+    "ANNS.ChapterIII.Hartogs.formula_111",
+    "ANNS.ChapterIII.Hartogs.scaledLog_subharmonic"
+  ],
+  "III.1.23": [
+    "ANNS.ChapterIII.PowerSeries.remark_1_23_separate",
+    "ANNS.ChapterIII.PowerSeries.remark_1_23_coordinates",
+    "ANNS.ChapterIII.PowerSeries.formula_112",
+    "ANNS.ChapterIII.PowerSeries.remark_1_23",
+    "ANNS.ChapterIII.PowerSeries.expands_on_solid"
+  ],
   "III.1.24": [
     "ANNS.ChapterIII.Hardy.remark_1_24",
     "ANNS.ChapterIII.Hardy.formula_113",
@@ -4647,6 +4819,14 @@
     "ANNS.ChapterIII.Hardy.formula_117_sup",
     "ANNS.ChapterIII.Hardy.formula_118_sup",
     "ANNS.ChapterIII.Hardy.formula_119"
+  ],
+  "III.1.25": [
+    "ANNS.ChapterIII.NormalCoordinates.remark_1_25",
+    "ANNS.ChapterIII.NormalCoordinates.analytic_polynomial_chart",
+    "ANNS.ChapterIII.Bidegree.remark_1_25_volume",
+    "ANNS.ChapterIII.Bidegree.remark_1_25_on",
+    "ANNS.ChapterIII.Bidegree.riemannianVolume_eq",
+    "ANNS.ChapterIII.OneOne.gram_det"
   ],
   "III.1.26": [
     "ANNS.ChapterIII.Weierstrass.Regular",
@@ -4751,7 +4931,9 @@
     "ANNS.ChapterIII.theorem_1_41_stalk_relations",
     "ANNS.ChapterIII.theorem_1_41_uniform",
     "ANNS.ChapterIII.theorem_1_41_functions",
-    "ANNS.ChapterIII.Holomorphic.stalkEquiv"
+    "ANNS.ChapterIII.Holomorphic.stalkEquiv",
+    "ANNS.ChapterIII.theorem_1_41_separate",
+    "ANNS.ChapterIII.theorem_1_41_weak"
   ],
   "III.1.42": [
     "ANNS.ChapterIII.lemma_1_42",

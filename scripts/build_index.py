@@ -79,6 +79,9 @@ def declaration_index():
             if match is None:
                 # A scoped local-ring instance is an entry point in III.1.30.
                 match = re.match(r'^scoped (instance) ([^\s(:\[]+)\s*:', line)
+            if match is None:
+                # The named completeness instance is cited on p. 365.
+                match = re.match(r'^(instance) (compactAlgebra_complete)\s', line)
             if match:
                 name = '.'.join(namespace+[match.group(2)])
                 if name in result:
@@ -128,9 +131,9 @@ def chapter_products(rows, number):
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     if number == 'III':
-        body.extend(['III.1.24 と III.1.26–45 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
-                     'III.1.25 と §1 前半は今回の対象外です。', ''])
-        en.extend(['Selected entries III.1.24 and III.1.26–45. For III.1.37 only the mathematical content is included.',
+        body.extend(['§1 の III.1.1–45 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     '[式 (120)–(128) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
+        en.extend(['Section 1 covers III.1.1–45. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
                    'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
@@ -171,6 +174,27 @@ def chapter_products(rows, number):
     return {f'docs/CHAPTER_{number}_LOOKUP.md': '\n'.join(body) + '\n',
             f'docs/CHAPTER_{number}_LOOKUP.en.md': '\n'.join(en) + '\n',
             f'Verification/Chapter{number}Check.lean': '\n'.join(source + checks) + '\n'}
+
+
+def supplement_products(api):
+    """Keep formulas and page references separate from the numbered inventory."""
+    parts = read_json('chapter-iii-supplement.json')
+    guide = ['# Chapter III §1 · Formulas and text passages', '',
+             '[Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)', '',
+             'Parentheses refer to printed formulas. P denotes the first printed page of a passage.',
+             'These 14 references are separate from the 45 numbered entries. Choose a page to read the notes or expand a list to open a declaration.', '',
+             '丸括弧は式番号、P は本文の開始ページです。§1 の番号付き45項目とは別に、14か所の該当ページと宣言を示します。', '',
+             '```sh', "python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2",
+             'python3 scripts/lookup.py III.1.P369 --lean --all', '```', '']
+    for key, data in parts.items():
+        locations = [api[name] for name in data['lean_declarations']]
+        page = data['printed_page']
+        url = f'https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page={data["pdf_page"]}'
+        guide += [f'## {key} · {data["en"]}', '', f'[{data["ja"]} · p. {page}]({url})', '',
+                  data['scope_ja'], '', '<details>', f'<summary>{len(locations)} Lean declarations / 宣言</summary>', '']
+        guide += [f'- [`{x["name"]}`](../{x["file"]}#L{x["line"]})' for x in locations]
+        guide += ['', '</details>', '']
+    return {'docs/CHAPTER_III_SUPPLEMENT.md': '\n'.join(guide)}
 
 
 def products():
@@ -303,6 +327,7 @@ def products():
         **chapter_products(rows, 'I'),
         **chapter_products(rows, 'II'),
         **chapter_products(rows, 'III'),
+        **supplement_products(api),
         'docs/catalog.json': json.dumps(rows, ensure_ascii=False, indent=2)+'\n',
         'docs/api.json': json.dumps(list(api.values()), ensure_ascii=False, indent=2)+'\n',
         'docs/coverage-summary.json': json.dumps(dict(catalog_items=len(rows), numbered_items=651,
@@ -326,7 +351,7 @@ def main():
                 stale.append(relative)
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(text, encoding='utf-8')
+            path.write_bytes(text.encode('utf-8'))
     if stale:
         raise SystemExit('Stale generated files: '+', '.join(stale))
     print('Index is current.' if args.check else 'Generated catalog, declaration locations, index, and Lean checks.')

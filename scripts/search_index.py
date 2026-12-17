@@ -41,7 +41,7 @@ def render():
         if r.get("scope_ja"):
             rows[-1]["scopeJa"] = r["scope_ja"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 391 and sum(r["preferred"] for r in rows) == 3997
+    assert len(rows) == 415 and sum(r["preferred"] for r in rows) == 4131
     index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
     data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
@@ -58,4 +58,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 391 entries, 3,997 selected declarations")
+    print("Chapters I–III: 415 entries, 4,131 selected citations")

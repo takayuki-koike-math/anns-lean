@@ -46,6 +46,16 @@ def main():
     match = re.fullmatch(r'exercise\s+(i{1,3})\.(\d+)', query)
     if match:
         query = f'{match[1]}.ex.{match[2]}'
+    # Exact lookup also supports the identifiers in the §1 supplement.
+    if re.fullmatch(r'iii\.1\.(?:\([0-9]+\)|p[0-9]+)', query):
+        extra = json.loads((ROOT/'docs/chapter-iii-supplement.json').read_text(encoding='utf-8'))
+        api = {x['name']: x for x in json.loads((ROOT/'docs/api.json').read_text(encoding='utf-8'))}
+        for key, part in extra.items():
+            if key.casefold() == query:
+                labels[key], english[key] = part['ja'], part['en']
+                rows.append(dict(**part, id=key, chapter='III', kind='Supplement', status='proved',
+                                 title='', scope=part['scope_ja'], remaining='', external_inputs=[],
+                                 mathlib_basis=[], lean_locations=[api[n] for n in part['lean_declarations']]))
     exact = [r for r in rows if r['id'].casefold() == query]
     found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
     if args.status:

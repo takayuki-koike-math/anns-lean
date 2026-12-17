@@ -1,7 +1,7 @@
 {
-  "version": "0.53.0",
-  "baseline_tree": "add940b793b00fea4b702a760c0770961d522e4b",
-  "chapter_iii_sha256": "f34f15d6f4469cb693a494268ba4667a0df71b76822edd67bf867620c9ddaad7",
+  "version": "0.54.0",
+  "baseline_tree": "cd2de143a263149fcb30e9db2459764a6a11d970",
+  "chapter_iii_sha256": "656d891811909a604ea8a58748523a387c002dd9565a1257ea7217bc6799e417",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
   "direct_imports": [
@@ -9,11 +9,13 @@
     "Oka.CoefficientMatrix",
     "Oka.CoherentExtensions",
     "Oka.CutHadamard",
+    "Oka.CutTaylor",
     "Oka.Family",
     "Oka.FiniteModelAtlas",
     "Oka.FirstCoherence",
     "Oka.GlobalConstants",
     "Oka.IdealSheaf",
+    "Oka.LocalImmersion",
     "Oka.Noetherian",
     "Oka.OpenRestriction",
     "Oka.PolynomialRelations",
@@ -932,9 +934,105 @@
     "Oka/ZeroEstimate.lean": "79a026c2075740d8f9f08f81aa9bbfd2806aabc72a6da6526dd16d78e3864c34"
   },
   "entries": {
+    "III.1.1": {
+      "snapshot_status": "proved",
+      "source": "III.1 pp.332–334、mathlib ContinuousLinearEquiv"
+    },
+    "III.1.2": {
+      "snapshot_status": "proved",
+      "source": "Appendix p.890、III.1 pp.334–335、I.8 ScalarExteriorProduct、mathlib ExteriorAlgebra.Basis、integral_conj"
+    },
+    "III.1.3": {
+      "snapshot_status": "proved",
+      "source": "III.1 pp.335–337、I.8 HermitianSignature、ScalarExteriorProduct"
+    },
+    "III.1.4": {
+      "snapshot_status": "proved",
+      "source": "Appendix pp.890–892、III.1.3"
+    },
+    "III.1.5": {
+      "snapshot_status": "definition-and-comparison",
+      "source": "III.1.5、(94)、mathlib TestFunction、withDensity、exists_contDiff_tsupport_subset"
+    },
+    "III.1.6": {
+      "snapshot_status": "proved",
+      "source": "III.1.5–7、(94)、mathlib Matrix.IsHermitian.spectral_theorem、Measure.rnDeriv、IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero"
+    },
+    "III.1.7": {
+      "snapshot_status": "proved",
+      "source": "III.1.5–7、mathlib Matrix、ExteriorAlgebra、ExteriorPower"
+    },
+    "III.1.8": {
+      "snapshot_status": "proved",
+      "source": "III.1.7–8、mathlib Matrix.IsHermitian.eigenvectorUnitary"
+    },
+    "III.1.9": {
+      "snapshot_status": "proved",
+      "source": "III.1 pp.340–342、III.1.8、mathlib DifferentialForm.Basic"
+    },
+    "III.1.10": {
+      "snapshot_status": "proved",
+      "source": "Appendix pp.892–893、I.6.49(ii)、mathlib TestFunction、ExteriorAlgebra"
+    },
+    "III.1.11": {
+      "snapshot_status": "proved",
+      "source": "pp.342–343、式 (36)、(95)、(99)、I.8 の実直交基底、mathlib の Laplacian"
+    },
+    "III.1.12": {
+      "snapshot_status": "proved",
+      "source": "pp.344–346、Appendix pp.893–895、式 (100)–(102)、(393)、I.8 の局所座標、mathlib の積分の微分と陰関数定理"
+    },
+    "III.1.13": {
+      "snapshot_status": "proved",
+      "source": "III.1.12、mathlib の Matrix.IsHermitian.spectral_theorem と charpoly"
+    },
+    "III.1.14": {
+      "snapshot_status": "proved",
+      "source": "pp.346–350、式 (103)–(106)、III.1.8–9、mathlib のスペクトル定理・逆関数定理・平均値評価"
+    },
+    "III.1.15": {
+      "snapshot_status": "proved",
+      "source": "III.1.12、III.1.14 の m = 0（n = m + 1）"
+    },
+    "III.1.16": {
+      "snapshot_status": "proved",
+      "source": "pp.351–352、Appendix pp.895–897、III.1.1、III.1.11–12、mathlib の extDeriv_apply_vectorField"
+    },
+    "III.1.17": {
+      "snapshot_status": "proved",
+      "source": "III.1.15–16、mathlib の IsOpen.is_const_of_fderiv_eq_zero と IsLocallyConstant"
+    },
+    "III.1.18": {
+      "snapshot_status": "proved",
+      "source": "III.1.18–23、I.8.37、I.8.39、I.9.7(ii)、Oka.CutTaylor、Oka.Family、mathlib Analysis.Complex.Conformal、Analysis.Distribution.AEEqOfIntegralContDiff"
+    },
+    "III.1.19": {
+      "snapshot_status": "proved",
+      "source": "III.1.19、I.6.28、I.8.37、Measure.eqOn_open_of_ae_eq"
+    },
+    "III.1.20": {
+      "snapshot_status": "proved",
+      "source": "III.1.18 の証明、Oka.Family、Oka.Preparation.holomorphic_locally_uniform_limit_fderiv"
+    },
+    "III.1.21": {
+      "snapshot_status": "proved",
+      "source": "Appendix pp.897–898、(108)–(109)、Oka.Grauert.Cut.taylor_sum、Oka.Grauert.Cut.taylor_bound"
+    },
+    "III.1.22": {
+      "snapshot_status": "proved",
+      "source": "III.1.18、III.1.22、I.9.5、I.9.7(ii)"
+    },
+    "III.1.23": {
+      "snapshot_status": "proved",
+      "source": "III.1.18、III.1.23、式 (112)、Hardy.analytic_coefficients、Hardy.hasSum_blocks"
+    },
     "III.1.24": {
       "snapshot_status": "proved",
       "source": "mathlib volume.toSphere, ContinuousMap, Lp, FormalMultilinearSeries.fslope, Oka.Cauchy.Families.lift, Oka.Slope"
+    },
+    "III.1.25": {
+      "snapshot_status": "proved",
+      "source": "III.1.3–4、III.1.9、III.1.25、mathlib 逆関数定理、Matrix.det_fromBlocks₁₁"
     },
     "III.1.26": {
       "snapshot_status": "definition",
@@ -1016,5 +1114,25 @@
       "snapshot_status": "proved",
       "source": "III.1.41, III.1.44 の有限部分和版, Oka.UniformLocalSpan, Oka.UniformStationary"
     }
-  }
+  },
+  "supplemental_ids": [
+    "III.1.(120)",
+    "III.1.(121)",
+    "III.1.(122)",
+    "III.1.(123)",
+    "III.1.(124)",
+    "III.1.(125)",
+    "III.1.(126)",
+    "III.1.(127)",
+    "III.1.(128)",
+    "III.1.P363",
+    "III.1.P365",
+    "III.1.P369",
+    "III.1.P371",
+    "III.1.P373"
+  ],
+  "retained_from_053": [
+    "ANNS.ChapterIII.theorem_1_18_analytic_smooth",
+    "ANNS.ChapterIII.theorem_1_18_one_variable"
+  ]
 }
