@@ -72,7 +72,7 @@ def declaration_index():
                 continue
             if namespace and line.strip() == 'end '+namespace[-1]:
                 namespace.pop()
-            match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(theorem|lemma|def|abbrev|structure|class) ([^\s(:]+)', line)
+            match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(theorem|lemma|def|abbrev|structure|class|inductive) ([^\s(:]+)', line)
             # A named exercise can itself be an instance, e.g. the category in II.3.94.
             if match is None:
                 match = re.match(r'^(?:@\[[^\]]*\]\s*)*(?:(?:noncomputable|public|protected) )*(instance) ((?:mini_)?exercise_[^\s(:]+)', line)
@@ -131,9 +131,9 @@ def chapter_products(rows, number):
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     if number == 'III':
-        body.extend(['§1 の III.1.1–45 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
-                     '[式 (120)–(128) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
-        en.extend(['Section 1 covers III.1.1–45. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
+        body.extend(['§1 の III.1.1–45 と §2.1–2.3 の III.2.1–26 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     '[式 (120)–(128)、(138)–(153)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
+        en.extend(['The table covers III.1.1–45 in §1 and III.2.1–26 in §§2.1–2.3. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
                    'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
@@ -179,18 +179,20 @@ def chapter_products(rows, number):
 def supplement_products(api):
     """Keep formulas and page references separate from the numbered inventory."""
     parts = read_json('chapter-iii-supplement.json')
-    guide = ['# Chapter III §1 · Formulas and text passages', '',
+    guide = ['# Chapter III · Formulas and text passages', '',
              '[Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)', '',
              'Parentheses refer to printed formulas. P denotes the first printed page of a passage.',
-             'These 14 references are separate from the 45 numbered entries. Choose a page to read the notes or expand a list to open a declaration.', '',
-             '丸括弧は式番号、P は本文の開始ページです。§1 の番号付き45項目とは別に、14か所の該当ページと宣言を示します。', '',
+             'These 31 references supplement the 71 numbered entries from §1 and §§2.1–2.3. Choose a page to read the notes or expand a list to open a declaration.', '',
+             '丸括弧は式番号、P は本文の開始ページです。§1 と §2.1–2.3 の番号付き71項目を補う31か所の該当ページと宣言を示します。', '',
              '```sh', "python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2",
-             'python3 scripts/lookup.py III.1.P369 --lean --all', '```', '']
+             'python3 scripts/lookup.py III.1.P369 --lean --all',
+             "python3 scripts/lookup.py 'III.2.(145)' --lean --limit 2", '```', '']
     for key, data in parts.items():
         locations = [api[name] for name in data['lean_declarations']]
         page = data['printed_page']
         url = f'https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page={data["pdf_page"]}'
         guide += [f'## {key} · {data["en"]}', '', f'[{data["ja"]} · p. {page}]({url})', '',
+                  *([data['scope_en'], ''] if data.get('scope_en') else []),
                   data['scope_ja'], '', '<details>', f'<summary>{len(locations)} Lean declarations / 宣言</summary>', '']
         guide += [f'- [`{x["name"]}`](../{x["file"]}#L{x["line"]})' for x in locations]
         guide += ['', '</details>', '']

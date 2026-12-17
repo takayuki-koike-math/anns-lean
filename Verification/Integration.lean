@@ -10,3 +10,11 @@ open ANNS.ChapterIII ANNS.ChapterIII.Coherence TopologicalSpace
 
 example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
   theorem_1_41_zero Ω
+
+#check ANNS.ChapterIII.ComplexGeometry.mini_exercise_2_8_i
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.theorem_2_12
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.remark_2_15
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_20
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26

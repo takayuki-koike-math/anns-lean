@@ -1,22 +1,28 @@
 {
-  "version": "0.54.0",
-  "baseline_tree": "cd2de143a263149fcb30e9db2459764a6a11d970",
-  "chapter_iii_sha256": "656d891811909a604ea8a58748523a387c002dd9565a1257ea7217bc6799e417",
+  "version": "0.55.0",
+  "baseline_tree": "4fd7050bb129bb1ffa16d36ba9e40c60acd7d083",
+  "chapter_iii_sha256": "aef3c9be0d34e8ea492d7ab0f0408f913b36342c1bf5378bbac3be1f6e196336",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
   "direct_imports": [
+    "Oka.AnalyticAtlas",
+    "Oka.AtlasIdeal",
     "Oka.Bounded",
     "Oka.CoefficientMatrix",
     "Oka.CoherentExtensions",
+    "Oka.CoordinateKernel",
     "Oka.CutHadamard",
     "Oka.CutTaylor",
     "Oka.Family",
     "Oka.FiniteModelAtlas",
     "Oka.FirstCoherence",
     "Oka.GlobalConstants",
+    "Oka.Hadamard",
     "Oka.IdealSheaf",
     "Oka.LocalImmersion",
     "Oka.Noetherian",
+    "Oka.NullDivision",
+    "Oka.OpenCoherenceCover",
     "Oka.OpenRestriction",
     "Oka.PolynomialRelations",
     "Oka.Relations",
@@ -27,6 +33,8 @@
     "Oka.SolvedRelations",
     "Oka.StalkModel",
     "Oka.SteinCartan",
+    "Oka.SteinSpace",
+    "Oka.SteinSubspaceSheaf",
     "Oka.UniformCompact",
     "Oka.UniformLocalSpan",
     "Oka.UniformStationary"
@@ -214,7 +222,11 @@
     "Oka/ConvexTransfer.lean": "3333cab1aeeed6cd545cdb6f1e1e8d8394471dfab9b7a190270bc1cbcb3d918f",
     "Oka/ConvexUniqueness.lean": "71b769b6d2d38438c3e155f3259523e105cf5ade9548530278e7c068272aa421",
     "Oka/ConvexWindow.lean": "9c99f50d80bca2f3aafff503907af8ca464d8635de2325ffd93e551c1568b173",
+    "Oka/CoordinateDifference.lean": "e2b930c44eb589d8f103d22ac14cef823dd2cb9010eb4752a920dafcbc6447d2",
+    "Oka/CoordinateKernel.lean": "677cf8319f35dc26cd46516e44a1fe10ad632ad22909b0b3fdcab122ace5674e",
     "Oka/CoordinatePatches.lean": "7a3a013ac71016c070017cf346c44d0c2f51ac236ed780d9314d11dd12e1f71c",
+    "Oka/CoordinateProjection.lean": "d749414b39e0f5a36af69b6740f1b04e96d0e7a881ffd3bf76c5755dd10384a3",
+    "Oka/CoordinateVariables.lean": "46212552f7ea5e625e3510a2cfe0585e212dc9221e3cf3db228ec175a0922808",
     "Oka/CutAbsolute.lean": "c00125a52b890a1914606bd9fda0ccb97f1c2928faf3f012b367d9f78b9d4e94",
     "Oka/CutAmbient.lean": "4ac497214f2861c7c2dab41af4eec631ec8de0bcce7a4acf999c4c3af9729f12",
     "Oka/CutAmbientCode.lean": "86964c08cb8bf1b50c016bf0e48ba2390f10789e2479c110a9d481d27fb778b5",
@@ -575,6 +587,18 @@
     "Oka/NormalCriterion.lean": "d10bbb78ad9b7579e97d2e995b9bf37a7dbcf3b2ff2188966dcd72ea0a848ed5",
     "Oka/NormalGerms.lean": "bf72fd3807a8b7a5dbfbd84708e982c1fa8472a395f439444690d5d5425550ec",
     "Oka/NormalRestriction.lean": "9947ed261f3d451b098dac0103752524a5bbe4f98a60d740ced74b9444c8fe2e",
+    "Oka/NullDivision.lean": "fe5fb3bb76f81f5e2da8a02a37e0974d86f1fa2c00b0df0b25b8296242cbe18b",
+    "Oka/NullEvaluation.lean": "29cb141471f259d0ff484c32ce67c82b6339a11f7a45d0b038dbf979899563e8",
+    "Oka/NullFamily.lean": "c81b4308e495095f83de5d203a82f2be24c0ee3c263f97dbfb181749dea8368c",
+    "Oka/NullGeneric.lean": "b9bb7de0160a9b120262ebdf9896ab02f2ae18eefd5748a5e501cb65f3dcc3e2",
+    "Oka/NullIntegral.lean": "12fd1fcf21de5e4429bea4d78f92dbe3642797619c58d7e65596d85dae813894",
+    "Oka/NullLift.lean": "537d929a0e91057c056ecc1b692bef7309df62b533f0353fa418214a416b6e5b",
+    "Oka/NullPrimes.lean": "6cfd9037bce17a722127df48f9bf670b73e927455b4e274242110a268f3433bb",
+    "Oka/NullProjection.lean": "f48203bb63713c605f0ce50be4fcb5c5ebc30dbb4823564f064688f3d3142730",
+    "Oka/NullRadical.lean": "215daaa6fc36493a64ea2896de57b870f12e4ae38b7e27301038c0517849c54c",
+    "Oka/NullRealize.lean": "fbb8272babf409e0c08bd209a98362ac4ae26d3066b925a1a94cf7393316ae30",
+    "Oka/NullUltraClosed.lean": "faeab2713e313b10c1a2ea4799a53954bb6134d804054a7512601e4f109c3468",
+    "Oka/NullUltraField.lean": "083e6e6269aecdf5f017de571674c0da6c19c4dd2a9c865bb7556a71656ad105",
     "Oka/Numerator.lean": "6daf8a1abb9ea310be05ad6327efb2a10744f00c17fc43b934046bc580f00473",
     "Oka/NumeratorFamily.lean": "bff22285abb6f2035cb59806fcb67bb813e687a86e90250e305bded172a4857f",
     "Oka/OnBricks.lean": "9dd15c37ce8b2ed0be498e4fdfc876a8e41506ee997d62e21293ee5a827deddc",
@@ -696,6 +720,7 @@
     "Oka/ReductionLocalImage.lean": "cd7af0191f4fefacbe5519a400386b2b4ccc78ba7a881164053baca6dd55fdfb",
     "Oka/ReductionSequence.lean": "d7fab4f0ed46abcc5e5cb70f1a8aee86eb0a5b7a34dcd659421cc002d6124875",
     "Oka/Region.lean": "566bcbeae827629885ac78a3e614c88654d8315f0e2bfc9d8d39787c8f989577",
+    "Oka/RegularAlgebra.lean": "7e13a36b9568a3f691b8f9b57046a82d1ae2d9bc6f8940f5b4a2b5aed3843cf2",
     "Oka/RegularCharts.lean": "92cb4ee160ecb99710fdee254c9dcf2bb5a9b5edcc2e148ad6584fdcff6f4e01",
     "Oka/Relations.lean": "febba2bc0ee216c57d17968cfa95e1ab1cae0df23e7768f2fbbf9cad111ab8ed",
     "Oka/RelativeBoundary.lean": "1024a68fce458c3d31c33cb8202a40cd0e4b917357a32e5b29434ef302bdf11f",
@@ -1113,6 +1138,110 @@
     "III.1.45": {
       "snapshot_status": "proved",
       "source": "III.1.41, III.1.44 の有限部分和版, Oka.UniformLocalSpan, Oka.UniformStationary"
+    },
+    "III.2.1": {
+      "snapshot_status": "definition",
+      "source": "II.3.89・92・95・97、式 (138)、式 (124)、I.8.19"
+    },
+    "III.2.2": {
+      "snapshot_status": "definition",
+      "source": "II.3.95、III.2.1、Oka.Family の Cauchy.analyticOnNhd_of_differentiableOn"
+    },
+    "III.2.3": {
+      "snapshot_status": "proved",
+      "source": "I.7.16・26、III.2.1–2、mathlib の Projectivization と Bundle.Trivialization"
+    },
+    "III.2.4": {
+      "snapshot_status": "proved",
+      "source": "I.7.16 の common_chart、III.2.3"
+    },
+    "III.2.5": {
+      "snapshot_status": "proved",
+      "source": "III.1.32・33・36・41、Oka.FirstCoherence と Oka.SolvedRelations、II.3.97・99、mathlib の開埋め込みとフィルター余極限"
+    },
+    "III.2.6": {
+      "snapshot_status": "proved",
+      "source": "III.1.3、III.1.4、III.1.9、III.1.25、(126)、(129)、mathlib の extDeriv と AlternatingMap.map_linearDependent"
+    },
+    "III.2.7": {
+      "snapshot_status": "proved",
+      "source": "III.1 の逆関数定理、I.8.1(ii)、III.2.7、mathlib の双対基底・階数退化次数定理・Manifold.IsImmersionAtOfComplement"
+    },
+    "III.2.8": {
+      "snapshot_status": "proved",
+      "source": "Appendix p.898、III.1.36・43、III.2.5・7、II.3.93・99・107、Oka.AtlasIdeal・CoordinateKernel・NullDivision・SteinSubspaceSheaf"
+    },
+    "III.2.9": {
+      "snapshot_status": "proved",
+      "source": "p.402、III.1.1、III.2.7、式 (139)、Oka.Stein.inverse_germ、mathlib の IsEmbedding・IsProperMap・TangentSpace"
+    },
+    "III.2.10": {
+      "snapshot_status": "proved",
+      "source": "pp.402–403、Appendix pp.897–899、(100)・(102)・(394)、III.1.16–18、III.2.9、mathlib の実逆関数定理・ContMDiff・mfderiv"
+    },
+    "III.2.11": {
+      "snapshot_status": "proved",
+      "source": "pp.403–404、I.7.26・35、II.3.103、式 (142)、mathlib の Trivialization・VectorBundle・ContMDiffVectorBundle、p.404、II.3.105–108、mathlib の dualTensorHomEquiv・exteriorPower"
+    },
+    "III.2.12": {
+      "snapshot_status": "proved",
+      "source": "p.404、[De4, Chapter V, §§8, 11]、I.7.35、II.3.103・108、GeometricDescent.comparison、OpenRank.varyingEquiv、PointFiber.evaluation"
+    },
+    "III.2.13": {
+      "snapshot_status": "proved",
+      "source": "pp.405–406、II.3.58・108、III.2.11–12・16、式 (143)、II.3.104、p.406 の直線束の段落"
+    },
+    "III.2.14": {
+      "snapshot_status": "proved",
+      "source": "pp.406–407、III.2.11–12、II.3.103、mathlib の VectorPrebundle、III.2.3・6、式 (139)、[De4, Chapter V, §15.A]、pp.408–409"
+    },
+    "III.2.15": {
+      "snapshot_status": "proved",
+      "source": "p.407、[De4, Chapter V, Lemma (15.4)]、I.7、III.2.3・7・14、式 (144)、[BM3, §1.2, pp.46–47]、Oka.Cartan.hadamard"
+    },
+    "III.2.16": {
+      "snapshot_status": "proved",
+      "source": "pp.407–408、III.1.39–41、III.2.5・12、Oka.Grauert.Locality.coherent_of_cover"
+    },
+    "III.2.17": {
+      "snapshot_status": "proved",
+      "source": "p.409、Appendix p.899、式 (125)・(142)・(145)、III.1.10・18、III.2.12・14、[De4, Chapter V, §11, pp.267–268]"
+    },
+    "III.2.18": {
+      "snapshot_status": "proved",
+      "source": "pp.409–410、I.8 の BundleCoverCurrents、II.3.50・54、III.2.12・14・17、Oka.Grauert.Atlas.ideal_finite"
+    },
+    "III.2.19": {
+      "snapshot_status": "proved",
+      "source": "p.411、III.2.17、式 (125)・(142)・(145)、[De3, §3]"
+    },
+    "III.2.20": {
+      "snapshot_status": "proved",
+      "source": "pp.411–412、I.7.34 の滑らかな場合、III.2.17・19、式 (145)、[De3, §3]"
+    },
+    "III.2.21": {
+      "snapshot_status": "proved",
+      "source": "p.413、Appendix p.900 の Mini-Exercise III.2.21 解答、式 (149)・(150)"
+    },
+    "III.2.22": {
+      "snapshot_status": "proved",
+      "source": "pp.413–414、II.3.79–82・86、III.2.21、Appendix A.1.5（p.779）"
+    },
+    "III.2.23": {
+      "snapshot_status": "proved",
+      "source": "p.414、式 (151)–(153)、[De4, VI (4.4)]"
+    },
+    "III.2.24": {
+      "snapshot_status": "proved",
+      "source": "pp.414–415、III.2.23"
+    },
+    "III.2.25": {
+      "snapshot_status": "proved",
+      "source": "p.415、II.3.79、II.3.86、章末問題 II.2、III.2.18、III.2.22、III.2.23(i)"
+    },
+    "III.2.26": {
+      "snapshot_status": "proved",
+      "source": "p.415、Appendix p.900、III.2.3(iii)、III.2.14、III.2.20、式 (395)"
     }
   },
   "supplemental_ids": [
@@ -1129,7 +1258,24 @@
     "III.1.P365",
     "III.1.P369",
     "III.1.P371",
-    "III.1.P373"
+    "III.1.P373",
+    "III.2.(138)",
+    "III.2.(139)",
+    "III.2.(140)",
+    "III.2.(141)",
+    "III.2.(142)",
+    "III.2.(143)",
+    "III.2.(144)",
+    "III.2.(145)",
+    "III.2.(146)",
+    "III.2.(147)",
+    "III.2.(148)",
+    "III.2.(149)",
+    "III.2.(150)",
+    "III.2.(151)",
+    "III.2.(152)",
+    "III.2.(153)",
+    "III.2.(395)"
   ],
   "retained_from_053": [
     "ANNS.ChapterIII.theorem_1_18_analytic_smooth",

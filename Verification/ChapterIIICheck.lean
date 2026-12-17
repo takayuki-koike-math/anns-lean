@@ -97,6 +97,131 @@ import ANNS.ChapterIII.ProductRelations
 import ANNS.ChapterIII.AnalyticIdeals
 import ANNS.ChapterIII.StrongNoetherian
 import ANNS.ChapterIII.GeneratedIdeal
+import ANNS.ChapterIII.ComplexManifold
+import ANNS.ChapterIII.StructureAtlasIso
+import ANNS.ChapterIII.ComplexCharts
+import ANNS.ChapterIII.ManifoldDimension
+import ANNS.ChapterIII.AtlasDimension
+import ANNS.ChapterIII.ManifoldOrientation
+import ANNS.ChapterIII.ManifoldMaps
+import ANNS.ChapterIII.AtlasMorphism
+import ANNS.ChapterIII.IntrinsicFunctions
+import ANNS.ChapterIII.SmoothComparison
+import ANNS.ChapterIII.ComplexOpen
+import ANNS.ChapterIII.ComplexCoverings
+import ANNS.ChapterIII.LiftHolomorphic
+import ANNS.ChapterIII.ProjectiveManifold
+import ANNS.ChapterIII.HyperplaneManifold
+import ANNS.ChapterIII.ProductAtlas
+import ANNS.ChapterIII.FiniteProducts
+import ANNS.ChapterIII.ComplexBundles
+import ANNS.ChapterIII.RiemannSurfaces
+import ANNS.ChapterIII.ManifoldLocalRings
+import ANNS.ChapterIII.ManifoldCoherence
+import ANNS.ChapterIII.ModelStalk
+import ANNS.ChapterIII.WindowRelations
+import ANNS.ChapterIII.GlobalFundamental
+import ANNS.ChapterIII.KahlerCondition
+import ANNS.ChapterIII.KahlerCurve
+import ANNS.ChapterIII.KahlerCoordinates
+import ANNS.ChapterIII.IndependentEquations
+import ANNS.ChapterIII.ComplexSubmanifold
+import ANNS.ChapterIII.SmoothComplexSlice
+import ANNS.ChapterIII.IndependentComponents
+import ANNS.ChapterIII.SliceAnalytic
+import ANNS.ChapterIII.SubmanifoldRestriction
+import ANNS.ChapterIII.ManifoldAnalyticSet
+import ANNS.ChapterIII.SliceGenerators
+import ANNS.ChapterIII.SliceQuotient
+import ANNS.ChapterIII.SliceStalk
+import ANNS.ChapterIII.ImmersionTests
+import ANNS.ChapterIII.HolomorphicImmersion
+import ANNS.ChapterIII.ImmersionTangent
+import ANNS.ChapterIII.LocalEmbedding
+import ANNS.ChapterIII.EmbeddingEquations
+import ANNS.ChapterIII.ProperInclusion
+import ANNS.ChapterIII.LeafAtlas
+import ANNS.ChapterIII.LeafVelocity
+import ANNS.ChapterIII.LeafHolomorphicGraph
+import ANNS.ChapterIII.LeafGraph
+import ANNS.ChapterIII.LeafTransitions
+import ANNS.ChapterIII.LeafSmooth
+import ANNS.ChapterIII.LeafManifoldTangent
+import ANNS.ChapterIII.LeviLeaves
+import ANNS.ChapterIII.HolomorphicBundle
+import ANNS.ChapterIII.BundleTransition
+import ANNS.ChapterIII.FrameTrivialization
+import ANNS.ChapterIII.DualSheaf
+import ANNS.ChapterIII.SumBundleSheaf
+import ANNS.ChapterIII.ExteriorCoordinates
+import ANNS.ChapterIII.DeterminantBundle
+import ANNS.ChapterIII.BundleClassification
+import ANNS.ChapterIII.BundleFiber
+import ANNS.ChapterIII.BundleInverse
+import ANNS.ChapterIII.VaryingClasses
+import ANNS.ChapterIII.VaryingMaps
+import ANNS.ChapterIII.RankJump
+import ANNS.ChapterIII.RankJumpImage
+import ANNS.ChapterIII.RankJumpCokernel
+import ANNS.ChapterIII.RankJumpObstructions
+import ANNS.ChapterIII.HomBundleSections
+import ANNS.ChapterIII.LinePicard
+import ANNS.ChapterIII.TrivialBundleFree
+import ANNS.ChapterIII.BundleGlobalFrame
+import ANNS.ChapterIII.TangentBundleObject
+import ANNS.ChapterIII.TautologicalBundle
+import ANNS.ChapterIII.TautologicalIncidence
+import ANNS.ChapterIII.CanonicalTransition
+import ANNS.ChapterIII.ManifoldBlowup
+import ANNS.ChapterIII.BlowupTangent
+import ANNS.ChapterIII.BlowupDense
+import ANNS.ChapterIII.ExceptionalLocus
+import ANNS.ChapterIII.BlowdownParameters
+import ANNS.ChapterIII.BundleCoherence
+import ANNS.ChapterIII.LocallyFreeCoherence
+import ANNS.ChapterIII.BundleDolbeault
+import ANNS.ChapterIII.FrameCounterexample
+import ANNS.ChapterIII.OmegaDolbeault
+import ANNS.ChapterIII.FlatExterior
+import ANNS.ChapterIII.PointIdealEquiv
+import ANNS.ChapterIII.PointVanishing
+import ANNS.ChapterIII.PointCoherence
+import ANNS.ChapterIII.NowhereZeroUnits
+import ANNS.ChapterIII.ConstantCoefficients
+import ANNS.ChapterIII.ProjectiveTwist
+import ANNS.ChapterIII.SmoothFiberBundle
+import ANNS.ChapterIII.ConnectionEquivalence
+import ANNS.ChapterIII.GradedLeibniz
+import ANNS.ChapterIII.LocalSectionConnection
+import ANNS.ChapterIII.HolBundleConnection
+import ANNS.ChapterIII.TotalExterior
+import ANNS.ChapterIII.SmoothFieldEquiv
+import ANNS.ChapterIII.ChernConnection
+import ANNS.ChapterIII.SmoothMetricExists
+import ANNS.ChapterIII.LineIndependence
+import ANNS.ChapterIII.LineRescaling
+import ANNS.ChapterIII.LineMetricRatio
+import ANNS.ChapterIII.ChernRepresentative
+import ANNS.ChapterIII.ChernPullback
+import ANNS.ChapterIII.DeRhamNaturality
+import ANNS.ChapterIII.ChernNaturality
+import ANNS.ChapterIII.ProjectiveMass
+import ANNS.ChapterIII.PlaneAndDiskFormula
+import ANNS.ChapterIII.LineNormDescent
+import ANNS.ChapterIII.RadialPotential
+import ANNS.ChapterIII.ThreeCoefficients
+import ANNS.ChapterIII.VariableRatio
+import ANNS.ChapterIII.VariableRatioMetric
+import ANNS.ChapterIII.DegreeSummary
+import ANNS.ChapterIII.ProjectivePeriodIntegral
+import ANNS.ChapterIII.ProjectiveSigns
+import ANNS.ChapterIII.TangentTwist
+import ANNS.ChapterIII.ProjectiveDegree
+import ANNS.ChapterIII.FubiniStudyMetric
+import ANNS.ChapterIII.QuotientLengthMinimum
+import ANNS.ChapterIII.QuotientEvaluation
+import ANNS.ChapterIII.EuclideanPair
+import ANNS.ChapterIII.PositiveLine
 
 -- ANNS III.1.1
 #check ANNS.ChapterIII.ComplexTangent.remark_1_1
@@ -418,3 +543,263 @@ import ANNS.ChapterIII.GeneratedIdeal
 #check ANNS.ChapterIII.corollary_1_45_zero
 #check ANNS.ChapterIII.Strong.mem_generated
 #check ANNS.ChapterIII.Strong.generated_finite_near
+
+-- ANNS III.2.1
+#check ANNS.ChapterIII.ComplexGeometry.definition_2_1
+#check ANNS.ChapterIII.ComplexGeometry.manifold_characterization
+#check ANNS.ChapterIII.ComplexGeometry.chart_characterization
+#check ANNS.ChapterIII.ComplexGeometry.Atlas
+#check ANNS.ChapterIII.ComplexGeometry.ModeledAt.unique
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.dimension_locallyConstant
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.real_dim
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.orientedCover
+
+-- ANNS III.2.2
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.mapEquiv
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.Hol
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.any_coordinates
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.isoEquiv
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.pullback
+#check ANNS.ChapterIII.ComplexGeometry.Modeled.functions_pull
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.mdifferentiable_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.smooth
+
+-- ANNS III.2.3
+#check ANNS.ChapterIII.ComplexGeometry.example_2_3_open
+#check ANNS.ChapterIII.ComplexGeometry.example_2_3_covering
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Lift.unique
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveAtlas.example_2_3_projective
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveAtlas.Hyperplane.example_2_3_hyperplanes
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.example_2_3_product
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.example_2_3_finite
+#check ANNS.ChapterIII.ComplexGeometry.BundleAtlas.example_2_3_bundle
+
+-- ANNS III.2.4
+#check ANNS.ChapterIII.ComplexGeometry.riemann_sphere
+#check ANNS.ChapterIII.ComplexGeometry.IsRiemannSurface
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexCurve
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexSurface
+#check ANNS.ChapterIII.ComplexGeometry.riemann_domain
+#check ANNS.ChapterIII.ComplexGeometry.riemann_cover
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexCurve.real_dimension
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexSurface.real_dimension
+
+-- ANNS III.2.5
+#check ANNS.ChapterIII.ComplexGeometry.corollary_2_5
+#check ANNS.ChapterIII.ComplexGeometry.corollary_2_5_zero
+#check ANNS.ChapterIII.ComplexGeometry.Patch.noetherian
+#check ANNS.ChapterIII.ComplexGeometry.Patch.domain
+#check ANNS.ChapterIII.ComplexGeometry.Patch.factorial
+#check ANNS.ChapterIII.ComplexGeometry.corollary_2_5_coherent
+#check ANNS.ChapterIII.ComplexGeometry.Patch.stalk
+#check ANNS.ChapterIII.ComplexGeometry.Window.Sections.solved
+
+-- ANNS III.2.6
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.remark_2_6
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.form
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.metric
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.Kahler
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.kahler_iff
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.closed_iff
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.kahler_of_dim_le_one
+#check ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.normal_coordinates
+
+-- ANNS III.2.7
+#check ANNS.ChapterIII.ComplexGeometry.definition_2_7
+#check ANNS.ChapterIII.ComplexGeometry.IndependentEquations
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.atlas
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.inclusion
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.smooth_embedding
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.analytic_embedding
+#check ANNS.ChapterIII.ComplexGeometry.Slice.independent_iff
+#check ANNS.ChapterIII.ComplexGeometry.Slice.independent_differentials
+
+-- ANNS III.2.8
+#check ANNS.ChapterIII.ComplexGeometry.mini_exercise_2_8_i
+#check ANNS.ChapterIII.ComplexGeometry.mini_exercise_2_8_ii
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.restrictionIso
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.restrictionIso_adjoint
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.coherent_ideal
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.local_generators
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.quotientIso
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.stalkQuotient
+
+-- ANNS III.2.9
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_9
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.rank_test
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.type10_test
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.left_inverse_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.complexified_test
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.ImmersionAt.local_embedding
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.ProperEmbedding.image
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.proper_embedding
+
+-- ANNS III.2.10
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.mini_exercise_2_10_iii
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mini_exercise_2_10_i
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mini_exercise_2_10_ii
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.formula_394
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.LeafChart.transition
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.smooth_structure
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mfderiv_immersion
+#check ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.point
+
+-- ANNS III.2.11
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.definition_2_11
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.formula_142
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.transitions_iff
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Frame.trivialization
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dual.bidual
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.DirectSum.bilimit
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Exterior.good_wedge
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Exterior.determinant
+
+-- ANNS III.2.12
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.theorem_2_12
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.classification
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.isomorphic_iff
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_map
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.operator_equiv
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Varying.classify
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Varying.varyingHom
+
+-- ANNS III.2.13
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.remark_2_13
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.kernel_zero
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.fiber_kernel_nonzero
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.not_locally_free
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.image_not_subbundle
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.HomBundle.overEquiv
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Line.picardIso
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Line.cechIso
+
+-- ANNS III.2.14
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.example_2_14_trivial
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.trivial_iff_frame
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.trivial_iff_free
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_14_tangent
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.cotangent
+#check ANNS.ChapterIII.ComplexGeometry.Tautological.example_2_14_tautological
+#check ANNS.ChapterIII.ComplexGeometry.Tautological.incidence_closed
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.canonical_cech
+
+-- ANNS III.2.15
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.remark_2_15
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.independent
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.curve
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.projectivized
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.tangentIso
+#check ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.compare_unique
+#check ANNS.ChapterIII.ComplexGeometry.Tautological.remark_2_15
+#check ANNS.ChapterIII.ComplexGeometry.Tautological.formula_144
+
+-- ANNS III.2.16
+#check ANNS.ChapterIII.ComplexGeometry.corollary_2_16
+#check ANNS.ChapterIII.ComplexGeometry.coherent_sequence
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.coherent
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Object.coherent
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Object.maps
+#check ANNS.ChapterIII.Coherence.coherent_of_cover
+#check ANNS.ChapterIII.Coherence.coherent_of_finite_locally_free
+#check ANNS.ChapterIII.Coherence.Coherent.image
+
+-- ANNS III.2.17
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.mini_exercise_2_17_i
+#check ANNS.ChapterIII.Bidegree.WithFrame.Exponential.mini_exercise_2_17_ii
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_145
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_change
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_square
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.omegaKernelIso
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.omega_exact
+#check ANNS.ChapterIII.Bidegree.WithFrame.flat_transform
+
+-- ANNS III.2.18
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.maximalIdealEquiv
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.pointIdeal_stalk
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.pointIdeal_stalk_off
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.point_coherent
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.unitsEquiv
+#check ANNS.ChapterIII.ComplexGeometry.constantIso
+#check ANNS.ChapterIII.ComplexGeometry.Tautological.twist
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.SmoothCoordinates.currentSheaf
+
+-- ANNS III.2.19
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.definition_2_19
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.from_sections
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SectionConnection.recover
+#check ANNS.ChapterIII.Bidegree.WithFrame.Connection.exterior_wedge
+#check ANNS.ChapterIII.Bidegree.WithFrame.Connection.Operator.local_formula
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.gauge_curvature
+#check ANNS.ChapterIII.Bidegree.WithFrame.Connection.total_curvature
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.smoothEquiv
+
+-- ANNS III.2.20
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_20
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.on_sections
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.connection
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.matrix_eq
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.compatible
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.hasDbar
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.unique
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.metric_exists
+
+-- ANNS III.2.21
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.mini_2_21
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.mini_2_21_rescale
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psi_unique
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realClass
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.chernCocycle
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.exact_difference
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.ratio_pos
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psi_smooth
+
+-- ANNS III.2.22
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.LogCover.comparison
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realC1_representative
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.comparison_independent
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.c1_pull
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.deRhamTwo_natural
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22_natural
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.pull_exact
+
+-- ANNS III.2.23
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.example_2_23_i
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_ii
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_iii
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_fs
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_chern
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.NormData.metric
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.NormData.unique
+#check ANNS.ChapterIII.FubiniStudy.curvature_curve
+
+-- ANNS III.2.24
+#check ANNS.ChapterIII.FubiniStudy.remark_2_24
+#check ANNS.ChapterIII.FubiniStudy.fs_ratio
+#check ANNS.ChapterIII.FubiniStudy.poincare_ratio
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.remark_2_24_nonconstant
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.metric
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.length
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.form_eq
+#check ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.curvature_eq
+
+-- ANNS III.2.25
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.integralCurvature_degree
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_dual
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_taut
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_tangent
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.positive_generator
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.tangent_twist
+#check ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_bijective
+
+-- ANNS III.2.26
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.isPositive
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.metric_minimum
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.quotient_metric
+#check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.fiberEquiv
+#check ANNS.ChapterIII.FubiniStudy.quotient_sq
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.iCurvature_eq
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.positive_of_cover

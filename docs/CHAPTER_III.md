@@ -1,8 +1,59 @@
-# Chapter III · Complex analysis on domains in complex Euclidean spaces
+# Chapter III · Complex analysis and geometry
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-Use the [numbered index](CHAPTER_III_LOOKUP.en.md) for **III.1.1–45** in [ANNS v1.2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351). It links 45 entries to 630 distinct declarations. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists another 224 declarations for formulas (120)–(128) and five passages identified by their first printed page.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **71 entries** in ANNS v1.2. There are 45 entries in [§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) and 26 in [§§2.1–2.3](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414). The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(128), (138)–(153) and (395), and five passages by page.
+
+## §§2.1–2.3 · Complex manifolds, holomorphic vector bundles and Chern curvature
+
+The examples below use separate imports. For instance, to compare curvature with the first Chern class in III.2.22, run the following from the project root.
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.ChernComparison
+lake env lean Examples/ChernComparison.lean
+```
+
+To try another row, replace `ChernComparison` in both commands with the example name. The [source of each example](../Examples) gives the precise import and hypotheses.
+
+| ANNS | Topic | Example |
+| --- | --- | --- |
+| III.2.1–5 | Atlases, locally ringed spaces and coherence | [ComplexManifolds](../Examples/ComplexManifolds.lean) |
+| III.2.6 | Hermitian metrics, fundamental forms and normal coordinates | [HermitianManifolds](../Examples/HermitianManifolds.lean) |
+| III.2.7–8 | Vanishing ideals and the structure sheaf of a submanifold | [Submanifolds](../Examples/Submanifolds.lean) |
+| III.2.9–10 | Holomorphic immersions, proper embeddings and Levi leaves | [Immersions](../Examples/Immersions.lean) |
+| III.2.11–12 | Holomorphic bundles and locally free sheaves | [HolomorphicBundles](../Examples/HolomorphicBundles.lean) |
+| III.2.13–14, 16 | Rank jumps and the kernel, image and cokernel sheaves | [BundleMorphisms](../Examples/BundleMorphisms.lean) |
+| III.2.14–15 | Bundle operations, the Picard group and the blow-up of the origin | [BundleOperations](../Examples/BundleOperations.lean) |
+| III.2.15 | Blowing up a point on a complex manifold | [PointBlowups](../Examples/PointBlowups.lean) |
+| III.2.17 | The Dolbeault operator on bundle-valued forms | [ValuedForms](../Examples/ValuedForms.lean) |
+| III.2.18 | Maximal ideals, twists and currents | [SheafNotation](../Examples/SheafNotation.lean) |
+| III.2.19 | Extending a connection from sections to forms | [BundleConnections](../Examples/BundleConnections.lean) |
+| III.2.20 | Existence and uniqueness of the Chern connection | [ChernConnections](../Examples/ChernConnections.lean) |
+| III.2.21 | Local weights and independence of the curvature class | [LineCurvatureForms](../Examples/LineCurvatureForms.lean) |
+| III.2.22 | The first Chern class and real de Rham cohomology | [ChernComparison](../Examples/ChernComparison.lean) |
+| III.2.23–24 | Tangent metrics on the projective line, the plane and the disk | [SurfaceMetrics](../Examples/SurfaceMetrics.lean) |
+| III.2.25–26 | Integral degrees and the Fubini–Study metric | [ProjectiveDegrees](../Examples/ProjectiveDegrees.lean) |
+
+### From local frames to sheaves
+
+III.2.12 sends a holomorphic bundle to its sheaf of holomorphic sections. This gives a bijection on isomorphism classes with locally free sheaves of the same rank, including rank zero. In III.2.13, multiplication by the coordinate on the complex line illustrates a distinction between the kernel on a fiber and the fiber of the kernel sheaf. At the origin the fiber map is zero, while the kernel sheaf is zero everywhere.
+
+[III.2.15](../Examples/PointBlowups.lean) constructs the blow-up at a point of positive local dimension. The exceptional fiber is the projectivized tangent space. The projection is an isomorphism away from the center and, in local dimension one, over the center as well.
+
+### From curvature to an integer
+
+III.2.20 characterizes the Chern connection of a smooth Hermitian metric by metric compatibility and the prescribed (0,1) part. For a holomorphic line bundle on a Hausdorff, paracompact complex manifold, [III.2.22](../Examples/ChernComparison.lean) identifies the class of $(i/2\pi)\Theta_h$ with the image in real cohomology of the integral first Chern class from II.3.86.
+
+On the projective line, [III.2.25](../ANNS/ChapterIII/ProjectiveSigns.lean) computes degrees by winding numbers. [Integration](../ANNS/ChapterIII/IntegralPeriod.lean) gives the same result with the complex orientation. In [III.2.26](../ANNS/ChapterIII/FubiniStudyMetric.lean), a hyperplane $H$ determines the quotient line $V/H$. Its quotient metric has positive curvature. The formula in the appendix is indexed as `III.2.(395)`.
+
+```sh
+python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
+python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
+python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
+```
+
+## §1 · Complex analysis on domains in ℂⁿ
 
 | ANNS | What to try | Example |
 | --- | --- | --- |
@@ -92,4 +143,4 @@ For III.1.44–45 the [stabilization proof](../ANNS/ChapterIII/StrongNoetherian.
 
 ## Sources and checks
 
-The repository contains the required part of Oka 0.64.0 under [Oka](../Oka), with a separate Lean namespace and no dependency on ANNS. The [source record](CHAPTER_III_SOURCES.json) lists the direct imports, all 900 source hashes and the basis for each entry. Related background results inside Oka do not count as formalizations of ANNS §2. See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).
+The repository contains the required part of Oka 0.64.0 under [Oka](../Oka), with a separate Lean namespace and no dependency on ANNS. The [source record](CHAPTER_III_SOURCES.json) lists the direct imports, all 917 Oka source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).

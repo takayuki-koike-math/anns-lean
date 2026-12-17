@@ -4,20 +4,44 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
-## v0.54.0 の収録範囲
+## v0.55.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: |
 | [第I章](docs/CHAPTER_I.md) | 230 | 13 | 243 |
 | [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 27 | 127 |
 | [第III章 §1（III.1.1–45）](docs/CHAPTER_III.ja.md) | 41 | 4 | 45 |
-| **合計** | **371** | **44** | **415** |
+| [第III章 §2.1–2.3（III.2.1–26）](docs/CHAPTER_III.ja.md) | 20 | 6 | 26 |
+| **合計** | **391** | **50** | **441** |
 
-第III章 §1 は小問6題を含む番号付き45項目を収録しました。III.1.5 は比較命題も含めて「定義・記法」に数え、III.1.37 は式 (135) 周辺の数学的内容に限ります。式 (120)–(128) と本文5か所は、件数に含めず[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
+本版では、[複素多様体・正則ベクトル束・Chern 曲率](docs/CHAPTER_III.ja.md)を扱う **III.2.1–26** を追加しました。番号付き項目とは別に、式26個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
 
-第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。第III章 §2 以降は[今後の予定](docs/ROADMAP.md)を参照してください。
+「定義・記法」には比較命題を伴う項目もあります。III.1.37 は式 (135) 周辺の数学的内容に限ります。第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。第III章 §2.4 以降については[今後の予定](docs/ROADMAP.md)を参照してください。
 
-**Lean検証済み**は、Lean 上の命題に対する証明が検査を通ったことを示します。原文との対応は別途確認が必要です。形式化の過程で補った議論や別証明もあります。相違にお気づきの際は番号と宣言名をお知らせください。
+**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。原文との対応には別途吟味が必要です。相違にお気づきの際は番号と宣言名をお知らせください。
+
+## 射影直線上で次数の符号を確かめる
+
+[III.2.25（本文 p.415）](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=433) では、複素向きを入れた射影直線 ℙ¹ 上で、普遍直線束、その双対、接束の次数が順に −1、1、2 となることを確かめます。
+
+```lean
+import ANNS.ChapterIII.ProjectiveDegrees
+
+open ANNS.ChapterIII.ComplexGeometry.LineDegree
+open ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric
+
+example : degree (integralC1 taut) = -1 ∧
+    degree (integralC1 hyperplane) = 1 ∧ degree (integralC1 tangent) = 2 :=
+  ⟨degree_taut, degree_dual, degree_tangent⟩
+```
+
+[利用例](Examples/ProjectiveDegrees.lean)では、遷移関数の巻き数と正規化した曲率の積分値の一致や、III.2.26 の商計量の正値性も確認できます。Git と Elan を用意し、リポジトリのルートで次のコマンドを実行します。
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.ProjectiveDegrees
+lake env lean Examples/ProjectiveDegrees.lean
+```
 
 ## Hartogs の定理を使う
 
@@ -35,7 +59,7 @@ example {n : ℕ} {D : Set (Fin n → ℂ)} {f : (Fin n → ℂ) → ℂ}
 
 局所二乗可積分な弱解に対しては、III.1.19 により、ほとんど至る所で元の関数と一致する正則な代表元が一意に存在します。連続性を仮定すれば、元の関数自身が正則になります。[利用例](Examples/SeparateAnalyticity.lean)と[第III章の案内](docs/CHAPTER_III.ja.md)に詳しい条件があります。
 
-Git と Elan を用意し、リポジトリのルートで次のコマンドを実行します。
+Hartogs の定理の利用例を試すには、次を実行します。
 
 ```sh
 lake exe cache get
@@ -102,6 +126,9 @@ import ANNS.ChapterII.LocalDRIntegrationClass
 Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
+python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
+python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
+python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
 python3 scripts/lookup.py III.1.18 --lean --limit 2
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
 python3 scripts/lookup.py III.1.41 --lean --limit 3
@@ -130,6 +157,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.54.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.55.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

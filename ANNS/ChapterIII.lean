@@ -9,5 +9,21 @@ public import ANNS.ChapterIII.LeviForms
 public import ANNS.ChapterIII.SeveralVariables
 public import ANNS.ChapterIII.CoordinateInvariance
 public import ANNS.ChapterIII.EndpointCurrents
+public import ANNS.ChapterIII.ComplexManifolds
+public import ANNS.ChapterIII.HermitianManifolds
+public import ANNS.ChapterIII.Submanifolds
+public import ANNS.ChapterIII.Immersions
+public import ANNS.ChapterIII.HolomorphicBundles
+public import ANNS.ChapterIII.BundleMorphisms
+public import ANNS.ChapterIII.BundleOperations
+public import ANNS.ChapterIII.PointBlowups
+public import ANNS.ChapterIII.ValuedForms
+public import ANNS.ChapterIII.SheafNotation
+public import ANNS.ChapterIII.BundleConnections
+public import ANNS.ChapterIII.ChernConnections
+public import ANNS.ChapterIII.LineCurvatureForms
+public import ANNS.ChapterIII.ChernComparison
+public import ANNS.ChapterIII.SurfaceMetrics
+public import ANNS.ChapterIII.ProjectiveDegrees
 
-/-! # ANNS v1.2, Chapter III. Section 1. Functions of several complex variables. -/
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2.1 through 2.3. -/

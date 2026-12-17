@@ -1,0 +1,328 @@
+OKA_OK: 33 direct imports, 917 modules. Chapter III has 3011 distinct declarations and 715 supplemental declarations.
+METADATA_OK: 6230 Lean source/example files; catalog current; dependencies pinned.
+CHECK_OK: Verification/CatalogCheck.lean
+CHECK_OK: Verification/ChapterICheck.lean
+CHECK_OK: Verification/ChapterIICheck.lean
+CHECK_OK: Verification/ChapterIIICheck.lean
+CHECK_OK: Verification/Integration.lean
+CHECK_OK: Verification/Catalog.lean
+CHECK_OK: Verification/BundleConnectionsAudit.lean
+CHECK_OK: Verification/BundleMorphismsAudit.lean
+CHECK_OK: Verification/BundleOperationsAudit.lean
+CHECK_OK: Verification/ChernComparisonAudit.lean
+CHECK_OK: Verification/ChernConnectionsAudit.lean
+CHECK_OK: Verification/ClosureAudit.lean
+CHECK_OK: Verification/CoherentSheavesAudit.lean
+CHECK_OK: Verification/ComplexManifoldsAudit.lean
+CHECK_OK: Verification/CoordinateInvarianceAudit.lean
+CHECK_OK: Verification/EndpointCurrentsAudit.lean
+CHECK_OK: Verification/FirstCoherenceAudit.lean
+CHECK_OK: Verification/HermitianManifoldsAudit.lean
+CHECK_OK: Verification/HolomorphicBundlesAudit.lean
+CHECK_OK: Verification/ImmersionsAudit.lean
+CHECK_OK: Verification/LeviFormsAudit.lean
+CHECK_OK: Verification/LineCurvatureFormsAudit.lean
+CHECK_OK: Verification/LocalAlgebraAudit.lean
+CHECK_OK: Verification/PointBlowupsAudit.lean
+CHECK_OK: Verification/PositiveFormsAudit.lean
+CHECK_OK: Verification/ProjectiveDegreesAudit.lean
+CHECK_OK: Verification/SelectedVariablesAudit.lean
+CHECK_OK: Verification/SeparateAnalyticityAudit.lean
+CHECK_OK: Verification/SeveralVariablesAudit.lean
+CHECK_OK: Verification/SheafNotationAudit.lean
+CHECK_OK: Verification/SubmanifoldsAudit.lean
+CHECK_OK: Verification/SurfaceMetricsAudit.lean
+CHECK_OK: Verification/ValuedFormsAudit.lean
+CHECK_OK: Examples/AcyclicResolutionComputation.lean
+CHECK_OK: Examples/AffineSubdivision.lean
+CHECK_OK: Examples/Algebra.lean
+CHECK_OK: Examples/AlgebraicTopology.lean
+CHECK_OK: Examples/AmbientCategories.lean
+CHECK_OK: Examples/AnnularArgument.lean
+CHECK_OK: Examples/ArbitrarySingularCoefficients.lean
+CHECK_OK: Examples/AtlasCurrents.lean
+CHECK_OK: Examples/BasicUsage.lean
+CHECK_OK: Examples/BeltramiCharts.lean
+CHECK_OK: Examples/BoundaryRegions.lean
+CHECK_OK: Examples/BoundedCocycles.lean
+CHECK_OK: Examples/BundleConnections.lean
+CHECK_OK: Examples/BundleConnectionsAndSimplex.lean
+CHECK_OK: Examples/BundleDualAndHom.lean
+CHECK_OK: Examples/BundleExactSplitting.lean
+CHECK_OK: Examples/BundleIntegration.lean
+CHECK_OK: Examples/BundleMorphisms.lean
+CHECK_OK: Examples/BundleOperations.lean
+CHECK_OK: Examples/BundleRellich.lean
+CHECK_OK: Examples/Calculus.lean
+CHECK_OK: Examples/CategoryUniversalConstructions.lean
+CHECK_OK: Examples/CechBoundary.lean
+CHECK_OK: Examples/CechBoundaryTransport.lean
+CHECK_OK: Examples/CechDeRham.lean
+CHECK_OK: Examples/CechDeRhamAllDegrees.lean
+CHECK_OK: Examples/CechDeRhamComparison.lean
+CHECK_OK: Examples/CechDeRhamRefinement.lean
+CHECK_OK: Examples/CechExerciseSolutions.lean
+CHECK_OK: Examples/CechLerayApplications.lean
+CHECK_OK: Examples/CellStars.lean
+CHECK_OK: Examples/ChapterOne.lean
+CHECK_OK: Examples/ChernComparison.lean
+CHECK_OK: Examples/ChernConnections.lean
+CHECK_OK: Examples/ChernRepresentatives.lean
+CHECK_OK: Examples/ChosenIntersections.lean
+CHECK_OK: Examples/CircleChartSobolev.lean
+CHECK_OK: Examples/CircleDeRham.lean
+CHECK_OK: Examples/CircleDifferentialOperators.lean
+CHECK_OK: Examples/CircleEllipticAnalysis.lean
+CHECK_OK: Examples/CircleSobolevAnalysis.lean
+CHECK_OK: Examples/CircleVariableEnergy.lean
+CHECK_OK: Examples/CircleVariableGreen.lean
+CHECK_OK: Examples/CircleVariableWeak.lean
+CHECK_OK: Examples/CircleWeakElliptic.lean
+CHECK_OK: Examples/ClosedFourierGraph.lean
+CHECK_OK: Examples/CoherentSheaves.lean
+CHECK_OK: Examples/CohomologyAtInfinity.lean
+CHECK_OK: Examples/CompactBaseIntegration.lean
+CHECK_OK: Examples/CompactComplementSystem.lean
+CHECK_OK: Examples/CompactCover.lean
+CHECK_OK: Examples/CompactFlatResolutions.lean
+CHECK_OK: Examples/CompactIntegrationFormula.lean
+CHECK_OK: Examples/CompactStages.lean
+CHECK_OK: Examples/CompleteEuclideanForms.lean
+CHECK_OK: Examples/CompleteHodge.lean
+CHECK_OK: Examples/ComplexManifolds.lean
+CHECK_OK: Examples/ComplexRingedCategory.lean
+CHECK_OK: Examples/ConstructedConnections.lean
+CHECK_OK: Examples/ContinuousManifoldHomotopy.lean
+CHECK_OK: Examples/ContractibleFlatManifold.lean
+CHECK_OK: Examples/CoordinateInvariance.lean
+CHECK_OK: Examples/CurrentCechGluing.lean
+CHECK_OK: Examples/CurrentMayerVietoris.lean
+CHECK_OK: Examples/CurrentOperations.lean
+CHECK_OK: Examples/CurrentTranspose.lean
+CHECK_OK: Examples/DiffeomorphicCube.lean
+CHECK_OK: Examples/DiffeomorphicCubeAutomatic.lean
+CHECK_OK: Examples/DiffeomorphicCubeIntegral.lean
+CHECK_OK: Examples/DifferentialGeometry.lean
+CHECK_OK: Examples/DivisorCurrent.lean
+CHECK_OK: Examples/EllipticApriori.lean
+CHECK_OK: Examples/EllipticDecomposition.lean
+CHECK_OK: Examples/EllipticDistributions.lean
+CHECK_OK: Examples/EllipticFormalSymmetry.lean
+CHECK_OK: Examples/EllipticFunctionalAnalysis.lean
+CHECK_OK: Examples/EllipticRegularity.lean
+CHECK_OK: Examples/EmbeddedBoundary.lean
+CHECK_OK: Examples/EndpointCurrents.lean
+CHECK_OK: Examples/EuclideanVectorLaplacian.lean
+CHECK_OK: Examples/ExactnessAndCohomology.lean
+CHECK_OK: Examples/ExhaustionDuality.lean
+CHECK_OK: Examples/ExtensionsAndCech.lean
+CHECK_OK: Examples/ExteriorAdjoint.lean
+CHECK_OK: Examples/ExteriorAdjoints.lean
+CHECK_OK: Examples/ExteriorCalculus.lean
+CHECK_OK: Examples/ExteriorSymbols.lean
+CHECK_OK: Examples/FilteredSystemsAndAdjunctions.lean
+CHECK_OK: Examples/FirstCoherence.lean
+CHECK_OK: Examples/FixedFlatFrame.lean
+CHECK_OK: Examples/FlatBoundary.lean
+CHECK_OK: Examples/FlatBundles.lean
+CHECK_OK: Examples/FlatChanges.lean
+CHECK_OK: Examples/FlatCharacters.lean
+CHECK_OK: Examples/FlatChernCriterion.lean
+CHECK_OK: Examples/FlatCocycleDuality.lean
+CHECK_OK: Examples/FlatCoefficientSequence.lean
+CHECK_OK: Examples/FlatCompactCylinder.lean
+CHECK_OK: Examples/FlatCompactMayerVietoris.lean
+CHECK_OK: Examples/FlatCubeIntegration.lean
+CHECK_OK: Examples/FlatHomotopy.lean
+CHECK_OK: Examples/FlatIntegrationChoices.lean
+CHECK_OK: Examples/FlatLerayStages.lean
+CHECK_OK: Examples/FlatLineLaplacian.lean
+CHECK_OK: Examples/FlatSheafResolutions.lean
+CHECK_OK: Examples/Foliation.lean
+CHECK_OK: Examples/ForgetFlatSupport.lean
+CHECK_OK: Examples/FormCurrents.lean
+CHECK_OK: Examples/FrechetAndFlows.lean
+CHECK_OK: Examples/FrechetDuality.lean
+CHECK_OK: Examples/FunctionalAnalysis.lean
+CHECK_OK: Examples/FunctorAndCone.lean
+CHECK_OK: Examples/GardingInequality.lean
+CHECK_OK: Examples/GaugeClassification.lean
+CHECK_OK: Examples/GeneralCurrentSingular.lean
+CHECK_OK: Examples/GeneralDeRhamHausdorff.lean
+CHECK_OK: Examples/GeneralDeRhamPeriods.lean
+CHECK_OK: Examples/GeneralPeriodExactness.lean
+CHECK_OK: Examples/GeneralScalarOrdinary.lean
+CHECK_OK: Examples/GeneralSmoothSingularComparison.lean
+CHECK_OK: Examples/GeometricCubeCurrents.lean
+CHECK_OK: Examples/GermDuality.lean
+CHECK_OK: Examples/GluingVectorSheaves.lean
+CHECK_OK: Examples/GraphShiftExercises.lean
+CHECK_OK: Examples/HermitianManifolds.lean
+CHECK_OK: Examples/HolomorphicBundles.lean
+CHECK_OK: Examples/Immersions.lean
+CHECK_OK: Examples/LineCurvatureForms.lean
+CHECK_OK: Examples/MetricSobolevSpace.lean
+CHECK_OK: Examples/PointBlowups.lean
+CHECK_OK: Examples/PrincipalSymbols.lean
+CHECK_OK: Examples/ProjectiveDegrees.lean
+CHECK_OK: Examples/SheafNotation.lean
+CHECK_OK: Examples/SobolevDifferentialOperators.lean
+CHECK_OK: Examples/Submanifolds.lean
+CHECK_OK: Examples/SurfaceMetrics.lean
+CHECK_OK: Examples/ValuedForms.lean
+AUDIT_OK: 71683 ANNS declarations; no additional axioms
+OKA_AUDIT_OK: 11079 Oka declarations; no additional axioms
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/GraphElementaryProof.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/GreeneTriangulation.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/GreeneWu.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/GreeneWuEmbedding.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/GreeneWuTheorem.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HarmonicApproximation.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HarmonicAtlasRunge.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HarmonicCoordinates.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HarmonicGeometry.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HilbertMetricDecomposition.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HodgeAndCompactCohomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HodgeContinuation.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HodgeDomains.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HodgeEnergy.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HolomorphicGerms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/HurewiczDegreeOne.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/IntegerSmoothHomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/IntegrationMayerVietoris.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/InternalHomSplitting.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/IntrinsicCompactSupports.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/IntrinsicRestrictions.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/InvarianceDimension.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LFCubeCurrents.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LaplaceBeltrami.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LelongPoincare.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LeraySplitting.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LeviForms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LimitsOfSheaves.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LineChern.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalAlgebra.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalCharts.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalDbarRegularity.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalDiffeomorphisms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalFlatCoefficients.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalGenerators.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalL2Completion.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalPoisson.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/LocalSplittings.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ManifoldCurrents.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ManifoldHomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ManifoldSingularComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/MatrixEllipticSystems.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/MorseLevels.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/MultidimensionalWeakDbar.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeArbitraryCoverIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeCechComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeCechNaturality.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeChartSingular.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeCohomologyDiagram.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeCompactCube.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeConstantCoefficients.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeFiniteCoverIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeFlatDuality.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeFlatPoincare.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeGeneralIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeGlobalIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeLocalCubeIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeManifoldHomotopy.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeNoncompactFinite.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeOpenIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeSignedConnecting.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeTopologicalPoincare.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NativeVectorSheaves.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NearbyBases.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NearbyCohomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NeighborhoodClasses.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NestedLerayCovers.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NonabelianWedge.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NoncompactPairing.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NormalCoordinates.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/NormalQuotientTube.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/OneSidedLiouville.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/OpenFlatMayerVietoris.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/OrderedCechCovers.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/OrdinaryOpenDeRham.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/OrdinarySingularCech.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ParallelMorphisms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PeriodicWeakDbar.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PeriodsAndConcreteForms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PeriodsAndMayerVietoris.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PicardAndLines.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PicardTensor.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PlaneDolbeault.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PoincareAndFlatFrames.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PointFibers.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PositiveForms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PositiveSubharmonic.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PresentationsAndSmoothLimits.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ProperSubmersion.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PullbackAndChern.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PullbackBundles.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PullbackOnStalks.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/PullbackWithSupports.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RefinedWinding.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RegionCohomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RegularExteriorAction.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RelativeWhitney.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RestrictionOfScalars.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RetractNeighborhoods.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RiemannianDecomposition.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RiemannianDensities.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RotatingLines.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/RoucheRoots.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/ScalarPoisson.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SectionSheafSplitting.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SectionSpaces.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SelectedVariables.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SeparateAnalyticity.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/Separation.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SeveralVariables.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SheafAndGerms.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SheafBaseChange.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SheafCohomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SheafCoverSequence.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SheafStalks.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SimpleCWGraphs.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SimplexAndBoundaryStokes.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SimplyConnectedFlatPeriods.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmallSingularCech.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothContinuation.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothEuclideanMollification.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothLineComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothLocalDbarRepresentative.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothOrdinaryPeriodCochain.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothPullback.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothSingularComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothSingularOpenComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SmoothSingularPeriods.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SobolevChoices.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SobolevFrechetAnalysis.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SobolevSections.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SobolevWeakDerivatives.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SoftAcyclicity.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SphereDifference.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SphereHomology.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SpherePointCharges.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/StandardCubeIntegration.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/StrictCechLimits.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SubharmonicMeans.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SupportsAndLocalization.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/SurfaceGroup.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TensorAndStalks.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TopologyExercises.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TorusComplexEnergy.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TorusHandles.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TorusMollification.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TriangulatedComparison.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/TriangulatedCovers.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/UniversalCoefficients.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/UnrestrictedDuality.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/VariablePrincipalLaplacian.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/VaryingRank.lean
+PREVIOUS_OK (v0.54.0, unchanged transitive sources): Examples/WeakBundleFrames.lean
+VERIFIED: incremental suite, public API, examples, metadata, and axiom allowlist.

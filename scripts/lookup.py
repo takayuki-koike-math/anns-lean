@@ -5,6 +5,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 
 from build_index import status_label
 
@@ -41,23 +42,26 @@ def main():
     labels.update(json.loads((ROOT/'docs/chapter-iii-ja.json').read_text(encoding='utf-8')))
     english = {key: text for chapter in ('i', 'ii', 'iii')
                for key, text in json.loads((ROOT/f'docs/chapter-{chapter}-en.json').read_text(encoding='utf-8')).items()}
-    query = args.query.casefold().strip().removeprefix('anns ').rstrip('.')
-    query = re.sub(r'^(?:mini[ -]exercise|lemma|theorem|remark|corollary|example|definition|proposition)\s+(?=i{1,3}\.)', '', query)
-    match = re.fullmatch(r'exercise\s+(i{1,3})\.(\d+)', query)
+    def normalized(text):
+        return re.sub(r'[‐‑‒–−]', '-', unicodedata.normalize('NFKC', text).casefold())
+
+    query = normalized(args.query).strip().removeprefix('anns ').rstrip('.')
+    query = re.sub(r'^(?:mini[ -]exercise|lemma|theorem|remark|corollary|example|definition|proposition|定理|命題|例|系|補題|定義|小演習|注意)\s*(?=i{1,3}\.)', '', query)
+    match = re.fullmatch(r'(?:exercise|章末問題)\s*(i{1,3})\.(\d+)', query)
     if match:
         query = f'{match[1]}.ex.{match[2]}'
-    # Exact lookup also supports the identifiers in the §1 supplement.
-    if re.fullmatch(r'iii\.1\.(?:\([0-9]+\)|p[0-9]+)', query):
+    # Exact lookup also supports the identifiers in the Chapter III supplement.
+    if re.fullmatch(r'iii\.[12]\.(?:\([0-9]+\)|p[0-9]+)', query):
         extra = json.loads((ROOT/'docs/chapter-iii-supplement.json').read_text(encoding='utf-8'))
         api = {x['name']: x for x in json.loads((ROOT/'docs/api.json').read_text(encoding='utf-8'))}
         for key, part in extra.items():
             if key.casefold() == query:
                 labels[key], english[key] = part['ja'], part['en']
                 rows.append(dict(**part, id=key, chapter='III', kind='Supplement', status='proved',
-                                 title='', scope=part['scope_ja'], remaining='', external_inputs=[],
+                                 title='', scope=part.get('scope_en', part['scope_ja']), remaining='', external_inputs=[],
                                  mathlib_basis=[], lean_locations=[api[n] for n in part['lean_declarations']]))
     exact = [r for r in rows if r['id'].casefold() == query]
-    found = exact or [r for r in rows if query in ' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]).casefold()]
+    found = exact or [r for r in rows if query in normalized(' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]))]
     if args.status:
         found = [r for r in found if r['status'] == args.status]
     if args.lean:

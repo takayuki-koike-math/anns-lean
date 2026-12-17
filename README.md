@@ -4,20 +4,44 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
-## Coverage in v0.54.0
+## Coverage in v0.55.0
 
 | ANNS v1.2 | Lean-checked | Definitions and notation | Total |
 | --- | ---: | ---: | ---: |
 | [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 13 | 243 |
 | [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 27 | 127 |
 | [Chapter III, §1 (III.1.1–45)](docs/CHAPTER_III.md) | 41 | 4 | 45 |
-| **Total** | **371** | **44** | **415** |
+| [Chapter III, §§2.1–2.3 (III.2.1–26)](docs/CHAPTER_III.md) | 20 | 6 | 26 |
+| **Total** | **391** | **50** | **441** |
 
-Chapter III §1 now covers all 45 numbered entries, including six mini-exercises. III.1.5 is listed as a definition with accompanying comparison results. III.1.37 covers the mathematical content around (135). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links to formulas (120)–(128) and five passages by page. They are counted separately.
+This release adds **III.2.1–26** on [complex manifolds, holomorphic vector bundles and Chern curvature](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 26 formulas and five passages to Lean declarations. These references are separate from the numbered entries.
 
-The seven Siegel entries in Chapter II §1 belong to a separate project. For later sections of Chapter III, see the [roadmap](docs/ROADMAP.md).
+Definitions may include comparison results. III.1.37 covers the mathematical statements around (135). The seven Siegel entries in Chapter II §1 belong to a separate project. See the [roadmap](docs/ROADMAP.md) for later sections of Chapter III.
 
-**Lean-checked** means Lean verified a proof of the formal statement. Its correspondence with the notes requires separate review. Some proofs use additional arguments or follow a different route. Please report discrepancies with the ANNS number and Lean declaration.
+**Lean-checked** means Lean verified a proof of the formal statement under its stated hypotheses. Correspondence with the notes requires separate review. Please report discrepancies with the ANNS number and Lean declaration.
+
+## Check the signs on the projective line
+
+[III.2.25](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=433) computes the degrees of the tautological line, its dual and the tangent bundle of ℙ¹. The complex orientation gives −1, 1 and 2, respectively.
+
+```lean
+import ANNS.ChapterIII.ProjectiveDegrees
+
+open ANNS.ChapterIII.ComplexGeometry.LineDegree
+open ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric
+
+example : degree (integralC1 taut) = -1 ∧
+    degree (integralC1 hyperplane) = 1 ∧ degree (integralC1 tangent) = 2 :=
+  ⟨degree_taut, degree_dual, degree_tangent⟩
+```
+
+The [examples](Examples/ProjectiveDegrees.lean) also compare the winding number of a transition function with the integral of the normalized curvature and check positivity of the quotient metric in III.2.26. With Git and Elan installed, run the following in the repository root.
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.ProjectiveDegrees
+lake env lean Examples/ProjectiveDegrees.lean
+```
 
 ## Try Hartogs’ theorem
 
@@ -35,7 +59,7 @@ example {n : ℕ} {D : Set (Fin n → ℂ)} {f : (Fin n → ℂ) → ℂ}
 
 For a locally square-integrable weak solution, III.1.19 gives a unique holomorphic representative that agrees with the data almost everywhere. If the given function is continuous, it is itself holomorphic. See the [examples](Examples/SeparateAnalyticity.lean) and the [Chapter III guide](docs/CHAPTER_III.md).
 
-To run the examples, install Git and Elan, then run these commands in the repository root.
+To check the examples for Hartogs’ theorem, run the following commands.
 
 ```sh
 lake exe cache get
@@ -105,6 +129,9 @@ Search online on the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=
 With Python 3.11 or later, run these commands from the project root to find statements, source locations and usage examples before building Lean.
 
 ```sh
+python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
+python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
+python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
 python3 scripts/lookup.py III.1.18 --lean --limit 2
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
 python3 scripts/lookup.py III.1.41 --lean --limit 3
@@ -131,7 +158,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.54.0"
+rev = "v0.55.0"
 ```
 
 ## About this project
@@ -142,6 +169,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.54.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.55.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

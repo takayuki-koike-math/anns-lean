@@ -1,5 +1,7 @@
 # Assumptions and trust boundaries
 
+**v0.55.0 adds III.2.1–26.** The point blow-up in III.2.15 requires positive local dimension at its center. In dimension one the projection is an isomorphism. III.2.20 constructs the Chern connection for a given smooth Hermitian metric. Existence of such a metric and the de Rham comparison in III.2.22 use a Hausdorff, paracompact base. The integral in III.2.25 uses the complex orientation on the projective line. See the [Chapter III guide](CHAPTER_III.md) for conventions and examples. No new external mathematical hypothesis is registered for this release.
+
 **v0.54.0 covers the numbered entries of Chapter III §1.** For III.1.18–19 the weak condition is local square integrability with vanishing weak antiholomorphic derivatives. The conclusion gives a unique holomorphic representative. Equality everywhere with the original function follows under continuity. III.1.6 compares positivity at the two endpoint degrees. See the [scope of each entry](CHAPTER_III_LOOKUP.en.md). No new external mathematical hypothesis is registered for this release.
 
 **v0.53.0 incorporates the selected Oka proofs as Lean source.** The proof of III.1.41 applies the included `Oka.AnalyticSheaf.oka_first` through the equivalence of coherence conditions in III.1.36. The [Chapter III guide](CHAPTER_III.md) distinguishes results about germs from estimates on a fixed domain. No external mathematical proposition is added as an assumption in this selection. For III.1.37 the scope covers the mathematical statements only.

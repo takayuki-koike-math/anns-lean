@@ -1,8 +1,51 @@
-# 第III章　複素 Euclid 空間の領域上の複素解析
+# 第III章　複素解析と複素幾何
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[ANNS v1.2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の **III.1.1–45** に対応する45項目と、重複を除く630宣言を[早見表](CHAPTER_III_LOOKUP.md)と索引に収録しました。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(128) と本文5か所に対応する224宣言を別にまとめました。
+[番号別早見表](CHAPTER_III_LOOKUP.md)には、ANNS v1.2 の [§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と [§2.1–2.3](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) の26項目、計 **71項目** を収録しています。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(128)、(138)–(153)、(395) と本文5か所に対応する宣言があります。
+
+## §2.1–2.3　複素多様体、正則ベクトル束と Chern 曲率
+
+たとえば III.2.22 で曲率と第一 Chern 類の関係を調べるには、プロジェクトのルートで次を実行します。
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.ChernComparison
+lake env lean Examples/ChernComparison.lean
+```
+
+別の項目を試すには、2か所の `ChernComparison` を表の「利用例」欄の名前に置き換えます。番号のリンク先に仮定や使い方をまとめました。
+
+| 対応と仮定 | 内容 | 利用例 |
+| --- | --- | --- |
+| [III.2.1–5](COMPLEX_MANIFOLDS.ja.md) | アトラス、局所環付き空間と構造層の連接性 | [ComplexManifolds](../Examples/ComplexManifolds.lean) |
+| [III.2.6](HERMITIAN_MANIFOLDS.ja.md) | Hermite 計量、基本形式と正規座標 | [HermitianManifolds](../Examples/HermitianManifolds.lean) |
+| [III.2.7–8](SUBMANIFOLDS.ja.md) | 部分多様体の消滅イデアルと構造層 | [Submanifolds](../Examples/Submanifolds.lean) |
+| [III.2.9–10](IMMERSIONS.ja.md) | 正則はめ込み、固有埋め込みと Levi 葉 | [Immersions](../Examples/Immersions.lean) |
+| [III.2.11–12](HOLOMORPHIC_BUNDLES.ja.md) | 正則ベクトル束と局所自由層の対応 | [HolomorphicBundles](../Examples/HolomorphicBundles.lean) |
+| [III.2.13–14、16](BUNDLE_MORPHISMS.ja.md) | 階数の跳びと層の核・像・余核 | [BundleMorphisms](../Examples/BundleMorphisms.lean) |
+| [III.2.14–15](BUNDLE_OPERATIONS.ja.md) | 束の演算、Picard 群と原点のブローアップ | [BundleOperations](../Examples/BundleOperations.lean) |
+| [III.2.15](POINT_BLOWUPS.ja.md) | 一般の複素多様体の一点ブローアップ | [PointBlowups](../Examples/PointBlowups.lean) |
+| [III.2.17](VALUED_FORMS.ja.md) | 束値形式の Dolbeault 作用素 | [ValuedForms](../Examples/ValuedForms.lean) |
+| [III.2.18](SHEAF_NOTATION.ja.md) | 点の極大イデアル、捻りとカレント | [SheafNotation](../Examples/SheafNotation.lean) |
+| [III.2.19](BUNDLE_CONNECTIONS.ja.md) | 切断上の接続から束値形式への延長 | [BundleConnections](../Examples/BundleConnections.lean) |
+| [III.2.20](CHERN_CONNECTIONS.ja.md) | Chern 接続の存在と一意性 | [ChernConnections](../Examples/ChernConnections.lean) |
+| [III.2.21](LINE_CURVATURE.ja.md) | 局所重みと曲率類の計量独立性 | [LineCurvatureForms](../Examples/LineCurvatureForms.lean) |
+| [III.2.22](CHERN_COMPARISON.ja.md) | 第一 Chern 類と実 de Rham コホモロジー | [ChernComparison](../Examples/ChernComparison.lean) |
+| [III.2.23–24](SURFACE_METRICS.ja.md) | 射影直線・複素平面・単位円板の接束計量 | [SurfaceMetrics](../Examples/SurfaceMetrics.lean) |
+| [III.2.25–26](PROJECTIVE_DEGREES.ja.md) | 整数次数と Fubini–Study 計量 | [ProjectiveDegrees](../Examples/ProjectiveDegrees.lean) |
+
+III.2.12 では正則切断の層をとる操作が、同じ階数の正則ベクトル束と局所自由層の同型類の間に全単射を与えます。III.2.13 の複素直線上で座標関数を掛ける例では、原点でファイバー上の写像は零写像になる一方、層の射の核は零層です。
+
+III.2.22 は、Hausdorff かつパラコンパクトな複素多様体上の正則直線束について、II.3.86 の第一 Chern 類を実係数に移したものと $(i/2\pi)\Theta_h$ の類を比較します。III.2.25 では、射影直線上で曲率の積分と遷移関数の巻き数から同じ整数次数が得られます。III.2.26 の商計量の曲率を付録の式 (395) から探すには、次の3行目を使います。
+
+```sh
+python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
+python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
+python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
+```
+
+## §1　複素 Euclid 空間の領域上の複素解析
 
 | 内容 | 対応と仮定 | Lean での利用例 |
 | --- | --- | --- |
@@ -57,4 +100,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-必要な Oka 0.64.0 のソースを同じリポジトリの [Oka](../Oka) に独立した名前空間で収めています。[出典記録](CHAPTER_III_SOURCES.json)に直接の import と900ファイルのハッシュを掲載しました。第III章 §2 の一部の背景理論も読み込まれますが、§2 の番号との対応は今後の課題です。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+必要な Oka 0.64.0 のソースを同じリポジトリの [Oka](../Oka) に独立した名前空間で収めています。[出典記録](CHAPTER_III_SOURCES.json)に直接の import と917ファイルのハッシュを掲載しました。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

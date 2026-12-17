@@ -20,6 +20,6 @@ On 2026-12-08, the ANNS project selected only the required declarations, split t
 
 ## Oka and Ueda-type linearization
 
-Takayuki Koike’s Oka development supplies the 900 [Oka](../Oka) source modules required here. ANNS includes the selected files unchanged from Oka 0.64.0 and provides a new [root module](../Oka.lean). See the [pinned source hashes](CHAPTER_III_SOURCES.json).
+Takayuki Koike’s Oka development supplies the 917 [Oka](../Oka) source modules required here. ANNS includes the selected files unchanged from Oka 0.64.0 and provides a new [root module](../Oka.lean). See the [pinned source hashes](CHAPTER_III_SOURCES.json).
 
 Parts of Oka adapt work from Takayuki Koike’s [Ueda-type linearization for singular curves](https://github.com/takayuki-koike-math/ueda-type-linearization-for-singular-curves), distributed under [Apache License 2.0](../LICENSE). The adaptations use a development snapshot (Round 84). They generalize arguments about analytic germs, parameterized Cauchy integrals, Weierstrass division and relations among holomorphic functions to finite-dimensional spaces. The [porting notes](OKA_PORTING.ja.md) list the original modules and changes, with [source hashes](Round84.sha256). The Ueda project is not a build dependency.

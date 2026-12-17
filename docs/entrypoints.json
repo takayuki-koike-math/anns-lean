@@ -4959,5 +4959,265 @@
     "ANNS.ChapterIII.corollary_1_45_zero",
     "ANNS.ChapterIII.Strong.mem_generated",
     "ANNS.ChapterIII.Strong.generated_finite_near"
+  ],
+  "III.2.1": [
+    "ANNS.ChapterIII.ComplexGeometry.definition_2_1",
+    "ANNS.ChapterIII.ComplexGeometry.manifold_characterization",
+    "ANNS.ChapterIII.ComplexGeometry.chart_characterization",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas",
+    "ANNS.ChapterIII.ComplexGeometry.ModeledAt.unique",
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.dimension_locallyConstant",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.real_dim",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.orientedCover"
+  ],
+  "III.2.2": [
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.mapEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.Hol",
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.any_coordinates",
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.isoEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.pullback",
+    "ANNS.ChapterIII.ComplexGeometry.Modeled.functions_pull",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.mdifferentiable_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.smooth"
+  ],
+  "III.2.3": [
+    "ANNS.ChapterIII.ComplexGeometry.example_2_3_open",
+    "ANNS.ChapterIII.ComplexGeometry.example_2_3_covering",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Lift.unique",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveAtlas.example_2_3_projective",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveAtlas.Hyperplane.example_2_3_hyperplanes",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.example_2_3_product",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.example_2_3_finite",
+    "ANNS.ChapterIII.ComplexGeometry.BundleAtlas.example_2_3_bundle"
+  ],
+  "III.2.4": [
+    "ANNS.ChapterIII.ComplexGeometry.riemann_sphere",
+    "ANNS.ChapterIII.ComplexGeometry.IsRiemannSurface",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexCurve",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexSurface",
+    "ANNS.ChapterIII.ComplexGeometry.riemann_domain",
+    "ANNS.ChapterIII.ComplexGeometry.riemann_cover",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexCurve.real_dimension",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexSurface.real_dimension"
+  ],
+  "III.2.5": [
+    "ANNS.ChapterIII.ComplexGeometry.corollary_2_5",
+    "ANNS.ChapterIII.ComplexGeometry.corollary_2_5_zero",
+    "ANNS.ChapterIII.ComplexGeometry.Patch.noetherian",
+    "ANNS.ChapterIII.ComplexGeometry.Patch.domain",
+    "ANNS.ChapterIII.ComplexGeometry.Patch.factorial",
+    "ANNS.ChapterIII.ComplexGeometry.corollary_2_5_coherent",
+    "ANNS.ChapterIII.ComplexGeometry.Patch.stalk",
+    "ANNS.ChapterIII.ComplexGeometry.Window.Sections.solved"
+  ],
+  "III.2.6": [
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.remark_2_6",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.form",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.metric",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.Kahler",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.kahler_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.closed_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.kahler_of_dim_le_one",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.normal_coordinates"
+  ],
+  "III.2.7": [
+    "ANNS.ChapterIII.ComplexGeometry.definition_2_7",
+    "ANNS.ChapterIII.ComplexGeometry.IndependentEquations",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.atlas",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.inclusion",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.smooth_embedding",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.analytic_embedding",
+    "ANNS.ChapterIII.ComplexGeometry.Slice.independent_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Slice.independent_differentials"
+  ],
+  "III.2.8": [
+    "ANNS.ChapterIII.ComplexGeometry.mini_exercise_2_8_i",
+    "ANNS.ChapterIII.ComplexGeometry.mini_exercise_2_8_ii",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.restrictionIso",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.restrictionIso_adjoint",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.coherent_ideal",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.local_generators",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.quotientIso",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.stalkQuotient"
+  ],
+  "III.2.9": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_9",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.rank_test",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.type10_test",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.left_inverse_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.complexified_test",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.ImmersionAt.local_embedding",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.ProperEmbedding.image",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.proper_embedding"
+  ],
+  "III.2.10": [
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.mini_exercise_2_10_iii",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mini_exercise_2_10_i",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mini_exercise_2_10_ii",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.formula_394",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.LeafChart.transition",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.smooth_structure",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.mfderiv_immersion",
+    "ANNS.ChapterIII.ComplexGeometry.LeviLeaf.Integral.point"
+  ],
+  "III.2.11": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.definition_2_11",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.formula_142",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.transitions_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Frame.trivialization",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dual.bidual",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.DirectSum.bilimit",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Exterior.good_wedge",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Exterior.determinant"
+  ],
+  "III.2.12": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.theorem_2_12",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.classification",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.isomorphic_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_map",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.operator_equiv",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Varying.classify",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Varying.varyingHom"
+  ],
+  "III.2.13": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.remark_2_13",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.kernel_zero",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.fiber_kernel_nonzero",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.not_locally_free",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.RankJump.image_not_subbundle",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.HomBundle.overEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Line.picardIso",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Line.cechIso"
+  ],
+  "III.2.14": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.example_2_14_trivial",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.trivial_iff_frame",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.trivial_iff_free",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_14_tangent",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.cotangent",
+    "ANNS.ChapterIII.ComplexGeometry.Tautological.example_2_14_tautological",
+    "ANNS.ChapterIII.ComplexGeometry.Tautological.incidence_closed",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.canonical_cech"
+  ],
+  "III.2.15": [
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.remark_2_15",
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.independent",
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.curve",
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.projectivized",
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.tangentIso",
+    "ANNS.ChapterIII.ComplexGeometry.PointBlowup.Center.compare_unique",
+    "ANNS.ChapterIII.ComplexGeometry.Tautological.remark_2_15",
+    "ANNS.ChapterIII.ComplexGeometry.Tautological.formula_144"
+  ],
+  "III.2.16": [
+    "ANNS.ChapterIII.ComplexGeometry.corollary_2_16",
+    "ANNS.ChapterIII.ComplexGeometry.coherent_sequence",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.coherent",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Object.coherent",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Object.maps",
+    "ANNS.ChapterIII.Coherence.coherent_of_cover",
+    "ANNS.ChapterIII.Coherence.coherent_of_finite_locally_free",
+    "ANNS.ChapterIII.Coherence.Coherent.image"
+  ],
+  "III.2.17": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.mini_exercise_2_17_i",
+    "ANNS.ChapterIII.Bidegree.WithFrame.Exponential.mini_exercise_2_17_ii",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_145",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_change",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_square",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.omegaKernelIso",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.omega_exact",
+    "ANNS.ChapterIII.Bidegree.WithFrame.flat_transform"
+  ],
+  "III.2.18": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.maximalIdealEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.pointIdeal_stalk",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.pointIdeal_stalk_off",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.point_coherent",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.unitsEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.constantIso",
+    "ANNS.ChapterIII.ComplexGeometry.Tautological.twist",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.SmoothCoordinates.currentSheaf"
+  ],
+  "III.2.19": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.definition_2_19",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.from_sections",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SectionConnection.recover",
+    "ANNS.ChapterIII.Bidegree.WithFrame.Connection.exterior_wedge",
+    "ANNS.ChapterIII.Bidegree.WithFrame.Connection.Operator.local_formula",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.gauge_curvature",
+    "ANNS.ChapterIII.Bidegree.WithFrame.Connection.total_curvature",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.smoothEquiv"
+  ],
+  "III.2.20": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_20",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.on_sections",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.connection",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.matrix_eq",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.compatible",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.hasDbar",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.unique",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.metric_exists"
+  ],
+  "III.2.21": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.mini_2_21",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.mini_2_21_rescale",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psi_unique",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realClass",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.chernCocycle",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.exact_difference",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.ratio_pos",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psi_smooth"
+  ],
+  "III.2.22": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.LogCover.comparison",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realC1_representative",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.comparison_independent",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.c1_pull",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.deRhamTwo_natural",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22_natural",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.pull_exact"
+  ],
+  "III.2.23": [
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.example_2_23_i",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_ii",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_iii",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_fs",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_chern",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.NormData.metric",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.NormData.unique",
+    "ANNS.ChapterIII.FubiniStudy.curvature_curve"
+  ],
+  "III.2.24": [
+    "ANNS.ChapterIII.FubiniStudy.remark_2_24",
+    "ANNS.ChapterIII.FubiniStudy.fs_ratio",
+    "ANNS.ChapterIII.FubiniStudy.poincare_ratio",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.remark_2_24_nonconstant",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.metric",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.length",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.form_eq",
+    "ANNS.ChapterIII.ComplexGeometry.Tangent.VariableRatio.curvature_eq"
+  ],
+  "III.2.25": [
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.integralCurvature_degree",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_dual",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_taut",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_tangent",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.positive_generator",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.tangent_twist",
+    "ANNS.ChapterIII.ComplexGeometry.LineDegree.degree_bijective"
+  ],
+  "III.2.26": [
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.isPositive",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.metric_minimum",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.quotient_metric",
+    "ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.fiberEquiv",
+    "ANNS.ChapterIII.FubiniStudy.quotient_sq",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.iCurvature_eq",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.positive_of_cover"
   ]
 }

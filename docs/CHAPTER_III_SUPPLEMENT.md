@@ -1,20 +1,23 @@
-# Chapter III §1 · Formulas and text passages
+# Chapter III · Formulas and text passages
 
 [Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)
 
 Parentheses refer to printed formulas. P denotes the first printed page of a passage.
-These 14 references are separate from the 45 numbered entries. Choose a page to read the notes or expand a list to open a declaration.
+These 31 references supplement the 71 numbered entries from §1 and §§2.1–2.3. Choose a page to read the notes or expand a list to open a declaration.
 
-丸括弧は式番号、P は本文の開始ページです。§1 の番号付き45項目とは別に、14か所の該当ページと宣言を示します。
+丸括弧は式番号、P は本文の開始ページです。§1 と §2.1–2.3 の番号付き71項目を補う31か所の該当ページと宣言を示します。
 
 ```sh
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
 python3 scripts/lookup.py III.1.P369 --lean --all
+python3 scripts/lookup.py 'III.2.(145)' --lean --limit 2
 ```
 
 ## III.1.(120) · Cauchy integral formula and estimates for multi-indices
 
 [多重指数の Cauchy 積分公式と評価 · p. 363](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=381)
+
+For a function holomorphic near a closed polydisc the iterated circle integral gives partial derivatives at interior points. The estimates at the center retain the factorials and individual radii. The results include order zero, dimension zero and commutation of derivatives.
 
 閉多重円板の近傍で正則な関数の反復円周積分。内部の任意の点で偏微分を表し、中心で各半径と階乗を保つ。零次・零次元と微分順序の交換を含む。
 
@@ -43,6 +46,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [実微分の複素化と Wirtinger 連鎖律の正則方向 · p. 367](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=385)
 
+For a composition of real differentiable maps in several variables, the Wirtinger derivative in the holomorphic direction is a sum of two terms. The comparison includes real tangent vectors and preservation of type for holomorphic maps.
+
 実微分可能な多変数写像の合成で、正則方向の偏微分を二項の和として計算。実接ベクトルとの照合、正則写像での型の保存。
 
 <details>
@@ -67,6 +72,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [Wirtinger 連鎖律の反正則方向 · p. 367](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=385)
 
+Under real differentiability the chain rule also accounts for the antiholomorphic derivatives of the conjugate components.
+
 実微分可能性だけを使い、共役成分の反正則偏微分も含めて計算。
 
 <details>
@@ -82,6 +89,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.(123) · Real-time local flow of a holomorphic vector field
 
 [正則ベクトル場の実時間局所流 · p. 368](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=386)
+
+The smooth local flow satisfies the initial condition and the componentwise evolution equation. Interchanging time and initial-value derivatives and using uniqueness for the variational equation establishes holomorphy at each time. Negative time gives the local inverse.
 
 滑らかな局所流の存在、初期条件、成分ごとの発展式、各時刻の正則性と負の時刻による逆写像。時間と初期値の混合微分を交換し、反正則成分の消滅を変分方程式の一意性から導く。
 
@@ -106,6 +115,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [実ヤコビアンと複素ヤコビアン · p. 370](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=388)
 
+For a holomorphic map the real Jacobian determinant equals the squared absolute value of the complex Jacobian determinant. Local biholomorphisms preserve orientation.
+
 正則写像で実微分の行列式は複素微分の行列式の絶対値の二乗。正則局所同型は向きを保つ。
 
 <details>
@@ -124,6 +135,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.(125) · Pullback of forms and currents, bidegrees and differential operators
 
 [双次数と実性、∂・∂̄・dᶜ・ddᶜ と引き戻し · p. 373](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=391)
+
+The results apply to smooth forms under holomorphic maps between arbitrary dimensions, to test forms under biholomorphisms, and to currents under biholomorphisms of equal ambient dimension. Mixed degrees are allowed.
 
 滑らかな形式は任意の次元間の正則写像に対して証明。テスト形式では双正則写像、カレントでは原文どおり同じ周囲次元の双正則写像を使う。一般の混合次数でも可。
 
@@ -173,6 +186,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [(1,1) 形式の係数、階数、慣性指数と閉性 · p. 374](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=392)
 
+The matrix convention linear in the first argument agrees with the exterior algebra and real alternating forms. Changes by general invertible matrices preserve rank and the counts of positive, negative and zero eigenvalues.
+
 第一変数線形の行列、外積代数、実接空間上の交代形式の三表示を照合。一般可逆行列では正・負・零の個数と階数を比較する。
 
 <details>
@@ -206,6 +221,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [非線形正則写像に対する複素 Hessian の変換 · p. 374](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=392)
 
+The composition uses a holomorphic map between arbitrary dimensions and a complex-valued C² function. For a biholomorphic map and a real-valued function the results compare rank, inertia, positivity, semipositivity and vanishing.
+
 任意の次元間で正則写像と実 C² 級複素数値関数の合成を扱う。双正則写像と実数値関数では階数・慣性指数・正値・半正値・零を照合。
 
 <details>
@@ -221,6 +238,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.(128) · Coordinate invariance of the tangent space and the Levi form
 
 [実超曲面の接空間と Levi 形式の座標不変性 · p. 375](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=393)
+
+An invertible matrix compares the orthonormal tangent frames on the two sides. The rank is independent of the defining function. The inertia indices are preserved for consistent choices of side. Levi flatness is compared along the entire set.
 
 両側の任意の正規直交接フレームを一般可逆行列で比較する。別の定義関数を選んでも階数は不変。同じ側の符号規約では慣性指数も不変。集合全体の Levi 平坦性を含む。
 
@@ -246,6 +265,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [局所一様極限・一致の定理・最大値原理・Liouville・Montel · p. 363](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=381)
 
+For a sequence of holomorphic functions uniformly bounded on each compact subset, one subsequence gives locally uniform convergence of the derivatives for every multi-index. A local maximum means a maximum on a neighborhood.
+
 コンパクト集合ごとに一様有界な正則関数列に対し、同一部分列で全ての多重指数の局所一様収束を得る。局所最大の仮定は近傍での最大。
 
 <details>
@@ -264,6 +285,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.P365 · The Fréchet algebra of holomorphic functions and the kernel of ∂̄
 
 [正則関数の Fréchet 代数と ∂̄ の核 · p. 365](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=383)
+
+The compact-open topology is described by countably many supremum seminorms. The space is complete and every closed bounded subset is compact. Expressing smooth (0,1)-forms by their coefficients identifies the kernel of ∂̄ with the ring of sections of the structure sheaf, including agreement of the topologies.
 
 コンパクト収束、可算個の上限半ノルム、完備性、閉有界集合のコンパクト性。滑らかな (0,1) 形式は標準基底での係数の組。∂̄ の核と構造層の関数環を結び、位相の一致を証明。
 
@@ -303,6 +326,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 
 [正則逆関数定理・正則陰関数定理 · p. 369](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=387)
 
+The holomorphic inverse is defined on open neighborhoods. In a product neighborhood the implicit function describes the entire zero set and is unique there. Both constructions allow dimension zero.
+
 正則な逆写像を実際の開近傍で構成。陰関数は直積開近傍の零点集合全体を表し、その領域内で一意。どちらも零次元に対応。
 
 <details>
@@ -324,6 +349,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.P371 · Biholomorphisms, dimension, function algebras and vector fields
 
 [双正則写像・次元・関数環・ベクトル場 · p. 371](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=389)
+
+An isomorphism of tangent spaces gives equality of dimensions for biholomorphic nonempty open sets. The results include the inverse matrix, the induced isomorphism of Fréchet algebras of holomorphic functions, and pushforward of holomorphic vector fields with its inverse.
 
 非空開集合の次元の一致は接空間の線形同型から証明。逆行列、正則関数の Fréchet 代数の同型、正則ベクトル場の押し出しとその逆を含む。
 
@@ -354,6 +381,8 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 ## III.1.P373 · Pullback of currents and invariance of semipositivity
 
 [カレントの引き戻しと半正値性の不変性 · p. 373](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=391)
+
+Pulling back test forms by the inverse map defines the pullback of currents with coefficients in the strong dual of test functions. Both directions of the semipositivity criterion use the variable test matrices and locally finite positive measures of III.1.5.
 
 逆写像でテスト形式を引き戻す原文の式。テスト関数の強双対を係数とする全カレントを扱い、可変試験行列と開集合内で局所有限な正測度による III.1.5 の条件に戻して両方向を証明。
 
@@ -401,5 +430,734 @@ python3 scripts/lookup.py III.1.P369 --lean --all
 - [`ANNS.ChapterIII.Bidegree.pullCoeffs_real`](../ANNS/ChapterIII/PositiveCurrentPull.lean#L64)
 - [`ANNS.ChapterIII.Bidegree.nonnegativeTests_iff`](../ANNS/ChapterIII/PositiveCurrentPull.lean#L46)
 - [`ANNS.ChapterIII.Bidegree.form_positivity_iff`](../ANNS/ChapterIII/PositiveCurrentPull.lean#L80)
+
+</details>
+
+## III.2.(138) · Local models and holomorphic charts
+
+[局所模型と正則チャート · p. 396](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414)
+
+Charts give isomorphisms of locally ringed spaces. Conversely, the isomorphisms give biholomorphic chart transitions. The identification of sections of the local model with Oka sections commutes with restriction.
+
+チャートが局所環付き空間の同型を与えることと、同型からの双正則遷移の導出。局所模型の切断と固定版 Oka の切断の同型は制限と可換。
+
+<details>
+<summary>26 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.ChartModel.chart_iso`](../ANNS/ChapterIII/ChartEmbedding.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.ChartModel.param_open`](../ANNS/ChapterIII/ChartEmbedding.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.ChartModel.param_regular`](../ANNS/ChapterIII/ChartEmbedding.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.modelIso`](../ANNS/ChapterIII/DomainComparison.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domainSections`](../ANNS/ChapterIII/DomainComparison.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domainSections_apply`](../ANNS/ChapterIII/DomainComparison.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domainSections_restrict`](../ANNS/ChapterIII/DomainComparison.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domain`](../ANNS/ChapterIII/LocalComplexModel.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.plain`](../ANNS/ChapterIII/LocalComplexModel.lean#L29)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domain_iff`](../ANNS/ChapterIII/LocalComplexModel.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.domain_map_iff`](../ANNS/ChapterIII/LocalComplexModel.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.toChart`](../ANNS/ChapterIII/ComplexPatch.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.source`](../ANNS/ChapterIII/ComplexPatch.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.target`](../ANNS/ChapterIII/ComplexPatch.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.modeledAt`](../ANNS/ChapterIII/ComplexPatch.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.chart_i`](../ANNS/ChapterIII/ComplexPatch.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.symm_chart`](../ANNS/ChapterIII/ComplexPatch.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.Patch.transition`](../ANNS/ChapterIII/PatchTransition.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.induced`](../ANNS/ChapterIII/PatchTransition.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.induced_admits`](../ANNS/ChapterIII/PatchTransition.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.induced_equivalent`](../ANNS/ChapterIII/PatchTransition.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.Reconstruction.represents_iff`](../ANNS/ChapterIII/PatchDescent.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.Reconstruction.asFunction_bijective`](../ANNS/ChapterIII/PatchDescent.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.change_id`](../ANNS/ChapterIII/ChartOverlap.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.change`](../ANNS/ChapterIII/ChartOverlap.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.coord_analytic`](../ANNS/ChapterIII/ChartOverlap.lean#L49)
+
+</details>
+
+## III.2.(139) · Complexification of the real tangent space and the holomorphic tangent bundle
+
+[実接空間の複素化と正則接束 · p. 399](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=417)
+
+On ℂ ⊗[ℝ] TₓX the two eigenspaces give a direct sum with the expected ranks, natural under differentials of holomorphic maps. The tangent bundle has holomorphic transitions and projection, with a criterion for holomorphic vector fields in terms of coefficients.
+
+実接空間の ℂ ⊗[ℝ] TₓX 上で固有空間の直和、各階数、正則写像の微分との自然性を証明。接束全体では正則な遷移、射影、ベクトル場の係数判定も含む。
+
+<details>
+<summary>33 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.formula_139`](../ANNS/ChapterIII/RealComplexStructure.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.complexStructure`](../ANNS/ChapterIII/RealComplexStructure.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.J_square`](../ANNS/ChapterIII/RealComplexStructure.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.J_coordinates`](../ANNS/ChapterIII/RealComplexStructure.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.smooth_J`](../ANNS/ChapterIII/SmoothComplexStructure.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.frame`](../ANNS/ChapterIII/TangentEigenspaces.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.intertwines`](../ANNS/ChapterIII/TangentEigenspaces.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.splitting`](../ANNS/ChapterIII/TangentEigenspaces.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.rank`](../ANNS/ChapterIII/TangentEigenspaces.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.identification`](../ANNS/ChapterIII/TangentIdentification.lean#L25)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.remark_1_1`](../ANNS/ChapterIII/TangentIdentification.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.real_intersection`](../ANNS/ChapterIII/TangentIdentification.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.partialZ_coordinates`](../ANNS/ChapterIII/TangentIdentification.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.Complexification.natural`](../ANNS/ChapterIII/TangentIdentification.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.derivative`](../ANNS/ChapterIII/NativeComplexDerivative.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.mfderiv_complex`](../ANNS/ChapterIII/NativeComplexDerivative.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.mfderiv_real`](../ANNS/ChapterIII/NativeComplexDerivative.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.tangent10`](../ANNS/ChapterIII/NativeComplexDerivative.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.tangent10_natural`](../ANNS/ChapterIII/NativeComplexDerivative.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.velocity`](../ANNS/ChapterIII/VelocityCharts.lean#L36)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.velocity_good`](../ANNS/ChapterIII/VelocityCharts.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.velocity_matrix`](../ANNS/ChapterIII/VelocityCharts.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.total`](../ANNS/ChapterIII/TangentTrivializations.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.frame`](../ANNS/ChapterIII/TangentTrivializations.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.change`](../ANNS/ChapterIII/TangentTrivializations.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.compatible`](../ANNS/ChapterIII/TangentTrivializations.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.atlas`](../ANNS/ChapterIII/HolomorphicTangent.lean#L31)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.manifold`](../ANNS/ChapterIII/HolomorphicTangent.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.dimension`](../ANNS/ChapterIII/HolomorphicTangent.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.projection`](../ANNS/ChapterIII/HolomorphicTangent.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.forward`](../ANNS/ChapterIII/HolomorphicTangent.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.backward`](../ANNS/ChapterIII/HolomorphicTangent.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.vector_field_iff`](../ANNS/ChapterIII/HolomorphicTangent.lean#L57)
+
+</details>
+
+## III.2.(140) · The fundamental form on tangent vectors and the volume formula
+
+[基本形式の成分と接ベクトル上の評価、体積公式 · p. 401](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=419)
+
+The comparison records the factor 1/2 in the identification of the Wirtinger basis with (139). The metric and g(u,v) = ω(u,Jv) are recovered on the mathlib tangent space. The formula ωⁿ/n! for volume holds without assuming closedness.
+
+Wirtinger の基底と (139) への同一視の係数 1/2 を区別。計量の復元と g(u,v) = ω(u,Jv) は mathlib の接空間上で証明。ωⁿ/n! の公式は閉性を仮定しない。
+
+<details>
+<summary>12 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.formula_140`](../ANNS/ChapterIII/MetricEvaluation.lean#L36)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.change`](../ANNS/ChapterIII/MetricEvaluation.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.volume`](../ANNS/ChapterIII/MetricEvaluation.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.volume_in_frame`](../ANNS/ChapterIII/MetricEvaluation.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.pair`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.complexPair`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.barT`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.wirtinger`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.recover`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.realPair`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.evaluate`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.realPair_eq`](../ANNS/ChapterIII/IntrinsicHermitian.lean#L94)
+
+</details>
+
+## III.2.(141) · Coordinate subspaces and the induced atlas
+
+[座標部分空間と誘導アトラス · p. 401](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=419)
+
+The subspace retains the first m coordinates and sets the remaining r to zero, including m = 0 and r = 0. Coordinate formulas for the inclusion give holomorphic transitions between charts.
+
+先頭 m 個の座標を残し、残り r 個を零にする。m = 0 または r = 0 も含む。包含写像の座標表示とチャート間の正則な遷移を検証。
+
+<details>
+<summary>16 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.formula_141`](../ANNS/ChapterIII/AdaptedSlice.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame`](../ANNS/ChapterIII/AdaptedSlice.lean#L30)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.dimension`](../ANNS/ChapterIII/AdaptedSlice.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.param`](../ANNS/ChapterIII/AdaptedSlice.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.blocks`](../ANNS/ChapterIII/SliceCoordinates.lean#L29)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.first`](../ANNS/ChapterIII/SliceCoordinates.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.last`](../ANNS/ChapterIII/SliceCoordinates.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.incl`](../ANNS/ChapterIII/SliceCoordinates.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.incl_first`](../ANNS/ChapterIII/SliceCoordinates.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.injective`](../ANNS/ChapterIII/SliceCoordinates.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.surjective`](../ANNS/ChapterIII/SliceCoordinates.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.chart`](../ANNS/ChapterIII/SliceChart.lean#L33)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.center`](../ANNS/ChapterIII/SliceChart.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.coord_inclusion`](../ANNS/ChapterIII/SliceChart.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.inclusion`](../ANNS/ChapterIII/SliceChart.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.Slice.Frame.transition`](../ANNS/ChapterIII/SliceChart.lean#L73)
+
+</details>
+
+## III.2.(142) · Changes of local trivialization and holomorphic matrices
+
+[局所自明化の変換と正則行列 · p. 403](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=421)
+
+Entrywise holomorphy, holomorphy of the action on the product and the invertible matrix condition in II.3.103 are compared. Evaluating the transition matrix from the sheaf of sections recovers the original change of fiber coordinates.
+
+各成分の正則性、積上の作用の正則性、II.3.103 の可逆行列条件を比較。切断の層から得た遷移行列の点での値が元のファイバー変換に等しい。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.formula_142`](../ANNS/ChapterIII/BundleTransition.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.transitions_iff`](../ANNS/ChapterIII/BundleTransition.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.matrix_iff`](../ANNS/ChapterIII/BundleMatrix.lean#L42)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.transition_apply`](../ANNS/ChapterIII/BundleActualAtlas.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.regular_cocycle`](../ANNS/ChapterIII/BundleActualAtlas.lean#L84)
+
+</details>
+
+## III.2.(143) · The fiber as a quotient of the stalk of sections
+
+[切断の茎の剰余とファイバーの自然同型 · p. 404](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=422)
+
+The kernel of evaluation is the product of the maximal ideal with the stalk. The induced complex linear isomorphism is natural for sheaf morphisms and linear maps of fibers.
+
+評価の核は極大イデアル倍。剰余からファイバーへの複素線形同型を与え、任意の層の射とファイバーの線形写像の双方で自然性を証明。
+
+<details>
+<summary>6 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143`](../ANNS/ChapterIII/BundleFiber.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_germ`](../ANNS/ChapterIII/BundleFiber.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.residueZero`](../ANNS/ChapterIII/BundleFiber.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.vanish_iff`](../ANNS/ChapterIII/BundleFiber.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_map`](../ANNS/ChapterIII/BundleFiber.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_linear`](../ANNS/ChapterIII/BundleFiber.lean#L76)
+
+</details>
+
+## III.2.(144) · Local coordinates on the blow-up and the blow-down map
+
+[ブローアップの局所座標とブローダウン · p. 407](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=425)
+
+In the chart with pivot i the map has coordinates vⁱ = t and vʲ = tuʲ for j ≠ i. The results give holomorphic chart inverses and identify t = 0 with the zero section.
+
+任意のピボット i で vⁱ=t, vʲ=tuʲ。座標の逆写像と正則性を構成し、t=0 が零切断となることを証明。
+
+<details>
+<summary>24 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.formula_144`](../ANNS/ChapterIII/BlowdownParameters.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param`](../ANNS/ChapterIII/BlowdownParameters.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param_line`](../ANNS/ChapterIII/BlowdownParameters.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param_beta`](../ANNS/ChapterIII/BlowdownParameters.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param_lead`](../ANNS/ChapterIII/BlowdownParameters.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param_rest`](../ANNS/ChapterIII/BlowdownParameters.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.param_regular`](../ANNS/ChapterIII/BlowdownParameters.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.recover`](../ANNS/ChapterIII/BlowdownParameters.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.admitted`](../ANNS/ChapterIII/BlowdownChart.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.readChart`](../ANNS/ChapterIII/BlowdownChart.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.writeChart`](../ANNS/ChapterIII/BlowdownChart.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.blocks_read`](../ANNS/ChapterIII/BlowdownChart.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.good_read`](../ANNS/ChapterIII/BlowdownChart.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.regular_write`](../ANNS/ChapterIII/BlowdownChart.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.coord`](../ANNS/ChapterIII/BlowdownChart.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.pure`](../ANNS/ChapterIII/BlowdownChart.lean#L86)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.normal_coordinate`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.centerFiber`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.normal_zero`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.slice`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.centered`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.hypersurface`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.dimension`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.Tautological.exceptionalIso`](../ANNS/ChapterIII/ExceptionalHypersurface.lean#L75)
+
+</details>
+
+## III.2.(145) · The Dolbeault operator in a holomorphic frame and restriction
+
+[正則局所枠での ∂̄ の成分表示と制限 · p. 409](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=427)
+
+For a holomorphic vector bundle on an open set, coefficients indexed by increasing multi-indices and compatible under chart and frame changes determine smooth forms. The results include gluing, restriction of ∂̄ and its local formula.
+
+任意の開集合の上で実際の正則ベクトル束を指定し、増加多重指数による係数表示と座標・枠の一致条件から滑らかな形式を構成。層の貼り合わせと ∂̄ の制限・座標計算を含む。
+
+<details>
+<summary>83 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_145`](../ANNS/ChapterIII/BundleDolbeault.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar`](../ANNS/ChapterIII/BundleDolbeault.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_change`](../ANNS/ChapterIII/BundleDolbeault.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_restrict`](../ANNS/ChapterIII/BundleDolbeault.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dbar_square`](../ANNS/ChapterIII/BundleDolbeault.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.mini_exercise_2_17_i`](../ANNS/ChapterIII/BundleDolbeault.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dolbeault_square`](../ANNS/ChapterIII/DolbeaultSheaf.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formPresheaf`](../ANNS/ChapterIII/DolbeaultSheaf.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.form_isSheaf`](../ANNS/ChapterIII/DolbeaultSheaf.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formSheaf`](../ANNS/ChapterIII/DolbeaultSheaf.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.dolbeault`](../ANNS/ChapterIII/DolbeaultSheaf.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.dbar_coord`](../ANNS/ChapterIII/ClosedColumns.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.zero_iff`](../ANNS/ChapterIII/ClosedColumns.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.good_point`](../ANNS/ChapterIII/ClosedColumns.lean#L70)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.emptyIndex`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L26)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.empty_unique`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.word_single`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.prepend_anti`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.coordinate_formula`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.coefficient_anti`](../ANNS/ChapterIII/DolbeaultCoefficients.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Inside`](../ANNS/ChapterIII/FormSections.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Columns`](../ANNS/ChapterIII/FormSections.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Matching`](../ANNS/ChapterIII/FormSections.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.ofDegree`](../ANNS/ChapterIII/FormSections.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.smoothForms`](../ANNS/ChapterIII/FormSections.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form`](../ANNS/ChapterIII/FormSections.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.change`](../ANNS/ChapterIII/FormSections.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.degree`](../ANNS/ChapterIII/FormSections.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.ext`](../ANNS/ChapterIII/FormSections.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.restrictForm`](../ANNS/ChapterIII/FormSections.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display`](../ANNS/ChapterIII/FormDisplay.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.display`](../ANNS/ChapterIII/FormDisplay.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.displays_cover`](../ANNS/ChapterIII/FormDisplay.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.dim`](../ANNS/ChapterIII/FormDisplay.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.e`](../ANNS/ChapterIII/FormDisplay.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.domain`](../ANNS/ChapterIII/FormDisplay.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.to_domain`](../ANNS/ChapterIII/FormDisplay.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.from_domain`](../ANNS/ChapterIII/FormDisplay.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.cut`](../ANNS/ChapterIII/FormDisplay.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.cut_le`](../ANNS/ChapterIII/FormDisplay.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.cut_in`](../ANNS/ChapterIII/FormDisplay.lean#L90)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.analytic`](../ANNS/ChapterIII/FormDisplay.lean#L92)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.coords`](../ANNS/ChapterIII/FormEntries.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.substitution`](../ANNS/ChapterIII/FormEntries.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.coefficient`](../ANNS/ChapterIII/FormEntries.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.coefficient_good`](../ANNS/ChapterIII/FormEntries.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.coefficient_formula`](../ANNS/ChapterIII/FormEntries.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.analytic_coeff`](../ANNS/ChapterIII/FormEntries.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.entries`](../ANNS/ChapterIII/FormEntries.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.entries_eq`](../ANNS/ChapterIII/FormEntries.lean#L79)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.hol_entries`](../ANNS/ChapterIII/FormEntries.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.transform`](../ANNS/ChapterIII/FormEntries.lean#L86)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.transform_anti`](../ANNS/ChapterIII/FormEntries.lean#L90)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.atPoint`](../ANNS/ChapterIII/FormTransition.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.ext`](../ANNS/ChapterIII/FormTransition.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.at_transform`](../ANNS/ChapterIII/FormTransition.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.coords_self`](../ANNS/ChapterIII/FormTransition.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.at_cut`](../ANNS/ChapterIII/FormTransition.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point`](../ANNS/ChapterIII/FormEvaluation.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_eq`](../ANNS/ChapterIII/FormEvaluation.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_cut`](../ANNS/ChapterIII/FormEvaluation.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_restrict`](../ANNS/ChapterIII/FormEvaluation.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_degree`](../ANNS/ChapterIII/FormEvaluation.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_ext`](../ANNS/ChapterIII/FormEvaluation.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_change`](../ANNS/ChapterIII/FormOverlap.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_dbar`](../ANNS/ChapterIII/FormOverlap.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_column`](../ANNS/ChapterIII/FormOverlap.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_zero`](../ANNS/ChapterIII/FormOverlap.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_add`](../ANNS/ChapterIII/FormOverlap.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.point_smul`](../ANNS/ChapterIII/FormOverlap.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Values`](../ANNS/ChapterIII/FormAssembly.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SmoothValues`](../ANNS/ChapterIII/FormAssembly.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SmoothValues.cut`](../ANNS/ChapterIII/FormAssembly.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SmoothValues.realize`](../ANNS/ChapterIII/FormAssembly.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SmoothValues.assemble`](../ANNS/ChapterIII/FormAssembly.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.Agrees`](../ANNS/ChapterIII/FormGluing.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.paste`](../ANNS/ChapterIII/FormGluing.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.paste_eq`](../ANNS/ChapterIII/FormGluing.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.paste_smooth`](../ANNS/ChapterIII/FormGluing.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Form.glue`](../ANNS/ChapterIII/FormGluing.lean#L83)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.smooth_coordinate`](../ANNS/ChapterIII/LocalFormSmooth.lean#L23)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.realize_local`](../ANNS/ChapterIII/LocalFormSmooth.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.evaluate_type`](../ANNS/ChapterIII/LocalFormSmooth.lean#L46)
+
+</details>
+
+## III.2.(146) · The square of a connection and the global endomorphism-valued curvature form
+
+[接続の二乗、曲率の変換則と大域的な自己準同型値 2 形式 · p. 411](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=429)
+
+Locally D²u = (dΓ + Γ∧Γ)∧u. Smooth inverses of transition matrices give the transformation law for the connection and conjugation for curvature, compatibly with restriction. The resulting global End(E)-valued 2-form acts by D².
+
+局所式 D²u = (dΓ + Γ∧Γ)∧u を示し、実際の遷移行列の滑らかな逆、接続行列の変換則、曲率の共役変換と制限との可換性を証明。大域的な End(E) 値 2 形式の作用は D の二乗。
+
+<details>
+<summary>34 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.square`](../ANNS/ChapterIII/CurvatureTensor.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.EndForm`](../ANNS/ChapterIII/CurvatureTensor.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.EndForm.restrict`](../ANNS/ChapterIII/CurvatureTensor.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.EndForm.wedge`](../ANNS/ChapterIII/CurvatureTensor.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.EndForm.wedge_degree`](../ANNS/ChapterIII/CurvatureTensor.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.tensor`](../ANNS/ChapterIII/CurvatureTensor.lean#L86)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.tensor_restrict`](../ANNS/ChapterIII/CurvatureTensor.lean#L91)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.formula_146`](../ANNS/ChapterIII/ConnectionExtension.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.D`](../ANNS/ChapterIII/ConnectionExtension.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.D_apply`](../ANNS/ChapterIII/ConnectionExtension.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.restrict_D`](../ANNS/ChapterIII/ConnectionExtension.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.connection`](../ANNS/ChapterIII/ConnectionExtension.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.on_sections`](../ANNS/ChapterIII/ConnectionExtension.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.change_curvature`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.transition_mul`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.transition_unit`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.inverseTransition`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.left_transition`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Display.right_transition`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Connection.change_matrix`](../ANNS/ChapterIII/ConnectionFrameChange.lean#L87)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.curvature`](../ANNS/ChapterIII/LocalConnection.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.formula_146`](../ANNS/ChapterIII/LocalConnection.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.operate`](../ANNS/ChapterIII/LocalConnection.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.operate_apply`](../ANNS/ChapterIII/LocalConnection.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.curvature_apply`](../ANNS/ChapterIII/LocalConnection.lean#L42)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.front`](../ANNS/ChapterIII/LocalConnection.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.curvature_linear`](../ANNS/ChapterIII/LocalConnection.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.graded`](../ANNS/ChapterIII/LocalConnection.lean#L54)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.connection_leibniz`](../ANNS/ChapterIII/LocalConnection.lean#L66)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge.curvature`](../ANNS/ChapterIII/ConnectionGauge.lean#L60)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge`](../ANNS/ChapterIII/ConnectionGauge.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge.explicit`](../ANNS/ChapterIII/ConnectionGauge.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge.operate`](../ANNS/ChapterIII/ConnectionGauge.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.gauge_of_sections`](../ANNS/ChapterIII/ConnectionGauge.lean#L48)
+
+</details>
+
+## III.2.(147) · The Chern connection matrix and ∂ₕ in a holomorphic frame
+
+[正則枠での Chern 接続行列と ∂ₕ · p. 412](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=430)
+
+With the first argument linear, M = Hᵀ is the complex conjugate of H. The matrix is Γₕ = M⁻¹∂M and the operator is ∂ₕu = M⁻¹∂(Mu). The identity Dₕ = ∂ₕ + ∂̄ holds in every bidegree.
+
+第 1 引数を線形とする規約で M = Hᵀ = H の複素共役。Γₕ = M⁻¹∂M と ∂ₕu = M⁻¹∂(Mu)を区別し、Dₕ = ∂ₕ + ∂̄ を任意双次数で示す。
+
+<details>
+<summary>28 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_147_matrix`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_147_D`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_147`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.decomposition`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.change_hol`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.partialH`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.partial_restrict`](../ANNS/ChapterIII/ChernHolomorphicDifferential.lean#L64)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern`](../ANNS/ChapterIII/LocalChernMatrix.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_type`](../ANNS/ChapterIII/LocalChernMatrix.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_equation`](../ANNS/ChapterIII/LocalChernMatrix.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_compatible`](../ANNS/ChapterIII/LocalChernMatrix.lean#L40)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_unique`](../ANNS/ChapterIII/LocalChernMatrix.lean#L45)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.holOp`](../ANNS/ChapterIII/LocalChernMatrix.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.holOp_apply`](../ANNS/ChapterIII/LocalChernMatrix.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.operate_decomp`](../ANNS/ChapterIII/LocalChernMatrix.lean#L56)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.formula_147`](../ANNS/ChapterIII/LocalChernMatrix.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.anti_scalar`](../ANNS/ChapterIII/MetricTransform.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.anti_entries`](../ANNS/ChapterIII/MetricTransform.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.anti_adjoint`](../ANNS/ChapterIII/MetricTransform.lean#L38)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.adj_isUnit`](../ANNS/ChapterIII/MetricTransform.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.op_transform`](../ANNS/ChapterIII/MetricTransform.lean#L51)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_gauge`](../ANNS/ChapterIII/ChernGauge.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.holOp_change`](../ANNS/ChapterIII/ChernGauge.lean#L40)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.holOp_degree`](../ANNS/ChapterIII/HolomorphicPart.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.op_unit`](../ANNS/ChapterIII/HolomorphicPart.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.component_basis`](../ANNS/ChapterIII/HolomorphicPart.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.subtract_anti`](../ANNS/ChapterIII/HolomorphicPart.lean#L49)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.prescribed_iff`](../ANNS/ChapterIII/HolomorphicPart.lean#L53)
+
+</details>
+
+## III.2.(148) · Type (1,1) of the Chern curvature and its Hermitian property on real vectors
+
+[Chern 曲率の (1,1) 型と実接ベクトル上の Hermite 性 · p. 412](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=430)
+
+The curvature of Dₕ is Θₕ = ∂̄Γₕ and ∂ₕ² = 0. The adjoint identity gives a Hermitian fiber endomorphism when iΘₕ is evaluated on real vectors. The result is independent of the presentation and descends to the mathlib real tangent space in pure dimension.
+
+Dₕ² の大域的な係数 Θₕ = ∂̄Γₕ、∂ₕ² = 0、随伴恒等式を証明。iΘₕ を実ベクトルに適用したファイバー自己準同型の Hermite 性と表示の独立性を検証し、純次元では mathlib の実接空間に降ろす。
+
+<details>
+<summary>53 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.partial_square`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_148`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.theta_type`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.square`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.Θ`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.restrict_curvature`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.theta_change`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.mixed`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.skew`](../ANNS/ChapterIII/ChernCurvatureTensor.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.tangent_hermitian`](../ANNS/ChapterIII/TangentCurvature.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.tangent_in_display`](../ANNS/ChapterIII/TangentCurvature.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.center`](../ANNS/ChapterIII/TangentCurvature.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.center_mem`](../ANNS/ChapterIII/TangentCurvature.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.onTangent`](../ANNS/ChapterIII/TangentCurvature.lean#L59)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.holOp_square`](../ANNS/ChapterIII/LocalChernCurvature.lean#L32)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_flat_hol`](../ANNS/ChapterIII/LocalChernCurvature.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.formula_148`](../ANNS/ChapterIII/LocalChernCurvature.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chern_curvature_type`](../ANNS/ChapterIII/LocalChernCurvature.lean#L51)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.formula_148_apply`](../ANNS/ChapterIII/LocalChernCurvature.lean#L56)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.mixed_chern`](../ANNS/ChapterIII/LocalChernCurvature.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.recover11`](../ANNS/ChapterIII/RealizeBidegree.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.real_omega`](../ANNS/ChapterIII/RealizeBidegree.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.realize11_bar`](../ANNS/ChapterIII/RealizeBidegree.lean#L56)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalTwo`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L40)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix_apply`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L45)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalTwo_bar`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalTwo_scalar`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L54)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix_adj`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix_left`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L65)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix_right`](../ANNS/ChapterIII/EvaluateEndomorphism.lean#L71)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.skew_evaluation`](../ANNS/ChapterIII/EvaluatedAdjoint.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.times_I_hermitian`](../ANNS/ChapterIII/EvaluatedAdjoint.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.hermitian_vectors`](../ANNS/ChapterIII/EvaluatedAdjoint.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.imaginary`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.imaginary_adj`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.endomorphism`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.endomorphism_apply`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.on_frame`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.curvature_hermitian`](../ANNS/ChapterIII/CurvatureOnVectors.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atMatrix`](../ANNS/ChapterIII/FiberCurvature.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber`](../ANNS/ChapterIII/FiberCurvature.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_apply`](../ANNS/ChapterIII/FiberCurvature.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_hermitian`](../ANNS/ChapterIII/FiberCurvature.lean#L62)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalTwo_pull`](../ANNS/ChapterIII/EvaluateTwoPull.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.evalMatrix_pull`](../ANNS/ChapterIII/EvaluateTwoPull.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.velocity`](../ANNS/ChapterIII/EvaluatedCocycle.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.transferMatrix`](../ANNS/ChapterIII/EvaluatedCocycle.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.change_point`](../ANNS/ChapterIII/EvaluatedCocycle.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.evaluated_change`](../ANNS/ChapterIII/EvaluatedCocycle.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_change`](../ANNS/ChapterIII/FiberCocycle.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.velocity_self`](../ANNS/ChapterIII/FiberCocycle.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_overlap`](../ANNS/ChapterIII/FiberCocycle.lean#L72)
+
+</details>
+
+## III.2.(149) · Local weights, the connection and normalized curvature of a line bundle
+
+[直線束の局所重み、接続行列と曲率の規格化 · p. 413](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=431)
+
+For a holomorphic frame eⱼ write aⱼ = |eⱼ|² and φⱼ = −log aⱼ. Then Γₕ = −∂φⱼ, Θₕ = ∂∂̄φⱼ and (i/2π)Θₕ = ddᶜφⱼ. The form iΘₕ is real, closed and globally defined. On each overlap log |gⱼₖ|² is pluriharmonic.
+
+aⱼ = |eⱼ|²、φⱼ = −log aⱼ とし、任意の正則局所枠に対して Γₕ = −∂φⱼ、Θₕ = ∂∂̄φⱼ、(i/2π)Θₕ = ddᶜφⱼ を導いた。iΘₕ は大域的な実閉 (1,1) 形式であり、重なりの log |gⱼₖ|² は多重調和。
+
+<details>
+<summary>37 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149_gamma`](../ANNS/ChapterIII/LineCurvature.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149_I`](../ANNS/ChapterIII/LineCurvature.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149`](../ANNS/ChapterIII/LineCurvature.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.localWeight`](../ANNS/ChapterIII/LineCurvature.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta`](../ANNS/ChapterIII/LineCurvature.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_eq`](../ANNS/ChapterIII/LineCurvature.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_type`](../ANNS/ChapterIII/LineCurvature.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_partial`](../ANNS/ChapterIII/LineCurvature.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.weight_change`](../ANNS/ChapterIII/LineWeight.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.weight`](../ANNS/ChapterIII/LineWeight.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.smooth_lengthSq`](../ANNS/ChapterIII/LineWeight.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.smooth_weight`](../ANNS/ChapterIII/LineWeight.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.φ`](../ANNS/ChapterIII/LineWeight.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.phi_apply`](../ANNS/ChapterIII/LineWeight.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.phi_real`](../ANNS/ChapterIII/LineWeight.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.exponential`](../ANNS/ChapterIII/LineWeight.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.line_unit`](../ANNS/ChapterIII/LineWeight.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_change`](../ANNS/ChapterIII/LinePatching.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_closed`](../ANNS/ChapterIII/LinePatching.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_real`](../ANNS/ChapterIII/LinePatching.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_bar`](../ANNS/ChapterIII/LinePatching.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.curvatureForm`](../ANNS/ChapterIII/LinePatching.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_harmonic`](../ANNS/ChapterIII/WeightOverlap.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition`](../ANNS/ChapterIII/WeightOverlap.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_apply`](../ANNS/ChapterIII/WeightOverlap.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_independent`](../ANNS/ChapterIII/WeightOverlap.lean#L65)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.direction_exp`](../ANNS/ChapterIII/ScalarExponential.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.partial_exp`](../ANNS/ChapterIII/ScalarExponential.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.form_exp`](../ANNS/ChapterIII/ScalarExponential.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq_change`](../ANNS/ChapterIII/LineNorm.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.frame_ne`](../ANNS/ChapterIII/LineNorm.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.frame_span`](../ANNS/ChapterIII/LineNorm.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq`](../ANNS/ChapterIII/LineNorm.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq_coe`](../ANNS/ChapterIII/LineNorm.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq_pos`](../ANNS/ChapterIII/LineNorm.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.pair_line`](../ANNS/ChapterIII/LineNorm.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.coeff_ne`](../ANNS/ChapterIII/LineNorm.lean#L88)
+
+</details>
+
+## III.2.(150) · Changing the metric and a global real primitive for the difference in curvature
+
+[計量を変えたときの曲率の差と大域的な実原始形式 · p. 413](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=431)
+
+If h′ = exp(−ψ)h, the identity (i/2π)(Θₕ′ − Θₕ) = ddᶜψ holds on every open set. The real one-form dᶜψ is a global primitive.
+
+各開集合で (i/2π)(Θₕ′ − Θₕ) = ddᶜψ を示し、大域的な実 1 形式 dᶜψ を構成。
+
+<details>
+<summary>13 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_150`](../ANNS/ChapterIII/LineDdc.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.dcPsi_real`](../ANNS/ChapterIII/LineDdc.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psiForm`](../ANNS/ChapterIII/LineDdc.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psiForm_val`](../ANNS/ChapterIII/LineDdc.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.dcPsi`](../ANNS/ChapterIII/LineDdc.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.chernReal_apply`](../ANNS/ChapterIII/LineClosed.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realPrimitive_formula`](../ANNS/ChapterIII/LineClosed.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.chernReal`](../ANNS/ChapterIII/LineClosed.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.realPrimitive`](../ANNS/ChapterIII/LineClosed.lean#L64)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chernScale`](../ANNS/ChapterIII/RealChernForm.lean#L32)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.chernScale_conj`](../ANNS/ChapterIII/RealChernForm.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.normalized_real`](../ANNS/ChapterIII/RealChernForm.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.WithFrame.Connection.dc_total`](../ANNS/ChapterIII/RealChernForm.lean#L42)
+
+</details>
+
+## III.2.(151) · Length of the coordinate frame and the complex Hessian
+
+[座標フレームの長さと複素 Hessian · p. 414](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=432)
+
+In the coordinate frame on the tangent bundle write a = |∂/∂z|². The connection and exterior algebra descriptions give iΘₕ = −i∂∂̄ log a, ωₕ = ia dz∧d z̄ and gₕ = 2a(dx²+dy²).
+
+接束の座標フレームを座標微分で同定した。a = |∂/∂z|² に対して iΘₕ = −i∂∂̄ log a、ωₕ = ia dz∧d z̄、gₕ = 2a(dx²+dy²) を、束の接続と外積代数で比較する。
+
+<details>
+<summary>23 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_151`](../ANNS/ChapterIII/LineHessian.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.curvature_of_weight`](../ANNS/ChapterIII/LineHessian.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logLength`](../ANNS/ChapterIII/LineHessian.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logLength_eq`](../ANNS/ChapterIII/LineHessian.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.curvature_hessian`](../ANNS/ChapterIII/LineHessian.lean#L71)
+- [`ANNS.ChapterIII.FubiniStudy.g_matrixOne`](../ANNS/ChapterIII/CurveFundamental.lean#L34)
+- [`ANNS.ChapterIII.FubiniStudy.h_matrixOne`](../ANNS/ChapterIII/CurveFundamental.lean#L28)
+- [`ANNS.ChapterIII.FubiniStudy.pp_matrixOne`](../ANNS/ChapterIII/CurveFundamental.lean#L41)
+- [`ANNS.ChapterIII.FubiniStudy.omegaCoeff`](../ANNS/ChapterIII/CurveFundamental.lean#L47)
+- [`ANNS.ChapterIII.FubiniStudy.omegaCoeff_eq`](../ANNS/ChapterIII/CurveFundamental.lean#L50)
+- [`ANNS.ChapterIII.FubiniStudy.thetaCoeff`](../ANNS/ChapterIII/CurveFundamental.lean#L53)
+- [`ANNS.ChapterIII.FubiniStudy.thetaCoeff_eq`](../ANNS/ChapterIII/CurveFundamental.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.curve_basis`](../ANNS/ChapterIII/CurveDisplay.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.curveDisplay`](../ANNS/ChapterIII/CurveDisplay.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.curve_base`](../ANNS/ChapterIII/CurveDisplay.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.curve_domain`](../ANNS/ChapterIII/CurveDisplay.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.curve_coeff`](../ANNS/ChapterIII/CurveDisplay.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.curvature_eq`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.localMatrix`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.matrix_eq`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.real_metric`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.fundamental`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.curvatureAt`](../ANNS/ChapterIII/CurveNormEvaluation.lean#L64)
+
+</details>
+
+## III.2.(152) · Fubini–Study curvature, potential and area on the projective line
+
+[Fubini–Study 計量の曲率、ポテンシャルと面積積分 · p. 414](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=432)
+
+In the two standard charts, ∂/∂w = −z² ∂/∂z on the overlap and a = 1/(2π(1+|z|²)²) in the z-chart. The calculations include ω_FS = ddᶜ log(1+|z|²), the coefficients of iΘ_FS, the complex orientation, the omitted point of measure zero, inversion and integration in polar coordinates.
+
+標準アトラスの両チャートで ∂/∂w = −z² ∂/∂z と a = 1/(2π(1+|z|²)²) を確認。ωFS = ddᶜ log(1+|z|²) および iΘFS の係数を計算し、複素向き、除外点の零測度性、反転による変数変換、極座標積分を示した。
+
+<details>
+<summary>78 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.eq_ddc`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.fs_curvature`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.tangentChart`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.omega`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.chern`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L42)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.omega_eq`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.ratio`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.chern_eq`](../ANNS/ChapterIII/ProjectiveLineCurvature.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.fs_value`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.reciprocal_coeff`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.tangent`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.fsCover`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L42)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.fs`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.full_target`](../ANNS/ChapterIII/ProjectiveLineMetric.lean#L61)
+- [`ANNS.ChapterIII.FubiniStudy.logSection`](../ANNS/ChapterIII/CurvePotential.lean#L27)
+- [`ANNS.ChapterIII.FubiniStudy.logSection_eq`](../ANNS/ChapterIII/CurvePotential.lean#L31)
+- [`ANNS.ChapterIII.FubiniStudy.ddc_logSection`](../ANNS/ChapterIII/CurvePotential.lean#L36)
+- [`ANNS.ChapterIII.FubiniStudy.curvature_one`](../ANNS/ChapterIII/CurvePotential.lean#L43)
+- [`ANNS.ChapterIII.FubiniStudy.ddc_curve`](../ANNS/ChapterIII/CurvePotential.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.tangent_change`](../ANNS/ChapterIII/ReciprocalTangent.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.recip_derivative`](../ANNS/ChapterIII/ReciprocalTangent.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.axis_velocity`](../ANNS/ChapterIII/ReciprocalTangent.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.patch`](../ANNS/ChapterIII/ReciprocalCharts.lean#L33)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.recip`](../ANNS/ChapterIII/ReciprocalCharts.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.other_index`](../ANNS/ChapterIII/ReciprocalCharts.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.other_entry`](../ANNS/ChapterIII/ReciprocalCharts.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.other_source`](../ANNS/ChapterIII/ReciprocalCharts.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.reciprocal`](../ANNS/ChapterIII/ReciprocalCharts.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.overlap_ne`](../ANNS/ChapterIII/ReciprocalCharts.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.overlap_coord`](../ANNS/ChapterIII/ReciprocalCharts.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.Space`](../ANNS/ChapterIII/PivotAxis.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.basis`](../ANNS/ChapterIII/PivotAxis.lean#L36)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.pureStd`](../ANNS/ChapterIII/PivotAxis.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.normalizedVec`](../ANNS/ChapterIII/PivotAxis.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.vector_at`](../ANNS/ChapterIII/PivotAxis.lean#L42)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.vector_away`](../ANNS/ChapterIII/PivotAxis.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.vector_sq`](../ANNS/ChapterIII/PivotAxis.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.axis`](../ANNS/ChapterIII/PivotAxis.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.axis_vector`](../ANNS/ChapterIII/PivotAxis.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.axis_window`](../ANNS/ChapterIII/PivotAxis.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.axis_chart`](../ANNS/ChapterIII/PivotAxis.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_eq`](../ANNS/ChapterIII/ProjectiveArea.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.ChartField`](../ANNS/ChapterIII/ProjectiveArea.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.Consistent`](../ANNS/ChapterIII/ProjectiveArea.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.chartIntegral`](../ANNS/ChapterIII/ProjectiveArea.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral`](../ANNS/ChapterIII/ProjectiveArea.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integral_restrict`](../ANNS/ChapterIII/ProjectiveArea.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.area_omega`](../ANNS/ChapterIII/ProjectiveArea.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.area_chern`](../ANNS/ChapterIII/ProjectiveArea.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.compatible_omega`](../ANNS/ChapterIII/ProjectiveArea.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.compatible_chern`](../ANNS/ChapterIII/ProjectiveArea.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.source_cover`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.omitted`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.affinePoint`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.affine_chart`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.missed_null`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.other_point`](../ANNS/ChapterIII/ProjectiveInfinity.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.oriented`](../ANNS/ChapterIII/OrientedPlane.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.area`](../ANNS/ChapterIII/OrientedPlane.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.area_eq`](../ANNS/ChapterIII/OrientedPlane.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.area_volume`](../ANNS/ChapterIII/OrientedPlane.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.chartDensity`](../ANNS/ChapterIII/OrientedPlane.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.chartDensity_fs`](../ANNS/ChapterIII/OrientedPlane.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.plane_fs`](../ANNS/ChapterIII/OrientedPlane.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.integrable_fs`](../ANNS/ChapterIII/OrientedPlane.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.punctured`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L36)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.full`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.inversion_image`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.inversion_jacobian`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.inversion_diff`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.inversion_integral`](../ANNS/ChapterIII/ReciprocalIntegral.lean#L61)
+- [`ANNS.ChapterIII.FubiniStudy.plane_mass`](../ANNS/ChapterIII/PlaneMass.lean#L50)
+- [`ANNS.ChapterIII.FubiniStudy.density`](../ANNS/ChapterIII/PlaneMass.lean#L31)
+- [`ANNS.ChapterIII.FubiniStudy.radial_integral`](../ANNS/ChapterIII/PlaneMass.lean#L33)
+- [`ANNS.ChapterIII.FubiniStudy.formula_152`](../ANNS/ChapterIII/ThreeCoefficients.lean#L41)
+- [`ANNS.ChapterIII.FubiniStudy.scale`](../ANNS/ChapterIII/ThreeCoefficients.lean#L26)
+- [`ANNS.ChapterIII.FubiniStudy.scale_pos`](../ANNS/ChapterIII/ThreeCoefficients.lean#L28)
+- [`ANNS.ChapterIII.FubiniStudy.fs_coeff`](../ANNS/ChapterIII/ThreeCoefficients.lean#L30)
+
+</details>
+
+## III.2.(153) · Sign and normalization of the Poincaré metric on the unit disc
+
+[単位円板の Poincaré 計量の符号と定数 · p. 414](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=432)
+
+For the real metric with coefficient 4/(1−|z|²)² on the disc, the coefficient of iΘ is −2/(1−|z|²)². On the plane a = 1/2 gives zero curvature.
+
+単位円板上の実計量の係数が 4/(1−|z|²)² のとき iΘ の係数は −2/(1−|z|²)²。平面上では a = 1/2 から曲率が消える。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.FubiniStudy.formula_153`](../ANNS/ChapterIII/ThreeCoefficients.lean#L49)
+- [`ANNS.ChapterIII.FubiniStudy.flat_coeff`](../ANNS/ChapterIII/ThreeCoefficients.lean#L34)
+- [`ANNS.ChapterIII.FubiniStudy.poincare_coeff`](../ANNS/ChapterIII/ThreeCoefficients.lean#L37)
+- [`ANNS.ChapterIII.FubiniStudy.flat`](../ANNS/ChapterIII/ThreeCoefficients.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_iii`](../ANNS/ChapterIII/PlaneAndDiskFormula.lean#L46)
+
+</details>
+
+## III.2.(395) · The Fubini–Study curvature matrix and a lower bound
+
+[Fubini–Study 曲率の成分表示と下界 · p. 900](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=918)
+
+The complex Hessian of ϕ = log(1+|z|²) gives the lower bound |ξ|²/(1+|z|²)² for the Hermitian form of iΘ and the normalization (i/2π)Θ = ddᶜϕ.
+
+ϕ = log(1+|z|²) の複素 Hessian を計算。iΘ の Hermite 形式を |ξ|²/(1+|z|²)² で下から評価し、(i/2π)Θ = ddᶜϕ と照合した。
+
+<details>
+<summary>15 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.formula_395`](../ANNS/ChapterIII/QuotientCurvature.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.normalized_ddc`](../ANNS/ChapterIII/QuotientCurvature.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.weight`](../ANNS/ChapterIII/QuotientCurvature.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.iTheta`](../ANNS/ChapterIII/QuotientCurvature.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.positive`](../ANNS/ChapterIII/QuotientCurvature.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.normalized`](../ANNS/ChapterIII/QuotientCurvature.lean#L61)
+- [`ANNS.ChapterIII.FubiniStudy.fs_entry`](../ANNS/ChapterIII/CurvatureMatrix.lean#L29)
+- [`ANNS.ChapterIII.FubiniStudy.fs_h`](../ANNS/ChapterIII/CurvatureMatrix.lean#L55)
+- [`ANNS.ChapterIII.FubiniStudy.rank_one`](../ANNS/ChapterIII/CurvatureMatrix.lean#L35)
+- [`ANNS.ChapterIII.FubiniStudy.rank_one_product`](../ANNS/ChapterIII/CurvatureMatrix.lean#L43)
+- [`ANNS.ChapterIII.FubiniStudy.lower_estimate`](../ANNS/ChapterIII/CurvaturePositive.lean#L27)
+- [`ANNS.ChapterIII.FubiniStudy.fs_hermitian`](../ANNS/ChapterIII/CurvaturePositive.lean#L40)
+- [`ANNS.ChapterIII.FubiniStudy.fs_posDef`](../ANNS/ChapterIII/CurvaturePositive.lean#L47)
+- [`ANNS.ChapterIII.FubiniStudy.fs_pos`](../ANNS/ChapterIII/CurvaturePositive.lean#L36)
+- [`ANNS.ChapterIII.FubiniStudy.fs_positive`](../ANNS/ChapterIII/CurvaturePositive.lean#L58)
 
 </details>
