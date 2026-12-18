@@ -1,0 +1,207 @@
+{
+  "version": "0.60.0",
+  "verified_on": "2026-12-18",
+  "parent": "74277f08f926008b2a9e01b71826a7764e7a5c32",
+  "base_tree": "b77350b2e117dfdfff0ef0253a84c7224bf576ae",
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "dependencies": {
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "plausible": "0d8633efc105d6b15b59a8103614ae0291ee8827",
+    "LeanSearchClient": "146200e1ecbf7397e361475b5c0905adc5fe0670",
+    "importGraph": "cf947504529b8e2ee114e852133d13e4ac923e9b",
+    "proofwidgets": "197b8bdfd8bbfea6dff6ac04170a710b231c3aaa",
+    "aesop": "637fdbb8689a3387a82568b07355231f892144d7",
+    "Qq": "ad0c9f87cfe7b41b93446472004724a1646a22f4",
+    "batteries": "87486d547af639cb39c01f0d2f8025aa47d7dde1",
+    "Cli": "c830de39b67d5d447d854a4e390fff9bb0a9c897"
+  },
+  "type": "incremental",
+  "library_modules": 9559,
+  "oka_version": "0.900.0",
+  "oka_archive_sha256": "a6084627e4695cd70f9608d445deb0bef22d7ce7ca782dfd6b12c1ba8fa2a884",
+  "oka_manifest_sha256": "ada4e63a1ef3fb0108043a4a1a7dd3fa1becdd96a5aae7e35f80ce274aac84ea",
+  "source_snapshot": "lines-1",
+  "source_archive_sha256": "a8f76f469dfc0d209f204d5c803bd0b9695fe46156958e87a4fba06735ab1aab",
+  "oka_dependency_files": 984,
+  "reused": {
+    "prior_anns_including_root": 5784,
+    "prior_oka": 3471,
+    "snapshot_oka": 303
+  },
+  "compiled_roots": [
+    "Oka.lean"
+  ],
+  "checks": [
+    "Verification/AxiomAudit.lean",
+    "Examples/OkaCartan.lean",
+    "Examples/OkaBaseChange.lean",
+    "Examples/OkaGrauert.lean",
+    "Examples/RiemannFinite.lean",
+    "Verification/OkaSelected.lean",
+    "Examples/OkaGeneric.lean"
+  ],
+  "sha256": {
+    "Oka.lean": "dd2a90ff7b5a1d5791654bd56692d1090365509e3518e4df08bf5e595753f126",
+    "Verification/AxiomAudit.lean": "3ee69a2313bd5b6234e840ed4b21c8dccb5b152e197cf7d40fa76ec652619a2f",
+    "Examples/OkaCartan.lean": "0bc810c2055a39c1b1f5ef91ee4c6105630b84c95d5e3d6abefa5d4cebf46ba8",
+    "Examples/OkaBaseChange.lean": "b78ad15fdbd32be68405ebccc8f2101e08fe0d5482f9721f5c3c5a301f7e3260",
+    "Examples/OkaGrauert.lean": "8d892aea32d6e682434ecec5a1d54451457cc46f059971a27da65126456bef37",
+    "Examples/RiemannFinite.lean": "70b44c38ca0e12bef0b531a67122808ce73b523deb18b84ce6be9a170e040155",
+    "Verification/OkaSelected.lean": "39a8c20c423e18c50f0ffef975d142d5024c0af61a82202b0f1ab76ff737930a",
+    "Examples/OkaGeneric.lean": "a0a666907b89027f8052488613a17f67655290056fb8833fae6ed0ef5747b57d"
+  },
+  "log_sha256": {
+    "oka/Lake-check.txt": "d25ad5df5fda7bbccde3c158b5eb3058e85b5790b714914fe068eaa625c989b2",
+    "oka/Offline-check.txt": "b88920253d282e5f9673fca4a73d3a8eed2c18a4abd7932925cef4cdda3dee11",
+    "oka/sources.sha256": "ada4e63a1ef3fb0108043a4a1a7dd3fa1becdd96a5aae7e35f80ce274aac84ea",
+    "logs/AxiomAudit.log": "a68bf662c1f61f021a14f86273908ade4c2a3dd128869a36127bfcaeeb7b6cc6",
+    "logs/OkaCartan.log": "d17f7a269a795762e192e5e7d73cd185d5a3bc3bc78e263eab316baab1a55af2",
+    "logs/OkaBaseChange.log": "e2e04f0dd20387402bd3057e8e513e0a98fc68f6bbfa986d683e3b0cce03141a",
+    "logs/OkaGrauert.log": "88371a2c0ec20488f5a76939ce03bcdcddab6e7c9df733b8ba51ba6a8a538b5c",
+    "logs/RiemannFinite.log": "2210cb9fca581c5af99783401ab7453ba2c1d573e2af1e9e94ca7b97adfde910",
+    "logs/OkaSelected.log": "04efa1fc2d3439cab80c93cf04c5f282ddb61570f67b51f505026ce09553f50d",
+    "logs/OkaGeneric.log": "abc1eb305410a6a75721b57baee1fb5a43016fe6d02a2e5b3b379006a8f5de7d",
+    "logs/Readme.lean": "da2cde50a9397c78a9eb369d3215f8906cd4465659725e8bcc1ea6406fc60e57",
+    "logs/Readme.log": "61963829f66134358eee8126da55bcda0c1e08ca67544141a699a46c55db6af4",
+    "metadata.log": "a8bab62cd3cd1861b991307972cd89f26443c2e309ae54dc3a4ced66f0703cc6"
+  },
+  "axiom_audit": {
+    "ANNS": 77590,
+    "Oka": 28884,
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "additional_axioms": 0
+  },
+  "explicit_inputs": [
+    {
+      "id": "real-analytic-triangulation",
+      "name": "Triangulation adapted to real analytic zero sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "Lo1",
+        "author": "S. Lojasiewicz",
+        "title": "Triangulation of semi-analytic sets",
+        "year": 1964,
+        "statement": "§3, Theorem 2, p. 464, specialized to real analytic zero sets"
+      },
+      "anns_locations": [
+        "III.2.55, p. 431",
+        "Applications to analytic subsets in III.2.56, pp. 431–432"
+      ],
+      "formal_scope": "For a finite family of real analytic zero sets in a Hausdorff second-countable space with a real analytic atlas of fixed dimension, assume a triangulation in which each set is a union of open simplices.",
+      "used_by": [
+        "III.2.55"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair"
+      ],
+      "note": "The primary statement remark_2_56 starts with a compatible triangulation. The two analytic applications listed here use RealTriangulation."
+    },
+    {
+      "id": "local-principal-resolution",
+      "name": "Local resolution of a principal ideal",
+      "formal_declaration": "ANNS.ChapterIII.Gradient.PrincipalResolution",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10 in arXiv:alg-geom/9508005v2, local principal case"
+      },
+      "anns_locations": [
+        "III.2.57 and formula (164), p. 432",
+        "Local principal case of III.2.71"
+      ],
+      "formal_scope": "In the given dimension, assume a proper map onto a neighborhood away from the zero set for each nonzero holomorphic germ vanishing at the center, with the normal form required by ResolvedAt over the central fiber. The hypothesis contains no derivative estimates.",
+      "used_by": [
+        "III.2.57"
+      ],
+      "supplemental_ids": [
+        "III.2.(164)"
+      ],
+      "note": "The dimension-at-most-one case and noncritical points need no external input. GradientBridge.principal_resolution deduces PrincipalResolution from PrincipalizationInput in III.2.71.",
+      "alternative_input": {
+        "id": "local-principalization",
+        "via": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution"
+      }
+    },
+    {
+      "id": "local-principalization",
+      "name": "Local principalization of coherent ideals near compact sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10, as cited in III.2.71"
+      },
+      "anns_locations": [
+        "III.2.71, pp. 441–442",
+        "Alternative proof of III.2.57 and (164), p. 432"
+      ],
+      "formal_scope": "Assume PrincipalizationInput for a coherent ideal nonzero on each connected component. Near any compact set it supplies a finite sequence of blowups with smooth closed centers, an invertible extended ideal and a simple normal crossings inverse image of the support.",
+      "used_by": [
+        "III.2.71"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "Formula (168) takes an existing log resolution as its argument. For a compact singular locus in a noncompact space, the stronger PrincipalizationWithGluing also supplies the global construction when the support lies in the compact set."
+    },
+    {
+      "id": "desingularization-tower",
+      "name": "A desingularization tower for reduced complex spaces",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Theorem 1.6, as cited in III.2.72"
+      },
+      "anns_locations": [
+        "III.2.72, p. 442"
+      ],
+      "formal_scope": "For each reduced complex space, assume a complex manifold mapping to it with a locally finite tower of blowups over the singular locus, as specified by Tower.",
+      "used_by": [
+        "III.2.72"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
+    }
+  ],
+  "search": {
+    "numbered": 490,
+    "supplements": [
+      "Riemann"
+    ],
+    "selected_oka": 18,
+    "entries": 509,
+    "targets": 30305,
+    "conditional": [
+      "III.2.55",
+      "III.2.57",
+      "III.2.71",
+      "III.2.72"
+    ]
+  },
+  "full_rebuild": false,
+  "full_kernel_replay": false
+}

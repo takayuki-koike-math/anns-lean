@@ -2,11 +2,9 @@
 
 The [numbered catalog](THEOREM_INDEX.md) records the status of each entry in Chapters I–III of ANNS v1.2. The [summary](coverage-summary.json) gives the counts for this snapshot. Earlier progress reports describe the state of the library at the time of writing.
 
-## Version 0.59.0
+## Version 0.60.0
 
-Seven entries on [divisors and resolution](CHAPTER_III.md) bring the numbered total to 490. The [offline finder](search.html) lists 504 results, including the Riemann supplement and 13 selected Oka results.
-
-[Oka 0.750.0](OKA.md) added 243 modules in v0.58.0. The [bilingual selection](OKA_INDEX.md) and offline finder cover 13 results, including top-degree base change and interpolation. The original Oka imports are unchanged.
+The [offline finder](search.html) lists 490 numbered entries, the Riemann surface supplement and [18 Oka results](OKA_INDEX.md). [Oka 0.900.0](OKA.md) adds 303 modules on generic base change, stratification and related topics. The original Oka imports are unchanged.
 
 The [triangulation theorem for compact Riemann surfaces](RIEMANN.md) and the [finite good cover example](../Examples/RiemannFinite.lean) were added in v0.57.0. The bilingual search index lists the theorem as a supplement. The general triangulation input in III.2.55 remains open.
 

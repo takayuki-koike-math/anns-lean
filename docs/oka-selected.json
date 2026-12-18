@@ -323,5 +323,130 @@
     "mathlib_basis": [],
     "external_inputs": [],
     "remaining": ""
+  },
+  {
+    "id": "Oka.GenericCohomologyTheorem",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Generic base change in every degree",
+    "ja": "稠密開集合上の全次数の底変換",
+    "title": "Generic base change in every degree 稠密開集合上の全次数の底変換",
+    "scope": "Let f be proper on the support of a coherent sheaf M and let the base be reduced. There is an analytic subset E with dense complement U. Over U, M is flat over the base and all higher direct images are locally free. Every analytic base change into this open set gives isomorphisms in all degrees.",
+    "scope_ja": "底が被約で、連接層 M の台上で f が固有とします。ある解析的部分集合を除いた稠密開集合上で、M は底上平坦となり、各高次順像は局所自由です。この開集合への任意の解析的底変換で全次数の比較射が同型になります。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic",
+        "module": "Oka.GenericCohomologyTheorem",
+        "line": 47,
+        "file": "Oka/GenericCohomologyTheorem.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.GenericCohomologyPieces",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Grauert stratification by connected smooth strata",
+    "ja": "連結な正則層片への Grauert 層別化",
+    "title": "Grauert stratification by connected smooth strata 連結な正則層片への Grauert 層別化",
+    "scope": "Let f be proper on the support of a coherent sheaf M. The base may be nonreduced. It admits a stratification by connected smooth pieces satisfying the frontier condition. On each piece the fibre cohomology dimensions are constant and the pulled-back family satisfies OnBase.",
+    "scope_ja": "連接層 M の台上で f が固有とします。底は非被約でもよく、境界条件を満たす連結な正則層片に分割できます。各層片上でファイバーのコホモロジー次元は各次数で一定になり、引き戻した族は OnBase を満たします。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.Generic.strata"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.Generic.strata",
+        "module": "Oka.GenericCohomologyPieces",
+        "line": 36,
+        "file": "Oka/GenericCohomologyPieces.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.GenericCohomologyLayers",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Further base change on a stratum",
+    "ja": "各層片への引き戻し後の底変換",
+    "title": "Further base change on a stratum 各層片への引き戻し後の底変換",
+    "scope": "Assume M is coherent, f is proper on its support and the pullback along i satisfies OnBase at every point. The pulled-back coefficient sheaf is flat over the new base. Its higher direct images are locally free and commute with all further analytic base changes. The initial comparison along i need not be an isomorphism.",
+    "scope_ja": "連接層 M の台上で f が固有であり、i による引き戻しが各点で OnBase を満たすとします。引き戻した係数層は新しい底上で平坦となり、その高次順像は局所自由で、任意のさらなる解析的底変換と可換です。最初の i に沿う比較射の同型性は結論に含みません。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base",
+        "module": "Oka.GenericCohomologyLayers",
+        "line": 34,
+        "file": "Oka/GenericCohomologyLayers.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.RelativeFlatnessTheorem",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Analyticity of the relative nonflat locus",
+    "ja": "相対非平坦点集合の解析性",
+    "title": "Analyticity of the relative nonflat locus 相対非平坦点集合の解析性",
+    "scope": "For any holomorphic map f from X to Y and coherent sheaf M on X, the points where the stalk of M fails to be flat over the local ring at the image form an analytic subset of X. No properness is required.",
+    "scope_ja": "任意の正則写像 f と始域上の連接層 M に対し、M の茎が像の点の局所環上で平坦でない点全体は始域の解析的部分集合です。固有性は仮定しません。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.RelativeFlatness.analytic"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.RelativeFlatness.analytic",
+        "module": "Oka.RelativeFlatnessTheorem",
+        "line": 33,
+        "file": "Oka/RelativeFlatnessTheorem.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.SmoothLocusSingular",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Analyticity of the singular locus",
+    "ja": "特異点集合の解析性",
+    "title": "Analyticity of the singular locus 特異点集合の解析性",
+    "scope": "For a complex analytic space X, the points at which the local ring is not regular form an analytic subset. X may be nonreduced and its irreducible components may have different dimensions.",
+    "scope_ja": "複素解析空間 X で局所環が正則でない点全体は解析的部分集合です。X は非被約でもよく、既約成分ごとに次元が異なる場合も含みます。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.SmoothLocus.analytic"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.SmoothLocus.analytic",
+        "module": "Oka.SmoothLocusSingular",
+        "line": 35,
+        "file": "Oka/SmoothLocusSingular.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
   }
 ]

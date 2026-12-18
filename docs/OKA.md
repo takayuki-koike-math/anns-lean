@@ -1,6 +1,6 @@
 # Oka–Cartan and coherence in Lean
 
-[日本語](OKA.ja.md) · [Cartan examples](../Examples/OkaCartan.lean) · [Grauert examples](../Examples/OkaGrauert.lean) · [Base change and interpolation](../Examples/OkaBaseChange.lean) · [13 selected results](OKA_INDEX.md) · [Source hashes](OKA_SOURCES.json)
+[日本語](OKA.ja.md) · [Cartan examples](../Examples/OkaCartan.lean) · [Grauert examples](../Examples/OkaGrauert.lean) · [Base change in all degrees](../Examples/OkaGeneric.lean) · [Top degree and interpolation](../Examples/OkaBaseChange.lean) · [18 selected results](OKA_INDEX.md) · [Source hashes](OKA_SOURCES.json)
 
 ## First import
 
@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.59.0"
+rev = "v0.60.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -35,9 +35,34 @@ lake env lean Quick.lean
 
 The package name is `anns`. Lean imports use the capitalized name `Oka`. The module above brings in 801 Oka modules. For Cartan A and B alone, build and import [Oka.SteinCartan](../Oka/SteinCartan.lean).
 
-## Base change and interpolation
+## Base change in all degrees
 
-Oka 0.750.0 adds the following results for [analytic spaces](../Oka/AnalyticSpace.lean). Their underlying spaces are locally compact, Hausdorff and second countable. Nilpotents are allowed. Let `M` be a coherent module on `X` and let `f : X ⟶ Y` be holomorphic and proper on the support of `M`.
+Let `f : X ⟶ Y` be a holomorphic map of [complex analytic spaces](../Oka/AnalyticSpace.lean) and `M` a coherent sheaf on `X`. Suppose `f` is proper on the support of `M`. Oka 0.900.0 gives two ways to find a base where cohomology commutes with every further analytic base change.
+
+```lean
+import Oka.GenericCohomologyTheorem
+import Oka.GenericCohomologyPieces
+import Oka.GenericCohomologyLayers
+
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.strata
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base
+```
+
+- **[On a dense open set](../Oka/GenericCohomologyTheorem.lean#L47)**. Assume `Y` is reduced. There is an analytic subset `E` with dense complement `U`. Over `U`, `M` is flat over the base and all `R^q f_* M` are locally free, with ranks equal to the corresponding fibre cohomology dimensions. For every `i : Z ⟶ Y` with image in `U`, the canonical comparison is an isomorphism in every degree. The same `E` works for all `q` and `i`.
+- **[On each stratum](../Oka/GenericCohomologyPieces.lean#L36)**. Even for a nonreduced base, `strata` gives connected smooth strata with the frontier condition. Pull the family and coefficients back to one stratum. Its map `i` satisfies [`OnBase`](../Oka/GenericCohomologyRestriction.lean#L22) at every point, so [`on_base`](../Oka/GenericCohomologyLayers.lean#L34) gives flatness of the pulled-back sheaf over the stratum, local freeness of its higher direct images and compatibility with every further base change. This concerns the family over the stratum. The first comparison along `i` can fail to be an isomorphism.
+
+The [examples](../Examples/OkaGeneric.lean) extract the two comparison statements. Run them from the ANNS repository root.
+
+```sh
+lake build Oka.GenericCohomologyTheorem Oka.GenericCohomologyPieces Oka.GenericCohomologyLayers
+lake build Oka.RelativeFlatnessTheorem Oka.SmoothLocusSingular
+lake env lean Examples/OkaGeneric.lean
+```
+
+## Top-degree base change and interpolation
+
+The following results from Oka 0.750.0 apply to [analytic spaces](../Oka/AnalyticSpace.lean). Their underlying spaces are locally compact, Hausdorff and second countable. Nilpotents are allowed. Let `M` be a coherent module on `X` and let `f : X ⟶ Y` be holomorphic and proper on the support of `M`.
 
 ```lean
 import Oka.TopDegreeUniversal
@@ -80,6 +105,6 @@ The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second cohe
 
 ## Scope and verification
 
-This release includes the root and [all 3,471 modules of Oka 0.750.0](OKA_SOURCES.json). The 3,228 modules in Oka 0.640.0 remain unchanged, including the [984 used by Chapter III](CHAPTER_III_SOURCES.json). The 243 additions first appeared in v0.58.0. The ANNS index now covers 490 numbered entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+This release includes the root and [all 3,774 modules of Oka 0.900.0](OKA_SOURCES.json). All 3,471 module sources from Oka 0.750.0 are unchanged, including [those used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
 See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

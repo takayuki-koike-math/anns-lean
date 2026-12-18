@@ -56,7 +56,7 @@ def render():
     rows.append(dict(extra, loc=loc, preferred=1, scopeJa=extra["scope_ja"]))
     # The Oka library has its own module names and no ANNS page numbers.
     selected_oka = read("oka-selected")
-    assert len(selected_oka) == 13
+    assert len(selected_oka) == 18
     for r in selected_oka:
         x, = r["lean_locations"]
         assert r["id"] == x["module"] and x["file"] == r["id"].replace(".", "/") + ".lean"
@@ -90,4 +90,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 490 entries, 4,728 selected citations + compact Riemann surface supplement + 13 Oka entries")
+    print("Chapters I–III: 490 entries, 4,728 selected citations + compact Riemann surface supplement + 18 Oka entries")

@@ -1,12 +1,12 @@
 {
-  "version": "0.59.0",
-  "baseline_tree": "428af1babc0eb04f9c76a03e8c04445e2748cfa8",
+  "version": "0.60.0",
+  "baseline_tree": "b77350b2e117dfdfff0ef0253a84c7224bf576ae",
   "chapter_iii_sha256": "a8f76f469dfc0d209f204d5c803bd0b9695fe46156958e87a4fba06735ab1aab",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
-  "bundled_oka_version": "0.750.0",
-  "bundled_oka_archive_sha256": "147f2d9b6effb6d9171dc46d6d57ccd7197bb4450654e321f32f5967758a6175",
-  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.750.0 library.",
+  "bundled_oka_version": "0.900.0",
+  "bundled_oka_archive_sha256": "a6084627e4695cd70f9608d445deb0bef22d7ce7ca782dfd6b12c1ba8fa2a884",
+  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.900.0 library.",
   "direct_imports": [
     "Oka.AnalyticAtlas",
     "Oka.AnalyticImage",

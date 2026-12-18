@@ -814,6 +814,160 @@ public import Oka.TopDegreeThickLocal
 public import Oka.PrincipalPartsTarget
 public import Oka.PrincipalPartsChange
 public import Oka.PrincipalPartsGenericFibre
+public import Oka.PrincipalPartsFree
+public import Oka.PrincipalPartsFibreFree
+public import Oka.TopDegreeCompactFree
+public import Oka.ConstructibleRestriction
+public import Oka.ConstructiblePiece
+public import Oka.ConstructibleDense
+public import Oka.ConstructibleGeneric
+public import Oka.ConstructibleQuantifiers
+public import Oka.ConstructibleBase
+public import Oka.HilbertSamuelGenerators
+public import Oka.HilbertSamuelInclusion
+public import Oka.HilbertSamuelCanonical
+public import Oka.HilbertSamuelLeading
+public import Oka.HilbertSamuelComparison
+public import Oka.PrincipalPartsPolynomialOrder
+public import Oka.TopDegreePolynomial
+public import Oka.PrincipalPartsPolynomialBase
+public import Oka.HilbertSamuelRightExact
+public import Oka.HilbertSamuelSandwich
+public import Oka.HilbertSamuelExactCoefficients
+public import Oka.HilbertSamuelLowerDimension
+public import Oka.HilbertSamuelDegree
+public import Oka.PrincipalPartsDimension
+public import Oka.TopDegreePolynomialDimension
+public import Oka.DepthBound
+public import Oka.DepthPrimeCut
+public import Oka.DepthTransverse
+public import Oka.DepthSplitting
+public import Oka.DepthObstruction
+public import Oka.DepthReverse
+public import Oka.DepthCover
+public import Oka.DepthAvoidance
+public import Oka.DepthPrimeKernel
+public import Oka.DepthDetection
+public import Oka.DepthLift
+public import Oka.DepthTerminal
+public import Oka.DepthRelative
+public import Oka.DepthStep
+public import Oka.DepthCodimension
+public import Oka.DepthMatrix
+public import Oka.RelativeFlatnessFrame
+public import Oka.RelativeFlatnessRelations
+public import Oka.RelativeFlatnessLocus
+public import Oka.RelativeFlatnessCut
+public import Oka.RelativeFlatnessEquations
+public import Oka.RelativeFlatnessRegular
+public import Oka.RelativeFlatnessCoordinates
+public import Oka.RelativeFlatnessFinite
+public import Oka.RelativeFlatnessTheorem
+public import Oka.RelativeFlatnessProper
+public import Oka.FibreDimensionBaire
+public import Oka.FibreDimensionMeagreLocal
+public import Oka.RelativeFlatnessMeagre
+public import Oka.RelativeFlatnessAmbient
+public import Oka.NormalizeRegularPatch
+public import Oka.AnalyticSpaceTargetOpen
+public import Oka.RelativeFlatnessReducedPatch
+public import Oka.RelativeFlatnessGeneric
+public import Oka.RelativeFlatnessResidual
+public import Oka.GenericCohomologyExceptional
+public import Oka.GenericCohomologyTheorem
+public import Oka.ConstructibleReducedTest
+public import Oka.GenericCohomologyConstructible
+public import Oka.GenericCohomologyBounds
+public import Oka.ResidueRankPasting
+public import Oka.ResidueRankLinear
+public import Oka.ResidueRankDefect
+public import Oka.ResidueRankConstructible
+public import Oka.ResidueRankTests
+public import Oka.FibreCohomologyPoint
+public import Oka.FibreCohomologyLaws
+public import Oka.FibreCohomologyNormalization
+public import Oka.FibreCohomologyDimensions
+public import Oka.FibreCohomologyConstructible
+public import Oka.FibreCohomologyTests
+public import Oka.FibreCohomologyShortExact
+public import Oka.FibreCohomologyDiagram
+public import Oka.FibreCohomologyDiagramLocus
+public import Oka.ConstructibleOpenPiece
+public import Oka.AnalyticFiltrationConstruction
+public import Oka.AnalyticFiltrationConnected
+public import Oka.AnalyticFiltrationEquivalent
+public import Oka.AnalyticFiltrationGeneral
+public import Oka.AnalyticFiltrationRealize
+public import Oka.GenericCohomologyRestriction
+public import Oka.GenericCohomologyLayers
+public import Oka.GenericCohomologyFamilies
+public import Oka.FibreCohomologySquares
+public import Oka.FibreCohomologyBaseChange
+public import Oka.FibreCohomologyInvariants
+public import Oka.FibreCohomologySupported
+public import Oka.FibreCohomologyComplex
+public import Oka.SmoothLocusPoint
+public import Oka.SmoothLocusCriterion
+public import Oka.SmoothLocusEmbedding
+public import Oka.SmoothLocusSingular
+public import Oka.GenericCohomologyRegular
+public import Oka.AnalyticFiltrationCompatible
+public import Oka.AnalyticFiltrationFinite
+public import Oka.AnalyticFiltrationBoundary
+public import Oka.AnalyticFiltrationPieceDimension
+public import Oka.GenericCohomologyConnectedSupport
+public import Oka.GenericCohomologyPieces
+public import Oka.BundleMapExact
+public import Oka.BundleMapFree
+public import Oka.BundleMapImage
+public import Oka.BundleMapDimensions
+public import Oka.FibreCohomologyBundleRanks
+public import Oka.FibreCohomologyBundleStrata
+public import Oka.BundleMapHomologyRank
+public import Oka.FibreCohomologyBundleHomology
+public import Oka.FibreCohomologyBundleExact
+public import Oka.BundleMapChangeImage
+public import Oka.FibreCohomologyBundleUniversal
+public import Oka.FibreCohomologyBundleRowChange
+public import Oka.FibreCohomologyBundleRowUniversal
+public import Oka.BundleMapResidueKernel
+public import Oka.FibreCohomologyBundleSpecialization
+public import Oka.ConstructibleProduct
+public import Oka.GenericCohomologyProjected
+public import Oka.GenericCohomologyLocalFamilies
+public import Oka.FibreCohomologyLocalFamilies
+public import Oka.CohomologyRowAdjacent
+public import Oka.CohomologyRowStrata
+public import Oka.CohomologyRowBound
+public import Oka.CohomologyRowChange
+public import Oka.CohomologyRowExact
+public import Oka.CohomologyRowQuasiTest
+public import Oka.CohomologyRowHomologySquare
+public import Oka.BundleMapResidueChange
+public import Oka.CohomologyRowQuasiIso
+public import Oka.CohomologyRowTogether
+public import Oka.CohomologyRowUniversal
+public import Oka.CohomologyRowMatrix
+public import Oka.CohomologyRowTest
+public import Oka.CohomologyRowFormula
+public import Oka.CohomologyRowFibreRank
+public import Oka.CohomologyRowInducedRank
+public import Oka.CohomologyRowTests
+public import Oka.CohomologyRowOneFibre
+public import Oka.CohomologyRowRankFormulas
+public import Oka.CohomologyRowFamilies
+public import Oka.CohomologyRowTables
+public import Oka.CohomologyDoubleStrata
+public import Oka.CohomologyDoubleNumbers
+public import Oka.CohomologyDoubleBaseChange
+public import Oka.CohomologyDoubleSpecialize
+public import Oka.CohomologyDoubleExact
+public import Oka.CohomologyDoubleBounds
+public import Oka.CohomologyDoubleEuler
+public import Oka.CohomologyDoubleRowSums
+public import Oka.CohomologyDoubleTotal
+public import Oka.CohomologyDoubleCharacteristic
+public import Oka.CohomologyDoubleFlat
 
 /-!
 # Oka coherence, finite maps, Stein embeddings, Cartan A and B, and proper direct images
@@ -1655,4 +1809,154 @@ public import Oka.PrincipalPartsGenericFibre
 * Cartesian fibre lengths and incidence loci on the base under any holomorphic base change
 * Base change isomorphisms for relative principal parts of coherent sheaves
 * Simultaneous domination and generic behaviour of all Hilbert--Samuel functions occurring in a proper fibre
+* A single high-order test for local freeness, uniformly around compact sets
+* Uniform single-order tests for sheaves on fibres and for higher direct images
+* Finite Boolean descriptions by global analytic sets and restriction to compacts
+* Proper images of differences by the fibre dimension estimate and induction
+* Proper images, analytic closure and dense open subsets
+* Constructible tests of finitely varying functions and generic constancy
+* Exact value sets and arbitrary predicates with fibre quantifiers
+* Generic constancy and arbitrary base change of the full set of Hilbert--Samuel functions
+* Counting monomials in translated cones and finite generation of the excluded terms
+* Integral generating series and inclusion-exclusion for truncated diagrams
+* Rationality, uniqueness and eventual polynomiality for every realized function
+* Integrality, sign and positivity of the factorial-normalized leading coefficient
+* Ordering degrees and multiplicities from eventual comparisons
+* Uniform polynomiality and analytic upper loci of the degree and multiplicity
+* Freeness from Hilbert polynomials and a test on infinitesimal fibre cohomology
+* Uniformity over proper supports and jumps after arbitrary base change
+* Adic quotients, finite-dimensional numerical functions and right exactness
+* Artin--Rees estimates for the ranks of induced maps and lower bounds on numerical functions
+* Coefficient additivity, comparison with subquotients and the strict degree drop
+* Nonvanishing and the lower bound by prime chains on the support
+* Hilbert--Samuel dimension theorem for finite modules over Noetherian local rings with complex jets
+* Degree and multiplicity on arbitrary complex stalks and fibres
+* Geometric multiplicity loci and support dimension from top infinitesimal cohomology
+* Estimating depth by the dimension of any nonzero submodule
+* Cutting by regular sequences inside a prescribed prime
+* Regular sequences on syzygies and tensoring with prime quotients
+* A splitting up to a scalar outside a prime
+* Regular extensions and the splitting obstruction
+* Descending regular sequences from a codimension bound
+* An intrinsic ideal measuring the failure of projectivity
+* Scalar splitting without global freeness of the source
+* Annihilating the kernel of the syzygy differential on a prime quotient
+* Projectivity, splitting, and injectivity under extension of scalars
+* Avoiding primes on a closed fibre by scalars on the total space
+* A pair of dimensional implications and the terminal freeness test
+* The flatness criterion via the kernel of a relative presentation
+* Regular parameters and the terminal step for relative flatness
+* Relative flatness via the codimensions of successive nonfree loci
+* A finite linear system for the intrinsic projectivity ideal
+* Section annihilators and coordinate equivalences for free sheaf stalks
+* Local presentations by global tuples on a Stein chart
+* Local finite generation of the intrinsic projectivity ideal on a Stein space
+* The projectivity obstruction as a fibre dimension
+* The relative flatness criterion and local equations at regular fibres
+* Openness of flatness for maps with regular fibres, without a global Stein assumption
+* Closed fibre isomorphisms and regularity of projections over arbitrary analytic bases
+* Relative flatness through a finite map and its exact failure locus
+* Analyticity of the nonflat locus of a coherent sheaf for any morphism
+* Analyticity on the base for sheaves with proper support
+* Dimension drop outside countably many values of a scalar function
+* Meagreness of coordinate images of fibre jumps without properness
+* Comparing relative orders with absolute codimension on a regular Stein space
+* Meagreness of nonflat parameter images for arbitrary morphisms to a regular base
+* Euclidean coordinate patches on the regular locus
+* Open restriction on the target and dense flat fibres on a reduced coordinate patch
+* Generic flatness over reduced complex spaces, analytic exceptional set for proper support
+* Meagre exceptional sets for flatness and local freeness
+* A simultaneous analytic exception for all higher direct images
+* Generic cohomology and arbitrary analytic base change without global relative flatness
+* Constructibility from generic constancy on reduced irreducible closed subspaces
+* Constructibility of all fibre cohomology dimensions for a coherent sheaf with proper support
+* Compact uniform vanishing, Euler characteristics and isomorphism classes of fibre groups
+* Residue corank is preserved by pullback and by pasting a comparison isomorphism.
+* Identification of the vector space quotient with the residue cokernel on the one-point space.
+* Image, kernel and cokernel dimensions of the maps to actual analytic fibre cohomology.
+* Simultaneous constructibility of specialization data in all degrees, without flatness.
+* Constructibility of the three full sets of degrees of mono, epi and isomorphism.
+* The Leray edge and its natural linear isomorphism over a point
+* Functoriality and additivity on cohomology of analytic fibres
+* Naturality of edge-normalized specialization and comparison with the earlier maps
+* Base change for the cokernel dimension of a map on fibre cohomology
+* Joint constructibility for all kernel, image and cokernel dimensions of maps on fibre cohomology
+* Constructibility of all degrees in which two fibre cohomology maps are exact
+* Constructibility of the actual middle homology and of exactness in fibre cohomology
+* Specialization as a natural transformation and comparison of three-term complexes
+* Simultaneous specialization degrees of a complex over an arbitrary base
+* Relative dense open pieces on arbitrary analytic subsets
+* Local dimension bound, local finiteness, frontier and construction of analytic filtrations
+* Connectedness of the complement of a proper analytic subset of an irreducible analytic set
+* Constructibility is equivalent to local constancy on consecutive differences of one analytic filtration
+* Simultaneous generic conditions on reduced closed subspaces
+* Realization of analytic layers by reduced locally closed complex spaces
+* Stability of the good locus under arbitrary base changes, including nonreduced ones
+* A locally finite analytic filtration with flat coefficients, locally free higher images and universal base change on each reduced stratum
+* A common analytic filtration for a finite family of coefficients and a constructible function
+* Functorial comparison of higher images for two choices of cartesian square
+* Natural base change maps on actual fibre cohomology
+* Natural isomorphism on the supported coherent subcategory and invariance of the ranks of fibre maps
+* Invariance of the homology and exactness of complexes of actual fibre cohomology after base change
+* Local Krull dimension, embedding dimension and regular parameters
+* Regularity, reducedness and local Euclidean models
+* Embedding-dimension jumps from first-order principal parts
+* Analytic singular loci including mixed dimensions and nilpotents
+* Smooth layers for all cohomological degrees of proper-support families
+* Tracking the incidence of earlier components on subsequent smooth layers
+* Locally finite connected pieces and their irreducible closures
+* Frontiers and dimension descent for compatible connected strata
+* Representing each connected piece by a smooth analytic space of pure dimension
+* Vanishing detected by one fibre and uniform bounds after arbitrary base change
+* Simultaneous connected Grauert strata with the frontier condition
+* Pullback exactness for short exact sequences with flat quotient
+* Finite locally free sheaves and the constant fibre dimension test
+* Kernel, image and cokernel bundles for constant-rank morphisms
+* Fibre ranks in both exact sequences of a constant-rank map
+* Constant rank and the kernel, image and cokernel ranks of a higher direct image morphism
+* Simultaneous connected regular strata for finitely many maps in all degrees
+* Locally free homology, base change and rank balance for constant-rank differentials
+* Homology bundles of individual rows of the higher direct images of a coefficient complex
+* A single fibre detects exactness of the direct image row on a connected piece
+* Comparison of kernels, images and cokernels respecting the canonical factorizations
+* An arbitrary further analytic base change of an adapted coefficient morphism
+* Base change of a direct image row and its homology over arbitrary test spaces
+* Exactness on arbitrary test spaces via a single original fibre
+* Right exactness of the residue functor and its comparison with homology
+* Comparison of the fibre of the homology bundle with the actual homology on fibre cohomology
+* Dependent tuples of constructible invariants with locally finite variation
+* Projected supports control the exception and pull back exactly
+* Simultaneous general position and constructibility for locally finite families
+* Simultaneous regular strata for a locally finite family of coefficient morphisms
+* Coefficient complexes with locally finite projected supports and compatible adjacent terms
+* Connected regular pieces for the homology ranks of all rows in every bidegree
+* Finite support in the plane of bidegrees on compact sets and on each connected piece
+* A single comparison of the entire complex of higher direct images
+* Specialization of homology and detection of acyclicity on a single fibre
+* Natural comparison along a square of complexes with partial preservation of homology
+* Naturality of specialization on the arrow between homology bundles
+* Residue tests and their compatibility with arbitrary pullback
+* Detection of a quasi-isomorphism on all fibres of an adapted common piece
+* Preservation under arbitrary base change and reflection under surjective base change
+* A split coordinate formula for the rank of a block linear map
+* The rank from cycles to opcycles and the test for isomorphisms
+* The finite-dimensional rank formula after an additive functor
+* Constructibility of the induced ranks on homology in all degrees
+* Joint constructibility of the ranks on all row homologies
+* Joint constructibility of all quasi-isomorphism tests
+* One-fibre quasi-isomorphism criterion after arbitrary further base change
+* Universal constant rank and rank formulas for morphisms on row homology
+* Proper families of complexes and local finiteness in two degrees
+* Uniform strata, numerical tables and compact bounds for locally finite families
+* Smooth connected strata for commuting double complexes
+* Constructible tridegree table for iterated homology
+* Base change for the outer complex and finite locally free iterated homology
+* Identification of every specialization and its numerical rank
+* One-point exactness test on a stratum after arbitrary base change
+* Uniform finite tridegree support on compacta and under base change
+* Euler–Poincaré cancellation for any complex shape with alternating weights
+* Euler–Poincaré twice in each fixed fibre degree
+* Locally uniform finite formulas for the threefold alternating sum
+* A constructible Euler characteristic independent of the two differentials
+* Local constancy of the iterated Euler characteristic for termwise flat families
 -/

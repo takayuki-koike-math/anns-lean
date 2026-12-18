@@ -4,6 +4,18 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
+## 全次数の底変換と層別化
+
+**v0.60.0** では Oka 0.900.0 を収録し、[日英の索引](docs/OKA_INDEX.md)に5件の利用例を追加しました。底が被約で連接層の台上で写像が固有なら、ある稠密開集合上で全高次順像が局所自由になり、そこへの任意の解析的底変換と可換です。[層別化を使う場合](docs/OKA.ja.md)には、まず各層に族を引き戻します。
+
+[Lean の利用例](Examples/OkaGeneric.lean) · [オフライン検索用 HTML](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.60.0/docs/search.html)
+
+```lean
+import Oka.GenericCohomologyTheorem
+
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic
+```
+
 ## 因子と特異点解消
 
 **v0.59.0** で III.2.65–66、68–72 を追加し、第III章 §2 の冒頭から III.2.72 までの項目がそろいました。[二次錐の例 III.2.68](ANNS/ChapterIII/ConeIndexTwo.lean) では、`xy = z²` 上の指定した素因子 `D` について、頂点の近傍で `mD` が Cartier 因子から来るための必要十分条件が `m` の偶数性であることを示します。
@@ -18,7 +30,7 @@ import ANNS.ChapterIII.ConeIndexTwo
 
 ## 最高次数の底変換と補間
 
-**Oka 0.750.0** · [Oka の主な13件](docs/OKA_INDEX.md) · [仮定と導入方法](docs/OKA.ja.md) · [使用例](Examples/OkaBaseChange.lean)
+**Oka 0.900.0** · [Oka の主な18件](docs/OKA_INDEX.md) · [仮定と導入方法](docs/OKA.ja.md) · [使用例](Examples/OkaBaseChange.lean)
 
 連接層 `M` の台上で正則写像 `f` が固有とします。新しい底の像の各点で、ファイバーと台の交わりの次元が `q` 以下なら、第 `q` 次の標準底変換射は同型になります。平坦性や被約性は仮定しません。
 
@@ -46,9 +58,9 @@ import ANNS.Riemann.Triangulation
 
 ## 岡–Cartan の定理と連接性定理
 
-**[Oka 0.750.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
+**[Oka 0.900.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
 
-本版には [Oka の全3,471モジュール](docs/OKA.ja.md)を収録しています。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
+本版には [Oka の全3,774モジュール](docs/OKA.ja.md)を収録しています。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
 
 **ANNS の複素空間と直像関手**を使う場合は、`lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage` で次の2本をビルドします。[岡の第二連接定理](Examples/LocalGeometry.lean)と [Grauert の固有直像定理](Examples/SingularAndFinite.lean)はいずれも非被約空間に適用できます。
 
@@ -60,7 +72,7 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## v0.59.0 の収録範囲
+## v0.60.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: | ---: |
@@ -70,7 +82,7 @@ import ANNS.ChapterIII.ProperDirectImage
 | [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 49 | 4 | 22 | 75 |
 | **合計** | **420** | **4** | **66** | **490** |
 
-[検索用 HTML](docs/search.html) には、上の490項目、コンパクト Riemann 面の補足1件、Oka の13件を合わせた504件を収録しています。[第III章の補足表](docs/CHAPTER_III_SUPPLEMENT.md)には別途、式48個と本文5か所を載せています。式 `III.2.(164)` から `III.2.(168)` までを探すときは、同じ数字の番号付き項目と区別するために括弧を付けてください。
+[検索用 HTML](docs/search.html) には、上の490項目、コンパクト Riemann 面の補足1件、Oka の18件を合わせた509件を収録しています。[第III章の補足表](docs/CHAPTER_III_SUPPLEMENT.md)には別途、式48個と本文5か所を載せています。式 `III.2.(164)` から `III.2.(168)` までを探すときは、同じ数字の番号付き項目と区別するために括弧を付けてください。
 
 **Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の4件は、別の存在定理を明示的に仮定した証明です。上記の2件に加え、III.2.55 は[実解析的三角形分割](docs/ASSUMPTIONS.md#real-analytic-triangulation)を、III.2.57 と式 (164) は[正則関数の芽に対する解消](docs/ASSUMPTIONS.md#local-principal-resolution)を仮定します。後者は [III.2.71 の主化の仮定から導けます](ANNS/ChapterIII/PrincipalizationGradient.lean)。III.2.56 は分割が与えられた場合を扱います。[実解析的な定理の適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)もご覧ください。
 
@@ -217,6 +229,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.59.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.60.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

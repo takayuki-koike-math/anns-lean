@@ -1,24 +1,21 @@
-# Verification for v0.59.0
+# Verification for v0.60.0
 
-[Machine-readable record](../Verification/v0.59.0-2026-12-18.json) · [Chapter III sources](CHAPTER_III_SOURCES.json) · [Oka sources](OKA_SOURCES.json) · [Previous checks](VERIFICATION_058.md)
+[Machine-readable record](../Verification/v0.60.0.json) · [Chapter III sources](CHAPTER_III_SOURCES.json) · [Oka sources](OKA_SOURCES.json) · [Previous checks](VERIFICATION_059.md)
 
-## Inputs and scope
+## Inputs and reuse
 
-This release uses the Chapter III snapshot `lines-1`. All 1,856 hashes in its manifest matched. We checked the recorded build, replay list and 53 audit logs. The original replay covers 1,635 Chapter III files, the separate project wrapper and `Oka.FirstCoherence`. The 54 direct and 984 transitive Oka imports have exactly the same sources in the original Oka 0.64.0 dependency and the bundled Oka 0.750.0. The compiler and package revisions are pinned.
+The [v0.59.0 checks](VERIFICATION_059.md) cover the unchanged ANNS modules, including Chapter III through III.2.72 and the compact Riemann surface supplement. All 984 Oka dependencies of Chapter III have the same hashes as before.
 
-There are 197 new Chapter III modules. The changed proof of [`Principal.coprime_near`](../ANNS/ChapterIII/CoprimeSections.lean) names the first regularity argument `_ha`. Code that uses `(ha := ...)` for this argument can pass it positionally or use `(_ha := ...)`. The earlier Oka and Riemann surface sources are unchanged.
+The Oka 0.900.0 snapshot contains 3,774 implementation modules. All 3,471 from v0.59.0 are unchanged. We verified the 4,679 source and configuration hashes, the independent Lake build and the offline run covering 4,676 modules and 906 README examples. The compiler and dependency revisions match.
 
-## Combined checks
+We checked the matching inputs and reused compiled modules in a separate workspace. We rebuilt the Oka root, checked the 18 [selected declarations](../Verification/OkaSelected.lean), the [generic base change example](../Examples/OkaGeneric.lean), the README snippet and the earlier Oka and Riemann examples. This incremental check did not repeat the full build or replay the entire combined library.
 
-We reused compiled files after checking their sources and build inputs in an isolated workspace. This included all 237 affected implementation modules from the verified snapshot and 5,545 unchanged ANNS modules. We recompiled `ANNS.ChapterIII` and `ANNS`, then checked the integration example, the catalog, the generated lookup examples, the 12 new Chapter III examples and their 12 dependency audits, and [the combined example](../Examples/DivisorResolution.lean). The earlier Cartan, Grauert, base change and Riemann surface examples passed as well.
+The [combined audit](../Verification/AxiomAudit.lean) covered 77,590 ANNS declarations and 28,884 Oka declarations. Only `propext`, `Classical.choice` and `Quot.sound` occurred. See the [explicit hypotheses](ASSUMPTIONS.md) for the four conditional Chapter III entries. The [stratified version of base change](OKA.md) concerns further base changes after the initial pullback to a stratum.
 
-The [combined axiom audit](../Verification/AxiomAudit.lean) checked 77,590 ANNS declarations and 27,171 Oka declarations. Only `propext`, `Classical.choice` and `Quot.sound` occurred. In the original dependency graph check, the sole difference for `PointBlowup.Points.outside` arises from traversing the sibling constructor. Both sets of axioms are within the allowlist. We used incremental verification and did not rebuild or independently replay the entire combined library.
-
-The [four conditional entries](ASSUMPTIONS.md) state their existence hypotheses explicitly. The new bridge derives the hypothesis of III.2.57 from that of III.2.71. It leaves the existence of local principalization open. Formula (168) starts with a supplied log resolution. Lean checks these implications. Their correspondence to the notes calls for separate mathematical review.
-
-The bilingual finder distinguishes numbered results from parenthesized equations. We checked 504 entries and 30,300 declaration locations. To reproduce the metadata checks, run these commands in the project root.
+We checked all 509 entries in the finder and 30,305 declaration locations. The printed statements and their formal counterparts require separate mathematical review.
 
 ```sh
 python3 scripts/verify.py --metadata-only
 python3 scripts/search_index.py --check
 ```
+

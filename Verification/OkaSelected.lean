@@ -11,6 +11,11 @@ import Oka.PrincipalPartsUpper
 import Oka.PrincipalPartsComparison
 import Oka.ForsterSupportDimension
 import Oka.SectionRingDimension
+import Oka.GenericCohomologyTheorem
+import Oka.GenericCohomologyPieces
+import Oka.GenericCohomologyLayers
+import Oka.RelativeFlatnessTheorem
+import Oka.SmoothLocusSingular
 
 #check Oka.Grauert.Ringed.IsComplexSpace.grauert_dimension
 #check Oka.Grauert.Ringed.IsComplexSpace.cartan_serre_compact
@@ -25,3 +30,8 @@ import Oka.SectionRingDimension
 #check Oka.Grauert.AnalyticSpace.PrincipalParts.Profile.determine
 #check Oka.Grauert.Forster.generators_on_support
 #check Oka.Grauert.AnalyticSpace.SectionRing.bijective_dimension
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.strata
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base
+#check Oka.Grauert.AnalyticSpace.RelativeFlatness.analytic
+#check Oka.Grauert.AnalyticSpace.SmoothLocus.analytic

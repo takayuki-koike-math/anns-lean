@@ -55,7 +55,7 @@ def metadata_checks():
     oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
     implementations = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                        for p in (ROOT/'Oka').rglob('*.lean')}
-    if (oka['oka_version'] != '0.750.0' or oka['root_module'] != 'Oka.lean'
+    if (oka['oka_version'] != '0.900.0' or oka['root_module'] != 'Oka.lean'
             or hashlib.sha256((ROOT/'Oka.lean').read_bytes()).hexdigest() != oka['root_sha256']
             or len(implementations) != oka['module_count'] or implementations != oka['oka_sources']):
         raise ValueError('Oka sources or root module do not match the recorded Oka snapshot')

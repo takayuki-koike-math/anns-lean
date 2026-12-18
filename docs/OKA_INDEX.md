@@ -1,10 +1,24 @@
-# Oka 0.750.0 · Selected additions / 主な追加結果
+# Oka 0.900.0 · Selected results / 主な結果
 
-[Setup](OKA.md) · [導入方法](OKA.ja.md) · [Source hashes](OKA_SOURCES.json)
+[Setup](OKA.md) · [導入方法](OKA.ja.md) · [Examples / 利用例](../Examples/OkaGeneric.lean) · [Source hashes / ソースのハッシュ](OKA_SOURCES.json)
 
-Oka 0.750.0 adds 243 modules to the 3,228 in 0.640.0. The earlier module sources are unchanged. The links below point directly to the Lean declarations. These results are separate from the numbered ANNS index.
+Oka 0.900.0 adds 303 modules to the 3,471 in 0.750.0. The earlier module sources are unchanged. These 18 results have their own index, separate from the numbered ANNS entries.
 
-Oka 0.640.0 の 3,228 モジュールをそのまま保ち、243 モジュールを追加しました。リンク先は各宣言の定義行です。講義ノートの番号別索引とは別に収録しています。
+Oka 0.750.0 の 3,471 モジュールをそのまま保ち、303 モジュールを追加しました。次の18件は講義ノートの番号別索引と分けて収録しています。
+
+## Generic base change and stratification / 稠密開集合上の底変換と層別化
+
+The first five entries use [complex analytic spaces](../Oka/AnalyticSpace.lean). In the first row, the comparison starts with the original family. In the next two, first pull the family back to a stratum and then compare under further base change.
+
+最初の5件では[複素解析空間](../Oka/AnalyticSpace.lean)を使います。1行目では元の族の高次順像を比較します。2・3行目では各層片に引き戻した族を出発点として、そこからの底変換を扱います。
+
+| Import and declaration / モジュールと宣言 | Scope | 仮定と結論 |
+| --- | --- | --- |
+| [`Oka.GenericCohomologyTheorem`](../Oka/GenericCohomologyTheorem.lean#L47)<br>`Cohomology.Generic.generic` | Let f be proper on the support of a coherent sheaf M and let the base be reduced. There is an analytic subset E with dense complement U. Over U, M is flat over the base and all higher direct images are locally free. Every analytic base change into this open set gives isomorphisms in all degrees. | 底が被約で、連接層 M の台上で f が固有とします。ある解析的部分集合を除いた稠密開集合上で、M は底上平坦となり、各高次順像は局所自由です。この開集合への任意の解析的底変換で全次数の比較射が同型になります。 |
+| [`Oka.GenericCohomologyPieces`](../Oka/GenericCohomologyPieces.lean#L36)<br>`Cohomology.Generic.strata` | Let f be proper on the support of a coherent sheaf M. The base may be nonreduced. It admits a stratification by connected smooth pieces satisfying the frontier condition. On each piece the fibre cohomology dimensions are constant and the pulled-back family satisfies OnBase. | 連接層 M の台上で f が固有とします。底は非被約でもよく、境界条件を満たす連結な正則層片に分割できます。各層片上でファイバーのコホモロジー次元は各次数で一定になり、引き戻した族は OnBase を満たします。 |
+| [`Oka.GenericCohomologyLayers`](../Oka/GenericCohomologyLayers.lean#L34)<br>`Cohomology.Generic.on_base` | Assume M is coherent, f is proper on its support and the pullback along i satisfies OnBase at every point. The pulled-back coefficient sheaf is flat over the new base. Its higher direct images are locally free and commute with all further analytic base changes. The initial comparison along i need not be an isomorphism. | 連接層 M の台上で f が固有であり、i による引き戻しが各点で OnBase を満たすとします。引き戻した係数層は新しい底上で平坦となり、その高次順像は局所自由で、任意のさらなる解析的底変換と可換です。最初の i に沿う比較射の同型性は結論に含みません。 |
+| [`Oka.RelativeFlatnessTheorem`](../Oka/RelativeFlatnessTheorem.lean#L33)<br>`RelativeFlatness.analytic` | For any holomorphic map f from X to Y and coherent sheaf M on X, the points where the stalk of M fails to be flat over the local ring at the image form an analytic subset of X. No properness is required. | 任意の正則写像 f と始域上の連接層 M に対し、M の茎が像の点の局所環上で平坦でない点全体は始域の解析的部分集合です。固有性は仮定しません。 |
+| [`Oka.SmoothLocusSingular`](../Oka/SmoothLocusSingular.lean#L35)<br>`SmoothLocus.analytic` | For a complex analytic space X, the points at which the local ring is not regular form an analytic subset. X may be nonreduced and its irreducible components may have different dimensions. | 複素解析空間 X で局所環が正則でない点全体は解析的部分集合です。X は非被約でもよく、既約成分ごとに次元が異なる場合も含みます。 |
 
 ## Direct images and cohomology / 順像とコホモロジー
 

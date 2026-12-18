@@ -2,6 +2,8 @@
 
 **v0.59.0 adds seven numbered entries in Chapter III.** III.2.71 and III.2.72 each take an existence statement as an explicit argument. Together with III.2.55 and III.2.57 this gives four conditional entries. The [input registry](external-inputs.json) lists the assumptions and the [examples](../Examples/DivisorResolution.lean) show the types. A proof that uses a theorem parameter can still pass the axiom audit.
 
+**Oka 0.900.0 and [generic base change](../Examples/OkaGeneric.lean).** The map is proper on the support of the coherent sheaf. A reduced base gives a dense open set on which the conclusion holds in all degrees. On an arbitrary base the [stratified statement](OKA.md) concerns the family on a stratum and further base changes. It makes no general claim that the initial comparison with the original family is an isomorphism.
+
 **v0.58.0 added [Oka 0.750.0](OKA.md).** Top-degree base change assumes properness on the support of a coherent sheaf and a dimension bound on the intersection of the support with the fibres over the image of the new base. It does not assert base change in lower degrees. For interpolation on infinitesimal fibres the base is Stein and the interpolation set is closed and discrete. See the [individual hypotheses](OKA_INDEX.md).
 
 **v0.57.0 added a [triangulation theorem for compact Riemann surfaces](RIEMANN.md).** It assumes a compact Hausdorff space with a complex manifold structure modeled on ℂ. It proves topological triangulability without a connectedness hypothesis or an external triangulation theorem. It gives no compatibility guarantee for prescribed analytic subsets. III.2.55 still needs a triangulation adapted to the prescribed sets.

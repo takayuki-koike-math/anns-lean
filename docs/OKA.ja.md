@@ -1,6 +1,6 @@
 # 岡–Cartan の定理と連接性定理を Lean で使う
 
-[English](OKA.md) · [主な13件](OKA_INDEX.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [底変換と補間](../Examples/OkaBaseChange.lean) · [ソースのハッシュ](OKA_SOURCES.json)
+[English](OKA.md) · [主な18件](OKA_INDEX.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [全次数の底変換](../Examples/OkaGeneric.lean) · [最高次数の底変換と補間](../Examples/OkaBaseChange.lean) · [ソースのハッシュ](OKA_SOURCES.json)
 
 ## 導入
 
@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.59.0"
+rev = "v0.60.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -35,7 +35,32 @@ lake env lean Quick.lean
 
 パッケージ名は `anns`、Lean の import 名は大文字始まりの `Oka` です。上の例に必要な Oka モジュールは801本です。定理 A・B だけを使う場合は [Oka.SteinCartan](../Oka/SteinCartan.lean) をビルドして import してください。
 
-## 底変換と補間
+## 全次数の底変換
+
+[複素解析空間](../Oka/AnalyticSpace.lean)の間の正則写像 `f : X ⟶ Y` と `X` 上の連接層 `M` を取り、`M` の台上で `f` が固有とします。Oka 0.900.0 では、全次数の高次順像が任意の解析的底変換と可換になる範囲を次の二通りで求められます。
+
+```lean
+import Oka.GenericCohomologyTheorem
+import Oka.GenericCohomologyPieces
+import Oka.GenericCohomologyLayers
+
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.strata
+#check Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base
+```
+
+- **[稠密開集合上で使う](../Oka/GenericCohomologyTheorem.lean#L47)**　`Y` が被約なら、ある解析的部分集合 `E` を除いた稠密開集合 `U` 上で `M` は底上平坦となり、各 `R^q f_* M` は局所自由です。階数はファイバーのコホモロジー次元に一致します。像が `U` に入る任意の `i : Z ⟶ Y` について標準比較射が全次数で同型になります。`E` は次数 `q` と底変換 `i` に共通です。
+- **[各層片に引き戻して使う](../Oka/GenericCohomologyPieces.lean#L36)**　`Y` が非被約でも、`strata` は境界条件を満たす連結な正則層片への分割を与えます。各層片への引き戻しは全点で [`OnBase`](../Oka/GenericCohomologyRestriction.lean#L22) を満たします。[`on_base`](../Oka/GenericCohomologyLayers.lean#L34) により、引き戻した係数層は層片上で平坦となり、その高次順像は局所自由で任意のさらなる底変換と可換です。元の底から各層片へ移る最初の比較射の同型性は結論に含みません。
+
+[利用例](../Examples/OkaGeneric.lean)では両方の比較命題を取り出します。ANNS リポジトリ直下で次を実行してください。
+
+```sh
+lake build Oka.GenericCohomologyTheorem Oka.GenericCohomologyPieces Oka.GenericCohomologyLayers
+lake build Oka.RelativeFlatnessTheorem Oka.SmoothLocusSingular
+lake env lean Examples/OkaGeneric.lean
+```
+
+## 最高次数の底変換と補間
 
 Oka 0.750.0 で次の二つの結果が加わりました。ここでの[解析空間](../Oka/AnalyticSpace.lean)は局所コンパクト、Hausdorff、第二可算で、非被約の場合も含みます。`X` 上の連接層 `M` と、その台上で固有な正則写像 `f : X ⟶ Y` を取ります。
 
@@ -80,6 +105,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-本版には [Oka 0.750.0 の全3,471モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。Oka 0.750.0 は 0.640.0 の3,228本をそのまま保ち、243本を追加した版です。[第III章が使用する984本](CHAPTER_III_SOURCES.json)にも変更はありません。ANNS の番号付き項目は490件です。形式化した命題の仮定と原文との対応には個別の確認が必要です。
+[Oka 0.900.0 の全3,774モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。従来の 0.750.0 の3,471本に変更はなく、[第III章が使用するモジュール](CHAPTER_III_SOURCES.json)もそのままです。各宣言の仮定と原文との対応には個別の確認が必要です。
 
 ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。
