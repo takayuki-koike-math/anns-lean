@@ -61,6 +61,9 @@ def main():
                                  title='', scope=part.get('scope_en', part['scope_ja']), remaining='',
                                  mathlib_basis=[], lean_locations=[api[n] for n in part['lean_declarations']]))
     if query and not re.match(r'^i{1,3}\.', query):
+        for item in json.loads((ROOT/'docs/oka-selected.json').read_text(encoding='utf-8')):
+            labels[item['id']], english[item['id']] = item['ja'], item['en']
+            rows.append(item)
         extra = json.loads((ROOT/'docs/riemann-supplement.json').read_text(encoding='utf-8'))
         api = {x['name']: x for x in json.loads((ROOT/'docs/api.json').read_text(encoding='utf-8'))}
         labels[extra['id']], english[extra['id']] = extra['ja'], extra['en']
@@ -119,12 +122,12 @@ def main():
     else:
         for row in found:
             label = row.get('display_id', f'{row["kind"]} {row["id"]}')
-            source = 'docs/RIEMANN.md' if row['chapter'] == 'supplement' else (
+            source = 'docs/OKA_INDEX.md' if row['chapter'] == 'Oka' else 'docs/RIEMANN.md' if row['chapter'] == 'supplement' else (
                 f'ANNS p.{row["printed_page"]} / PDF {row["pdf_page"]}')
             print(f'{label}  [{status_label(row["status"])}]  {source}')
             if row['id'] in labels:
                 print('  '+english[row['id']]+' / '+labels[row['id']])
-            if row['title'] and row['chapter'] != 'supplement':
+            if row['title'] and row['chapter'] not in ('Oka', 'supplement'):
                 print('  '+row['title'])
             if solution := row.get('appendix_solution'):
                 print(f'  Appendix: p.{solution["printed_page"]} / PDF {solution["pdf_page"]}')

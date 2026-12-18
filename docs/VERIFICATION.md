@@ -1,26 +1,22 @@
-# Verification of ANNS Lean v0.57.0
+# Verification for v0.58.0
 
-The [machine-readable record](../Verification/v0.57.0-2026-12-18.json) identifies the inputs and checks. See also [v0.56.0](VERIFICATION_056.md) and the [guide to the new theorem](RIEMANN.md).
+[Machine-readable record](../Verification/v0.58.0-2026-12-18.json) · [Oka source hashes](OKA_SOURCES.json) · [Checks for v0.57.0](VERIFICATION_057.md)
 
-## Scope of the checks on 18 December 2026
+## Scope
 
-- Lean 4.37.0-rc1 checked all 33 new modules in a fresh directory, treating warnings as errors and disabling automatic implicit parameters. Only the three required Chapter I modules and pinned dependencies were reused for this step. The module sources in the release match the checked files byte for byte.
-- The [separate test](../Verification/CheckTriangulation.lean) checks the statement at universe zero and collects the axioms of all 680 declarations under `ANNS.Riemann`, including generated auxiliaries. The [examples](../Examples/RiemannFinite.lean) derive finite sets of vertices and faces and a finite good cover.
-- For the integrated build we reused the 5,553 unchanged ANNS modules and 3,229 Oka modules including the Oka root. Their source hashes, the toolchain and dependency revisions matched the previous release. We rebuilt the ANNS root and ran the combined axiom audit, the generated catalog checks, the integration test, the triangulation test and the new example. The unchanged examples and chapter-specific audits retain their earlier checks. This release used incremental verification. No full rebuild or separate kernel replay of the combined library was performed.
-- The [axiom audit](../Verification/AxiomAudit.lean) checked 76,086 declarations under `ANNS` and 25,994 under `Oka`. Only `propext`, `Classical.choice` and `Quot.sound` occurred. This audit does not detect theorem arguments. The [assumptions guide](ASSUMPTIONS.md) lists the two remaining conditional numbered entries.
-- The catalog contains 33,091 explicit declarations. The finder lists 483 numbered entries and one separate supplement for compact Riemann surfaces. The metadata and search checks passed. We tested both languages, links to the main declaration, the conditional filter and the supplementary result on desktop and mobile layouts.
+This release adds 243 modules from the verified Oka 0.750.0 snapshot. All 3,228 existing Oka implementation files and the 5,587 ANNS library files, including the Riemann surface supplement, match v0.57.0 byte for byte. The new `Oka.lean` retains all earlier public imports. Chapter III still imports 54 Oka modules directly and 984 including their dependencies.
 
-## Reproduce the checks
+The Oka snapshot passed a separate Lake check and an offline check of 4,223 modules and 756 README examples. Those counts describe the upstream snapshot, including its own tests. We checked its source manifest, matched the 3,471 Oka implementation files and the root module to the distributed sources, and compared Lean, compiler options and dependency revisions.
 
-Run these commands from the repository root with Git, Elan and Python 3.11 or later.
+## Checks in the combined package
+
+We used an isolated environment and reused compiled modules with matching sources. We recompiled the Oka root, checked the [Cartan](../Examples/OkaCartan.lean), [Grauert](../Examples/OkaGrauert.lean) and [base change](../Examples/OkaBaseChange.lean) examples, and tested `import ANNS` together with `import Oka`. Each of the [13 selected results](OKA_INDEX.md) also passed a separate direct import, `#check` and `#print axioms`. The two language versions of the finder use the same declaration links.
+
+The [axiom audit](../Verification/AxiomAudit.lean) scanned 76,086 ANNS declarations and 27,171 Oka declarations. All used only a subset of `propext`, `Classical.choice` and `Quot.sound`. Explicit hypotheses remain part of the statements. In particular, [III.2.55 and III.2.57](ASSUMPTIONS.md) remain conditional. The audit checks Lean dependencies and leaves the comparison with the lecture notes to mathematical review.
+
+This was an incremental check. We did not perform a fresh build or a separate kernel replay of the entire combined package. The checks archive contains the snapshot reports, import and audit logs, the source manifest and the SHA-256 hashes of the release files. To repeat the metadata and finder checks, run the following in the repository root.
 
 ```sh
 python3 scripts/verify.py --metadata-only
 python3 scripts/search_index.py --check
-lake exe cache get
-lake build ANNS.Riemann.Triangulation
-lake env lean -DautoImplicit=false -DwarningAsError=true Verification/CheckTriangulation.lean
-lake env lean -DautoImplicit=false -DwarningAsError=true Examples/RiemannFinite.lean
 ```
-
-For the full library, examples and audits, run `python3 scripts/verify.py --jobs 1`.

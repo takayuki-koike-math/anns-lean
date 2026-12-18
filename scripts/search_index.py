@@ -54,6 +54,17 @@ def render():
         i = modules.setdefault(x["module"], len(modules))
         loc.append(declarations.setdefault((name, i, x["line"]), len(declarations)))
     rows.append(dict(extra, loc=loc, preferred=1, scopeJa=extra["scope_ja"]))
+    # The Oka library has its own module names and no ANNS page numbers.
+    selected_oka = read("oka-selected")
+    assert len(selected_oka) == 13
+    for r in selected_oka:
+        x, = r["lean_locations"]
+        assert r["id"] == x["module"] and x["file"] == r["id"].replace(".", "/") + ".lean"
+        assert x["name"].split(".")[-1] in (ROOT / x["file"]).read_text(encoding="utf-8").splitlines()[x["line"]-1]
+        i = modules.setdefault(x["module"], len(modules))
+        k = declarations.setdefault((x["name"], i, x["line"]), len(declarations))
+        rows.append(dict(r, loc=[k], preferred=1, scopeJa=r["scope_ja"]))
+    assert len({r["id"] for r in rows}) == len(rows)
     index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
     data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
@@ -70,4 +81,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 483 entries, 4,672 selected citations + compact Riemann surface supplement")
+    print("Chapters I–III: 483 entries, 4,672 selected citations + compact Riemann surface supplement + 13 Oka entries")

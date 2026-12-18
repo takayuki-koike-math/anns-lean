@@ -4,9 +4,25 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
+## 最高次数の底変換と補間
+
+**v0.58.0 で追加** · [Oka の主な13件](docs/OKA_INDEX.md) · [仮定と導入方法](docs/OKA.ja.md) · [使用例](Examples/OkaBaseChange.lean)
+
+連接層 `M` の台上で正則写像 `f` が固有とします。新しい底の像の各点で、ファイバーと台の交わりの次元が `q` 以下なら、第 `q` 次の標準底変換射は同型になります。平坦性や被約性は仮定しません。
+
+```lean
+import Oka.TopDegreeUniversal
+import Oka.TopDegreeThickInterpolation
+
+#check Oka.Grauert.AnalyticSpace.TopDegree.base_change
+#check Oka.Grauert.AnalyticSpace.TopDegree.thick_interpolate
+```
+
+二つ目は Stein な底の閉離散集合上で無限小ファイバーの類を補間する定理です。次元の仮定はこの集合の各点で足ります。[検索用 HTML](docs/search.html) で「底変換」「補間」と検索できます。
+
 ## コンパクト Riemann 面の三角形分割
 
-**v0.57.0 で追加しました。** コンパクト Hausdorff Riemann 面には有限な位相的三角形分割が存在します。連結性は仮定しません。`lake build ANNS.Riemann.Triangulation` でこの結果に必要な部分だけをビルドできます。
+コンパクト Hausdorff Riemann 面には有限な位相的三角形分割が存在します。連結性は仮定しません。`lake build ANNS.Riemann.Triangulation` でこの結果に必要な部分だけをビルドできます。
 
 ```lean
 import ANNS.Riemann.Triangulation
@@ -18,9 +34,9 @@ import ANNS.Riemann.Triangulation
 
 ## 岡–Cartan の定理と連接性定理
 
-**[Oka 0.640.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
+**[Oka 0.750.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
 
-本版には [Oka の全3,228モジュール](docs/OKA.ja.md)を収録しています。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
+本版には [Oka の全3,471モジュール](docs/OKA.ja.md)を収録しています。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
 
 **ANNS の複素空間と直像関手**を使う場合は、`lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage` で次の2本をビルドします。[岡の第二連接定理](Examples/LocalGeometry.lean)と [Grauert の固有直像定理](Examples/SingularAndFinite.lean)はいずれも非被約空間に適用できます。
 
@@ -32,7 +48,7 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## v0.57.0 の収録範囲
+## v0.58.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: | ---: |
@@ -187,6 +203,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.57.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.58.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

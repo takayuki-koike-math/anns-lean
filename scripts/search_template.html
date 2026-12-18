@@ -39,12 +39,12 @@ textarea{width:100%}
 #detail h1{text-wrap:balance}
 @media(max-width:760px){header{padding:12px 14px}#book{order:3;margin:0;width:100%}#results{max-height:160px;min-height:0}#note{font-size:13px}#lang button{padding:5px 8px}}
 </style></head>
-<body><header><div><strong>ANNS Lean</strong>　v0.57.0</div>
+<body><header><div><strong>ANNS Lean</strong>　v0.58.0</div>
 <a id="book" href="https://tkoike.com/lecture/komaba2026/?lang=en#notes">Lecture notes · ANNS v1.2</a>
 <div id="lang" role="group" aria-label="Language / 言語"><button id="en" lang="en">English</button><button id="ja" lang="ja">日本語</button></div></header>
 <main><aside><div id="counts"><label for="q" id="label"></label><small id="count" aria-live="polite"></small></div>
 <input type="search" id="q">
-<div id="filters"><select id="chapter"><option value=""></option><option value="I"></option><option value="II"></option><option value="III"></option><option value="supplement"></option></select>
+<div id="filters"><select id="chapter"><option value=""></option><option value="I"></option><option value="II"></option><option value="III"></option><option value="supplement"></option><option value="Oka"></option></select>
 <select id="filter" aria-describedby="note"><option value=""></option><option value="proved"></option><option value="conditional"></option><option value="definition"></option></select></div>
 <p id="note"></p><p id="coverage"></p><nav id="results"></nav></aside>
 <article id="detail"></article></main>
@@ -55,7 +55,7 @@ const norm=x=>x.normalize('NFKC').toLowerCase().trim().replace(/[‐‑‒–−
 const declText=declarations.map(([name,mod])=>norm(name+' '+modules[mod]));
 for(const r of rows)r.terms=norm([r.ja,r.en,r.title,r.scope,r.scopeJa||''].join(' '));
 const pdf='https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=';
-const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.57.0/';
+const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.58.0/';
 function add(parent,tag,text,url){
  const e=document.createElement(tag);e.textContent=text;
  if(url){e.href=url;e.target='_blank';e.rel='noopener noreferrer'}
@@ -86,8 +86,8 @@ function language(next){
  $('q').placeholder=tr('III.2.163, Grauert, Chern','III.2.163、Grauert、連接性');
  $('label').textContent=tr('Number, topic or Lean name','番号・用語・Lean 宣言名');
  $('chapter').setAttribute('aria-label',tr('Chapter','章'));
- for(const opt of $('chapter').options)opt.textContent=opt.value==='supplement'?tr('Supplement','補足'):opt.value?tr('Chapter '+opt.value,'第'+opt.value+'章'):tr('All chapters','全章');
- $('coverage').textContent=tr('Chapter I, Chapter II §§2–3 and both sets of end exercises, plus Chapter III §1 and III.2.1–64, 67, 163, 164 and 169. 483 entries plus the Riemann surface supplement. Siegel (II §1) is separate.','第I章、第II章 §2・§3、両章の章末問題、第III章 §1 と III.2.1–64、67、163、164、169 の483項目と、Riemann 面の補足を収録。第II章 §1（Siegel）は別プロジェクトです。');
+ for(const opt of $('chapter').options)opt.textContent=opt.value==='Oka'?'Oka':opt.value==='supplement'?tr('Supplement','補足'):opt.value?tr('Chapter '+opt.value,'第'+opt.value+'章'):tr('All chapters','全章');
+ $('coverage').textContent=tr('Chapter I, Chapter II §§2–3 and both sets of end exercises, plus Chapter III §1 and III.2.1–64, 67, 163, 164 and 169. 483 entries, a Riemann surface supplement and 13 Oka results. Siegel (II §1) is separate.','第I章、第II章 §2・§3、両章の章末問題、第III章 §1 と III.2.1–64、67、163、164、169 の483項目、Riemann 面の補足と Oka の13項目を収録。第II章 §1（Siegel）は別プロジェクトです。');
  add($('coverage'),'a',tr(' Chapter III formulas and passages',' 第III章の式と本文の補足表'),src+'docs/CHAPTER_III_SUPPLEMENT.md');
  $('filter').setAttribute('aria-label',tr('Formalization status','形式化の状況'));
  for(const opt of $('filter').options)opt.textContent=opt.value?label(opt.value):tr('All entries','すべて');
@@ -109,7 +109,11 @@ function show(r,query){
  for(const el of $('results').children)el.setAttribute('aria-current',String(el.dataset.key===r.id));
  add(d,'small',kind(r)+' '+r.id+'　·　'+label(r.status));
  add(d,'h1',r[lang]);
- if(r.chapter==='supplement'){
+ if(r.chapter==='Oka'){
+  add(d,'a',tr('Setup and hypotheses','導入方法と仮定'),src+'docs/'+tr('OKA.md','OKA.ja.md'));
+  d.append('　');
+  add(d,'a',tr('Oka index','Oka の索引'),src+'docs/OKA_INDEX.md');
+ }else if(r.chapter==='supplement'){
   add(d,'a',tr('Proof guide','証明の解説'),src+'docs/'+tr('RIEMANN.md','RIEMANN.ja.md'));
   d.append('　');
   add(d,'a',tr('Finite good cover example','有限良被覆の利用例'),src+'Examples/RiemannFinite.lean');
@@ -160,14 +164,14 @@ function show(r,query){
   const note=(r.externalInputs||[]).map(key=>'-- '+label(r.status)+' · docs/ASSUMPTIONS.md#'+key);
   const snippet=[...new Set(loc.map(x=>'import '+modules[x[1]])),'',...note,...loc.map(x=>'#check '+x[0])].join('\n');
   copy(tr('Copy Lean code','Lean コードをコピー'),snippet);
-  const reference=r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
-  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.57.0, '+reference+' · '+loc[0][0]+(r.status==='conditional'?' ('+label(r.status)+')':''));
+  const reference=r.chapter==='Oka'?'Oka 0.750.0, '+r.en:r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
+  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.58.0, '+reference+' · '+loc[0][0]+(r.status==='conditional'?' ('+label(r.status)+')':''));
   add(block,'small','').id='status';$('status').setAttribute('aria-live','polite');
   add(block,'pre',snippet);add(block,'h2',tr('Source on GitHub','証明と定義（GitHub）'));
   for(const [name,mod,line] of loc)add(add(block,'div',''),'a',name,src+modules[mod].replaceAll('.','/')+'.lean#L'+line);
  }
  match.oninput=render;limit.onchange=render;render();
- add(d,'p',tr('Headings summarize the topics. Source links open v0.57.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.57.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
+ add(d,'p',tr('Headings summarize the topics. Source links open v0.58.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.58.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
 }
 function search(){
  const query=norm($('q').value).replace(/^anns\s+/,'').replace(/^(theorem|example|proposition|lemma|definition|mini[ -]exercise|corollary|remark|定理|命題|例|系|補題|定義|小演習|注意)\s*(?=i{1,3}\.)/,'').replace(/^(exercise|章末問題)\s*(i{1,3})\.(\d+)$/,'$2.ex.$3').replace(/\.$/,'');
@@ -177,7 +181,7 @@ function search(){
  const hits=rows.filter(r=>(!chapter||chapter===r.chapter)&&(!filter||filter===r.status||(filter==='proved'&&r.status==='mathematics'))&&
   (exact?norm(r.id)===query:!query||norm(r.id).startsWith(query)||(!numeric&&(r.terms.includes(query)||r.loc.some(i=>declText[i].includes(query))))));
  if(query&&!numeric){
-  const rank=r=>r.chapter==='supplement'&&['triangulation','三角形分割','リーマン面','riemann surface','riemann 面'].includes(query)?-4:r.loc.some(i=>declarations[i][0]===$('q').value.trim())?-3:
+  const rank=r=>r.id==='Oka.TopDegreeUniversal'&&['base change','base_change','底変換'].includes(query)?-4:r.chapter==='supplement'&&['triangulation','三角形分割','リーマン面','riemann surface','riemann 面'].includes(query)?-4:r.loc.some(i=>declarations[i][0]===$('q').value.trim())?-3:
    r.loc.some(i=>norm(declarations[i][0])===query)?-2:
    norm(r.ja+' '+r.en+' '+r.title).includes(query)?0:
    r.loc.some(i=>norm(declarations[i][0]).endsWith('.'+query))?1:2;

@@ -4,9 +4,25 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
+## Base change and interpolation
+
+**New in v0.58.0** · [13 selected Oka results](docs/OKA_INDEX.md) · [Hypotheses and setup](docs/OKA.md) · [Lean example](Examples/OkaBaseChange.lean)
+
+Let `f` be proper on the support of a coherent sheaf `M`. Suppose the intersection of each fibre with that support has dimension at most `q` over the image of the new base. Then the canonical base change map in degree `q` is an isomorphism. The result allows nilpotents and requires no flatness assumption.
+
+```lean
+import Oka.TopDegreeUniversal
+import Oka.TopDegreeThickInterpolation
+
+#check Oka.Grauert.AnalyticSpace.TopDegree.base_change
+#check Oka.Grauert.AnalyticSpace.TopDegree.thick_interpolate
+```
+
+The second result concerns interpolation over a closed discrete subset of a Stein base. The dimension bound is needed only there. Search for `base_change` or `thick_interpolate` in the [offline finder](docs/search.html).
+
 ## Triangulate a compact Riemann surface
 
-New in **v0.57.0**. Every compact Hausdorff Riemann surface admits a finite topological triangulation, including disconnected surfaces. Build just this result with `lake build ANNS.Riemann.Triangulation`.
+Every compact Hausdorff Riemann surface admits a finite topological triangulation, including disconnected surfaces. Build just this result with `lake build ANNS.Riemann.Triangulation`.
 
 ```lean
 import ANNS.Riemann.Triangulation
@@ -18,9 +34,9 @@ See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangul
 
 ## Oka–Cartan and coherence
 
-**[Use Oka 0.640.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
+**[Use Oka 0.750.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
 
-This release includes [all 3,228 Oka modules](docs/OKA.md). Use `import Oka.GrauertLocalNormalization` for Cartan A and B, Oka’s three coherence theorems and Grauert’s direct image theorem in the atlas setting. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations.
+This release includes [all 3,471 Oka modules](docs/OKA.md). Use `import Oka.GrauertLocalNormalization` for Cartan A and B, Oka’s three coherence theorems and Grauert’s direct image theorem in the atlas setting. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations.
 
 For the **ANNS definitions** of complex spaces and direct images, build the two modules below with `lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage`. The declarations give [Oka’s second coherence theorem](Examples/LocalGeometry.lean) and [Grauert’s direct image theorem](Examples/SingularAndFinite.lean), including nonreduced spaces.
 
@@ -32,7 +48,7 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## Coverage in v0.57.0
+## Coverage in v0.58.0
 
 | ANNS v1.2 | Lean-checked | Conditional | Definitions and notation | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -188,7 +204,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.57.0"
+rev = "v0.58.0"
 ```
 
 ## About this project
@@ -199,6 +215,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.57.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.58.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

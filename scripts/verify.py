@@ -55,7 +55,7 @@ def metadata_checks():
     oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
     implementations = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                        for p in (ROOT/'Oka').rglob('*.lean')}
-    if (oka['oka_version'] != '0.640.0' or oka['root_module'] != 'Oka.lean'
+    if (oka['oka_version'] != '0.750.0' or oka['root_module'] != 'Oka.lean'
             or hashlib.sha256((ROOT/'Oka.lean').read_bytes()).hexdigest() != oka['root_sha256']
             or len(implementations) != oka['module_count'] or implementations != oka['oka_sources']):
         raise ValueError('Oka sources or root module do not match the recorded Oka snapshot')
@@ -179,7 +179,7 @@ def main():
         output = run(['lake', 'build', '--wfail'])
         (logs/'build.log').write_text(output, encoding='utf-8')
         print('BUILD_OK')
-    checks = ['Verification/CheckTriangulation.lean', 'Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
+    checks = ['Verification/OkaSelected.lean', 'Verification/CheckTriangulation.lean', 'Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
               'Verification/ChapterIICheck.lean', 'Verification/ChapterIIICheck.lean',
               'Verification/Integration.lean', 'Verification/Catalog.lean']
     checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Verification').glob('*Audit.lean'))

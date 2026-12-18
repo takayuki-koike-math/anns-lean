@@ -1,6 +1,6 @@
 # Oka–Cartan and coherence in Lean
 
-[日本語](OKA.ja.md) · [Cartan examples](../Examples/OkaCartan.lean) · [Grauert examples](../Examples/OkaGrauert.lean) · [Source hashes](OKA_SOURCES.json)
+[日本語](OKA.ja.md) · [Cartan examples](../Examples/OkaCartan.lean) · [Grauert examples](../Examples/OkaGrauert.lean) · [Base change and interpolation](../Examples/OkaBaseChange.lean) · [13 selected results](OKA_INDEX.md) · [Source hashes](OKA_SOURCES.json)
 
 ## First import
 
@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.57.0"
+rev = "v0.58.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -33,7 +33,31 @@ lake build Oka.GrauertLocalNormalization
 lake env lean Quick.lean
 ```
 
-The package name is `anns`. Lean imports use the capitalized name `Oka`. The module above brings in 801 Oka modules. For Cartan A and B alone, build and import [Oka.SteinCartan](../Oka/SteinCartan.lean). To load everything, build `Oka` and write `import Oka`.
+The package name is `anns`. Lean imports use the capitalized name `Oka`. The module above brings in 801 Oka modules. For Cartan A and B alone, build and import [Oka.SteinCartan](../Oka/SteinCartan.lean).
+
+## Base change and interpolation in v0.58.0
+
+Oka 0.750.0 adds the following results for [analytic spaces](../Oka/AnalyticSpace.lean). Their underlying spaces are locally compact, Hausdorff and second countable. Nilpotents are allowed. Let `M` be a coherent module on `X` and let `f : X ⟶ Y` be holomorphic and proper on the support of `M`.
+
+```lean
+import Oka.TopDegreeUniversal
+import Oka.TopDegreeThickInterpolation
+
+#check Oka.Grauert.AnalyticSpace.TopDegree.base_change
+#check Oka.Grauert.AnalyticSpace.TopDegree.thick_interpolate
+```
+
+- **[Top-degree base change](../Oka/TopDegreeUniversal.lean)**. For a pullback square with `k : Z ⟶ Y`, let `j : X ×_Y Z ⟶ X` and `g : X ×_Y Z ⟶ Z` be the projections. If `dim(Supp M ∩ f⁻¹(k(z))) ≤ q` for each `z ∈ Z`, the canonical map `k^* R^q f_* M → R^q g_* j^* M` is an isomorphism. No flatness hypothesis is required. The bound only gives this comparison in the indicated degree.
+- **[Interpolation on infinitesimal fibres](../Oka/TopDegreeThickInterpolation.lean)**. Suppose `Y` is Stein and `E ⊆ Y` is closed and discrete. Assume `dim(Supp M ∩ f⁻¹(y)) ≤ q` at each `y ∈ E`. Choose any nonnegative integer `r(y)` at each such point. A single class in `H^q(X,M)` realizes any prescribed family of degree-`q` cohomology classes with the pulled-back coefficients on the infinitesimal fibres defined by `𝔪_y^(r(y)+1)`.
+
+Run the [example](../Examples/OkaBaseChange.lean) from the ANNS repository root.
+
+```sh
+lake build Oka.TopDegreeUniversal Oka.TopDegreeThickInterpolation
+lake env lean Examples/OkaBaseChange.lean
+```
+
+Two further entry points are [`Oka.Grauert.AnalyticSpace.PrincipalParts.changeIso`](../Oka/PrincipalPartsChange.lean), which identifies relative principal parts of a coherent module after arbitrary analytic base change, and [`Oka.Grauert.Ringed.IsComplexSpace.grauert_dimension`](../Oka/RingedDimensionTheorem.lean), which gives coherence, support containment and local dimension bounds for higher direct images under a proper holomorphic map with Hausdorff source.
 
 ## Which statement do I need?
 
@@ -56,6 +80,6 @@ The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second cohe
 
 ## Scope and verification
 
-The release retains the root and [all 3,228 Oka 0.640.0 modules](OKA_SOURCES.json) unchanged. [Chapter III uses 984 of these modules](CHAPTER_III_SOURCES.json) whose sources match Oka 0.64.0. The ANNS index covers 483 entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+This release includes the root and [all 3,471 modules of Oka 0.750.0](OKA_SOURCES.json). The 3,228 modules in Oka 0.640.0 remain unchanged, including the [984 used by Chapter III](CHAPTER_III_SOURCES.json). The update adds 243 modules. The ANNS index still covers 483 numbered entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
-The standalone Oka snapshot passed a fresh Lake build and an offline check. See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.
+See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

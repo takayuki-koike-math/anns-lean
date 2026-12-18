@@ -1,6 +1,8 @@
 # Assumptions and trust boundaries
 
-**v0.57.0 adds a [triangulation theorem for compact Riemann surfaces](RIEMANN.md).** It assumes a compact Hausdorff space with a complex manifold structure modeled on ℂ. It proves topological triangulability without a connectedness hypothesis or an external triangulation theorem. It gives no compatibility guarantee for prescribed analytic subsets. The two conditional entries remain unchanged.
+**v0.58.0 includes [Oka 0.750.0](OKA.md).** Top-degree base change assumes properness on the support of a coherent sheaf and a dimension bound on the intersection of the support with the fibres over the image of the new base. It does not assert base change in lower degrees. For interpolation on infinitesimal fibres the base is Stein and the interpolation set is closed and discrete. See the [individual hypotheses](OKA_INDEX.md).
+
+**v0.57.0 added a [triangulation theorem for compact Riemann surfaces](RIEMANN.md).** It assumes a compact Hausdorff space with a complex manifold structure modeled on ℂ. It proves topological triangulability without a connectedness hypothesis or an external triangulation theorem. It gives no compatibility guarantee for prescribed analytic subsets. The two conditional entries remain unchanged.
 
 **v0.56.0 added 42 numbered entries in Chapter III.** Two of these use external mathematical inputs. Lean checks the implications with explicit parameters. The existence assertions themselves remain assumptions. The [registry](external-inputs.json) records their types, references and uses. The [examples](../Examples/RealAnalyticTools.lean) and [Japanese guide](REAL_ANALYTIC_TOOLS.ja.md) distinguish the versions with and without those inputs.
 

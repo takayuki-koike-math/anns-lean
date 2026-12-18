@@ -1,6 +1,6 @@
 # 岡–Cartan の定理と連接性定理を Lean で使う
 
-[English](OKA.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [ソースのハッシュ](OKA_SOURCES.json)
+[English](OKA.md) · [主な13件](OKA_INDEX.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [底変換と補間](../Examples/OkaBaseChange.lean) · [ソースのハッシュ](OKA_SOURCES.json)
 
 ## 導入
 
@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.57.0"
+rev = "v0.58.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -33,7 +33,31 @@ lake build Oka.GrauertLocalNormalization
 lake env lean Quick.lean
 ```
 
-パッケージ名は `anns`、Lean の import 名は大文字始まりの `Oka` です。上の例に必要な Oka モジュールは801本です。定理 A・B だけを使う場合は [Oka.SteinCartan](../Oka/SteinCartan.lean) をビルドして import してください。すべて使う場合は `lake build Oka` の後に `import Oka` と書きます。
+パッケージ名は `anns`、Lean の import 名は大文字始まりの `Oka` です。上の例に必要な Oka モジュールは801本です。定理 A・B だけを使う場合は [Oka.SteinCartan](../Oka/SteinCartan.lean) をビルドして import してください。
+
+## v0.58.0 の底変換と補間
+
+Oka 0.750.0 で次の二つの結果が加わりました。ここでの[解析空間](../Oka/AnalyticSpace.lean)は局所コンパクト、Hausdorff、第二可算で、非被約の場合も含みます。`X` 上の連接層 `M` と、その台上で固有な正則写像 `f : X ⟶ Y` を取ります。
+
+```lean
+import Oka.TopDegreeUniversal
+import Oka.TopDegreeThickInterpolation
+
+#check Oka.Grauert.AnalyticSpace.TopDegree.base_change
+#check Oka.Grauert.AnalyticSpace.TopDegree.thick_interpolate
+```
+
+- **[最高次数の底変換](../Oka/TopDegreeUniversal.lean)**　正則写像 `k : Z ⟶ Y` による底変換で、射影を `j : X ×_Y Z ⟶ X`、`g : X ×_Y Z ⟶ Z` とします。各 `z ∈ Z` で `dim(Supp M ∩ f⁻¹(k(z))) ≤ q` なら、標準比較射 `k^* R^q f_* M → R^q g_* j^* M` は同型です。平坦性は仮定しません。この次元条件による結論は指定した次数 `q` についてのものです。
+- **[無限小ファイバー上の補間](../Oka/TopDegreeThickInterpolation.lean)**　底 `Y` が Stein で、閉離散集合 `E ⊆ Y` の各点で `dim(Supp M ∩ f⁻¹(y)) ≤ q` とします。各点で非負整数 `r(y)` を自由に選びます。`𝔪_y^(r(y)+1)` で切り出した無限小ファイバー上で、`M` の引き戻しを係数とする `q` 次コホモロジー類をそれぞれ指定すると、それらすべてを大域コホモロジー群 `H^q(X,M)` の一つの元で実現できます。
+
+ANNS リポジトリ直下で[利用例](../Examples/OkaBaseChange.lean)を確認できます。
+
+```sh
+lake build Oka.TopDegreeUniversal Oka.TopDegreeThickInterpolation
+lake env lean Examples/OkaBaseChange.lean
+```
+
+ほかに、[`Oka.Grauert.AnalyticSpace.PrincipalParts.changeIso`](../Oka/PrincipalPartsChange.lean) は連接層の相対主部の層が任意の解析的底変換と可換であることを示します。[`Oka.Grauert.Ringed.IsComplexSpace.grauert_dimension`](../Oka/RingedDimensionTheorem.lean) は始域が Hausdorff な固有正則写像について、高次順像の連接性、台の包含関係、局所次元の評価を与えます。
 
 ## 定理の選び方
 
@@ -56,6 +80,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-本版も [Oka 0.640.0 の全3,228モジュール](OKA_SOURCES.json)と集約ファイルをそのまま含みます。[第III章が使用する984本](CHAPTER_III_SOURCES.json)のソースは Oka 0.64.0 と一致します。ANNS の索引は483項目です。形式化した命題の仮定と原文との対応には個別の確認が必要です。
+本版には [Oka 0.750.0 の全3,471モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。Oka 0.640.0 の3,228本をそのまま保ち、243本を追加しました。[第III章が使用する984本](CHAPTER_III_SOURCES.json)にも変更はありません。ANNS の番号付き項目は483件のままです。形式化した命題の仮定と原文との対応には個別の確認が必要です。
 
-Oka 0.640.0 単体では新規 Lake ビルドとオフライン検査を実施済みです。ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。
+ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。

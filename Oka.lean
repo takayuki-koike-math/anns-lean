@@ -698,6 +698,122 @@ public import Oka.AnalyticSpaceCotangentAffine
 public import Oka.AnalyticSpaceCotangentOpen
 public import Oka.AnalyticSpaceMinimalEmbedding
 public import Oka.ForsterIntrinsic
+public import Oka.SectionRingAffine
+public import Oka.SectionRingFactor
+public import Oka.SectionRingDuality
+public import Oka.SectionRingFaithful
+public import Oka.SectionRingClosed
+public import Oka.SectionRingContinuity
+public import Oka.SectionRingApproximation
+public import Oka.SectionRingRealization
+public import Oka.SectionRingReduced
+public import Oka.AnalyticDimensionChart
+public import Oka.AnalyticDimensionFinite
+public import Oka.AnalyticDimensionRegularSheet
+public import Oka.AnalyticDimensionStrata
+public import Oka.AnalyticDimensionModel
+public import Oka.AnalyticDimensionPure
+public import Oka.AnalyticDimensionDrop
+public import Oka.AnalyticDimensionCut
+public import Oka.AnalyticDimensionLevels
+public import Oka.SectionRingDimension
+public import Oka.ForsterFibrePrescription
+public import Oka.ForsterRankDrop
+public import Oka.ForsterLiftGenerators
+public import Oka.ForsterSupportDimension
+public import Oka.ForsterOpenDrop
+public import Oka.ForsterRelative
+public import Oka.ForsterLiftPrescribed
+public import Oka.ForsterIntrinsicEquations
+public import Oka.FibreDimensionPowers
+public import Oka.FibreDimensionLength
+public import Oka.FibreDimensionTest
+public import Oka.FibreDimensionPositive
+public import Oka.AnalyticDimensionSection
+public import Oka.AnalyticDimensionHyperplane
+public import Oka.FibreDimensionStrata
+public import Oka.FibreDimensionClosed
+public import Oka.FibreDimensionSupport
+public import Oka.DimensionVanishingFinite
+public import Oka.DimensionVanishingPatching
+public import Oka.DimensionVanishingPlane
+public import Oka.DimensionVanishingBasis
+public import Oka.DimensionVanishingChart
+public import Oka.AnalyticDimensionParameters
+public import Oka.FibreDimensionOpen
+public import Oka.DimensionVanishingPatchDimension
+public import Oka.DimensionVanishingCompact
+public import Oka.FibreDimensionDirect
+public import Oka.TopDegreePresentation
+public import Oka.TopDegreeFree
+public import Oka.TopDegreeCompactFormula
+public import Oka.AnalyticDimensionInjection
+public import Oka.TopDegreePull
+public import Oka.TopDegreePoint
+public import Oka.TopDegreeUniversal
+public import Oka.FibreDimensionCompactImage
+public import Oka.FibreDimensionSteinJump
+public import Oka.FibreDimensionJumpBound
+public import Oka.FibreDimensionTypical
+public import Oka.FibreDimensionExceptional
+public import Oka.FibreDimensionFiniteImage
+public import Oka.FibreDimensionContracted
+public import Oka.FibreDimensionLocalRealization
+public import Oka.FibreDimensionFiniteSurjection
+public import Oka.AnalyticDimensionDenseComparison
+public import Oka.AnalyticDimensionMaximalAt
+public import Oka.FibreDimensionDenseSingle
+public import Oka.AnalyticSpaceNormalizationDimension
+public import Oka.FibreDimensionStrictDimension
+public import Oka.FibreDimensionCodimension
+public import Oka.FibreDimensionNormalModification
+public import Oka.LocalDimensionOpen
+public import Oka.LocalDimensionAnalytic
+public import Oka.LocalDimensionRestriction
+public import Oka.LocalDimensionEstimate
+public import Oka.LocalDimensionLower
+public import Oka.LocalDimensionSeparated
+public import Oka.LocalDimensionFinite
+public import Oka.LocalDimensionVanishing
+public import Oka.LocalDimensionAmbient
+public import Oka.LocalDimensionStalkDimensions
+public import Oka.LocalDimensionStalkBound
+public import Oka.RingedDimensionLoci
+public import Oka.RingedDimensionJump
+public import Oka.RingedDimensionTheorem
+public import Oka.RingedDimensionCartanSerre
+public import Oka.TopDegreeVariation
+public import Oka.TopDegreeAugmented
+public import Oka.FibreDimensionCartesianLocus
+public import Oka.TopDegreeCartesian
+public import Oka.ForsterGlobalFinite
+public import Oka.TopDegreeClassSpan
+public import Oka.TopDegreeForster
+public import Oka.TopDegreeInterpolation
+public import Oka.DiscreteSupportProduct
+public import Oka.TopDegreeThickQuotient
+public import Oka.TopDegreeThickness
+public import Oka.TopDegreeStabilization
+public import Oka.TopDegreeThickKernel
+public import Oka.TopDegreeThickCriterion
+public import Oka.TopDegreeGlobalLength
+public import Oka.PrincipalPartsJet
+public import Oka.PrincipalPartsFamily
+public import Oka.PrincipalPartsAbsolute
+public import Oka.TopDegreeThickLevels
+public import Oka.PrincipalPartsFibreShort
+public import Oka.TopDegreeThickShort
+public import Oka.HilbertSamuelTest
+public import Oka.HilbertSamuelOrder
+public import Oka.HilbertSamuelTruncation
+public import Oka.HilbertSamuelAdic
+public import Oka.PrincipalPartsShape
+public import Oka.PrincipalPartsUpper
+public import Oka.PrincipalPartsComparison
+public import Oka.TopDegreeThickLocal
+public import Oka.PrincipalPartsTarget
+public import Oka.PrincipalPartsChange
+public import Oka.PrincipalPartsGenericFibre
 
 /-!
 # Oka coherence, finite maps, Stein embeddings, Cartan A and B, and proper direct images
@@ -1429,4 +1545,114 @@ public import Oka.ForsterIntrinsic
 * The minimum number of generators of a maximal ideal is the cotangent dimension. It is preserved by open immersions and decreases under local embeddings.
 * The cotangent dimension is the least possible local ambient dimension of a complex space, and is upper semicontinuous.
 * The cotangent bound characterizes finite-dimensional affine realizability together with holomorphic convexity and separation. It suffices for finite global generation.
+* Every complex algebra homomorphism from the ring of entire functions to the section ring of an analytic space is a unique holomorphic pullback.
+* The global kernel recovers the analytic image ideal of a proper map to a Stein space and detects factorization through closed immersions.
+* A complex algebra map out of the global section algebra of a Stein space of bounded embedding dimension is induced by a unique morphism.
+* Global sections distinguish morphisms to every Stein space, including nonreduced targets of unbounded local embedding dimension.
+* Surjectivity of global pullback from a Stein source forces a closed immersion. For maps of Stein spaces this detects closed immersions, and bijectivity detects isomorphisms.
+* Point characters of any Stein algebra are exactly those with finitely generated kernel. Point-preserving algebra maps have a continuous underlying map.
+* The finite jet algebra at each point is canonically a quotient of global holomorphic functions by a power of the point ideal.
+* An algebra map between global function rings with Stein target comes from a unique analytic morphism exactly when it respects point characters.
+* Compact fibres of a finite holomorphic tuple on the reduction suffice for unrestricted algebraic reconstruction, even with unbounded nilpotent directions.
+* Finite dominant parametrizations preserve Krull dimension. A union of two analytic germs has dimension the maximum of the two dimensions.
+* A finite holomorphic map bounds the dimension at each point. On simple sheets of a primitive presentation the central dimension is attained.
+* The dimension of a complex analytic set is upper semicontinuous with analytic superlevel sets and is locally constant along an irreducible germ.
+* The germ ring on a closed analytic subset of an abstract complex space is naturally identified with the local model ring.
+* The local dimension loci are analytic. On each irreducible analytic set the local dimension is constant and finite.
+* Every proper analytic subset of an irreducible analytic set has strictly smaller dimension at every point.
+* Checking dimension bounds on irreducible components
+* Cutting every positive-dimensional component simultaneously
+* Recovering morphisms into any Stein space of bounded complex dimension
+* Maps of fibres and interpolation on a closed discrete set
+* Reducing the Forster bound on all rank loci at once
+* Lifting generators back from a quotient by one section
+* Forster's theorem with the complex dimension of the support and its application to Grauert direct images
+* Forster bounds on a specified open subset
+* Relative generation by prescribed corrections from a coherent sheaf
+* Lifting a generating tuple modulo a coherent ideal with the tuple fixed on the full closed subspace
+* Equations of a proper image with a bound from the intrinsic complex dimension
+* Testing inclusion of germs by thickened intersections
+* The length of the fibre of a finite injective map from the number of generators of the direct image
+* Isolated points versus growth of lengths of infinitesimal intersections
+* Analyticity of the positive-dimensional locus for arbitrary holomorphic maps
+* Krull dimensions of analytic levels and radical sums
+* One Stein section cuts all positive-dimensional germs simultaneously
+* Analyticity of all local fibre dimension thresholds for arbitrary holomorphic maps
+* Proper fibre dimension jumps on the target and closed subspace dimensions
+* Fibre dimension jumps on analytic supports and relative cohomological dimension zero
+* Mayer–Vietoris bounds on intersections and complements of clopen parts
+* Compact patching of primitives with one degree of loss
+* Stein opens defined by plane open conditions on a holomorphic function
+* Separating closed pieces above coordinate boxes for compacta with discrete fibres
+* Vanishing near compact subsets of a Stein chart with discrete fibres on the support
+* Local Krull dimension via scalar parameters and isolated fibres on subsets
+* Persistence of a system of parameters and the local compact patch estimate
+* Coherent cohomology vanishes above the true dimension of a compact analytic support
+* Support of higher direct images and uniform vanishing above fibre dimension
+* Right exactness of the highest direct image and the projection formula for presented coefficients
+* Explicit finite free covers from global generators
+* Compact support on a bounded-dimensional Stein base gives a global presentation for the top projection formula
+* Local dimension inequalities for holomorphic maps with prescribed source and target subsets
+* Fibre dimension bounds on the support survive arbitrary analytic base change
+* Top-degree base change along a map from an arbitrary one-point analytic space
+* Arbitrary analytic base change and the coherent projection formula in the top fibre degree
+* Fibre dimension thresholds on locally finite irreducible decompositions
+* A bound on the dimension of fibre jumps over a Stein target
+* Dimension bounds on jumping sets and the support of higher direct images
+* The expected fibre dimension and its lower bound at every source point
+* Generic pure fibre theorem and the codimension of the exceptional set
+* Proper finite fibres preserve dimension, and a single finite fibre detects generic finiteness
+* Exceptional support estimates and the contribution of contracted components in top degree
+* Local dimension of a jumping locus estimated on a single fibre
+* Maximum formula over a finite fibre and preservation of local dimension strata
+* Dimension comparison on dense sets and the dimension drop along nowhere dense analytic subsets
+* Dimension and irreducibility under maps with a dense set of points above finite or singleton fibres
+* Pointwise dimension strata of proper modifications and the canonical normalization
+* Analytic strict transforms, preservation of irreducibility and local dimension
+* Local codimension bounds for jumping sets of generically finite proper maps and higher direct images
+* Higher direct images of modifications and the codimension of the exceptional image on the normal locus
+* Krull dimensions of arbitrary set germs under restriction to an open subspace
+* Analyticity of fibre-dimension strata with separation only along the supported fibres for the image theorem
+* The pointwise dimension inequality and restriction principles for proper images
+* Local support bounds for arbitrary analytic thickenings with separation on supported fibres
+* Bounds on images, finite fibres and simultaneous vanishing over general analytic atlases
+* Krull dimensions in the original local rings of thickenings
+* Analytic and module-theoretic dimensions of the support and its fibres
+* Local dimension bound for the actual higher direct image stalk and uniform vanishing on all smaller supports
+* The local dimensions of a complex space, a fibre, a coherent module, and a fibre module
+* Equations, coherent ideal and closedness of the fibre dimension jump on the base
+* Grauert coherence, support, stalk dimensions, and vanishing in terms of the original local rings
+* Cartan–Serre finiteness and uniform vanishing for compact separated support on general complex spaces
+* Top-degree specialisation, support and variation without flatness
+* Vanishing, analytic thresholds and codimension bounds for fibre cohomology
+* Arbitrary base change for fibre dimensions and analytic subsets
+* Fibre cohomology and top-degree direct images after analytic base change
+* From Forster generators to the module of global sections
+* The Leray map and generation of cohomology over a Stein base
+* Quantitative generation of actual cohomology over a Stein base
+* Simultaneous interpolation of actual top fibre classes over a closed discrete subset
+* The top global group as a product over the fibre dimension jump locus
+* Actual top cohomology on infinitesimal fibres is the jet quotient of the higher direct image
+* Numerical tests for local freeness via actual nonreduced fibre cohomology
+* Consecutive equal dimensions detect isolated support and stabilization
+* Interpolation at variable infinitesimal orders on a discrete set
+* Recovery criterion from cohomology of analytic neighbourhoods of fibres
+* Vanishing, finite-dimensionality and a uniform recovery order over a Stein base
+* Infinitesimal fibres of a section and the length of a sheaf jet
+* Principal parts along an arbitrary section via finite direct image
+* Analytic jump loci of absolute and relative Hilbert--Samuel functions on complex spaces
+* Simultaneous lower bounds for all jet lengths and cohomology dimensions on infinitesimal fibres
+* One jet detects a bound on the full length of a fibre stalk
+* Uniform detection of finite fibre stalks and higher direct image stalks on compact sets
+* Dickson's lemma and a finite test for domination of lower diagram counts
+* Greedy bases for finite truncations in a translation-compatible monomial order
+* A single lower diagram computes every finite quotient of a filtered vector space
+* Realization by monomials for the adic filtration of a module
+* Bounded parameters and residue dimension give a common diagram shape for stalks and their fibres
+* Simultaneous upper semicontinuity and analytic tests of absolute and fibre Hilbert--Samuel functions
+* Finiteness, generic constancy and analytic increasing conditions on entire length functions
+* All-order semicontinuity, finiteness and generic values for cohomology of infinitesimal fibres
+* Cartesian fibre lengths and incidence loci on the base under any holomorphic base change
+* Base change isomorphisms for relative principal parts of coherent sheaves
+* Simultaneous domination and generic behaviour of all Hilbert--Samuel functions occurring in a proper fibre
 -/
