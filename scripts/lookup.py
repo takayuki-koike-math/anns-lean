@@ -60,7 +60,14 @@ def main():
                 rows.append(dict(**part, id=key, chapter='III', kind='Supplement',
                                  title='', scope=part.get('scope_en', part['scope_ja']), remaining='',
                                  mathlib_basis=[], lean_locations=[api[n] for n in part['lean_declarations']]))
+    if query and not re.match(r'^i{1,3}\.', query):
+        extra = json.loads((ROOT/'docs/riemann-supplement.json').read_text(encoding='utf-8'))
+        api = {x['name']: x for x in json.loads((ROOT/'docs/api.json').read_text(encoding='utf-8'))}
+        labels[extra['id']], english[extra['id']] = extra['ja'], extra['en']
+        rows.append(dict(extra, lean_locations=[api[n] for n in extra['lean_declarations']]))
     exact = [r for r in rows if r['id'].casefold() == query]
+    if query == 'riemann' and not args.lean:
+        exact = []
     found = exact or [r for r in rows if query in normalized(' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]))]
     if args.status:
         found = [r for r in found if r['status'] == args.status]
@@ -80,6 +87,8 @@ def main():
         preferred = json.loads((ROOT/'docs/entrypoints.json').read_text(encoding='utf-8'))
         by_name = {x['name']: x for x in row['lean_locations']}
         names = preferred.get(row['id'], list(by_name))
+        if row['chapter'] == 'supplement':
+            names = names[:1]
         if not names:
             parser.error(f"{row['id']} has no Lean declarations in this package")
         if args.all or args.match:
@@ -110,10 +119,12 @@ def main():
     else:
         for row in found:
             label = row.get('display_id', f'{row["kind"]} {row["id"]}')
-            print(f'{label}  [{status_label(row["status"])}]  ANNS p.{row["printed_page"]} / PDF {row["pdf_page"]}')
+            source = 'docs/RIEMANN.md' if row['chapter'] == 'supplement' else (
+                f'ANNS p.{row["printed_page"]} / PDF {row["pdf_page"]}')
+            print(f'{label}  [{status_label(row["status"])}]  {source}')
             if row['id'] in labels:
                 print('  '+english[row['id']]+' / '+labels[row['id']])
-            if row['title']:
+            if row['title'] and row['chapter'] != 'supplement':
                 print('  '+row['title'])
             if solution := row.get('appendix_solution'):
                 print(f'  Appendix: p.{solution["printed_page"]} / PDF {solution["pdf_page"]}')

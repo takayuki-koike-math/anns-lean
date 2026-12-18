@@ -179,7 +179,7 @@ def main():
         output = run(['lake', 'build', '--wfail'])
         (logs/'build.log').write_text(output, encoding='utf-8')
         print('BUILD_OK')
-    checks = ['Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
+    checks = ['Verification/CheckTriangulation.lean', 'Verification/CatalogCheck.lean', 'Verification/ChapterICheck.lean',
               'Verification/ChapterIICheck.lean', 'Verification/ChapterIIICheck.lean',
               'Verification/Integration.lean', 'Verification/Catalog.lean']
     checks += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'Verification').glob('*Audit.lean'))

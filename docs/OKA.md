@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.56.0"
+rev = "v0.57.0"
 ```
 
 Save this as `Quick.lean` in the project root.

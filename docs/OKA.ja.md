@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.56.0"
+rev = "v0.57.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。

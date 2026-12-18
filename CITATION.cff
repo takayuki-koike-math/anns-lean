@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite Takayuki Koike, ANNS Lean, the ANNS source number, this software version and Git commit, and the Lean declaration used."
+message: "Please cite Takayuki Koike, ANNS Lean, the ANNS source number when applicable, this software version and Git commit, and the Lean declaration used."
 type: software
 repository-code: "https://github.com/takayuki-koike-math/anns-lean"
 url: "https://tkoike.com/lecture/komaba2026/#notes"
-title: "ANNS Lean: numbered formalizations accompanying ANNS version 1.2"
-version: 0.56.0
+title: "ANNS Lean: formalizations accompanying ANNS version 1.2"
+version: 0.57.0
 authors:
   - family-names: Koike
     given-names: Takayuki

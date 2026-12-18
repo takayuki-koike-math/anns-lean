@@ -4,6 +4,18 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
+## Triangulate a compact Riemann surface
+
+New in **v0.57.0**. Every compact Hausdorff Riemann surface admits a finite topological triangulation, including disconnected surfaces. Build just this result with `lake build ANNS.Riemann.Triangulation`.
+
+```lean
+import ANNS.Riemann.Triangulation
+
+#check ANNS.Riemann.compact_riemann_triangulable
+```
+
+See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangulations and good covers](Examples/RiemannFinite.lean). Search for `compact_riemann_triangulable` in the [offline index](docs/search.html). This supplementary result is listed separately from the 483 numbered entries.
+
 ## Oka–Cartan and coherence
 
 **[Use Oka 0.640.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
@@ -20,7 +32,7 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## Coverage in v0.56.0
+## Coverage in v0.57.0
 
 | ANNS v1.2 | Lean-checked | Conditional | Definitions and notation | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -30,7 +42,7 @@ import ANNS.ChapterIII.ProperDirectImage
 | [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 46 | 2 | 20 | 68 |
 | **Total** | **417** | **2** | **64** | **483** |
 
-This release adds **III.2.27–64, 67, 163, 164 and 169** on [complex spaces, divisors and coherent sheaves](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 44 formulas and five passages to Lean declarations outside the numbered count.
+Version 0.56.0 added **III.2.27–64, 67, 163, 164 and 169** on [complex spaces, divisors and coherent sheaves](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 44 formulas and five passages to Lean declarations outside the numbered count.
 
 **Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks two proofs that require additional existence results. III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.56 starts from a given triangulation. III.2.57 and formula (164) use [local principalization](docs/ASSUMPTIONS.md#local-principal-resolution). Check the declaration’s type before reuse.
 
@@ -176,7 +188,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.56.0"
+rev = "v0.57.0"
 ```
 
 ## About this project
@@ -187,6 +199,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.56.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.57.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

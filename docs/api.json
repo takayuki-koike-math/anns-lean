@@ -228835,5 +228835,2805 @@
     "module": "ANNS.Foundations",
     "file": "ANNS/Foundations.lean",
     "line": 18
+  },
+  {
+    "name": "ANNS.Riemann.finite_level_of_not_eventually_eq",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.finite_level_of_deriv_ne_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.Riemann.finite_critical_values",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.Riemann.finite_critical_points_of_not_locally_constant",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.Riemann.finite_critical_points_of_nonconstant",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 103
+  },
+  {
+    "name": "ANNS.Riemann.exists_finite_exceptional_levels",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.AnalyticLevels",
+    "file": "ANNS/Riemann/AnalyticLevels.lean",
+    "line": 115
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.exists_of_notMem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.subset_of_mem_closed",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.Riemann.ArcCut",
+    "kind": "structure",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.ArcCut.subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.Riemann.ArcCut.weaken",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.Riemann.exists_arc_cut",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 85
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphArc",
+    "kind": "structure",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 114
+  },
+  {
+    "name": "ANNS.Riemann.isGraphArc_of_regular",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 125
+  },
+  {
+    "name": "ANNS.Riemann.exists_monotone_arc_cut",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ArcCut",
+    "file": "ANNS/Riemann/ArcCut.lean",
+    "line": 150
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain",
+    "kind": "def",
+    "module": "ANNS.Riemann.BandDisc",
+    "file": "ANNS/Riemann/BandDisc.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.interior_band",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.BandDisc",
+    "file": "ANNS/Riemann/BandDisc.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_interior",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.BandDisc",
+    "file": "ANNS/Riemann/BandDisc.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.disc_domain",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.BandDisc",
+    "file": "ANNS/Riemann/BandDisc.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc",
+    "kind": "def",
+    "module": "ANNS.Riemann.BoundaryPartition",
+    "file": "ANNS/Riemann/BoundaryPartition.lean",
+    "line": 14
+  },
+  {
+    "name": "ANNS.Riemann.BoundaryPartition",
+    "kind": "structure",
+    "module": "ANNS.Riemann.BoundaryPartition",
+    "file": "ANNS/Riemann/BoundaryPartition.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.Riemann.RegularBoundaryFamily",
+    "kind": "structure",
+    "module": "ANNS.Riemann.ChooseRadii",
+    "file": "ANNS/Riemann/ChooseRadii.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.RegularBoundaryFamily.admissible",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ChooseRadii",
+    "file": "ANNS/Riemann/ChooseRadii.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.exists_radius_avoiding",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ChooseRadii",
+    "file": "ANNS/Riemann/ChooseRadii.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.Riemann.choose_regular_radii",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ChooseRadii",
+    "file": "ANNS/Riemann/ChooseRadii.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.exists_boundary_partition",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleEdges",
+    "file": "ANNS/Riemann/CircleEdges.lean",
+    "line": 117
+  },
+  {
+    "name": "ANNS.Riemann.analytic_coord",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.Riemann.analytic_circle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.Riemann.circle_point",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.traceCircle",
+    "kind": "def",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.trace_mem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.continuous_trace",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.parametrize",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.angles",
+    "kind": "def",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.compact_angles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.inChart",
+    "kind": "def",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.level",
+    "kind": "def",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 79
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.analytic_inChart",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.analytic_level",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 88
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.RegularCrossing",
+    "kind": "def",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 99
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.angle_level",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 103
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_bad_radii",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CircleIntersections",
+    "file": "ANNS/Riemann/CircleIntersections.lean",
+    "line": 110
+  },
+  {
+    "name": "ANNS.Riemann.DiscTiling.common_subdivision",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.CommonSubdivision",
+    "file": "ANNS/Riemann/CommonSubdivision.lean",
+    "line": 18
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels",
+    "kind": "def",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels_one",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels_two",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels_same_position",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.labels_match_of_nonzero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panelCoords_labels_support_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.triangle_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.weight_zero_ne_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.weight_one_ne_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 93
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.weight_two_ne_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 102
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panelCoords_labels_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeLabels",
+    "file": "ANNS/Riemann/ConeLabels.lean",
+    "line": 112
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.Triangle",
+    "kind": "abbrev",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.Disc",
+    "kind": "abbrev",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius",
+    "kind": "def",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.sum_weights",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius_eq",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius_mem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius_zero_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.weight_mem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.angle",
+    "kind": "def",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius_mul_angle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel",
+    "kind": "def",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 70
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel_one",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel_two",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.radius_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.angle_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 77
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel_radius_angle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.panel_quotient",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 91
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.norm_radial",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 109
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone",
+    "kind": "def",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 113
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_val",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 118
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_eq_ite",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 120
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.norm_cone",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 128
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 131
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.continuous_cone",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 138
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 145
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_zero_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 161
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_rim_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 164
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_apex",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 168
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_base",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 172
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_start_side",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 182
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_end_side",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 191
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_vertex_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 203
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_base_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 207
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cone_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 214
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.direction_cone",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 231
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.mem_range_cone_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 236
+  },
+  {
+    "name": "ANNS.Riemann.ConeTriangle.cover_disc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.ConeTriangle",
+    "file": "ANNS/Riemann/ConeTriangle.lean",
+    "line": 255
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.openDisc",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closedDisc",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.circle",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.radius_le_double",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closedBall_subset_target",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.ball_subset_target",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.sphere_subset_target",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.mem_openDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.mem_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.mem_circle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closedDisc_subset_source",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 79
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.openDisc_mono",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.openDisc_subset_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 86
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.circle_subset_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.openDisc_union_circle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.disjoint_openDisc_circle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closedDisc_sdiff_openDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 100
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closedDiscHomeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 108
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.circleHomeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 113
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.isOpen_openDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 117
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.isCompact_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 120
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.isCompact_circle",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 124
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.interior_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 128
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.closure_openDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 142
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.frontier_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 151
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.frontier_openDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 156
+  },
+  {
+    "name": "ANNS.Riemann.exists_discChart",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 164
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 177
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.Admissible",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 187
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.admissible_radius",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 190
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.radius_pos",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 195
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.openDisc_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 198
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.closedDisc_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 203
+  },
+  {
+    "name": "ANNS.Riemann.exists_discAtlas",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscAtlas",
+    "file": "ANNS/Riemann/DiscAtlas.lean",
+    "line": 211
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discHomeo",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discHomeo_mem_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discHomeo_frontier_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discArc",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.norm_discArc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.continuous_discArc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discArc_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discArc_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.continuous_discCone",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_mem_closure",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_mem_frontier_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 79
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_rim",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_base",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 97
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.discCone_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 106
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.discCone_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscCone",
+    "file": "ANNS/Riemann/DiscCone.lean",
+    "line": 126
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.closure_inter_closure",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.exists_partner",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.existsUnique_partner",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.existsUnique_partner_closure",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 97
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.regularOpenCover_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscIncidence",
+    "file": "ANNS/Riemann/DiscIncidence.lean",
+    "line": 111
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.piece",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panel",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.boundaries",
+    "kind": "def",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.mem_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.piece_subset_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isClosed_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.disjoint_piece_closedDisc_of_lt",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.disjoint_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isCompact_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.circle_subset_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.disjoint_panel_openDisc_of_lt",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isOpen_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 75
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panel_subset_closedDisc",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panel_subset_source",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 85
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isCompact_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.interior_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 94
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 106
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_panel_eq_frontier_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 110
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.inter_panel_subset_circle_of_lt",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 116
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.inter_panel_subset_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 122
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_panel_subset_circles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 130
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_panel_subset_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 146
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isNowhereDense_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 152
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.interior_boundaries",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 158
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.exists_mem_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 163
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.dense_iUnion_piece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 175
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.iUnion_panel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 179
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panel_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscPieces",
+    "file": "ANNS/Riemann/DiscPieces.lean",
+    "line": 182
+  },
+  {
+    "name": "ANNS.Riemann.DiscRefinement",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DiscRefinement",
+    "file": "ANNS/Riemann/DiscRefinement.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.disc_refinement",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscRefinement",
+    "file": "ANNS/Riemann/DiscRefinement.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.piece_refinement",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscRefinement",
+    "file": "ANNS/Riemann/DiscRefinement.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.Riemann.DiscTiling",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 15
+  },
+  {
+    "name": "ANNS.Riemann.DiscTiling.finite_marks",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.Riemann.DiscRefinement.combine",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panel_triple_finite",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 94
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.disc_tiling",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 114
+  },
+  {
+    "name": "ANNS.Riemann.compact_riemann_disc_tiling",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DiscTiling",
+    "file": "ANNS/Riemann/DiscTiling.lean",
+    "line": 128
+  },
+  {
+    "name": "ANNS.Riemann.graphOn",
+    "kind": "def",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 12
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphSegment",
+    "kind": "def",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 15
+  },
+  {
+    "name": "ANNS.Riemann.Drawing",
+    "kind": "structure",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 18
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphArc.isGraphSegment",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.arc_subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.combine",
+    "kind": "def",
+    "module": "ANNS.Riemann.Drawing",
+    "file": "ANNS/Riemann/Drawing.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.subset_Icc_of_mem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.cover_Icc_between",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.Segment",
+    "kind": "structure",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.segment",
+    "kind": "def",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.mem_segment_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.cuts",
+    "kind": "def",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.left_mem_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 85
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.right_mem_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 88
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.point_mem_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 91
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.crossing_mem_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 94
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.endpoints_mem_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 99
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.active",
+    "kind": "def",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 120
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_active",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 124
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.active_continuous",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 128
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.active_subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 134
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.active_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 141
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.active_slab",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 153
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.mem_iff_active",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 161
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.exists_consecutive",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 177
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.mem_iff_point_or_active",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 191
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.exists_slab_cuts",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.DrawingCuts",
+    "file": "ANNS/Riemann/DrawingCuts.lean",
+    "line": 211
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.isCompact",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.isClosed",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.param_sdiff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.isConnected_sdiff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.isPreconnected_sdiff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.sdiff_nonempty",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.Riemann.IsMarkedArc.closure_sdiff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.Riemann.BoundaryPartition.edge_subset_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.Riemann.BoundaryPartition.subset_edge_of_meet",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.arc_subset_frontier_of_meet",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 111
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.edge_subset_of_meet",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 133
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.edge_meet",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 143
+  },
+  {
+    "name": "ANNS.Riemann.RegularOpenCover.existsUnique_edge_partner",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.EdgePartners",
+    "file": "ANNS/Riemann/EdgePartners.lean",
+    "line": 153
+  },
+  {
+    "name": "ANNS.Riemann.panelComplex",
+    "kind": "def",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.Riemann.mem_panelRealization_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.Riemann.finite_panelFaces",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.isCompact_closedFace",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.Riemann.sameFibresHomeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.Riemann.panel_eq_iff_of_overlap",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 90
+  },
+  {
+    "name": "ANNS.Riemann.triangulationOfCompactPanels",
+    "kind": "def",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 107
+  },
+  {
+    "name": "ANNS.Riemann.triangulable_of_closedFaces",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 141
+  },
+  {
+    "name": "ANNS.Riemann.triangulable_of_closedFaceOverlaps",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 154
+  },
+  {
+    "name": "ANNS.Riemann.triangulable_of_isEmpty",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 173
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords",
+    "kind": "def",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 184
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords_apply",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 187
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 192
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 197
+  },
+  {
+    "name": "ANNS.Riemann.continuous_panelCoords",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 203
+  },
+  {
+    "name": "ANNS.Riemann.range_panelCoords",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 213
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords_mem_range_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 244
+  },
+  {
+    "name": "ANNS.Riemann.panelCoords_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 270
+  },
+  {
+    "name": "ANNS.Riemann.triangulable_of_commonSimplex",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 309
+  },
+  {
+    "name": "ANNS.Riemann.triangulable_of_commonSimplexOverlaps",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.FiniteGluing",
+    "file": "ANNS/Riemann/FiniteGluing.lean",
+    "line": 325
+  },
+  {
+    "name": "ANNS.Riemann.Band",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand",
+    "kind": "structure",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.Riemann.sameFibresHomeomorph_apply",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.Riemann.Band.Parameters",
+    "kind": "abbrev",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.Riemann.Band.height",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.Riemann.Band.polygon",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.Riemann.Band.continuous_height",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.Riemann.Band.height_square",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.Riemann.Band.height_left",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.Band.height_right",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.Riemann.Band.height_tent",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.Riemann.Band.mem_interior_polygon_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.Riemann.Band.center_mem_interior",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 97
+  },
+  {
+    "name": "ANNS.Riemann.Band.convex_polygon",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 105
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.model",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 156
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.collapse_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 168
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.project",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 183
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.project_surjective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 200
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.project_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 216
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.isCompact",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 231
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.mem_frontier_polygon_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 236
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.sameFibres",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 248
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 254
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_project",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 258
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_fst",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 262
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_side",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 269
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.bottom",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 287
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.top",
+    "kind": "def",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 290
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.project_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 293
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.project_one",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 299
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_bottom",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 306
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.homeomorph_top",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.GraphBand",
+    "file": "ANNS/Riemann/GraphBand.lean",
+    "line": 311
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily",
+    "kind": "structure",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.halfTime",
+    "kind": "def",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.halfTime_continuous",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.halfTime_endpoint",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.halfTime_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.halfTime_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 86
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.param",
+    "kind": "def",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 100
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.param_spec",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 102
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half",
+    "kind": "def",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 106
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_mem",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 108
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_continuous",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 111
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 114
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_marked_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 120
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.tip",
+    "kind": "def",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 125
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_one",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 127
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_zero",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 129
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.tip_injective",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 132
+  },
+  {
+    "name": "ANNS.Riemann.EdgeFamily.half_eq_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.HalfEdges",
+    "file": "ANNS/Riemann/HalfEdges.lean",
+    "line": 140
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive",
+    "kind": "structure",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.finite",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.ordered",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.Riemann.Consecutive.inter_endpoint",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition",
+    "kind": "structure",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.Riemann.exists_monotone_partition",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.interval_subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 91
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 96
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.union_intervals",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 108
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.regular",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 119
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.strict",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 123
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.bijOn",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 144
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.image",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 159
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.homeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 164
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.homeomorph_apply",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 172
+  },
+  {
+    "name": "ANNS.Riemann.MonotonePartition.graph",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.MonotoneArc",
+    "file": "ANNS/Riemann/MonotoneArc.lean",
+    "line": 177
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_vertical_slice",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneDensity",
+    "file": "ANNS/Riemann/PlaneDensity.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_inter_verticals",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneDensity",
+    "file": "ANNS/Riemann/PlaneDensity.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.closure_avoiding",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneDensity",
+    "file": "ANNS/Riemann/PlaneDensity.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.closure_subset_of_cover",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneDensity",
+    "file": "ANNS/Riemann/PlaneDensity.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_boundary_pair",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneJunctions",
+    "file": "ANNS/Riemann/PlaneJunctions.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_triple",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneJunctions",
+    "file": "ANNS/Riemann/PlaneJunctions.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.planePiece",
+    "kind": "def",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.planePanel",
+    "kind": "def",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panelHomeomorph",
+    "kind": "def",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panelHomeomorph_apply",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.panelHomeomorph_symm_apply",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isOpen_planePiece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.isCompact_planePanel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.closure_planePiece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_planePiece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.frontier_planePiece_subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.Riemann.exists_vertical_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlanePieces",
+    "file": "ANNS/Riemann/PlanePieces.lean",
+    "line": 103
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.tiles",
+    "kind": "def",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.mem_tiles_iff",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.finite_tiles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.tile_disc_domain",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.tile_subset",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.tiles_disjoint",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.exists_tile_of_avoids",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.union_closure_tiles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 87
+  },
+  {
+    "name": "ANNS.Riemann.Drawing.exists_plane_tiling",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.PlaneTiling",
+    "file": "ANNS/Riemann/PlaneTiling.lean",
+    "line": 101
+  },
+  {
+    "name": "ANNS.Riemann.openBand",
+    "kind": "def",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.openBand_subset_band",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab",
+    "kind": "structure",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap",
+    "kind": "structure",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.strict",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.le",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.slabGap",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.exists_slabGap",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 85
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.finite",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 108
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.closedGap",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 113
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.isOpen_openBand",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 127
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.openBand_nonempty",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 140
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.isPreconnected_openBand",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 179
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.closure_openBand",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 185
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.subset_interior_of_avoids_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 199
+  },
+  {
+    "name": "ANNS.Riemann.IsGraphBand.subset_closure_of_avoids_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 210
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.disjoint_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Slab",
+    "file": "ANNS/Riemann/Slab.lean",
+    "line": 218
+  },
+  {
+    "name": "ANNS.Riemann.slabTiles",
+    "kind": "def",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.Riemann.slabTiles_finite",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.Riemann.slabTile_subset_closure",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.exists_slabTile",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.Riemann.IsSlab.eqOn_of_eq",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.trichotomy",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.disjoint_closed_of_ne",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 97
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.disjoint_of_ne",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 106
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.mem_interior_union",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 133
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.eq_or_mem_interior_union",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 142
+  },
+  {
+    "name": "ANNS.Riemann.SlabGap.endpoint_of_triple",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlabTiling",
+    "file": "ANNS/Riemann/SlabTiling.lean",
+    "line": 150
+  },
+  {
+    "name": "ANNS.Riemann.exists_regular_boundary_family",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.Riemann.abscissa",
+    "kind": "def",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.Riemann.shear",
+    "kind": "def",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.Riemann.analytic_abscissa",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.Riemann.badSlopes",
+    "kind": "def",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.Riemann.finite_badSlopes",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.injOn_trace",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 96
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_marked_angles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 107
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.inChart_varies",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 118
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.GoodSlope",
+    "kind": "def",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 134
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.analytic_inChart_angles",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 137
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_bad_directions",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 141
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_slice",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 147
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_turns",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 156
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.exists_common_direction",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.SlicingDirection",
+    "file": "ANNS/Riemann/SlicingDirection.lean",
+    "line": 165
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.isCompact_closure",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.closure_symm_image",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.symm_image",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.Riemann.IsDiscDomain.frontier_symm_image",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.planePanel_subset_target",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.symm_image_planePiece",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 86
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.symm_image_planePanel",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.TransportDisc",
+    "file": "ANNS/Riemann/TransportDisc.lean",
+    "line": 91
+  },
+  {
+    "name": "ANNS.Riemann.DiscTiling.triangulable",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Triangulation",
+    "file": "ANNS/Riemann/Triangulation.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.Riemann.compact_riemann_triangulable",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.Triangulation",
+    "file": "ANNS/Riemann/Triangulation.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.Riemann.ArcCut.drawing",
+    "kind": "def",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.plane",
+    "kind": "def",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.plane_inj",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.finite_clipped_frontier",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 70
+  },
+  {
+    "name": "ANNS.Riemann.DiscChart.visible_drawing",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 84
+  },
+  {
+    "name": "ANNS.Riemann.DiscAtlas.boundary_drawing",
+    "kind": "theorem",
+    "module": "ANNS.Riemann.VisibleArcs",
+    "file": "ANNS/Riemann/VisibleArcs.lean",
+    "line": 129
   }
 ]

@@ -45,6 +45,15 @@ def render():
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
     assert len(rows) == 483 and sum(r["preferred"] for r in rows) == 4672
     assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57"}
+    # This standalone theorem has no lecture number or printed page.
+    extra = read("riemann-supplement")
+    api = {x["name"]: x for x in read("api")}
+    loc = []
+    for name in extra["lean_declarations"]:
+        x = api[name]
+        i = modules.setdefault(x["module"], len(modules))
+        loc.append(declarations.setdefault((name, i, x["line"]), len(declarations)))
+    rows.append(dict(extra, loc=loc, preferred=1, scopeJa=extra["scope_ja"]))
     index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
     data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
@@ -61,4 +70,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 483 entries, 4,672 selected citations")
+    print("Chapters I–III: 483 entries, 4,672 selected citations + compact Riemann surface supplement")

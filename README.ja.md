@@ -4,6 +4,18 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
+## コンパクト Riemann 面の三角形分割
+
+**v0.57.0 で追加しました。** コンパクト Hausdorff Riemann 面には有限な位相的三角形分割が存在します。連結性は仮定しません。`lake build ANNS.Riemann.Triangulation` でこの結果に必要な部分だけをビルドできます。
+
+```lean
+import ANNS.Riemann.Triangulation
+
+#check ANNS.Riemann.compact_riemann_triangulable
+```
+
+[仮定と証明の概略](docs/RIEMANN.ja.md)と[有限三角形分割・有限良被覆の利用例](Examples/RiemannFinite.lean)をご覧ください。[検索用 HTML](docs/search.html) で `compact_riemann_triangulable` を検索すると、番号付き483項目とは別の補足として表示されます。
+
 ## 岡–Cartan の定理と連接性定理
 
 **[Oka 0.640.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
@@ -20,7 +32,7 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## v0.56.0 の収録範囲
+## v0.57.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: | ---: |
@@ -30,7 +42,7 @@ import ANNS.ChapterIII.ProperDirectImage
 | [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 46 | 2 | 20 | 68 |
 | **合計** | **417** | **2** | **64** | **483** |
 
-本版では[複素空間・因子・連接層](docs/CHAPTER_III.ja.md)に関する **III.2.27–64、67、163、164、169** を追加しました。番号付き項目とは別に、式44個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
+v0.56.0 では[複素空間・因子・連接層](docs/CHAPTER_III.ja.md)に関する **III.2.27–64、67、163、164、169** を追加しました。番号付き項目とは別に、式44個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
 
 **Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の2件は、別の存在定理を明示的に仮定した証明です。III.2.55 は[実解析的な三角形分割の存在](docs/ASSUMPTIONS.md#real-analytic-triangulation)を仮定し、III.2.56 は分割が与えられた場合を扱います。III.2.57 と式 (164) には[局所主化の仮定](docs/ASSUMPTIONS.md#local-principal-resolution)があります。[仮定の詳細と適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)をご確認ください。
 
@@ -175,6 +187,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.56.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.57.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。
