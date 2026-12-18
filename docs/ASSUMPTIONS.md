@@ -1,8 +1,10 @@
 # Assumptions and trust boundaries
 
-**v0.58.0 includes [Oka 0.750.0](OKA.md).** Top-degree base change assumes properness on the support of a coherent sheaf and a dimension bound on the intersection of the support with the fibres over the image of the new base. It does not assert base change in lower degrees. For interpolation on infinitesimal fibres the base is Stein and the interpolation set is closed and discrete. See the [individual hypotheses](OKA_INDEX.md).
+**v0.59.0 adds seven numbered entries in Chapter III.** III.2.71 and III.2.72 each take an existence statement as an explicit argument. Together with III.2.55 and III.2.57 this gives four conditional entries. The [input registry](external-inputs.json) lists the assumptions and the [examples](../Examples/DivisorResolution.lean) show the types. A proof that uses a theorem parameter can still pass the axiom audit.
 
-**v0.57.0 added a [triangulation theorem for compact Riemann surfaces](RIEMANN.md).** It assumes a compact Hausdorff space with a complex manifold structure modeled on ℂ. It proves topological triangulability without a connectedness hypothesis or an external triangulation theorem. It gives no compatibility guarantee for prescribed analytic subsets. The two conditional entries remain unchanged.
+**v0.58.0 added [Oka 0.750.0](OKA.md).** Top-degree base change assumes properness on the support of a coherent sheaf and a dimension bound on the intersection of the support with the fibres over the image of the new base. It does not assert base change in lower degrees. For interpolation on infinitesimal fibres the base is Stein and the interpolation set is closed and discrete. See the [individual hypotheses](OKA_INDEX.md).
+
+**v0.57.0 added a [triangulation theorem for compact Riemann surfaces](RIEMANN.md).** It assumes a compact Hausdorff space with a complex manifold structure modeled on ℂ. It proves topological triangulability without a connectedness hypothesis or an external triangulation theorem. It gives no compatibility guarantee for prescribed analytic subsets. III.2.55 still needs a triangulation adapted to the prescribed sets.
 
 **v0.56.0 added 42 numbered entries in Chapter III.** Two of these use external mathematical inputs. Lean checks the implications with explicit parameters. The existence assertions themselves remain assumptions. The [registry](external-inputs.json) records their types, references and uses. The [examples](../Examples/RealAnalyticTools.lean) and [Japanese guide](REAL_ANALYTIC_TOOLS.ja.md) distinguish the versions with and without those inputs.
 
@@ -20,7 +22,27 @@
 
 [PrincipalResolution n](../ANNS/ChapterIII/PrincipalResolution.lean) specifies the local principal case of III.2.71, following [BM1, Remark 1.8 and Theorem 1.10]. For a nonzero holomorphic germ vanishing at the center, it supplies a proper map to a neighborhood, surjective off the zero set, with a monomial normal form over the central fiber. This input supplies no derivative estimates. The [gradient inequality](../ANNS/ChapterIII/GradientInequality.lean) is derived from it for a finite-dimensional real normed space. At noncritical points and in real dimension at most one, `noncritical` and `small_dimension` give the inequality without this input.
 
-The supplemental reference **III.2.(164)** is a formula on p. 432. **III.2.164** on p. 507 is a separate remark on the vanishing ideal of an analytic subset of a closed subspace. The latter requires neither input.
+The new [`GradientBridge.principal_resolution`](../ANNS/ChapterIII/PrincipalizationGradient.lean) derives `PrincipalResolution n` in every dimension from [the input of III.2.71](#local-principalization). It applies local principalization to a single function on a connected ball, with a singleton as the compact set. The [examples](../Examples/GradientFromResolution.lean) show how to use this path to the gradient inequality. One of these two resolution inputs suffices in the general case.
+
+<a id="local-principalization"></a>
+
+### III.2.71 and formula (168)
+
+[`PrincipalizationInput`](../ANNS/ChapterIII/PrincipalizationInput.lean) assumes the local construction in [BM1, Remark 1.8 and Theorem 1.10] and [Wl, Theorem 2.0.3]. Start with a coherent ideal on a complex manifold that is nonzero on each connected component. Near any prescribed compact set, the input supplies a finite sequence of blowups with smooth closed centres above the support, a smooth output, an invertible extended ideal and a zero set with simple normal crossings. The support here is the locus where the ideal is not the unit ideal.
+
+[III.2.71](../Examples/LogResolutions.lean) derives a proper modification that is an isomorphism off the support. Given a log resolution, [formula (168)](../ANNS/ChapterIII/LogResolution.lean) identifies the unique effective Cartier divisor defining that extended ideal with simple normal crossings. The formula is indexed for this implication. The existence of a log resolution near the compact set remains conditional.
+
+<a id="desingularization-tower"></a>
+
+### III.2.72
+
+[`DesingularizationInput`](../ANNS/ChapterIII/DesingularizationInput.lean) assumes a smooth source and a locally finite tower over a reduced complex space. The tower controls both the successive maps and the maps from the final space over compact subsets. The proof gives a proper modification, an isomorphism over the regular locus and stabilization over relatively compact open sets. A compact singular locus suffices for a finite sequence. These conclusions require no additional principalization input.
+
+Making the inverse image of the singular locus a simple normal crossings set is a further step. For a compact space the [examples](../Examples/Desingularization.lean) use the local principalization input. When only the singular locus is compact, this step uses `PrincipalizationWithGluing`, which includes gluing to the identity away from the support.
+
+### Formulas and numbered entries
+
+In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` refer to the gradient estimate, local frames, the exceptional multiplicity, pushforward and the resolved ideal. The numbered items `III.2.164` through `III.2.168` concern, respectively, vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Only III.2.164 of these five numbered items is included here.
 
 ## Earlier releases
 

@@ -2,7 +2,35 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **113項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–64、67、163、164、169 の68項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(164)、(395) と本文5か所に対応する宣言があります。
+[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **120項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–72、163、164、169 の75項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(168)、(395) と本文5か所に対応する宣言があります。
+
+## 因子と特異点解消
+
+v0.59.0 で III.2.65–66、68–72 を追加し、III.2.67 の茎と完全列、III.2.57 の勾配不等式に関する証明も拡充しました。[主な宣言の利用例](../Examples/DivisorResolution.lean)があります。二次錐の例だけなら次の最初の2行で確認できます。
+
+```sh
+lake build ANNS.ChapterIII.QuadraticCone
+lake env lean Examples/QuadraticCone.lean
+python3 scripts/lookup.py III.2.68 --lean --match index_two
+python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
+```
+
+| 項目 | 結果と適用範囲 | 利用例 |
+| --- | --- | --- |
+| III.2.65、式 (165) | 局所方程式の逆数を枠に取って可逆層と標準有理型切断を構成します。多様体上では直線束を復元し、零因子の重複度を確認します。 | [DivisorLines](../Examples/DivisorLines.lean) |
+| III.2.66 | 射影直線の一点 `[0:1]` に対応する直線束は普遍直線束の双対です。 | [ProjectivePoint](../Examples/ProjectivePoint.lean) |
+| III.2.67 | 非被約空間も含め、有理型関数の茎と全商環を同一視し、単元群の層の短完全列を得ます。 | [CartierExact](../Examples/CartierExact.lean) |
+| III.2.68 | 二次錐 `xy = z²` の指定した素因子 `D` について `div(x) = 2D` です。頂点の近傍で `mD` が Cartier 因子から来るのは `m` が偶数のときに限り、その逆も成立します。 | [QuadraticCone](../Examples/QuadraticCone.lean) |
+| III.2.69 | 射影結節三次曲線には正規交叉があります。大域的な既約成分が滑らかでないため、単純正規交叉にはなりません。 | [SimpleNormalCrossings](../Examples/SimpleNormalCrossings.lean)・[ProperModifications](../Examples/ProperModifications.lean) |
+| III.2.70 | 局所方程式の分子と分母が引き戻しの前後で非零因子となる表示を各点で選べれば、Cartier 因子の引き戻しは一意に存在します。 | [DivisorPullback](../Examples/DivisorPullback.lean) |
+| 式 (166)–(167) | 点のブローアップで例外因子の係数を局所方程式の位数から計算します。狭義変換と全変換を区別し、指定された因子群上で押し出しを扱います。 | [PointTransforms](../Examples/PointTransforms.lean)・[StrictTransforms](../Examples/StrictTransforms.lean) |
+
+### 解消の存在を仮定する範囲
+
+- **III.2.71** は[局所主化](ASSUMPTIONS.md#local-principalization)を仮定します。複素多様体の各連結成分で恒等的には零でない連接イデアルに対し、コンパクト集合の近傍で滑らかな閉中心に沿う有限列、拡大イデアルの可逆性と零集合の単純正規交叉性を受け取ります。[式 (168)](../Examples/LogResolutions.lean) は対数解消が与えられたときの有効 Cartier 因子の一意性を含む結論です。
+- **III.2.72** は被約複素空間に対する[特異点解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。[固有改変](../Examples/Desingularization.lean)が正則部分の上で同型となり、相対コンパクトな開集合上で列が安定します。特異集合がコンパクトなら有限列で足ります。その逆像を単純正規交叉にする段階では別途主化が必要です。空間自体がコンパクトなら III.2.71 の仮定で足り、特異集合のみがコンパクトな場合には恒等写像との貼り合わせも仮定します。
+
+[補足表](CHAPTER_III_SUPPLEMENT.md)で `III.2.(164)` から `III.2.(168)` は順に勾配不等式、局所枠、例外因子の重複度、押し出し、解消後のイデアルの式です。括弧のない `III.2.164` から `III.2.168` は順に消滅イデアル、岡–Cartan の定理、切断空間の位相、岡の第三連接定理、尖点の正規化を扱います。この五つの番号付き項目のうち今回までの収録は III.2.164 のみです。
 
 ## 複素空間、因子と連接層
 
@@ -42,7 +70,7 @@ lake env lean Examples/LocalGeometry.lean
 ### 利用時に確かめる仮定
 
 - [III.2.55](REAL_ANALYTIC_TOOLS.ja.md) では実解析的な三角形分割の存在を仮定します。III.2.56 の `remark_2_56` は与えられた分割からの帰結です。解析的部分集合に適用する `analytic_pair` と `compact_homology` は III.2.55 と同じ存在仮定を使います。
-- [III.2.57 と式 (164)](REAL_ANALYTIC_TOOLS.ja.md) の勾配不等式には、正則関数の芽一つに対する局所主化を仮定します。非臨界点の場合と実次元が1以下の場合はこの仮定を使わずに証明できます。
+- [III.2.57 と式 (164)](REAL_ANALYTIC_TOOLS.ja.md) の勾配不等式には、正則関数の芽一つに対する局所主化を仮定します。非臨界点の場合と実次元が1以下の場合はこの仮定を使わずに証明できます。 [III.2.71 の局所主化の仮定からの導出](../Examples/GradientFromResolution.lean)では、正則関数の芽に対する解消を別に与える必要はありません。
 - [III.2.67](PRINCIPAL_DIVISORS.ja.md) の Cartier 因子と Weil 因子の群同型は**複素多様体上**で示しています。局所分数の構成は特異空間や非被約空間でも使えます。
 
 ## §2.1–2.3　複素多様体、正則ベクトル束と Chern 曲率
@@ -141,4 +169,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-[Oka 0.640.0 の全3,228モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち54本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+[Oka 0.750.0 の全3,471モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち54本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

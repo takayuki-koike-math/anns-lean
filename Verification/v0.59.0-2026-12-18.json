@@ -1,0 +1,286 @@
+{
+  "version": "0.59.0",
+  "verified_on": "2026-12-18",
+  "parent": "7cf27079fd0c7f7093f31ee237a617bcbe6c6850",
+  "base_tree": "428af1babc0eb04f9c76a03e8c04445e2748cfa8",
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "dependencies": {
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "plausible": "0d8633efc105d6b15b59a8103614ae0291ee8827",
+    "LeanSearchClient": "146200e1ecbf7397e361475b5c0905adc5fe0670",
+    "importGraph": "cf947504529b8e2ee114e852133d13e4ac923e9b",
+    "proofwidgets": "197b8bdfd8bbfea6dff6ac04170a710b231c3aaa",
+    "aesop": "637fdbb8689a3387a82568b07355231f892144d7",
+    "Qq": "ad0c9f87cfe7b41b93446472004724a1646a22f4",
+    "batteries": "87486d547af639cb39c01f0d2f8025aa47d7dde1",
+    "Cli": "c830de39b67d5d447d854a4e390fff9bb0a9c897"
+  },
+  "type": "incremental",
+  "library_modules": 9256,
+  "unchanged_oka_including_root": 3472,
+  "oka_version": "0.750.0",
+  "source_snapshot": "lines-1",
+  "source_archive_sha256": "a8f76f469dfc0d209f204d5c803bd0b9695fe46156958e87a4fba06735ab1aab",
+  "saved_snapshot_replay": 1637,
+  "saved_snapshot_audits": 53,
+  "chapter_iii_inputs": {
+    "anns-lean-v0.52.0.zip": "1399d696d121974e0573e0df7d54422072ea0630b96fd3c923af741a36b86c7b",
+    "oka-lean-0.64.0.zip": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f"
+  },
+  "oka_dependency_files": 984,
+  "new_chapter_iii": 197,
+  "changed_chapter_iii": [
+    "ANNS/ChapterIII.lean",
+    "ANNS/ChapterIII/CoprimeSections.lean"
+  ],
+  "reused": {
+    "prior_oka": 3472,
+    "prior_anns": 5545,
+    "snapshot_anns": 237
+  },
+  "compiled_roots": [
+    "ANNS/ChapterIII.lean",
+    "ANNS.lean"
+  ],
+  "checks": [
+    "Verification/AxiomAudit.lean",
+    "Examples/OkaCartan.lean",
+    "Examples/OkaBaseChange.lean",
+    "Examples/OkaGrauert.lean",
+    "Examples/RiemannFinite.lean",
+    "Verification/CatalogCheck.lean",
+    "Verification/ChapterIIICheck.lean",
+    "Examples/CartierExact.lean",
+    "Examples/Desingularization.lean",
+    "Examples/DivisorLines.lean",
+    "Examples/DivisorPullback.lean",
+    "Examples/GradientFromResolution.lean",
+    "Examples/LogResolutions.lean",
+    "Examples/PointTransforms.lean",
+    "Examples/ProjectivePoint.lean",
+    "Examples/ProperModifications.lean",
+    "Examples/QuadraticCone.lean",
+    "Examples/SimpleNormalCrossings.lean",
+    "Examples/StrictTransforms.lean",
+    "Verification/CartierExactAudit.lean",
+    "Verification/Catalog.lean",
+    "Verification/DesingularizationAudit.lean",
+    "Verification/DivisorLinesAudit.lean",
+    "Verification/DivisorPullbackAudit.lean",
+    "Verification/GradientFromResolutionAudit.lean",
+    "Verification/LogResolutionsAudit.lean",
+    "Verification/PointTransformsAudit.lean",
+    "Verification/ProjectivePointAudit.lean",
+    "Verification/ProperModificationsAudit.lean",
+    "Verification/QuadraticConeAudit.lean",
+    "Verification/SimpleNormalCrossingsAudit.lean",
+    "Verification/StrictTransformsAudit.lean",
+    "Examples/DivisorResolution.lean",
+    "Verification/Integration.lean"
+  ],
+  "sha256": {
+    "ANNS/ChapterIII.lean": "dd9033d4d7a21215933f1e42059878a582db49a3921cc3de33edcccfebc8a9c5",
+    "ANNS.lean": "16aa6f038734d55bb175aa6160e95ca1caf67c380a8e9cb625ef81569c05003d",
+    "Verification/AxiomAudit.lean": "3ee69a2313bd5b6234e840ed4b21c8dccb5b152e197cf7d40fa76ec652619a2f",
+    "Examples/OkaCartan.lean": "0bc810c2055a39c1b1f5ef91ee4c6105630b84c95d5e3d6abefa5d4cebf46ba8",
+    "Examples/OkaBaseChange.lean": "b78ad15fdbd32be68405ebccc8f2101e08fe0d5482f9721f5c3c5a301f7e3260",
+    "Examples/OkaGrauert.lean": "8d892aea32d6e682434ecec5a1d54451457cc46f059971a27da65126456bef37",
+    "Examples/RiemannFinite.lean": "70b44c38ca0e12bef0b531a67122808ce73b523deb18b84ce6be9a170e040155",
+    "Verification/CatalogCheck.lean": "5998566de08f3f078d42301fb2b196113b15cb320402c70f7124e39e2baf5cff",
+    "Verification/ChapterIIICheck.lean": "6c8d1930bea4c3f138129bbca1bfb809ed8c7c64a05851d930d388a7dc8ef99f",
+    "Examples/CartierExact.lean": "df9e5a7a8b5a45cf2eb7a41d1b98c3609dfe5602df90254d6c5984f3d9bb3c2b",
+    "Examples/Desingularization.lean": "7986020bd093fb5b5103feaf81a43eb513f820f2609fc5496a8a826e582ce53b",
+    "Examples/DivisorLines.lean": "d360da7994b54d387e13e3178007ac367095db65a16eea5dbfd171920202d298",
+    "Examples/DivisorPullback.lean": "0ea2094e59ae0c826da80e6cbb032e3d9a7472660e2630e24266d235c2d65d33",
+    "Examples/GradientFromResolution.lean": "ed5143355f1c062ff90d0ab8f45c4d86566ed7291477aab248d85bc23f8a3634",
+    "Examples/LogResolutions.lean": "8d5e6c071b375fc18067bf5389c0f748ac76462a878ab4163da84a0ec2adeead",
+    "Examples/PointTransforms.lean": "2d36cf80ce1b60b82683d35dd9f48f81c093dc3c77b6e168bb7b5737585c1975",
+    "Examples/ProjectivePoint.lean": "65bcf2efd5621427a1a9d735c942bcc33d0a11823fe5ef64ebdc1b57c8d74deb",
+    "Examples/ProperModifications.lean": "fa9c9ecad1f250967af36cbb2b6038bda2100557decc0b9b5dae9b19ecbf4c5c",
+    "Examples/QuadraticCone.lean": "63b6b42a8ef5c3ea5c558664f6d481c8d6ac3cfa9dcb41e8f2d656002e961826",
+    "Examples/SimpleNormalCrossings.lean": "60a58ed958cee7540eff7113c90b24f8cd31da4865bc3cb601003657b0019bad",
+    "Examples/StrictTransforms.lean": "d0e5c76c07ea56c2265e997f3e66c30b82bdaef7fc9448e069b6d8e884656e4e",
+    "Verification/CartierExactAudit.lean": "4912fae1be7e913837d4a2d7a22e157c6c4c98e18fc0377ed6e056483f20c3de",
+    "Verification/Catalog.lean": "7fd602f07bc839a2c49d4d4404c426f5da759ff04ba9b6bb4b6522574203fe61",
+    "Verification/DesingularizationAudit.lean": "4ea3531574c0274483faa36776cce2595a67f644d5f0c32943078271f28d1ad3",
+    "Verification/DivisorLinesAudit.lean": "6f28078d1069b217dba46d393e0f156f86d1bc52f35c086361a65987c3b45d04",
+    "Verification/DivisorPullbackAudit.lean": "167cadd703b5dfa88ecfb2f04589f511497ec69584f9943f0111abb594aadfad",
+    "Verification/GradientFromResolutionAudit.lean": "9287da18faacf9b1ee67bf285e964ee7c5a71ca5f2b507bf5608d8400b98a03e",
+    "Verification/LogResolutionsAudit.lean": "0b8f64d3d8a4e4fb61ca1a3823f4ec857ef84d59cf125499e2edb34ca4fc6803",
+    "Verification/PointTransformsAudit.lean": "826df92c93a816f511fbf05a7851b623099c0d8d3fb9277ab19e7d5db771bba3",
+    "Verification/ProjectivePointAudit.lean": "6764b723313f310569ad39c02367844613d2ca62d230583ea67e68fedf811221",
+    "Verification/ProperModificationsAudit.lean": "b128e2412c316171197bb579a7c18dfba67da3bc91c262d39495c8fda8fc489c",
+    "Verification/QuadraticConeAudit.lean": "c5f80ad45ca09e5b01e391df26d07957488cc6d9864f3fced8bd5a27dae2149f",
+    "Verification/SimpleNormalCrossingsAudit.lean": "a5027abbd26f1da1dd081327d514c0379c40caf4d7b5d5d20cdc6b52cfef7ed8",
+    "Verification/StrictTransformsAudit.lean": "cab614579c66fc927d6c55faef1a07c70ea1510459b71eb81ae7e4dbe378eac6",
+    "Examples/DivisorResolution.lean": "6d6345fcfd8c56bd237a56b68cb63deb3c77bfa2391d96765afac3e3f4c12002",
+    "Verification/Integration.lean": "90a595a52ba897038c8316a41134cb4d4cff1f966f9cb1b0e73462a99ddf8040"
+  },
+  "log_sha256": {
+    "snapshot/summary.json": "00166ac2d0c7e2c1679bc5690589787ac9e2d3ec0e463a27fe00d08a7fa67911",
+    "snapshot/ClosureAudit.log": "073933dddf6ca634173a2f7fd44298793d9839451dabd7f34ce65ede3d8a3c9c",
+    "snapshot/replay.log": "6541d137b89bdc8c6dc333ead18b948169a3486f1134ac97b394ee2eeafcbb4d",
+    "snapshot/default.log": "0e4df5d18dc947a8ede234b15490d7b255f44e8c732badb5bbb6d4ef60f1db25",
+    "logs/AxiomAudit.log": "286804070b91b7f9891dd857f5a4fab34a52b0b4146ec27b960b9acb24224c5e",
+    "logs/OkaCartan.log": "d17f7a269a795762e192e5e7d73cd185d5a3bc3bc78e263eab316baab1a55af2",
+    "logs/OkaBaseChange.log": "e2e04f0dd20387402bd3057e8e513e0a98fc68f6bbfa986d683e3b0cce03141a",
+    "logs/OkaGrauert.log": "88371a2c0ec20488f5a76939ce03bcdcddab6e7c9df733b8ba51ba6a8a538b5c",
+    "logs/RiemannFinite.log": "2210cb9fca581c5af99783401ab7453ba2c1d573e2af1e9e94ca7b97adfde910",
+    "logs/CatalogCheck.log": "6ac3f61f8d405d8b1f44408d634cfacd86ab4d4ab43a55304609e6e97ffa828a",
+    "logs/ChapterIIICheck.log": "76b799f71793a89a12bd7e81eb97cef4c17142d3109abc7dff63f546ffcd8ca7",
+    "logs/CartierExactAudit.log": "0ce492a2069963c04cdb62d1af24fa1b97c06c15a6772fa59dd60c419e2b07fd",
+    "logs/Catalog.log": "5be436fa354567763dfb6d028b7c3c7011b43df54280983137c599c8e0bbf4f0",
+    "logs/DesingularizationAudit.log": "53b04b96eb5a07a06b27250999507d0c0b3658c13a0a97a44a625eaa38963de2",
+    "logs/DivisorLinesAudit.log": "253890546bff2acd35c6bc8503e4d785db20e1c9281ed9661c8ad5cfd7be210c",
+    "logs/DivisorPullbackAudit.log": "2bc1dbe734762826b5db7397e1242c00bdfcfc0c4a98047f41174e8c214713a7",
+    "logs/GradientFromResolutionAudit.log": "d1e0d6c96b0cad2ae16195177882c81dddef3c19a13990e229344aef2b5b49f4",
+    "logs/LogResolutionsAudit.log": "50103d8e2d1eec2307441d0ab1cd94f4ef8e34dbc06bcace3c6eecbe6580c4e2",
+    "logs/PointTransformsAudit.log": "013c843d63c46190961a1d6b95f181616c1295aab87926433fccd38abfd56f10",
+    "logs/ProjectivePointAudit.log": "a000d436ae710393deccb2d6775b3c948b966bb3e0ce8dbb1107ceb801208f1f",
+    "logs/ProperModificationsAudit.log": "1fc3f534b4025b4bf02b321ba50cfdf8bf37b0bd662d2577b84618171ab9d450",
+    "logs/QuadraticConeAudit.log": "aa90058e2707d69cbb66b7320eefabd57ed593d90cd919030811d0a1aa62ffc2",
+    "logs/SimpleNormalCrossingsAudit.log": "ebec4749cc7e0629660fc71d02567f59f814a6e24a79836bacbef3f7739b4f6b",
+    "logs/StrictTransformsAudit.log": "dc60f5da74f05abae4908982823b8970585a547a6528f9551e3f4d3e238bfc41",
+    "logs/DivisorResolution.log": "13ec5e5d0b4bb1a35e165c3c36ad1966c47ba79b58005f0921ac1114d060f8f7",
+    "logs/Integration.log": "bc9a8a1e3d8448aa736d9b64a3e3d17dc47e9832f56396488ea42c043a6eeb4b"
+  },
+  "axiom_audit": {
+    "ANNS": 77590,
+    "Oka": 27171,
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "additional_axioms": 0
+  },
+  "explicit_inputs": [
+    {
+      "id": "real-analytic-triangulation",
+      "name": "Triangulation adapted to real analytic zero sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "Lo1",
+        "author": "S. Lojasiewicz",
+        "title": "Triangulation of semi-analytic sets",
+        "year": 1964,
+        "statement": "§3, Theorem 2, p. 464, specialized to real analytic zero sets"
+      },
+      "anns_locations": [
+        "III.2.55, p. 431",
+        "Applications to analytic subsets in III.2.56, pp. 431–432"
+      ],
+      "formal_scope": "For a finite family of real analytic zero sets in a Hausdorff second-countable space with a real analytic atlas of fixed dimension, assume a triangulation in which each set is a union of open simplices.",
+      "used_by": [
+        "III.2.55"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair"
+      ],
+      "note": "The primary statement remark_2_56 starts with a compatible triangulation. The two analytic applications listed here use RealTriangulation."
+    },
+    {
+      "id": "local-principal-resolution",
+      "name": "Local resolution of a principal ideal",
+      "formal_declaration": "ANNS.ChapterIII.Gradient.PrincipalResolution",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10 in arXiv:alg-geom/9508005v2, local principal case"
+      },
+      "anns_locations": [
+        "III.2.57 and formula (164), p. 432",
+        "Local principal case of III.2.71"
+      ],
+      "formal_scope": "In the given dimension, assume a proper map onto a neighborhood away from the zero set for each nonzero holomorphic germ vanishing at the center, with the normal form required by ResolvedAt over the central fiber. The hypothesis contains no derivative estimates.",
+      "used_by": [
+        "III.2.57"
+      ],
+      "supplemental_ids": [
+        "III.2.(164)"
+      ],
+      "note": "The dimension-at-most-one case and noncritical points need no external input. GradientBridge.principal_resolution deduces PrincipalResolution from PrincipalizationInput in III.2.71.",
+      "alternative_input": {
+        "id": "local-principalization",
+        "via": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution"
+      }
+    },
+    {
+      "id": "local-principalization",
+      "name": "Local principalization of coherent ideals near compact sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10, as cited in III.2.71"
+      },
+      "anns_locations": [
+        "III.2.71, pp. 441–442",
+        "Alternative proof of III.2.57 and (164), p. 432"
+      ],
+      "formal_scope": "Assume PrincipalizationInput for a coherent ideal nonzero on each connected component. Near any compact set it supplies a finite sequence of blowups with smooth closed centers, an invertible extended ideal and a simple normal crossings inverse image of the support.",
+      "used_by": [
+        "III.2.71"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "Formula (168) takes an existing log resolution as its argument. For a compact singular locus in a noncompact space, the stronger PrincipalizationWithGluing also supplies the global construction when the support lies in the compact set."
+    },
+    {
+      "id": "desingularization-tower",
+      "name": "A desingularization tower for reduced complex spaces",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Theorem 1.6, as cited in III.2.72"
+      },
+      "anns_locations": [
+        "III.2.72, p. 442"
+      ],
+      "formal_scope": "For each reduced complex space, assume a complex manifold mapping to it with a locally finite tower of blowups over the singular locus, as specified by Tower.",
+      "used_by": [
+        "III.2.72"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
+    }
+  ],
+  "search": {
+    "numbered": 490,
+    "supplements": [
+      "Riemann"
+    ],
+    "selected_oka": 13,
+    "entries": 504,
+    "targets": 30300,
+    "conditional": [
+      "III.2.55",
+      "III.2.57",
+      "III.2.71",
+      "III.2.72"
+    ]
+  },
+  "full_rebuild": false,
+  "full_kernel_replay": false
+}

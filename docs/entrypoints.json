@@ -5522,11 +5522,11 @@
     "ANNS.ChapterIII.Gradient.theorem_2_57",
     "ANNS.ChapterIII.Gradient.formula_164",
     "ANNS.ChapterIII.Gradient.PrincipalResolution",
-    "ANNS.ChapterIII.Gradient.noncritical",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
     "ANNS.ChapterIII.Gradient.small_dimension",
-    "ANNS.ChapterIII.Gradient.real_line",
-    "ANNS.ChapterIII.Gradient.holomorphic_squares",
-    "ANNS.ChapterIII.Gradient.low_dimension"
+    "ANNS.ChapterIII.Gradient.noncritical",
+    "ANNS.ChapterIII.Gradient.holomorphic_squares"
   ],
   "III.2.58": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58",
@@ -5598,15 +5598,85 @@
     "ANNS.ChapterIII.ComplexGeometry.PlaneCusp.divisor_cusp",
     "ANNS.ChapterIII.ComplexGeometry.PlaneCusp.example_2_64_monomial"
   ],
+  "III.2.65": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.proposition_2_65",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.formula_165",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.canonical_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.componentwise",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.zero_weil",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.tensor_iso",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.dual_iso",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.reconstruction"
+  ],
+  "III.2.66": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.example_2_66",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.divisorP",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.weil_point",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.simple_order",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.transition_z",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.to_dual",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.to_twist",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.dual_iso"
+  ],
   "III.2.67": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Divisor",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.sheaf",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.local_equation",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.weilEquiv",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_compare",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_iff",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.toWeil"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.idealIso",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Fractions.stalkEquivSpace",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.shortExact"
+  ],
+  "III.2.68": [
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.example_2_68",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.index_two",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.SmoothPart.represents_iff",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.not_cartier",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.even_iff",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.Sheet.singular_iff",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.line_prime",
+    "ANNS.ChapterIII.ComplexGeometry.QuadraticCone.q_cartier"
+  ],
+  "III.2.69": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.definition_2_69",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.HasSNC",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.normal_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.snc_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.axes_snc",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.Cubic.not_simple",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.ProperModification",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.FiniteModification.blowup"
+  ],
+  "III.2.70": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.CanPull",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.effective_criterion",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.IsPull.ideal_eq",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.axis_example",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.lineIso",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.canonical_pull",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Power.power_map"
+  ],
+  "III.2.71": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalConstruction",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.formula_168",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolves_snc",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.unit_resolution",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_resolution"
+  ],
+  "III.2.72": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Tower",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Tower.locally_finite",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
   ],
   "III.2.163": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163",

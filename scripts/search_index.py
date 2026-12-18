@@ -43,8 +43,8 @@ def render():
         if r["external_inputs"]:
             rows[-1]["externalInputs"] = r["external_inputs"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 483 and sum(r["preferred"] for r in rows) == 4672
-    assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57"}
+    assert len(rows) == 490 and sum(r["preferred"] for r in rows) == 4728
+    assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57", "III.2.71", "III.2.72"}
     # This standalone theorem has no lecture number or printed page.
     extra = read("riemann-supplement")
     api = {x["name"]: x for x in read("api")}
@@ -65,7 +65,16 @@ def render():
         k = declarations.setdefault((x["name"], i, x["line"]), len(declarations))
         rows.append(dict(r, loc=[k], preferred=1, scopeJa=r["scope_ja"]))
     assert len({r["id"] for r in rows}) == len(rows)
-    index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
+    # A printed equation number in parentheses is distinct from a numbered result.
+    supplements = read("chapter-iii-supplement")
+    formulas = {}
+    for n, parent in [(164, 57), (165, 65), (166, 70), (167, 70), (168, 71)]:
+        part = supplements[f"III.2.({n})"]
+        name, = (s for s in part["lean_declarations"] if s.endswith(f".formula_{n}"))
+        x = api[name]
+        formulas[n] = dict(parent=f"III.2.{parent}", name=name, module=x["module"],
+                           file=x["file"], line=x["line"], pdf=part["pdf_page"])
+    index = dict(rows=rows, modules=list(modules), declarations=list(declarations), formulas=formulas)
     data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
 
@@ -81,4 +90,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 483 entries, 4,672 selected citations + compact Riemann surface supplement + 13 Oka entries")
+    print("Chapters I–III: 490 entries, 4,728 selected citations + compact Riemann surface supplement + 13 Oka entries")

@@ -2,7 +2,7 @@
 
 [English](RIEMANN.md) · [主定理](../ANNS/Riemann/Triangulation.lean#L73) · [利用例](../Examples/RiemannFinite.lean)
 
-コンパクト Hausdorff Riemann 面には有限な位相的三角形分割が存在します。連結性は仮定しません。v0.57.0 で加わったこの補足定理は、番号付き483項目とは別に[日英の検索用 HTML](search.html) で `compact_riemann_triangulable` と検索できます。
+コンパクト Hausdorff Riemann 面には有限な位相的三角形分割が存在します。連結性は仮定しません。v0.57.0 で加わったこの補足定理は、番号付き490項目とは別に[日英の検索用 HTML](search.html) で `compact_riemann_triangulable` と検索できます。
 
 ```lean
 import ANNS.Riemann.Triangulation

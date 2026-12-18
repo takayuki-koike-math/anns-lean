@@ -353,7 +353,7 @@ import ANNS.ChapterIII.HomologyOfGoodCover
 import ANNS.ChapterIII.IntegralFiniteUnion
 import ANNS.ChapterIII.GradientInequality
 import ANNS.ChapterIII.PrincipalResolution
-import ANNS.ChapterIII.OneVariableResolution
+import ANNS.ChapterIII.PrincipalizationGradient
 import ANNS.ChapterIII.SpaceBundleClasses
 import ANNS.ChapterIII.BundleRead
 import ANNS.ChapterIII.BundleValueOperations
@@ -390,12 +390,51 @@ import ANNS.ChapterIII.PrincipalMap
 import ANNS.ChapterIII.MeromorphicSheaf
 import ANNS.ChapterIII.CuspDivisor
 import ANNS.ChapterIII.MonomialDivisor
+import ANNS.ChapterIII.DivisorManifold
+import ANNS.ChapterIII.DivisorCanonical
+import ANNS.ChapterIII.DivisorConnected
+import ANNS.ChapterIII.DivisorCanonicalZeros
+import ANNS.ChapterIII.DivisorPicard
+import ANNS.ChapterIII.ProjectivePointLine
+import ANNS.ChapterIII.ProjectivePointDivisor
+import ANNS.ChapterIII.ProjectivePointWeil
+import ANNS.ChapterIII.ProjectiveTransitionUnit
 import ANNS.ChapterIII.CartierGluing
 import ANNS.ChapterIII.CartierSheaf
 import ANNS.ChapterIII.CartierLocal
 import ANNS.ChapterIII.WeilCartier
-import ANNS.ChapterIII.CartierEffective
-import ANNS.ChapterIII.WeilComparison
+import ANNS.ChapterIII.DivisorIdealIso
+import ANNS.ChapterIII.RegularGermLocus
+import ANNS.ChapterIII.CartierShortExact
+import ANNS.ChapterIII.ConeIndexTwo
+import ANNS.ChapterIII.ConeWeilCriterion
+import ANNS.ChapterIII.ConeNotCartier
+import ANNS.ChapterIII.ConeParity
+import ANNS.ChapterIII.ConeSmooth
+import ANNS.ChapterIII.ConeWeil
+import ANNS.ChapterIII.NormalCrossings
+import ANNS.ChapterIII.CrossingLocalForm
+import ANNS.ChapterIII.CrossingDivisor
+import ANNS.ChapterIII.AxesSNC
+import ANNS.ChapterIII.NormalNotSimple
+import ANNS.ChapterIII.ProperModification
+import ANNS.ChapterIII.FiniteModification
+import ANNS.ChapterIII.DivisorPullExistence
+import ANNS.ChapterIII.DivisorPullTest
+import ANNS.ChapterIII.EffectivePullCriterion
+import ANNS.ChapterIII.EffectiveIdealPull
+import ANNS.ChapterIII.DivisorPullObstruction
+import ANNS.ChapterIII.DivisorPullLine
+import ANNS.ChapterIII.PullDivisorCanonical
+import ANNS.ChapterIII.PowerMapPull
+import ANNS.ChapterIII.PrincipalizationInput
+import ANNS.ChapterIII.LogResolution
+import ANNS.ChapterIII.ResolutionIdentity
+import ANNS.ChapterIII.CompactPrincipalization
+import ANNS.ChapterIII.DesingularizationInput
+import ANNS.ChapterIII.LocallyFiniteBlowups
+import ANNS.ChapterIII.TowerStabilization
+import ANNS.ChapterIII.CompactSingularLocus
 import ANNS.ChapterIII.ComplexSecondCoherence
 import ANNS.ChapterIII.SpaceAnalyticSet
 import ANNS.ChapterIII.ClosedVanishingIdeal
@@ -1292,11 +1331,11 @@ import ANNS.ChapterIII.ThickMorphism
 #check ANNS.ChapterIII.Gradient.theorem_2_57
 #check ANNS.ChapterIII.Gradient.formula_164
 #check ANNS.ChapterIII.Gradient.PrincipalResolution
-#check ANNS.ChapterIII.Gradient.noncritical
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution
 #check ANNS.ChapterIII.Gradient.small_dimension
-#check ANNS.ChapterIII.Gradient.real_line
+#check ANNS.ChapterIII.Gradient.noncritical
 #check ANNS.ChapterIII.Gradient.holomorphic_squares
-#check ANNS.ChapterIII.Gradient.low_dimension
 
 -- ANNS III.2.58
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58
@@ -1368,15 +1407,85 @@ import ANNS.ChapterIII.ThickMorphism
 #check ANNS.ChapterIII.ComplexGeometry.PlaneCusp.divisor_cusp
 #check ANNS.ChapterIII.ComplexGeometry.PlaneCusp.example_2_64_monomial
 
+-- ANNS III.2.65
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.proposition_2_65
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.formula_165
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.canonical_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.componentwise
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.zero_weil
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.tensor_iso
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.dual_iso
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.reconstruction
+
+-- ANNS III.2.66
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.example_2_66
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.divisorP
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.weil_point
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.simple_order
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.transition_z
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.to_dual
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.to_twist
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.dual_iso
+
 -- ANNS III.2.67
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Divisor
-#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.sheaf
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.local_equation
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.weilEquiv
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_compare
-#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_iff
-#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.toWeil
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.idealIso
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Fractions.stalkEquivSpace
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.shortExact
+
+-- ANNS III.2.68
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.example_2_68
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.index_two
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.SmoothPart.represents_iff
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.not_cartier
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.even_iff
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.Sheet.singular_iff
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.line_prime
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.q_cartier
+
+-- ANNS III.2.69
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.definition_2_69
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.HasSNC
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.normal_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.snc_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.axes_snc
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.Cubic.not_simple
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.ProperModification
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.FiniteModification.blowup
+
+-- ANNS III.2.70
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.CanPull
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.effective_criterion
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.IsPull.ideal_eq
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.axis_example
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.lineIso
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.canonical_pull
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Power.power_map
+
+-- ANNS III.2.71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalConstruction
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.formula_168
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolves_snc
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.unit_resolution
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_resolution
+
+-- ANNS III.2.72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Tower
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Tower.locally_finite
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space
 
 -- ANNS III.2.163
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163

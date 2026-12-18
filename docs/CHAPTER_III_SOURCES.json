@@ -1,12 +1,12 @@
 {
-  "version": "0.56.0",
-  "baseline_tree": "2b617fd805f8f89bcf804402076bd0211c784334",
-  "chapter_iii_sha256": "de850bf5109bf55b22765582f773050e16e904703992f12ca659a0e0571323cb",
+  "version": "0.59.0",
+  "baseline_tree": "428af1babc0eb04f9c76a03e8c04445e2748cfa8",
+  "chapter_iii_sha256": "a8f76f469dfc0d209f204d5c803bd0b9695fe46156958e87a4fba06735ab1aab",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
-  "bundled_oka_version": "0.640.0",
-  "bundled_oka_archive_sha256": "a15758bb7262ef2530f6a45d48d10d173632f76a76c4857f98867c72487e9882",
-  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.640.0 library.",
+  "bundled_oka_version": "0.750.0",
+  "bundled_oka_archive_sha256": "147f2d9b6effb6d9171dc46d6d57ccd7197bb4450654e321f32f5967758a6175",
+  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.750.0 library.",
   "direct_imports": [
     "Oka.AnalyticAtlas",
     "Oka.AnalyticImage",
@@ -1456,7 +1456,7 @@
     },
     "III.2.57": {
       "snapshot_status": "conditional",
-      "source": "p.432、[Lo2]。証明は III.2.71 [BM1, Rem.1.8, Thm.1.10] の局所形 PrincipalResolution を明示し、複素化と単項式評価を経る。"
+      "source": "p.432、[Lo2]。III.2.71 [BM1, Remark 1.8, Theorem 1.10] の PrincipalizationInput から PrincipalResolution を導く。貼り合わせや一般の特異点解消の仮定は使わない。"
     },
     "III.2.58": {
       "snapshot_status": "proved",
@@ -1486,9 +1486,37 @@
       "snapshot_status": "definition-and-comparison",
       "source": "pp.436–437、III.2.5・45・51・59–62・67、mathlib の全商環、層化、Oka.Grauert.AnalyticSets。 p.436 の例は Oka.Cusp の正規化とパラメータの非正則性も使用。"
     },
+    "III.2.65": {
+      "snapshot_status": "proved",
+      "source": "pp.436–438。II.3.103–104、III.2.12–13・31(ii)・36・59–64・67。大域成分の構成は III.2.45。"
+    },
+    "III.2.66": {
+      "snapshot_status": "proved",
+      "source": "p.437。II.3.104、III.2.14・19・25・65。座標と普遍直線束の遷移には III.2.25 の計算を使う。"
+    },
     "III.2.67": {
       "snapshot_status": "definition-and-comparison",
-      "source": "pp.437–438、II.3 の構造層、III.2.59–64、mathlib の全商環、単元群・商群、局所述語の層化。"
+      "source": "pp.437–438、II.3 の構造層、III.2.59–64、mathlib の全商環、単元群・商群、局所述語の層化。 III.2.65・36。 III.1.36–37、II.3.88・103。"
+    },
+    "III.2.68": {
+      "snapshot_status": "proved",
+      "source": "pp.438–439。III.1.33、III.2.45・51・61・64・67・70。二重被覆の対合、余次元 2 の穴を越える比較、関係層による局所消去。"
+    },
+    "III.2.69": {
+      "snapshot_status": "proved",
+      "source": "p.439。III.2.7・15・31(i)・47・51・61・62・64・65・67。狭義変換は III.2.(167) も参照。"
+    },
+    "III.2.70": {
+      "snapshot_status": "proved",
+      "source": "pp.440–441。II.3.92・94–95・99・103–104、III.1.36–37、III.2.65・67、式 (165)。"
+    },
+    "III.2.71": {
+      "snapshot_status": "conditional",
+      "source": "pp.441–442、[BM1, Remark 1.8, Theorem 1.10]、[Wl, Theorem 2.0.3, §4.1, §§5–7]。普遍性は [GM, §3]。局所構成を PrincipalizationInput として明示。"
+    },
+    "III.2.72": {
+      "snapshot_status": "conditional",
+      "source": "p.442、[BM1, Theorem 1.6, pp.4–6,11]、[BM2]、[Wl, Theorem 2.0.1, Proposition 4.0.2, §4.3, §§5–7]。特異集合の解析性と定義イデアルの連接性は III.2.52・III.2.163。"
     },
     "III.2.163": {
       "snapshot_status": "proved",
@@ -1552,6 +1580,10 @@
     "III.2.(162)",
     "III.2.(163)",
     "III.2.(164)",
+    "III.2.(165)",
+    "III.2.(166)",
+    "III.2.(167)",
+    "III.2.(168)",
     "III.2.(395)"
   ],
   "retained_from_053": [

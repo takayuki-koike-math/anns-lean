@@ -2,7 +2,35 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **113 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 68 here, covering III.2.1–64, 67, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(164) and (395), and five passages by page.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **120 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 75 here, covering III.2.1–72, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(168) and (395), and five passages by page.
+
+## Divisors and resolution of singularities
+
+Version 0.59.0 adds III.2.65–66 and 68–72. It also extends III.2.67 on stalks and exact sequences and III.2.57 on the gradient inequality. See the [combined example](../Examples/DivisorResolution.lean). To try the quadratic cone alone, run the first two commands.
+
+```sh
+lake build ANNS.ChapterIII.QuadraticCone
+lake env lean Examples/QuadraticCone.lean
+python3 scripts/lookup.py III.2.68 --lean --match index_two
+python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
+```
+
+| Item | Result and scope | Examples |
+| --- | --- | --- |
+| III.2.65 and (165) | Reciprocals of local equations give frames for the invertible sheaf and coordinates for the canonical meromorphic section. On manifolds the construction recovers the line bundle and zero multiplicities. | [DivisorLines](../Examples/DivisorLines.lean) |
+| III.2.66 | The bundle of the point `[0:1]` on the projective line is dual to the tautological line bundle. | [ProjectivePoint](../Examples/ProjectivePoint.lean) |
+| III.2.67 | The meromorphic stalk is the total quotient ring. The short exact sequence of sheaves of units also works on nonreduced spaces. | [CartierExact](../Examples/CartierExact.lean) |
+| III.2.68 | On `xy = z²` the specified prime divisor `D` satisfies `div(x) = 2D`. Near the vertex, `mD` comes from a Cartier divisor exactly when `m` is even. | [QuadraticCone](../Examples/QuadraticCone.lean) |
+| III.2.69 | The nodal projective cubic has normal crossings. Its singular global component prevents simple normal crossings. | [SimpleNormalCrossings](../Examples/SimpleNormalCrossings.lean) · [ProperModifications](../Examples/ProperModifications.lean) |
+| III.2.70 | A Cartier divisor pulls back uniquely if at each point there is a local presentation whose numerator and denominator are non-zero-divisors before and after pullback. | [DivisorPullback](../Examples/DivisorPullback.lean) |
+| (166)–(167) | On a point blowup the order of the local equation gives the exceptional multiplicity. The examples distinguish strict and total transforms and give pushforward on the specified group of divisors. | [PointTransforms](../Examples/PointTransforms.lean) · [StrictTransforms](../Examples/StrictTransforms.lean) |
+
+### Where existence enters
+
+- **III.2.71** assumes [local principalization](ASSUMPTIONS.md#local-principalization) for a coherent ideal on a complex manifold, nonzero on each connected component. Near a compact set the input supplies a finite sequence of blowups along smooth closed centres, invertibility of the extended ideal and simple normal crossings of its zero set. [Formula (168)](../Examples/LogResolutions.lean) gives the unique effective Cartier divisor for a given log resolution.
+- **III.2.72** assumes a [desingularization tower](ASSUMPTIONS.md#desingularization-tower) over a reduced complex space. The [proper modification](../Examples/Desingularization.lean) is an isomorphism over the regular locus, and the sequence stabilizes over relatively compact opens. Compactness of the singular locus suffices for a finite sequence. Simple normal crossings of its inverse image require further principalization. For compact spaces the input of III.2.71 suffices for this step. When only the singular locus is compact, the input includes gluing to the identity.
+
+In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` are formulas for the gradient estimate, local frames, exceptional multiplicity, pushforward and the resolved ideal. Without parentheses, `III.2.164` through `III.2.168` refer to vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Of those five numbered entries, only III.2.164 is included here.
 
 ## Complex spaces, divisors and coherent sheaves
 
@@ -42,7 +70,7 @@ To try another example, replace `LocalGeometry` in both commands with its name i
 ### Which hypotheses do the examples use?
 
 - [III.2.55](ASSUMPTIONS.md#real-analytic-triangulation) assumes the existence of a compatible real analytic triangulation. In III.2.56, `remark_2_56` starts with a given triangulation. Applying this result to analytic subsets via `analytic_pair` or `compact_homology` uses the assumption of III.2.55.
-- [III.2.57 and formula (164)](ASSUMPTIONS.md#local-principal-resolution) use local principalization for a single holomorphic germ. The proof of the gradient inequality also has versions for noncritical points and for real dimension at most one that require no such input.
+- [III.2.57 and formula (164)](ASSUMPTIONS.md#local-principal-resolution) use local principalization for a single holomorphic germ. The proof of the gradient inequality also has versions for noncritical points and for real dimension at most one that require no such input. The [new derivation](../Examples/GradientFromResolution.lean) supplies the single-germ hypothesis from the same local principalization input as III.2.71.
 - [III.2.67](../Examples/PrincipalDivisors.lean) identifies Cartier and Weil divisors on a complex **manifold**. The construction of local fractions also works on singular and nonreduced spaces. The comparison of divisor groups here is limited to manifolds.
 
 ## §§2.1–2.3 · Complex manifolds, holomorphic vector bundles and Chern curvature
@@ -184,4 +212,4 @@ For III.1.44–45 the [stabilization proof](../ANNS/ChapterIII/StrongNoetherian.
 
 ## Sources and checks
 
-This release includes [all 3,228 modules of Oka 0.640.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 54 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).
+This release includes [all 3,471 modules of Oka 0.750.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 54 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).

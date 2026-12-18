@@ -3,9 +3,9 @@
 [Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)
 
 Parentheses refer to printed formulas. P denotes the first printed page of a passage.
-These 49 references supplement the 113 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
+These 53 references supplement the 120 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
 
-丸括弧は式番号、P は本文の開始ページです。第III章の番号付き113項目を補う49か所の該当ページと宣言を示します。
+丸括弧は式番号、P は本文の開始ページです。第III章の番号付き120項目を補う53か所の該当ページと宣言を示します。
 
 ```sh
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
@@ -1432,23 +1432,257 @@ The differentials of local generators of the defining ideal give the rank test f
 
 </details>
 
-## III.2.(164) · Gradient bound for the change in a real analytic function
+## III.2.(164) · The gradient estimate for real analytic functions
 
 [実解析的関数の微分と関数値の差 · p. 432](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=450)
 
 **Conditional / 仮定付き** · [local-principal-resolution](ASSUMPTIONS.md#local-principal-resolution)
 
-Assume PrincipalResolution, the local principal case of III.2.71. The bound holds in Euclidean spaces and in finite-dimensional real normed spaces. The real line and noncritical points admit independent proofs.
+Gradient.formula_164 uses the local resolution of principal ideals. The hypothesis of III.2.71 also suffices, via GradientBridge.principal_resolution. The estimate extends to finite-dimensional real normed spaces. The real line and noncritical points admit unconditional proofs.
 
-III.2.71 の主イデアルの局所形を仮定。ユークリッド空間と一般の有限次元実ノルム空間での評価、実直線・非臨界点の無条件の形。
+Gradient.formula_164 は主イデアルの局所解消を仮定する。III.2.71 の主化の仮定からも GradientBridge.principal_resolution を介して導ける。一般の有限次元実ノルム空間での評価と、実直線・非臨界点での無条件の証明を含む。
 
 <details>
-<summary>4 Lean declarations / 宣言</summary>
+<summary>7 Lean declarations / 宣言</summary>
 
 - [`ANNS.ChapterIII.Gradient.formula_164`](../ANNS/ChapterIII/GradientInequality.lean#L55)
 - [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59)
 - [`ANNS.ChapterIII.Gradient.real_line`](../ANNS/ChapterIII/GradientInequality.lean#L71)
 - [`ANNS.ChapterIII.Gradient.noncritical`](../ANNS/ChapterIII/GradientInequality.lean#L42)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution`](../ANNS/ChapterIII/PrincipalizationGradient.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality`](../ANNS/ChapterIII/PrincipalizationGradient.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57`](../ANNS/ChapterIII/PrincipalizationGradient.lean#L67)
+
+</details>
+
+## III.2.(165) · Local frames and the canonical section
+
+[因子の局所枠と標準切断の座標 · p. 437](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=455)
+
+Using the reciprocals of local equations as frames gives the transition functions and the local coordinates of the canonical meromorphic section.
+
+局所方程式 fᵢ の逆数を枠に選び、枠変換と標準有理型切断の局所座標を計算する。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.formula_165`](../ANNS/ChapterIII/DivisorCanonical.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.Eqn.ratio`](../ANNS/ChapterIII/DivisorTransition.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.Eqn.frame_change`](../ANNS/ChapterIII/DivisorTransition.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.Eqn.cocycle`](../ANNS/ChapterIII/DivisorTransition.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.canonical_expansion`](../ANNS/ChapterIII/DivisorCanonical.lean#L87)
+
+</details>
+
+## III.2.(166) · Total transform under a point blowup
+
+[点ブローアップの全変換と中心での消滅次数 · p. 440](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=458)
+
+In positive dimension the coefficient of the exceptional prime divisor in the total transform equals the order at the center of any local equation.
+
+任意の正次元で例外素因子を構成し、全変換の例外係数が任意の局所方程式の点での次数に等しいことを証明。任意のイデアルについて冪の包含を判定し、合成時の次数、直線と尖点を計算。
+
+<details>
+<summary>77 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.formula_166`](../ANNS/ChapterIII/BlowupMultiplicity.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_stalk`](../ANNS/ChapterIII/PointIdealPowers.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.at_zero`](../ANNS/ChapterIII/PointIdealPowers.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.fiber_map`](../ANNS/ChapterIII/PointIdealPowers.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.fiber_powers`](../ANNS/ChapterIII/PointIdealPowers.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Reflects`](../ANNS/ChapterIII/ReflectOrder.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Reflects.test`](../ANNS/ChapterIII/ReflectOrder.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_le`](../ANNS/ChapterIII/ReflectOrder.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.along_le`](../ANNS/ChapterIII/ReflectOrder.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Reflects.order`](../ANNS/ChapterIII/ReflectOrder.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Reflects.coeff`](../ANNS/ChapterIII/ExceptionalCoefficient.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.order_equation`](../ANNS/ChapterIII/ExceptionalCoefficient.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_add`](../ANNS/ChapterIII/ExceptionalCoefficient.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap`](../ANNS/ChapterIII/GermProbe.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.near`](../ANNS/ChapterIII/GermProbe.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.at_value`](../ANNS/ChapterIII/GermProbe.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.readHom`](../ANNS/ChapterIII/GermProbe.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.compatible`](../ANNS/ChapterIII/GermProbe.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.cocone`](../ANNS/ChapterIII/GermProbe.lean#L94)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.probe`](../ANNS/ChapterIII/GermProbe.lean#L102)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.probe_germ`](../ANNS/ChapterIII/GermProbe.lean#L104)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.probe_value`](../ANNS/ChapterIII/ProbeMaximal.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.max_map`](../ANNS/ChapterIII/ProbeMaximal.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.TestMap.arc_order`](../ANNS/ChapterIII/ProbeMaximal.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.chartProbe`](../ANNS/ChapterIII/ChartProbe.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.chart_injective`](../ANNS/ChapterIII/ChartProbe.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.chart_surjective`](../ANNS/ChapterIII/ChartProbe.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.chartEquiv`](../ANNS/ChapterIII/ChartProbe.lean#L100)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lifted_order`](../ANNS/ChapterIII/RadialLifts.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.reflects_of_lifts`](../ANNS/ChapterIII/RadialLifts.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.fiberRay`](../ANNS/ChapterIII/LiftedRay.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.beta_ray`](../ANNS/ChapterIII/LiftedRay.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.ray_regular`](../ANNS/ChapterIII/LiftedRay.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.arc`](../ANNS/ChapterIII/LiftedRay.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.down_arc`](../ANNS/ChapterIII/LiftedRay.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.arc_zero`](../ANNS/ChapterIII/LiftedRay.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.arc_regular`](../ANNS/ChapterIII/LiftedRay.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.probeArc`](../ANNS/ChapterIII/LiftedRay.lean#L85)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.reflects_point`](../ANNS/ChapterIII/PointBlowupPowers.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.power_test`](../ANNS/ChapterIII/PointBlowupPowers.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_irreducible`](../ANNS/ChapterIII/ExceptionalPrime.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.smooth_exceptional`](../ANNS/ChapterIII/ExceptionalPrime.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_codim`](../ANNS/ChapterIII/ExceptionalPrime.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptionalPrime`](../ANNS/ChapterIII/ExceptionalPrime.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_snc`](../ANNS/ChapterIII/ExceptionalPrime.lean#L85)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Reflects.post`](../ANNS/ChapterIII/OrderTransport.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.reflects_blowdown`](../ANNS/ChapterIII/OrderTransport.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.upstairs`](../ANNS/ChapterIII/BlowdownDivisor.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional`](../ANNS/ChapterIII/BlowdownDivisor.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_fiber`](../ANNS/ChapterIII/BlowdownDivisor.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_simple`](../ANNS/ChapterIII/BlowdownDivisor.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.pointTotal`](../ANNS/ChapterIII/BlowdownDivisor.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.pointStrict`](../ANNS/ChapterIII/BlowdownDivisor.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_coefficient`](../ANNS/ChapterIII/BlowdownDivisor.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_weil`](../ANNS/ChapterIII/BlowupMultiplicity.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.order_finite`](../ANNS/ChapterIII/BlowupMultiplicity.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_formula`](../ANNS/ChapterIII/BlowupMultiplicity.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.multiplicity`](../ANNS/ChapterIII/BlowupMultiplicity.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.dimension_of_point_prime`](../ANNS/ChapterIII/PointPushforward.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_small`](../ANNS/ChapterIII/PointPushforward.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_push`](../ANNS/ChapterIII/PointPushforward.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.next_center`](../ANNS/ChapterIII/SuccessiveOrders.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.multiplicity_eq`](../ANNS/ChapterIII/SuccessiveOrders.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.positive_iff`](../ANNS/ChapterIII/SuccessiveOrders.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.coefficient_weil`](../ANNS/ChapterIII/SuccessiveOrders.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.global_transform`](../ANNS/ChapterIII/PrimeBlowup.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.singleton_transform`](../ANNS/ChapterIII/PrimeBlowup.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.prime_inverse`](../ANNS/ChapterIII/PrimeBlowup.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.cusp`](../ANNS/ChapterIII/CuspBlowup.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.dim`](../ANNS/ChapterIII/CuspBlowup.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.sigma`](../ANNS/ChapterIII/CuspBlowup.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.exc`](../ANNS/ChapterIII/CuspBlowup.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.totalD`](../ANNS/ChapterIII/CuspBlowup.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.strictD`](../ANNS/ChapterIII/CuspBlowup.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.line_order`](../ANNS/ChapterIII/CuspBlowup.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.line`](../ANNS/ChapterIII/CuspBlowup.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Plane.punctured_line`](../ANNS/ChapterIII/CuspBlowup.lean#L94)
+
+</details>
+
+## III.2.(167) · Strict transform and pushforward
+
+[狭義変換・全変換と Weil 因子の押し出し · p. 441](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=459)
+
+The closure definition gives the strict transform and separates the exceptional part. The pushforward on the specified group of divisors is locally finite and is a left inverse to pullback.
+
+閉包による狭義変換と既約成分、係数と例外部分の台、合成。原文の指定した群上での押し出しの定義、局所有限性、分解の同値条件、π_*π^* = id。
+
+<details>
+<summary>75 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.formula_167`](../ANNS/ChapterIII/DivisorPushforward.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.manifold_of_open`](../ANNS/ChapterIII/DenseRegularOpen.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.dense_regular`](../ANNS/ChapterIII/DenseRegularOpen.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.irred_closure`](../ANNS/ChapterIII/DenseRegularOpen.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.dense_map`](../ANNS/ChapterIII/DenseParametrization.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.open_irreducible`](../ANNS/ChapterIII/DenseParametrization.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict`](../ANNS/ChapterIII/StrictTransform.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_closed`](../ANNS/ChapterIII/StrictTransform.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_subset`](../ANNS/ChapterIII/StrictTransform.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_off`](../ANNS/ChapterIII/StrictTransform.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.total_set`](../ANNS/ChapterIII/StrictTransform.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.strict_image`](../ANNS/ChapterIII/StrictTransform.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.incl`](../ANNS/ChapterIII/ModificationComplement.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.open_comp`](../ANNS/ChapterIII/ModificationComplement.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.range`](../ANNS/ChapterIII/ModificationComplement.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.off_irreducible`](../ANNS/ChapterIII/ModificationComplement.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.off_image`](../ANNS/ChapterIII/ModificationComplement.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.eq_strict`](../ANNS/ChapterIII/StrictComponent.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Over.strict_component`](../ANNS/ChapterIII/StrictComponent.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.closure_complement`](../ANNS/ChapterIII/StrictAnalytic.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_analytic`](../ANNS/ChapterIII/StrictAnalytic.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_reduced`](../ANNS/ChapterIII/StrictAnalytic.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform`](../ANNS/ChapterIII/WeilTotalTransform.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_cartier`](../ANNS/ChapterIII/WeilTotalTransform.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_comp`](../ANNS/ChapterIII/WeilTotalTransform.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_effective`](../ANNS/ChapterIII/WeilTotalTransform.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.support_ideal`](../ANNS/ChapterIII/WeilTotalTransform.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_support`](../ANNS/ChapterIII/WeilTotalTransform.lean#L85)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.pair_pull`](../ANNS/ChapterIII/TransformOpen.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_open`](../ANNS/ChapterIII/TransformOpen.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.transform_compare`](../ANNS/ChapterIII/TransformOpen.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Small`](../ANNS/ChapterIII/NoPrimeAtPoints.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.point_dimension`](../ANNS/ChapterIII/NoPrimeAtPoints.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.irred_finite`](../ANNS/ChapterIII/NoPrimeAtPoints.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.finite_small`](../ANNS/ChapterIII/NoPrimeAtPoints.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.surface_small`](../ANNS/ChapterIII/NoPrimeAtPoints.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.single_effective`](../ANNS/ChapterIII/StrictPrime.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.single_support`](../ANNS/ChapterIII/StrictPrime.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_prime`](../ANNS/ChapterIII/StrictPrime.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.liftPrime`](../ANNS/ChapterIII/StrictPrime.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lift_image`](../ANNS/ChapterIII/StrictPrime.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lift_injective`](../ANNS/ChapterIII/StrictPrime.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.Exceptional`](../ANNS/ChapterIII/StrictPrime.lean#L90)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lift_nonexceptional`](../ANNS/ChapterIII/StrictPrime.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.common`](../ANNS/ChapterIII/StrictMultiplicity.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.over_iff`](../ANNS/ChapterIII/StrictMultiplicity.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.over_exists`](../ANNS/ChapterIII/StrictMultiplicity.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lift_coeff`](../ANNS/ChapterIII/StrictMultiplicity.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.zero_off`](../ANNS/ChapterIII/StrictMultiplicity.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.discard`](../ANNS/ChapterIII/StrictDivisors.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strictDivisor`](../ANNS/ChapterIII/StrictDivisors.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_coeff`](../ANNS/ChapterIII/StrictDivisors.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_at`](../ANNS/ChapterIII/StrictDivisors.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_else`](../ANNS/ChapterIII/StrictDivisors.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_support`](../ANNS/ChapterIII/StrictDivisors.lean#L85)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.admissible_push`](../ANNS/ChapterIII/PushCoefficients.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.readBack`](../ANNS/ChapterIII/PushCoefficients.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_coeff`](../ANNS/ChapterIII/PushCoefficients.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_total`](../ANNS/ChapterIII/PushCoefficients.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_strict`](../ANNS/ChapterIII/PushCoefficients.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_exceptional`](../ANNS/ChapterIII/PushCoefficients.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_add`](../ANNS/ChapterIII/PushCoefficients.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.push_total`](../ANNS/ChapterIII/DivisorPushforward.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.decomposition`](../ANNS/ChapterIII/DivisorPushforward.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.pushDomain`](../ANNS/ChapterIII/DivisorPushforward.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.pushforward`](../ANNS/ChapterIII/DivisorPushforward.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_mem`](../ANNS/ChapterIII/DivisorPushforward.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.total_mem`](../ANNS/ChapterIII/DivisorPushforward.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.exceptional_mem`](../ANNS/ChapterIII/DivisorPushforward.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.lift_comp`](../ANNS/ChapterIII/StrictComposition.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.read_comp`](../ANNS/ChapterIII/StrictComposition.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_comp`](../ANNS/ChapterIII/StrictComposition.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_support`](../ANNS/ChapterIII/StrictSupport.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_single`](../ANNS/ChapterIII/StrictSingle.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Modification.strict_ne_total`](../ANNS/ChapterIII/StrictSingle.lean#L61)
+
+</details>
+
+## III.2.(168) · Extended ideal and effective divisor
+
+[拡大イデアルと有効 Cartier 因子のイデアル層の等式 · p. 441](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=459)
+
+Given a log resolution, the extended ideal is the ideal sheaf of a unique effective Cartier divisor with simple normal crossings. The local monomial expression keeps the positive exponents. This identity assumes a given resolution and makes no claim that one exists.
+
+与えられた対数解消に対し、拡大イデアルが単純正規交差をもつ一意な有効 Cartier 因子のイデアル層に等しいことを示す。局所単項式の正の指数を保つ。ここでは解消の存在は主張しない。
+
+<details>
+<summary>18 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.formula_168`](../ANNS/ChapterIII/LogResolution.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.effective_iff_principalized`](../ANNS/ChapterIII/EffectiveResolution.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.cartier`](../ANNS/ChapterIII/EffectiveResolution.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.support`](../ANNS/ChapterIII/LogResolution.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.exceptional`](../ANNS/ChapterIII/LogResolution.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.monomial`](../ANNS/ChapterIII/LogResolution.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.monomial_at`](../ANNS/ChapterIII/MonomialIdeal.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.monomial_opens`](../ANNS/ChapterIII/MonomialIdeal.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocallyPrincipal.cartier`](../ANNS/ChapterIII/IdealDivisorCorrespondence.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.invertible_iff_cartier`](../ANNS/ChapterIII/IdealDivisorCorrespondence.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.correspondence`](../ANNS/ChapterIII/IdealDivisorCorrespondence.lean#L89)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DefinesIdeal`](../ANNS/ChapterIII/Principalization.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DefinesIdeal.invertible`](../ANNS/ChapterIII/Principalization.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DefinesIdeal.support`](../ANNS/ChapterIII/Principalization.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DefinesIdeal.unique`](../ANNS/ChapterIII/Principalization.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.principalized_iff`](../ANNS/ChapterIII/Principalization.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Principalized.monomial`](../ANNS/ChapterIII/Principalization.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.extend_support`](../ANNS/ChapterIII/ExtendedOperations.lean#L66)
 
 </details>
 

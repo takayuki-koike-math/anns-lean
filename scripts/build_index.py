@@ -80,8 +80,8 @@ def declaration_index():
                 # A scoped local-ring instance is an entry point in III.1.30.
                 match = re.match(r'^scoped (instance) ([^\s(:\[]+)\s*:', line)
             if match is None:
-                # The named completeness instance is cited on p. 365.
-                match = re.match(r'^(instance) (compactAlgebra_complete)\s', line)
+                # Named instances cited on p. 365 and in III.2.65.
+                match = re.match(r'^(instance) (compactAlgebra_complete|mono_inclusion)\s', line)
             if match:
                 name = '.'.join(namespace+[match.group(2)])
                 if name in result:
@@ -137,11 +137,11 @@ def chapter_products(rows, number):
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     if number == 'III':
-        body.extend(['III.1.1–45 と III.2.1–64、67、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
-                     '「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。',
-                     '[式 (120)–(135)、(138)–(164)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
-        en.extend(['The table covers III.1.1–45 and III.2.1–64, 67, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
-                   'III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.56 starts with a given triangulation.',
+        body.extend(['III.1.1–45 と III.2.1–72、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     '「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.56 は三角形分割が与えられた場合を扱います。',
+                     '[式 (120)–(135)、(138)–(168)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
+        en.extend(['The table covers III.1.1–45 and III.2.1–72, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
+                   'III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). III.2.56 starts with a given triangulation.',
                    'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
@@ -192,8 +192,8 @@ def supplement_products(api):
     guide = ['# Chapter III · Formulas and text passages', '',
              '[Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)', '',
              'Parentheses refer to printed formulas. P denotes the first printed page of a passage.',
-             'These 49 references supplement the 113 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.', '',
-             '丸括弧は式番号、P は本文の開始ページです。第III章の番号付き113項目を補う49か所の該当ページと宣言を示します。', '',
+             'These 53 references supplement the 120 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.', '',
+             '丸括弧は式番号、P は本文の開始ページです。第III章の番号付き120項目を補う53か所の該当ページと宣言を示します。', '',
              '```sh', "python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2",
              'python3 scripts/lookup.py III.1.P369 --lean --all',
              "python3 scripts/lookup.py 'III.2.(145)' --lean --limit 2", '```', '']

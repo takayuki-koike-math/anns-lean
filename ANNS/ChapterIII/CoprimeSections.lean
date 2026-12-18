@@ -1,6 +1,7 @@
 module
 
 public import ANNS.ChapterIII.CoprimeLocus
+public import ANNS.ChapterIII.CoprimeRelations
 
 /-! # ANNS III.2.64. Coprimality persists on a neighbourhood of a point of any open set -/
 
@@ -71,20 +72,11 @@ theorem transport_coprime {S T : Type} [CommRing S] [CommRing T] (e : S ≃+* T)
   simpa using hr
 
 theorem coprime_near (h : IsComplexManifold R) {a b : Sections R.space U}
-    (ha : Regular R a) (hb : Regular R b) (hx : x ∈ U)
+    (_ha : Regular R a) (hb : Regular R b) (hx : x ∈ U)
     (hc : IsRelPrime (germAt R hx a) (germAt R hx b)) :
     ∀ᶠ y in 𝓝 x, ∀ hy : y ∈ U, IsRelPrime (germAt R hy a) (germAt R hy b) := by
-  let p : U := ⟨x,hx⟩
-  have hr : IsRelPrime ((onOpen R a).germ p) ((onOpen R b).germ p) := by
-    rw [stalkOn_eq,stalkOn_eq,transport_coprime]; exact hc
-  have ht := coprime_open (example_2_3_open h U) (onOpen_ne h ha) (onOpen_ne h hb) hr
-  rw [← nhdsWithin_eq_nhds.mpr (U.isOpen.mem_nhds hx)]
-  refine (eventually_nhds_subtype_iff (U : Set R.space) p (fun y ↦ ∀ hy : y ∈ U,
-    IsRelPrime (germAt R hy a) (germAt R hy b))).mp ?_
-  filter_upwards [ht] with y hy
-  intro _
-  change IsRelPrime ((onOpen R a).germ y) ((onOpen R b).germ y) at hy
-  rwa [stalkOn_eq,stalkOn_eq,transport_coprime] at hy
+  obtain ⟨_,hd,hu⟩ := (corollary_2_5 h).2 x
+  exact coprime_near_coherent (example_2_31_i h).coherent hb hx hc
 
 end Principal
 

@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.58.0"
+rev = "v0.59.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -35,7 +35,7 @@ lake env lean Quick.lean
 
 パッケージ名は `anns`、Lean の import 名は大文字始まりの `Oka` です。上の例に必要な Oka モジュールは801本です。定理 A・B だけを使う場合は [Oka.SteinCartan](../Oka/SteinCartan.lean) をビルドして import してください。
 
-## v0.58.0 の底変換と補間
+## 底変換と補間
 
 Oka 0.750.0 で次の二つの結果が加わりました。ここでの[解析空間](../Oka/AnalyticSpace.lean)は局所コンパクト、Hausdorff、第二可算で、非被約の場合も含みます。`X` 上の連接層 `M` と、その台上で固有な正則写像 `f : X ⟶ Y` を取ります。
 
@@ -80,6 +80,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-本版には [Oka 0.750.0 の全3,471モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。Oka 0.640.0 の3,228本をそのまま保ち、243本を追加しました。[第III章が使用する984本](CHAPTER_III_SOURCES.json)にも変更はありません。ANNS の番号付き項目は483件のままです。形式化した命題の仮定と原文との対応には個別の確認が必要です。
+本版には [Oka 0.750.0 の全3,471モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。Oka 0.750.0 は 0.640.0 の3,228本をそのまま保ち、243本を追加した版です。[第III章が使用する984本](CHAPTER_III_SOURCES.json)にも変更はありません。ANNS の番号付き項目は490件です。形式化した命題の仮定と原文との対応には個別の確認が必要です。
 
 ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。

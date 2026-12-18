@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.58.0"
+rev = "v0.59.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -35,7 +35,7 @@ lake env lean Quick.lean
 
 The package name is `anns`. Lean imports use the capitalized name `Oka`. The module above brings in 801 Oka modules. For Cartan A and B alone, build and import [Oka.SteinCartan](../Oka/SteinCartan.lean).
 
-## Base change and interpolation in v0.58.0
+## Base change and interpolation
 
 Oka 0.750.0 adds the following results for [analytic spaces](../Oka/AnalyticSpace.lean). Their underlying spaces are locally compact, Hausdorff and second countable. Nilpotents are allowed. Let `M` be a coherent module on `X` and let `f : X ⟶ Y` be holomorphic and proper on the support of `M`.
 
@@ -80,6 +80,6 @@ The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second cohe
 
 ## Scope and verification
 
-This release includes the root and [all 3,471 modules of Oka 0.750.0](OKA_SOURCES.json). The 3,228 modules in Oka 0.640.0 remain unchanged, including the [984 used by Chapter III](CHAPTER_III_SOURCES.json). The update adds 243 modules. The ANNS index still covers 483 numbered entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+This release includes the root and [all 3,471 modules of Oka 0.750.0](OKA_SOURCES.json). The 3,228 modules in Oka 0.640.0 remain unchanged, including the [984 used by Chapter III](CHAPTER_III_SOURCES.json). The 243 additions first appeared in v0.58.0. The ANNS index now covers 490 numbered entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
 See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

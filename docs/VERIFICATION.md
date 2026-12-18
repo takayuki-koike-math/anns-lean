@@ -1,20 +1,22 @@
-# Verification for v0.58.0
+# Verification for v0.59.0
 
-[Machine-readable record](../Verification/v0.58.0-2026-12-18.json) · [Oka source hashes](OKA_SOURCES.json) · [Checks for v0.57.0](VERIFICATION_057.md)
+[Machine-readable record](../Verification/v0.59.0-2026-12-18.json) · [Chapter III sources](CHAPTER_III_SOURCES.json) · [Oka sources](OKA_SOURCES.json) · [Previous checks](VERIFICATION_058.md)
 
-## Scope
+## Inputs and scope
 
-This release adds 243 modules from the verified Oka 0.750.0 snapshot. All 3,228 existing Oka implementation files and the 5,587 ANNS library files, including the Riemann surface supplement, match v0.57.0 byte for byte. The new `Oka.lean` retains all earlier public imports. Chapter III still imports 54 Oka modules directly and 984 including their dependencies.
+This release uses the Chapter III snapshot `lines-1`. All 1,856 hashes in its manifest matched. We checked the recorded build, replay list and 53 audit logs. The original replay covers 1,635 Chapter III files, the separate project wrapper and `Oka.FirstCoherence`. The 54 direct and 984 transitive Oka imports have exactly the same sources in the original Oka 0.64.0 dependency and the bundled Oka 0.750.0. The compiler and package revisions are pinned.
 
-The Oka snapshot passed a separate Lake check and an offline check of 4,223 modules and 756 README examples. Those counts describe the upstream snapshot, including its own tests. We checked its source manifest, matched the 3,471 Oka implementation files and the root module to the distributed sources, and compared Lean, compiler options and dependency revisions.
+There are 197 new Chapter III modules. The changed proof of [`Principal.coprime_near`](../ANNS/ChapterIII/CoprimeSections.lean) names the first regularity argument `_ha`. Code that uses `(ha := ...)` for this argument can pass it positionally or use `(_ha := ...)`. The earlier Oka and Riemann surface sources are unchanged.
 
-## Checks in the combined package
+## Combined checks
 
-We used an isolated environment and reused compiled modules with matching sources. We recompiled the Oka root, checked the [Cartan](../Examples/OkaCartan.lean), [Grauert](../Examples/OkaGrauert.lean) and [base change](../Examples/OkaBaseChange.lean) examples, and tested `import ANNS` together with `import Oka`. Each of the [13 selected results](OKA_INDEX.md) also passed a separate direct import, `#check` and `#print axioms`. The two language versions of the finder use the same declaration links.
+We reused compiled files after checking their sources and build inputs in an isolated workspace. This included all 237 affected implementation modules from the verified snapshot and 5,545 unchanged ANNS modules. We recompiled `ANNS.ChapterIII` and `ANNS`, then checked the integration example, the catalog, the generated lookup examples, the 12 new Chapter III examples and their 12 dependency audits, and [the combined example](../Examples/DivisorResolution.lean). The earlier Cartan, Grauert, base change and Riemann surface examples passed as well.
 
-The [axiom audit](../Verification/AxiomAudit.lean) scanned 76,086 ANNS declarations and 27,171 Oka declarations. All used only a subset of `propext`, `Classical.choice` and `Quot.sound`. Explicit hypotheses remain part of the statements. In particular, [III.2.55 and III.2.57](ASSUMPTIONS.md) remain conditional. The audit checks Lean dependencies and leaves the comparison with the lecture notes to mathematical review.
+The [combined axiom audit](../Verification/AxiomAudit.lean) checked 77,590 ANNS declarations and 27,171 Oka declarations. Only `propext`, `Classical.choice` and `Quot.sound` occurred. In the original dependency graph check, the sole difference for `PointBlowup.Points.outside` arises from traversing the sibling constructor. Both sets of axioms are within the allowlist. We used incremental verification and did not rebuild or independently replay the entire combined library.
 
-This was an incremental check. We did not perform a fresh build or a separate kernel replay of the entire combined package. The checks archive contains the snapshot reports, import and audit logs, the source manifest and the SHA-256 hashes of the release files. To repeat the metadata and finder checks, run the following in the repository root.
+The [four conditional entries](ASSUMPTIONS.md) state their existence hypotheses explicitly. The new bridge derives the hypothesis of III.2.57 from that of III.2.71. It leaves the existence of local principalization open. Formula (168) starts with a supplied log resolution. Lean checks these implications. Their correspondence to the notes calls for separate mathematical review.
+
+The bilingual finder distinguishes numbered results from parenthesized equations. We checked 504 entries and 30,300 declaration locations. To reproduce the metadata checks, run these commands in the project root.
 
 ```sh
 python3 scripts/verify.py --metadata-only

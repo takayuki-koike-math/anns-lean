@@ -8,9 +8,9 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-III.1.1–45 と III.2.1–64、67、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
-「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。
-[式 (120)–(135)、(138)–(164)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
+III.1.1–45 と III.2.1–72、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
+「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.56 は三角形分割が与えられた場合を扱います。
+[式 (120)–(135)、(138)–(168)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
 ## §1
 
@@ -130,7 +130,14 @@ III.1.1–45 と III.2.1–64、67、163、164、169 を収録しています。
 | [III.2.62](THEOREM_INDEX.md#iii-2-62) | 定義　既約超曲面に沿う次数、各局所枝の重複度と横断変数の指数 | 435 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62`](../ANNS/ChapterIII/HypersurfaceOrder.lean#L54) |
 | [III.2.63](THEOREM_INDEX.md#iii-2-63) | 対数型の重みを持つ多重円板・球での局所二乗可積分性 | 435 | 901 | [`ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i`](../ANNS/ChapterIII/WeightedPolydisc.lean#L58) |
 | [III.2.64](THEOREM_INDEX.md#iii-2-64) | 定義　有理型関数の層、零因子と主因子、極、開集合上の局所方程式 | 436 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64`](../ANNS/ChapterIII/PrincipalQuotient.lean#L57) |
+| [III.2.65](THEOREM_INDEX.md#iii-2-65) | 因子に付随する直線束・標準切断と可逆層 O(D) | 437 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.proposition_2_65`](../ANNS/ChapterIII/DivisorManifold.lean#L68) |
+| [III.2.66](THEOREM_INDEX.md#iii-2-66) | 射影直線の一点因子と普遍直線束の双対 | 437 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.example_2_66`](../ANNS/ChapterIII/ProjectivePointLine.lean#L61) |
 | [III.2.67](THEOREM_INDEX.md#iii-2-67) | 定義　Cartier 因子の局所方程式と商の層、複素多様体上の Weil 因子との群同型 | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67`](../ANNS/ChapterIII/CartierGluing.lean#L64) |
+| [III.2.68](THEOREM_INDEX.md#iii-2-68) | 二次錐の非 Cartier な素 Weil 因子と指数 2 | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.QuadraticCone.example_2_68`](../ANNS/ChapterIII/ConeIndexTwo.lean#L63) |
+| [III.2.69](THEOREM_INDEX.md#iii-2-69) | 定義　正規交差・単純正規交差、固有改変と点ブローアップ | 439 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.definition_2_69`](../ANNS/ChapterIII/NormalCrossings.lean#L58) |
+| [III.2.70](THEOREM_INDEX.md#iii-2-70) | 定義　Cartier 因子の引き戻し、イデアルの拡大と直線束 | 440 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70`](../ANNS/ChapterIII/DivisorPullExistence.lean#L50) |
+| [III.2.71](THEOREM_INDEX.md#iii-2-71) | 仮定付き　連接イデアルのコンパクト集合近傍での対数解消 | 441 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71`](../ANNS/ChapterIII/PrincipalizationInput.lean#L85) |
+| [III.2.72](THEOREM_INDEX.md#iii-2-72) | 仮定付き　被約複素空間の特異点解消とコンパクトな特異集合 | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72`](../ANNS/ChapterIII/DesingularizationInput.lean#L59) |
 | [III.2.163](THEOREM_INDEX.md#iii-2-163) | 岡の第二連接定理を一般の複素空間に移す | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
 | [III.2.164](THEOREM_INDEX.md#iii-2-164) | 周囲のイデアルの商と逆像層の比較 | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
 | [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert の固有直像定理 | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

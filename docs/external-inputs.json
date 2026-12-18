@@ -55,10 +55,69 @@
       "supplemental_ids": [
         "III.2.(164)"
       ],
-      "note": "The dimension-at-most-one case and noncritical points do not require an external input."
+      "note": "The dimension-at-most-one case and noncritical points need no external input. GradientBridge.principal_resolution deduces PrincipalResolution from PrincipalizationInput in III.2.71.",
+      "alternative_input": {
+        "id": "local-principalization",
+        "via": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution"
+      }
+    },
+    {
+      "id": "local-principalization",
+      "name": "Local principalization of coherent ideals near compact sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10, as cited in III.2.71"
+      },
+      "anns_locations": [
+        "III.2.71, pp. 441–442",
+        "Alternative proof of III.2.57 and (164), p. 432"
+      ],
+      "formal_scope": "Assume PrincipalizationInput for a coherent ideal nonzero on each connected component. Near any compact set it supplies a finite sequence of blowups with smooth closed centers, an invertible extended ideal and a simple normal crossings inverse image of the support.",
+      "used_by": [
+        "III.2.71"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "Formula (168) takes an existing log resolution as its argument. For a compact singular locus in a noncompact space, the stronger PrincipalizationWithGluing also supplies the global construction when the support lies in the compact set."
+    },
+    {
+      "id": "desingularization-tower",
+      "name": "A desingularization tower for reduced complex spaces",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Theorem 1.6, as cited in III.2.72"
+      },
+      "anns_locations": [
+        "III.2.72, p. 442"
+      ],
+      "formal_scope": "For each reduced complex space, assume a complex manifold mapping to it with a locally finite tower of blowups over the singular locus, as specified by Tower.",
+      "used_by": [
+        "III.2.72"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
     }
   ],
-  "note": "Chapter III has two explicit hypotheses, each passed as a Lean argument. The used_by lists track the primary numbered statements. Applications and supplemental references are listed separately. These hypotheses introduce no new global axioms. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
+  "note": "The four primary conditional entries in Chapter III take explicit Lean arguments. The used_by lists track those primary statements. Variants, secondary applications and formula references have separate descriptions. In particular, III.2.57 can also use III.2.71, and the simple normal crossings refinement of III.2.72 needs additional principalization. No global axiom is added. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
   "discharged_inputs": [
     {
       "id": "lee-jo2-d5-flow-regularity",

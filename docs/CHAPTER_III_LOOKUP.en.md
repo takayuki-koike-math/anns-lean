@@ -5,11 +5,11 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-Lean checked the proofs for 87 entries. 2 further proofs require explicit external inputs. The other 24 record definitions or conventions.
+Lean checked the proofs for 90 entries. 4 further proofs require explicit external inputs. The other 26 record definitions or conventions.
 Check the match with the original statement separately.
 
-The table covers III.1.1–45 and III.2.1–64, 67, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
-III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.56 starts with a given triangulation.
+The table covers III.1.1–45 and III.2.1–72, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). III.2.56 starts with a given triangulation.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
 
@@ -123,7 +123,7 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.54](THEOREM_INDEX.md#iii-2-54) | Dimension under a finite holomorphic map | 430 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.lemma_2_54`](../ANNS/ChapterIII/FiniteMapDimension.lean#L68) |
 | [III.2.55](THEOREM_INDEX.md#iii-2-55) | Conditional · Real analytic triangulation compatible with analytic subsets | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55`](../ANNS/ChapterIII/AnalyticTriangulation.lean#L67) |
 | [III.2.56](THEOREM_INDEX.md#iii-2-56) | Strong deformation retractions and integral homology from a given triangulation | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_56`](../ANNS/ChapterIII/AnalyticNeighborhood.lean#L43) |
-| [III.2.57](THEOREM_INDEX.md#iii-2-57) | Conditional · The Łojasiewicz gradient inequality | 432 | — | [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59) |
+| [III.2.57](THEOREM_INDEX.md#iii-2-57) | Conditional · Łojasiewicz gradient inequality | 432 | — | [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59) |
 | [III.2.58](THEOREM_INDEX.md#iii-2-58) | Holomorphic vector bundles and locally free sheaves on reduced complex spaces | 432 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58`](../ANNS/ChapterIII/SpaceBundleClasses.lean#L68) |
 | [III.2.59](THEOREM_INDEX.md#iii-2-59) | Definition · Weil divisors, support, effectivity and restriction to open sets | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.definition_2_59`](../ANNS/ChapterIII/WeilDivisor.lean#L68) |
 | [III.2.60](THEOREM_INDEX.md#iii-2-60) | Local equations of hypersurfaces and prime factors of branches | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.proposition_2_60`](../ANNS/ChapterIII/HypersurfaceEquation.lean#L56) |
@@ -131,7 +131,14 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.62](THEOREM_INDEX.md#iii-2-62) | Definition · Order along an irreducible hypersurface and transverse multiplicity | 435 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62`](../ANNS/ChapterIII/HypersurfaceOrder.lean#L54) |
 | [III.2.63](THEOREM_INDEX.md#iii-2-63) | Local square integrability with logarithmic weights on polydiscs and balls | 435 | 901 | [`ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i`](../ANNS/ChapterIII/WeightedPolydisc.lean#L58) |
 | [III.2.64](THEOREM_INDEX.md#iii-2-64) | Definition · Meromorphic functions, divisors of zeros, principal divisors and poles | 436 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64`](../ANNS/ChapterIII/PrincipalQuotient.lean#L57) |
-| [III.2.67](THEOREM_INDEX.md#iii-2-67) | Definition · Cartier divisors, local equations and comparison with Weil divisors | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67`](../ANNS/ChapterIII/CartierGluing.lean#L64) |
+| [III.2.65](THEOREM_INDEX.md#iii-2-65) | The line bundle and canonical section of a divisor | 437 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Twist.proposition_2_65`](../ANNS/ChapterIII/DivisorManifold.lean#L68) |
+| [III.2.66](THEOREM_INDEX.md#iii-2-66) | A point on the projective line and the dual tautological bundle | 437 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PointOnLine.example_2_66`](../ANNS/ChapterIII/ProjectivePointLine.lean#L61) |
+| [III.2.67](THEOREM_INDEX.md#iii-2-67) | Definition · Cartier divisors, Weil divisors and the exact sequence of meromorphic units | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67`](../ANNS/ChapterIII/CartierGluing.lean#L64) |
+| [III.2.68](THEOREM_INDEX.md#iii-2-68) | A Weil divisor of Cartier index two on a quadratic cone | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.QuadraticCone.example_2_68`](../ANNS/ChapterIII/ConeIndexTwo.lean#L63) |
+| [III.2.69](THEOREM_INDEX.md#iii-2-69) | Definition · Normal crossings, simple normal crossings and proper modifications | 439 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Crossings.definition_2_69`](../ANNS/ChapterIII/NormalCrossings.lean#L58) |
+| [III.2.70](THEOREM_INDEX.md#iii-2-70) | Definition · Pullback of a Cartier divisor | 440 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70`](../ANNS/ChapterIII/DivisorPullExistence.lean#L50) |
+| [III.2.71](THEOREM_INDEX.md#iii-2-71) | Conditional · Log resolution of a coherent ideal near a compact set | 441 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71`](../ANNS/ChapterIII/PrincipalizationInput.lean#L85) |
+| [III.2.72](THEOREM_INDEX.md#iii-2-72) | Conditional · Desingularization of reduced complex spaces | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72`](../ANNS/ChapterIII/DesingularizationInput.lean#L59) |
 | [III.2.163](THEOREM_INDEX.md#iii-2-163) | Oka’s second coherence theorem on complex spaces | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
 | [III.2.164](THEOREM_INDEX.md#iii-2-164) | The quotient of ambient ideals and the inverse image sheaf | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
 | [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert’s direct image theorem for proper holomorphic maps | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

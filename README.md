@@ -4,9 +4,21 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
+## Divisors and resolution of singularities
+
+**v0.59.0** adds III.2.65–66 and 68–72, bringing coverage to every entry through III.2.72. On the [quadratic cone of III.2.68](ANNS/ChapterIII/ConeIndexTwo.lean), let `D` be the specified prime divisor on `xy = z²`. Near the vertex, `mD` comes from a Cartier divisor exactly when `m` is even.
+
+```lean
+import ANNS.ChapterIII.ConeIndexTwo
+
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.index_two
+```
+
+The [example](Examples/DivisorResolution.lean) and [Chapter III guide](docs/CHAPTER_III.md) cover pullbacks, log resolutions and the gradient inequality. III.2.71 assumes [local principalization](docs/ASSUMPTIONS.md#local-principalization). III.2.72 assumes a [desingularization tower](docs/ASSUMPTIONS.md#desingularization-tower).
+
 ## Base change and interpolation
 
-**New in v0.58.0** · [13 selected Oka results](docs/OKA_INDEX.md) · [Hypotheses and setup](docs/OKA.md) · [Lean example](Examples/OkaBaseChange.lean)
+**Oka 0.750.0** · [13 selected Oka results](docs/OKA_INDEX.md) · [Hypotheses and setup](docs/OKA.md) · [Lean example](Examples/OkaBaseChange.lean)
 
 Let `f` be proper on the support of a coherent sheaf `M`. Suppose the intersection of each fibre with that support has dimension at most `q` over the image of the new base. Then the canonical base change map in degree `q` is an isomorphism. The result allows nilpotents and requires no flatness assumption.
 
@@ -30,7 +42,7 @@ import ANNS.Riemann.Triangulation
 #check ANNS.Riemann.compact_riemann_triangulable
 ```
 
-See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangulations and good covers](Examples/RiemannFinite.lean). Search for `compact_riemann_triangulable` in the [offline index](docs/search.html). This supplementary result is listed separately from the 483 numbered entries.
+See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangulations and good covers](Examples/RiemannFinite.lean). Search for `compact_riemann_triangulable` in the [offline index](docs/search.html). This supplementary result is listed separately from the 490 numbered entries.
 
 ## Oka–Cartan and coherence
 
@@ -48,19 +60,19 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## Coverage in v0.58.0
+## Coverage in v0.59.0
 
 | ANNS v1.2 | Lean-checked | Conditional | Definitions and notation | Total |
 | --- | ---: | ---: | ---: | ---: |
 | [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 0 | 13 | 243 |
 | [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 0 | 27 | 127 |
 | [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 4 | 45 |
-| [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 46 | 2 | 20 | 68 |
-| **Total** | **417** | **2** | **64** | **483** |
+| [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 49 | 4 | 22 | 75 |
+| **Total** | **420** | **4** | **66** | **490** |
 
-Version 0.56.0 added **III.2.27–64, 67, 163, 164 and 169** on [complex spaces, divisors and coherent sheaves](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 44 formulas and five passages to Lean declarations outside the numbered count.
+The [offline finder](docs/search.html) has 504 results, including the 490 entries above, one Riemann surface supplement and 13 Oka results. A separate [Chapter III supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 48 formulas and five passages to Lean declarations. Keep the parentheses in `III.2.(164)` through `III.2.(168)` to distinguish formulas from numbered entries.
 
-**Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks two proofs that require additional existence results. III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.56 starts from a given triangulation. III.2.57 and formula (164) use [local principalization](docs/ASSUMPTIONS.md#local-principal-resolution). Check the declaration’s type before reuse.
+**Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks four proofs that require additional existence results. In addition to III.2.71 and III.2.72 above, III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.57 and formula (164) use [resolution for a single holomorphic germ](docs/ASSUMPTIONS.md#local-principal-resolution), which [follows from the input of III.2.71](ANNS/ChapterIII/PrincipalizationGradient.lean). III.2.56 starts from a given triangulation.
 
 Definitions may include comparison results. III.1.37 covers the mathematical statements around (135). The seven Siegel entries in Chapter II §1 belong to a separate project. See the [roadmap](docs/ROADMAP.md) for the remaining entries. Correspondence with the notes requires separate review. Please report discrepancies with the ANNS number and Lean declaration.
 
@@ -173,6 +185,8 @@ Search online on the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=
 With Python 3.11 or later, run these commands from the project root to find statements, source locations and usage examples before building Lean.
 
 ```sh
+python3 scripts/lookup.py III.2.68 --lean --match index_two
+python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
 python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
 python3 scripts/lookup.py III.2.169 --lean --match theorem_2_169
 python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
@@ -204,7 +218,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.58.0"
+rev = "v0.59.0"
 ```
 
 ## About this project
@@ -215,6 +229,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.58.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.59.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

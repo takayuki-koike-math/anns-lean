@@ -4,9 +4,21 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
+## 因子と特異点解消
+
+**v0.59.0** で III.2.65–66、68–72 を追加し、第III章 §2 の冒頭から III.2.72 までの項目がそろいました。[二次錐の例 III.2.68](ANNS/ChapterIII/ConeIndexTwo.lean) では、`xy = z²` 上の指定した素因子 `D` について、頂点の近傍で `mD` が Cartier 因子から来るための必要十分条件が `m` の偶数性であることを示します。
+
+```lean
+import ANNS.ChapterIII.ConeIndexTwo
+
+#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.index_two
+```
+
+[利用例](Examples/DivisorResolution.lean)と[第III章の案内](docs/CHAPTER_III.ja.md)で、因子の引き戻し、対数解消、勾配不等式の前提を確認できます。III.2.71 と III.2.72 はそれぞれ[局所主化](docs/ASSUMPTIONS.md#local-principalization)と[特異点解消の塔](docs/ASSUMPTIONS.md#desingularization-tower)の存在を仮定します。
+
 ## 最高次数の底変換と補間
 
-**v0.58.0 で追加** · [Oka の主な13件](docs/OKA_INDEX.md) · [仮定と導入方法](docs/OKA.ja.md) · [使用例](Examples/OkaBaseChange.lean)
+**Oka 0.750.0** · [Oka の主な13件](docs/OKA_INDEX.md) · [仮定と導入方法](docs/OKA.ja.md) · [使用例](Examples/OkaBaseChange.lean)
 
 連接層 `M` の台上で正則写像 `f` が固有とします。新しい底の像の各点で、ファイバーと台の交わりの次元が `q` 以下なら、第 `q` 次の標準底変換射は同型になります。平坦性や被約性は仮定しません。
 
@@ -30,7 +42,7 @@ import ANNS.Riemann.Triangulation
 #check ANNS.Riemann.compact_riemann_triangulable
 ```
 
-[仮定と証明の概略](docs/RIEMANN.ja.md)と[有限三角形分割・有限良被覆の利用例](Examples/RiemannFinite.lean)をご覧ください。[検索用 HTML](docs/search.html) で `compact_riemann_triangulable` を検索すると、番号付き483項目とは別の補足として表示されます。
+[仮定と証明の概略](docs/RIEMANN.ja.md)と[有限三角形分割・有限良被覆の利用例](Examples/RiemannFinite.lean)をご覧ください。[検索用 HTML](docs/search.html) で `compact_riemann_triangulable` を検索すると、番号付き490項目とは別の補足として表示されます。
 
 ## 岡–Cartan の定理と連接性定理
 
@@ -48,19 +60,19 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## v0.58.0 の収録範囲
+## v0.59.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: | ---: |
 | [第I章](docs/CHAPTER_I.md) | 230 | 0 | 13 | 243 |
 | [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 0 | 27 | 127 |
 | [第III章 §1](docs/CHAPTER_III.ja.md) | 41 | 0 | 4 | 45 |
-| [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 46 | 2 | 20 | 68 |
-| **合計** | **417** | **2** | **64** | **483** |
+| [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 49 | 4 | 22 | 75 |
+| **合計** | **420** | **4** | **66** | **490** |
 
-v0.56.0 では[複素空間・因子・連接層](docs/CHAPTER_III.ja.md)に関する **III.2.27–64、67、163、164、169** を追加しました。番号付き項目とは別に、式44個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
+[検索用 HTML](docs/search.html) には、上の490項目、コンパクト Riemann 面の補足1件、Oka の13件を合わせた504件を収録しています。[第III章の補足表](docs/CHAPTER_III_SUPPLEMENT.md)には別途、式48個と本文5か所を載せています。式 `III.2.(164)` から `III.2.(168)` までを探すときは、同じ数字の番号付き項目と区別するために括弧を付けてください。
 
-**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の2件は、別の存在定理を明示的に仮定した証明です。III.2.55 は[実解析的な三角形分割の存在](docs/ASSUMPTIONS.md#real-analytic-triangulation)を仮定し、III.2.56 は分割が与えられた場合を扱います。III.2.57 と式 (164) には[局所主化の仮定](docs/ASSUMPTIONS.md#local-principal-resolution)があります。[仮定の詳細と適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)をご確認ください。
+**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の4件は、別の存在定理を明示的に仮定した証明です。上記の2件に加え、III.2.55 は[実解析的三角形分割](docs/ASSUMPTIONS.md#real-analytic-triangulation)を、III.2.57 と式 (164) は[正則関数の芽に対する解消](docs/ASSUMPTIONS.md#local-principal-resolution)を仮定します。後者は [III.2.71 の主化の仮定から導けます](ANNS/ChapterIII/PrincipalizationGradient.lean)。III.2.56 は分割が与えられた場合を扱います。[実解析的な定理の適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)もご覧ください。
 
 「定義・記法」には比較命題を伴う項目もあります。III.1.37 は式 (135) 周辺の数学的内容に限ります。第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。残りの項目については[今後の予定](docs/ROADMAP.md)を参照してください。原文との対応には別途吟味が必要です。相違にお気づきの際は番号と宣言名をお知らせください。
 
@@ -170,6 +182,8 @@ import ANNS.ChapterII.LocalDRIntegrationClass
 Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
+python3 scripts/lookup.py III.2.68 --lean --match index_two
+python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
 python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
 python3 scripts/lookup.py III.2.169 --lean --match theorem_2_169
 python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
@@ -203,6 +217,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.58.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.59.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

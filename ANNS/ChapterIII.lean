@@ -39,5 +39,17 @@ public import ANNS.ChapterIII.OrdersOfVanishing
 public import ANNS.ChapterIII.WeightedIntegrability
 public import ANNS.ChapterIII.PrincipalDivisors
 public import ANNS.ChapterIII.PlaneDivisors
+public import ANNS.ChapterIII.DivisorLines
+public import ANNS.ChapterIII.ProjectivePoint
+public import ANNS.ChapterIII.CartierExact
+public import ANNS.ChapterIII.DivisorPullback
+public import ANNS.ChapterIII.QuadraticCone
+public import ANNS.ChapterIII.SimpleNormalCrossings
+public import ANNS.ChapterIII.ProperModifications
+public import ANNS.ChapterIII.StrictTransforms
+public import ANNS.ChapterIII.PointTransforms
+public import ANNS.ChapterIII.LogResolutions
+public import ANNS.ChapterIII.Desingularization
+public import ANNS.ChapterIII.GradientFromResolution
 
-/-! # ANNS v1.2, Chapter III. Sections 1 and 2 through III.2.64, with III.2.67, 163, 164 and 169. -/
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2 through III.2.72, with III.2.163, 164 and 169. -/
