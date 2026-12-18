@@ -43,8 +43,8 @@ def render():
         if r["external_inputs"]:
             rows[-1]["externalInputs"] = r["external_inputs"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 490 and sum(r["preferred"] for r in rows) == 4728
-    assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57", "III.2.71", "III.2.72"}
+    assert len(rows) == 513 and sum(r["preferred"] for r in rows) == 4902
+    assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57", "III.2.71", "III.2.72", "III.2.88"}
     # This standalone theorem has no lecture number or printed page.
     extra = read("riemann-supplement")
     api = {x["name"]: x for x in read("api")}
@@ -56,7 +56,7 @@ def render():
     rows.append(dict(extra, loc=loc, preferred=1, scopeJa=extra["scope_ja"]))
     # The Oka library has its own module names and no ANNS page numbers.
     selected_oka = read("oka-selected")
-    assert len(selected_oka) == 18
+    assert len(selected_oka) == 23
     for r in selected_oka:
         x, = r["lean_locations"]
         assert r["id"] == x["module"] and x["file"] == r["id"].replace(".", "/") + ".lean"
@@ -68,9 +68,11 @@ def render():
     # A printed equation number in parentheses is distinct from a numbered result.
     supplements = read("chapter-iii-supplement")
     formulas = {}
-    for n, parent in [(164, 57), (165, 65), (166, 70), (167, 70), (168, 71)]:
+    for n, parent in [(164, 57), (165, 65), (166, 70), (167, 70), (168, 71),
+                      (169, 73), (170, 79), (171, 80)]:
         part = supplements[f"III.2.({n})"]
-        name, = (s for s in part["lean_declarations"] if s.endswith(f".formula_{n}"))
+        suffix = ".formula_171_finite" if n == 171 else f".formula_{n}"
+        name, = (s for s in part["lean_declarations"] if s.endswith(suffix))
         x = api[name]
         formulas[n] = dict(parent=f"III.2.{parent}", name=name, module=x["module"],
                            file=x["file"], line=x["line"], pdf=part["pdf_page"])
@@ -90,4 +92,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 490 entries, 4,728 selected citations + compact Riemann surface supplement + 18 Oka entries")
+    print("Chapters I–III: 513 entries, 4,902 selected citations + compact Riemann surface supplement + 23 Oka entries")

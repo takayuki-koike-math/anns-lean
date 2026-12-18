@@ -5,11 +5,11 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-Lean checked the proofs for 90 entries. 4 further proofs require explicit external inputs. The other 26 record definitions or conventions.
+Lean checked the proofs for 107 entries. 5 further proofs require explicit external inputs. The other 31 record definitions or conventions.
 Check the match with the original statement separately.
 
-The table covers III.1.1–45 and III.2.1–72, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
-III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). III.2.56 starts with a given triangulation.
+The table covers III.1.1–45 and III.2.1–95, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). The converse in III.2.88 uses the [disk criterion at singular points](ASSUMPTIONS.md#singular-disk-criterion) of the reduction. III.2.56 starts with a given triangulation.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
 
@@ -139,6 +139,29 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.70](THEOREM_INDEX.md#iii-2-70) | Definition · Pullback of a Cartier divisor | 440 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70`](../ANNS/ChapterIII/DivisorPullExistence.lean#L50) |
 | [III.2.71](THEOREM_INDEX.md#iii-2-71) | Conditional · Log resolution of a coherent ideal near a compact set | 441 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71`](../ANNS/ChapterIII/PrincipalizationInput.lean#L85) |
 | [III.2.72](THEOREM_INDEX.md#iii-2-72) | Conditional · Desingularization of reduced complex spaces | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72`](../ANNS/ChapterIII/DesingularizationInput.lean#L59) |
+| [III.2.73](THEOREM_INDEX.md#iii-2-73) | Resolving the cusp y² = x³ by three point blowups | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.example_2_73`](../ANNS/ChapterIII/CuspResolution.lean#L102) |
+| [III.2.74](THEOREM_INDEX.md#iii-2-74) | Principalization of (x, y²) and its radical | 444 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.example_2_74`](../ANNS/ChapterIII/FatPointResolution.lean#L96) |
+| [III.2.75](THEOREM_INDEX.md#iii-2-75) | Definition · Pluriharmonic and antiholomorphic functions in charts | 444 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_75`](../ANNS/ChapterIII/PluriharmonicAtlas.lean#L66) |
+| [III.2.76](THEOREM_INDEX.md#iii-2-76) | Two metrics distinguishing harmonicity from pluriharmonicity | 444 | — | [`ANNS.ChapterIII.Pluriharmonic.Metrics.example_2_76`](../ANNS/ChapterIII/ConformalComparison.lean#L63) |
+| [III.2.77](THEOREM_INDEX.md#iii-2-77) | Local representation as the real part of a holomorphic function | 445 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77`](../ANNS/ChapterIII/AtlasPluriharmonicSplit.lean#L82) |
+| [III.2.78](THEOREM_INDEX.md#iii-2-78) | Exactness of ∂h and a global real-part representation | 445 | 901 | [`ANNS.ChapterIII.ComplexGeometry.Atlas.exercise_2_78_i`](../ANNS/ChapterIII/AtlasPrimitive.lean#L80) |
+| [III.2.79](THEOREM_INDEX.md#iii-2-79) | Pluriharmonic functions on ℂ* and the logarithmic coefficient | 446 | 902 | [`ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_79`](../ANNS/ChapterIII/PuncturedPlaneDecomposition.lean#L45) |
+| [III.2.80](THEOREM_INDEX.md#iii-2-80) | Definition · Plurisubharmonicity on affine complex lines | 446 | — | [`ANNS.ChapterIII.Plurisubharmonic.Psh`](../ANNS/ChapterIII/PshAffineLines.lean#L35) |
+| [III.2.81](THEOREM_INDEX.md#iii-2-81) | The complex Hessian criterion for C² functions | 446 | — | [`ANNS.ChapterIII.Plurisubharmonic.proposition_2_81`](../ANNS/ChapterIII/PshHessian.lean#L48) |
+| [III.2.82](THEOREM_INDEX.md#iii-2-82) | Local integrability and the positive current criterion | 447 | — | [`ANNS.ChapterIII.Plurisubharmonic.Representation.proposition_2_82`](../ANNS/ChapterIII/WeakComparison.lean#L67) |
+| [III.2.83](THEOREM_INDEX.md#iii-2-83) | Holomorphic pullback of plurisubharmonic functions | 448 | — | [`ANNS.ChapterIII.Plurisubharmonic.proposition_2_83`](../ANNS/ChapterIII/PshHolomorphicPull.lean#L26) |
+| [III.2.84](THEOREM_INDEX.md#iii-2-84) | Testing pluriharmonicity with both signs | 448 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_84`](../ANNS/ChapterIII/PshAtlasSigns.lean#L36) |
+| [III.2.85](THEOREM_INDEX.md#iii-2-85) | Definition · Strict plurisubharmonicity, convex composition and tube domains | 448 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_85`](../ANNS/ChapterIII/StrictTests.lean#L37) |
+| [III.2.86](THEOREM_INDEX.md#iii-2-86) | Upper semicontinuous regularization of a supremum | 449 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_86`](../ANNS/ChapterIII/AtlasEnvelope.lean#L63) |
+| [III.2.87](THEOREM_INDEX.md#iii-2-87) | Definition · Plurisubharmonic functions on complex spaces | 450 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87`](../ANNS/ChapterIII/PshDefinition.lean#L45) |
+| [III.2.88](THEOREM_INDEX.md#iii-2-88) | Conditional · Fornæss–Narasimhan disk criterion | 450 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88`](../ANNS/ChapterIII/DiskCriterionSingular.lean#L71) |
+| [III.2.89](THEOREM_INDEX.md#iii-2-89) | Logarithm of a sum of squared moduli of holomorphic sections | 451 | 902 | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.mini_exercise_2_89`](../ANNS/ChapterIII/LogSectionPotentials.lean#L68) |
+| [III.2.90](THEOREM_INDEX.md#iii-2-90) | Local maximum principle on complex spaces | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90`](../ANNS/ChapterIII/ComplexSpacePeak.lean#L44) |
+| [III.2.91](THEOREM_INDEX.md#iii-2-91) | Constancy on a compact connected complex space | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_91`](../ANNS/ChapterIII/ComplexSpacePeak.lean#L49) |
+| [III.2.92](THEOREM_INDEX.md#iii-2-92) | A plane triple point where the two signs fail to give a pluriharmonic extension | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.question_2_92`](../ANNS/ChapterIII/NegativePluriharmonic.lean#L64) |
+| [III.2.93](THEOREM_INDEX.md#iii-2-93) | Definition · Pluripolar, complete pluripolar and locally complete pluripolar sets | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_93`](../ANNS/ChapterIII/AnalyticPluripolar.lean#L61) |
+| [III.2.94](THEOREM_INDEX.md#iii-2-94) | Removal of closed pluripolar sets and a crossing counterexample | 452 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94`](../ANNS/ChapterIII/RemovePluripolar.lean#L43) |
+| [III.2.95](THEOREM_INDEX.md#iii-2-95) | Connectedness after removing a closed pluripolar set | 453 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95`](../ANNS/ChapterIII/PolarConnected.lean#L59) |
 | [III.2.163](THEOREM_INDEX.md#iii-2-163) | Oka’s second coherence theorem on complex spaces | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
 | [III.2.164](THEOREM_INDEX.md#iii-2-164) | The quotient of ambient ideals and the inverse image sheaf | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
 | [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert’s direct image theorem for proper holomorphic maps | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

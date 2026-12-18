@@ -40,7 +40,7 @@ textarea{width:100%}
 @media(max-width:760px){header{padding:12px 14px}#book{order:3;margin:0;width:100%}#results{max-height:160px;min-height:0}#note{font-size:13px}#lang button{padding:5px 8px}}
 pre a{color:inherit}
 </style></head>
-<body><header><div><strong>ANNS Lean</strong>　v0.60.0</div>
+<body><header><div><strong>ANNS Lean</strong>　v0.61.0</div>
 <a id="book" href="https://tkoike.com/lecture/komaba2026/?lang=en#notes">Lecture notes · ANNS v1.2</a>
 <div id="lang" role="group" aria-label="Language / 言語"><button id="en" lang="en">English</button><button id="ja" lang="ja">日本語</button></div></header>
 <main><aside><div id="counts"><label for="q" id="label"></label><small id="count" aria-live="polite"></small></div>
@@ -56,17 +56,17 @@ const norm=x=>x.normalize('NFKC').toLowerCase().trim().replace(/[‐‑‒–−
 const declText=declarations.map(([name,mod])=>norm(name+' '+modules[mod]));
 for(const r of rows)r.terms=norm([r.ja,r.en,r.title,r.scope,r.scopeJa||''].join(' '));
 const pdf='https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=';
-const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.60.0/';
+const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.61.0/';
 function add(parent,tag,text,url){
  const e=document.createElement(tag);e.textContent=text;
  if(url){e.href=url;e.target='_blank';e.rel='noopener noreferrer'}
  parent.append(e);return e
 }
 let selected=location.hash.slice(1)||'I.9.3';
-if(/^III\.2\.\(16[4-8]\)$/.test(selected))$('q').value=selected;
+if(/^III\.2\.\((?:16[4-9]|17[01])\)$/.test(selected))$('q').value=selected;
 let lang=new URL(location.href).searchParams.get('lang')==='ja'?'ja':'en';
 const tr=(en,ja)=>lang==='ja'?ja:en;
-const kind=r=>tr(r.kind,{'Supplement':'補足','Theorem':'定理','Lemma':'補題','Proposition':'命題','Corollary':'系','Remark':'注意','Example':'例','Definition':'定義','Exercise':'章末問題','Mini-Exercise':'小演習'}[r.kind]);
+const kind=r=>tr(r.kind,{'Supplement':'補足','Theorem':'定理','Lemma':'補題','Proposition':'命題','Corollary':'系','Remark':'注意','Example':'例','Definition':'定義','Exercise':'章末問題','Mini-Exercise':'小演習','Question':'問題'}[r.kind]);
 function label(status){
  if(status==='mathematics')return tr('Lean-checked (mathematical content only)','Lean検証済み（数学的内容のみ）');
  if(status==='proved')return tr('Lean-checked','Lean検証済み');
@@ -89,7 +89,7 @@ function language(next){
  $('label').textContent=tr('Number, topic or Lean name','番号・用語・Lean 宣言名');
  $('chapter').setAttribute('aria-label',tr('Chapter','章'));
  for(const opt of $('chapter').options)opt.textContent=opt.value==='Oka'?'Oka':opt.value==='supplement'?tr('Supplement','補足'):opt.value?tr('Chapter '+opt.value,'第'+opt.value+'章'):tr('All chapters','全章');
- $('coverage').textContent=tr('Chapter I, Chapter II §§2–3 and both sets of end exercises, plus Chapter III §1 and III.2.1–72, 163, 164 and 169. 490 entries, a Riemann surface supplement and 18 Oka results. Siegel (II §1) is separate.','第I章、第II章 §2・§3、両章の章末問題、第III章 §1 と III.2.1–72、163、164、169 の490項目、Riemann 面の補足と Oka の18項目を収録。第II章 §1（Siegel）は別プロジェクトです。');
+ $('coverage').textContent=tr('Chapter I, Chapter II §§2–3 and both sets of end exercises, plus Chapter III §1 and III.2.1–95, 163, 164 and 169. 513 entries, a Riemann surface supplement and 23 Oka results. Siegel (II §1) is separate.','第I章、第II章 §2・§3、両章の章末問題、第III章 §1 と III.2.1–95、163、164、169 の513項目、Riemann 面の補足と Oka の23項目を収録。第II章 §1（Siegel）は別プロジェクトです。');
  add($('coverage'),'a',tr(' Chapter III formulas and passages',' 第III章の式と本文の補足表'),src+'docs/CHAPTER_III_SUPPLEMENT.md');
  $('filter').setAttribute('aria-label',tr('Formalization status','形式化の状況'));
  for(const opt of $('filter').options)opt.textContent=opt.value?label(opt.value):tr('All entries','すべて');
@@ -176,17 +176,17 @@ function show(r,query){
   const note=(r.externalInputs||[]).map(key=>'-- '+label(r.status)+' · docs/ASSUMPTIONS.md#'+key);
   const snippet=[...new Set(loc.map(x=>'import '+modules[x[1]])),'',...note,...loc.map(x=>'#check '+x[0])].join('\n');
   copy(tr('Copy Lean code','Lean コードをコピー'),snippet);
-  const reference=r.chapter==='Oka'?'Oka 0.900.0, '+r.en:r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
-  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.60.0, '+reference+' · '+loc[0][0]+(r.status==='conditional'?' ('+label(r.status)+')':''));
+  const reference=r.chapter==='Oka'?'Oka 0.1135.0, '+r.en:r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
+  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.61.0, '+reference+' · '+loc[0][0]+(r.status==='conditional'?' ('+label(r.status)+')':''));
   add(block,'small','').id='status';$('status').setAttribute('aria-live','polite');
   add(block,'pre',snippet);add(block,'h2',tr('Source on GitHub','証明と定義（GitHub）'));
   for(const [name,mod,line] of loc)add(add(block,'div',''),'a',name,src+modules[mod].replaceAll('.','/')+'.lean#L'+line);
  }
  match.oninput=render;limit.onchange=render;render();
- add(d,'p',tr('Headings summarize the topics. Source links open v0.60.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.60.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
+ add(d,'p',tr('Headings summarize the topics. Source links open v0.61.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.61.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
 }
 function formulaNumber(){
- const hit=norm($('q').value).match(/^(?:(?:anns\s+)?iii\.2\.\s*|(?:formula|eq\.?|式)\s*)?\(\s*(16[4-8])\s*\)$/);
+ const hit=norm($('q').value).match(/^(?:(?:anns\s+)?iii\.2\.\s*|(?:formula|equation|eq\.?|式)\s*)?\(\s*((?:16[4-9]|17[01]))\s*\)$/);
  return hit&&hit[1];
 }
 function search(){
@@ -215,7 +215,7 @@ function search(){
  const active=list.querySelector('[aria-current=true]');if(active)list.scrollTop=active.offsetTop-list.children[0].offsetTop;
 }
 $('q').oninput=search;$('filter').onchange=search;$('chapter').onchange=search;
-window.onhashchange=()=>{selected=location.hash.slice(1);$('q').value=/^III\.2\.\(16[4-8]\)$/.test(selected)?selected:'';$('filter').value='';$('chapter').value='';search()};
+window.onhashchange=()=>{selected=location.hash.slice(1);$('q').value=/^III\.2\.\((?:16[4-9]|17[01])\)$/.test(selected)?selected:'';$('filter').value='';$('chapter').value='';search()};
 $('en').onclick=()=>language('en');$('ja').onclick=()=>language('ja');
 language(lang);
 </script></body></html>

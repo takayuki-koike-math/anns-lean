@@ -8,9 +8,9 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-III.1.1–45 と III.2.1–72、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
-「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.56 は三角形分割が与えられた場合を扱います。
-[式 (120)–(135)、(138)–(168)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
+III.1.1–45 と III.2.1–95、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
+「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.88 の逆向きは、被約化の特異点での[正則円板による判定](ASSUMPTIONS.md#singular-disk-criterion)を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。
+[式 (120)–(135)、(138)–(171)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
 ## §1
 
@@ -138,6 +138,29 @@ III.1.1–45 と III.2.1–72、163、164、169 を収録しています。III.1
 | [III.2.70](THEOREM_INDEX.md#iii-2-70) | 定義　Cartier 因子の引き戻し、イデアルの拡大と直線束 | 440 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Pullback.definition_2_70`](../ANNS/ChapterIII/DivisorPullExistence.lean#L50) |
 | [III.2.71](THEOREM_INDEX.md#iii-2-71) | 仮定付き　連接イデアルのコンパクト集合近傍での対数解消 | 441 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71`](../ANNS/ChapterIII/PrincipalizationInput.lean#L85) |
 | [III.2.72](THEOREM_INDEX.md#iii-2-72) | 仮定付き　被約複素空間の特異点解消とコンパクトな特異集合 | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72`](../ANNS/ChapterIII/DesingularizationInput.lean#L59) |
+| [III.2.73](THEOREM_INDEX.md#iii-2-73) | 尖点 y² = x³ の 3 回の点ブローアップ | 442 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.example_2_73`](../ANNS/ChapterIII/CuspResolution.lean#L102) |
+| [III.2.74](THEOREM_INDEX.md#iii-2-74) | (x, y²) の主化と根基の主化の違い | 444 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.example_2_74`](../ANNS/ChapterIII/FatPointResolution.lean#L96) |
+| [III.2.75](THEOREM_INDEX.md#iii-2-75) | 定義　多重調和関数・反正則関数と座標独立性 | 444 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_75`](../ANNS/ChapterIII/PluriharmonicAtlas.lean#L66) |
+| [III.2.76](THEOREM_INDEX.md#iii-2-76) | 調和性と多重調和性を区別する二つの計量 | 444 | — | [`ANNS.ChapterIII.Pluriharmonic.Metrics.example_2_76`](../ANNS/ChapterIII/ConformalComparison.lean#L63) |
+| [III.2.77](THEOREM_INDEX.md#iii-2-77) | 連結開近傍での正則実部表示と純虚定数の一意性 | 445 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77`](../ANNS/ChapterIII/AtlasPluriharmonicSplit.lean#L82) |
+| [III.2.78](THEOREM_INDEX.md#iii-2-78) | ∂h の完全性、大域的な正則実部と C* の反例 | 445 | 901 | [`ANNS.ChapterIII.ComplexGeometry.Atlas.exercise_2_78_i`](../ANNS/ChapterIII/AtlasPrimitive.lean#L80) |
+| [III.2.79](THEOREM_INDEX.md#iii-2-79) | C* 上の多重調和関数と一意な対数係数 | 446 | 902 | [`ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_79`](../ANNS/ChapterIII/PuncturedPlaneDecomposition.lean#L45) |
+| [III.2.80](THEOREM_INDEX.md#iii-2-80) | 定義　アフィン複素直線による多重劣調和性 | 446 | — | [`ANNS.ChapterIII.Plurisubharmonic.Psh`](../ANNS/ChapterIII/PshAffineLines.lean#L35) |
+| [III.2.81](THEOREM_INDEX.md#iii-2-81) | C² の多重劣調和性、複素 Hessian と (1,1) 形式の半正値性 | 446 | — | [`ANNS.ChapterIII.Plurisubharmonic.proposition_2_81`](../ANNS/ChapterIII/PshHessian.lean#L48) |
+| [III.2.82](THEOREM_INDEX.md#iii-2-82) | 局所可積分性、半正値カレントと一意な多重劣調和代表 | 447 | — | [`ANNS.ChapterIII.Plurisubharmonic.Representation.proposition_2_82`](../ANNS/ChapterIII/WeakComparison.lean#L67) |
+| [III.2.83](THEOREM_INDEX.md#iii-2-83) | 正則写像による多重劣調和関数の引き戻し | 448 | — | [`ANNS.ChapterIII.Plurisubharmonic.proposition_2_83`](../ANNS/ChapterIII/PshHolomorphicPull.lean#L26) |
+| [III.2.84](THEOREM_INDEX.md#iii-2-84) | 微分可能性を仮定しない両符号による多重調和性の判定 | 448 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_84`](../ANNS/ChapterIII/PshAtlasSigns.lean#L36) |
+| [III.2.85](THEOREM_INDEX.md#iii-2-85) | 定義　狭義多重劣調和性、コンパクト台をもつ摂動、凸関数との合成と管状領域 | 448 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_85`](../ANNS/ChapterIII/StrictTests.lean#L37) |
+| [III.2.86](THEOREM_INDEX.md#iii-2-86) | 多様体上の上包絡の上半連続正則化 | 449 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_86`](../ANNS/ChapterIII/AtlasEnvelope.lean#L63) |
+| [III.2.87](THEOREM_INDEX.md#iii-2-87) | 定義　複素空間上の多重劣調和関数と同時延長 | 450 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87`](../ANNS/ChapterIII/PshDefinition.lean#L45) |
+| [III.2.88](THEOREM_INDEX.md#iii-2-88) | 仮定付き　Fornæss–Narasimhan の円板判定 | 450 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88`](../ANNS/ChapterIII/DiskCriterionSingular.lean#L71) |
+| [III.2.89](THEOREM_INDEX.md#iii-2-89) | 正則切断の絶対値自乗和の対数 | 451 | 902 | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.mini_exercise_2_89`](../ANNS/ChapterIII/LogSectionPotentials.lean#L68) |
+| [III.2.90](THEOREM_INDEX.md#iii-2-90) | 複素空間の局所最大値原理 | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90`](../ANNS/ChapterIII/ComplexSpacePeak.lean#L44) |
+| [III.2.91](THEOREM_INDEX.md#iii-2-91) | 連結コンパクト複素空間上での定数性 | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_91`](../ANNS/ChapterIII/ComplexSpacePeak.lean#L49) |
+| [III.2.92](THEOREM_INDEX.md#iii-2-92) | 両符号が多重劣調和でも多重調和延長を持たない被約平面三重点 | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.question_2_92`](../ANNS/ChapterIII/NegativePluriharmonic.lean#L64) |
+| [III.2.93](THEOREM_INDEX.md#iii-2-93) | 定義　多重極集合、完全多重極集合と局所完全多重極集合 | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_93`](../ANNS/ChapterIII/AnalyticPluripolar.lean#L61) |
+| [III.2.94](THEOREM_INDEX.md#iii-2-94) | 閉多重極集合上の除去可能性と交差での反例 | 452 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94`](../ANNS/ChapterIII/RemovePluripolar.lean#L43) |
+| [III.2.95](THEOREM_INDEX.md#iii-2-95) | 連結複素多様体から閉多重極集合を除いた補集合の連結性 | 453 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95`](../ANNS/ChapterIII/PolarConnected.lean#L59) |
 | [III.2.163](THEOREM_INDEX.md#iii-2-163) | 岡の第二連接定理を一般の複素空間に移す | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
 | [III.2.164](THEOREM_INDEX.md#iii-2-164) | 周囲のイデアルの商と逆像層の比較 | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
 | [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert の固有直像定理 | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

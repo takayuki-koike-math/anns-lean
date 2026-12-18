@@ -2,11 +2,36 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **120 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 75 here, covering III.2.1–72, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(168) and (395), and five passages by page.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **143 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 98 here, covering III.2.1–95, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(171) and (395), and five passages by page.
+
+## Pluriharmonic and plurisubharmonic functions
+
+When do holomorphic disks detect plurisubharmonicity? [III.2.88](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=468) gives the forward implication on every complex space. For upper semicontinuous functions the converse holds when the reduction is smooth. The general converse takes [a local hypothesis at singular points](ASSUMPTIONS.md#singular-disk-criterion).
+
+The [combined example](../Examples/Potentials.lean) starts with the disk test on a compact connected space and deduces constancy. Compare the manifold case with the general case to see where the extra input enters. Once plurisubharmonicity is known, the maximum principle and constancy in III.2.90–91 require neither the singular disk hypothesis nor a resolution theorem.
+
+```sh
+lake build ANNS.ChapterIII.HolomorphicDiskCriterion ANNS.ChapterIII.ComplexMaximumPrinciple
+lake env lean Examples/Potentials.lean
+python3 scripts/lookup.py III.2.88 --lean --match disk_criterion_smooth_reduction
+python3 scripts/lookup.py 'III.2.(169)' --lean --match formula_169
+```
+
+| ANNS | Result and scope | Examples |
+| --- | --- | --- |
+| III.2.73–74, (169) | Three point blowups resolve the cusp $y^2=x^3$ with exceptional coefficients 2, 3 and 6. The ideal $(x,y^2)$ requires two point blowups, its radical only one. | [Cusp](../Examples/CuspBlowups.lean) · [Fat point](../Examples/FatPointBlowups.lean) |
+| III.2.75–79, (170) | A pluriharmonic function splits locally. On ℂ* the period determines the unique logarithmic coefficient in the global decomposition. | [Local theory](../Examples/PluriharmonicFunctions.lean) · [Obstruction](../Examples/PluriharmonicObstruction.lean) |
+| III.2.80–84, (171) | Affine disks test plurisubharmonicity. In positive dimension a semipositive $i∂∂̄$ current characterizes the unique plurisubharmonic representative of a locally integrable real function. | [Line test](../Examples/PlurisubharmonicFunctions.lean) · [Currents](../Examples/PlurisubharmonicCurrents.lean) |
+| III.2.85–86 | Strict plurisubharmonicity admits a perturbation test. A locally uniformly bounded above family has a plurisubharmonic upper envelope after regularization. | [Strictness](../Examples/StrictPlurisubharmonic.lean) · [Envelopes](../Examples/UpperEnvelopes.lean) |
+| III.2.87–89 | Local extensions are independent of the embedding. A logarithm of a sum of squared moduli may take the value −∞. | [Spaces](../Examples/ComplexSpacePotentials.lean) · [Disks](../Examples/HolomorphicDiskCriterion.lean) · [Logarithms](../Examples/LogarithmicPoles.lean) |
+| III.2.90–92 | The maximum principle applies on nonreduced spaces. At a plane triple point the two signs admit separate plurisubharmonic extensions, yet the function admits no C¹ extension. | [Maximum principle](../Examples/ComplexMaximumPrinciple.lean) · [Triple point](../Examples/TriplePointCounterexample.lean) |
+| III.2.93–95 | On a manifold, local upper bounds characterize plurisubharmonic extension across a closed pluripolar set. Removing such a set preserves connectedness. | [Pluripolar sets](../Examples/PluripolarSets.lean) · [Removal](../Examples/PluripolarRemoval.lean) |
+
+Use parentheses to distinguish [formula (169)](CHAPTER_III_SUPPLEMENT.md) on the cusp from [III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) on Grauert’s direct image theorem.
 
 ## Divisors and resolution of singularities
 
-Version 0.59.0 adds III.2.65–66 and 68–72. It also extends III.2.67 on stalks and exact sequences and III.2.57 on the gradient inequality. See the [combined example](../Examples/DivisorResolution.lean). To try the quadratic cone alone, run the first two commands.
+Version 0.59.0 added III.2.65–66 and 68–72. It also extended III.2.67 on stalks and exact sequences and III.2.57 on the gradient inequality. See the [combined example](../Examples/DivisorResolution.lean). To try the quadratic cone alone, run the first two commands.
 
 ```sh
 lake build ANNS.ChapterIII.QuadraticCone
@@ -212,4 +237,4 @@ For III.1.44–45 the [stabilization proof](../ANNS/ChapterIII/StrongNoetherian.
 
 ## Sources and checks
 
-This release includes [all 3,471 modules of Oka 0.750.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 54 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).
+This release includes [all 4,276 modules of Oka 0.1135.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 56 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).

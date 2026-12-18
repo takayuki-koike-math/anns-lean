@@ -448,5 +448,130 @@
     "mathlib_basis": [],
     "external_inputs": [],
     "remaining": ""
+  },
+  {
+    "id": "Oka.HyperGrauert",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Grauert coherence for derived direct images",
+    "ja": "導来順像のコホモロジー層に対する Grauert の連接性定理",
+    "title": "Grauert coherence for derived direct images 導来順像のコホモロジー層に対する Grauert の連接性定理",
+    "scope": "Let f be a proper holomorphic map of complex spaces with Hausdorff source. For a bounded-below derived object K with coherent cohomology sheaves, every cohomology sheaf of the derived direct image of K is coherent.",
+    "scope_ja": "始域が Hausdorff な複素空間の間の固有正則写像 f を考えます。下に有界な導来圏の対象 K の各コホモロジー層が連接なら、K の導来順像のコホモロジー層は全次数で連接です。",
+    "lean_declarations": [
+      "Oka.Grauert.Ringed.IsComplexSpace.hyper_grauert"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.Ringed.IsComplexSpace.hyper_grauert",
+        "module": "Oka.HyperGrauert",
+        "line": 55,
+        "file": "Oka/HyperGrauert.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.HyperFlatBaseChange",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Flat base change for hypercohomology",
+    "ja": "超コホモロジーの平坦底変換",
+    "title": "Flat base change for hypercohomology 超コホモロジーの平坦底変換",
+    "scope": "Let K be a bounded-below complex of coherent sheaves and f proper on the support of each term. For a Cartesian square with a flat base change map, the hypercohomology comparison is an isomorphism in every degree. No upper bound on K is required.",
+    "scope_ja": "連接層の下に有界な複体 K の各項の台上で f が固有とします。平坦な底変換によるファイバー積の図式では、超コホモロジーの比較射は全次数で同型です。複体の上側の有界性は仮定しません。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.flat_hyperChange"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.flat_hyperChange",
+        "module": "Oka.HyperFlatBaseChange",
+        "line": 35,
+        "file": "Oka/HyperFlatBaseChange.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.HyperSemicontinuity",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Analytic jumping loci for fibre hypercohomology",
+    "ja": "ファイバーの超コホモロジー次元の跳躍集合",
+    "title": "Analytic jumping loci for fibre hypercohomology ファイバーの超コホモロジー次元の跳躍集合",
+    "scope": "Assume each term of a bounded-below complex is coherent and flat over the base, and f is proper on each support. For any degree n and threshold r, the points where the fibre hypercohomology in degree n has dimension at least r form an analytic subset, even on a nonreduced base.",
+    "scope_ja": "下に有界な複体の各項が連接で底上平坦であり、各項の台上で f が固有とします。任意の次数 n と非負整数 r について、ファイバーの n 次超コホモロジーの次元が r 以上の点全体は、底が非被約でも解析的部分集合です。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.fibre_jump"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.fibre_jump",
+        "module": "Oka.HyperSemicontinuity",
+        "line": 67,
+        "file": "Oka/HyperSemicontinuity.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.HyperDiscSample",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "A finite family of discs testing specialization in all degrees",
+    "ja": "全次数の特殊化を判定する有限個の正則円板",
+    "title": "A finite family of discs testing specialization in all degrees 全次数の特殊化を判定する有限個の正則円板",
+    "scope": "Assume a bounded-below complex has coherent terms, f is proper on each support, and their images are locally finite. Assume termwise flatness along the fibre over y. In any neighbourhood of y one finite family of discs centred at y suffices, in every degree, to test whether specialization after pullback is an isomorphism on every such disc.",
+    "scope_ja": "下に有界な複体の各項が連接で、各項の台上で f が固有、台の像の族が局所有限とします。y 上のファイバーに沿って各項が平坦なら、y を中心とするすべての正則円板に引き戻した後の特殊化の同型性を、y の任意の近傍内に選んだ全次数共通の有限個の円板で判定できます。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.finite_disc_test"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.finite_disc_test",
+        "module": "Oka.HyperDiscSample",
+        "line": 71,
+        "file": "Oka/HyperDiscSample.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
+  },
+  {
+    "id": "Oka.HyperArrowOpen",
+    "chapter": "Oka",
+    "kind": "Theorem",
+    "status": "proved",
+    "en": "Analytic failure locus for isomorphisms on fibre hypercohomology",
+    "ja": "ファイバーの超コホモロジー上で同型にならない点の解析性",
+    "title": "Analytic failure locus for isomorphisms on fibre hypercohomology ファイバーの超コホモロジー上で同型にならない点の解析性",
+    "scope": "Consider a map between bounded-below complexes with coherent terms flat over the base. For both complexes assume properness on each support and local finiteness of the family of their images. The points where the induced map on fibre hypercohomology fails to be an isomorphism in at least one degree form an analytic subset.",
+    "scope_ja": "下に有界な二つの複体の間の射を考えます。両複体の各項が連接で底上平坦であり、各項の台上で f が固有、台の像の族が局所有限とします。ファイバーの超コホモロジーに誘導される射が、ある次数で同型にならない点全体は解析的部分集合です。",
+    "lean_declarations": [
+      "Oka.Grauert.AnalyticSpace.Cohomology.derived_failure"
+    ],
+    "lean_locations": [
+      {
+        "name": "Oka.Grauert.AnalyticSpace.Cohomology.derived_failure",
+        "module": "Oka.HyperArrowOpen",
+        "line": 58,
+        "file": "Oka/HyperArrowOpen.lean"
+      }
+    ],
+    "mathlib_basis": [],
+    "external_inputs": [],
+    "remaining": ""
   }
 ]

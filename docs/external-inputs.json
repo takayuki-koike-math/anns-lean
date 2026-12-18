@@ -115,9 +115,35 @@
         "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
       ],
       "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
+    },
+    {
+      "id": "singular-disk-criterion",
+      "name": "The disk test at singular points of reduced local models",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.SingularDiskInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "FN",
+        "author": "J. E. Fornæss, R. Narasimhan",
+        "title": "The Levi problem on complex spaces with singularities",
+        "year": 1980,
+        "statement": "The local sufficiency direction in III.2.88, also cited as [GPR], Chapter V, Theorem 1.5"
+      },
+      "anns_locations": [
+        "III.2.88, p. 450"
+      ],
+      "formal_scope": "At a singular point of a reduced local model cut out by a coherent ideal, assume that an upper semicontinuous function passing the holomorphic disk test admits a local plurisubharmonic extension.",
+      "used_by": [
+        "III.2.88"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_at_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_reduced",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_iff"
+      ],
+      "note": "The forward implication is unconditional. For smooth reduction the converse also needs no such input. The maximum principle in III.2.90 and the counterexample in III.2.92 use independent proofs."
     }
   ],
-  "note": "The four primary conditional entries in Chapter III take explicit Lean arguments. The used_by lists track those primary statements. Variants, secondary applications and formula references have separate descriptions. In particular, III.2.57 can also use III.2.71, and the simple normal crossings refinement of III.2.72 needs additional principalization. No global axiom is added. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
+  "note": "The five primary conditional entries in Chapter III take explicit Lean arguments. The used_by lists track those primary statements. Variants, secondary applications and formula references have separate descriptions. In particular, III.2.57 can also use III.2.71, and the simple normal crossings refinement of III.2.72 needs additional principalization. No global axiom is added. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
   "discharged_inputs": [
     {
       "id": "lee-jo2-d5-flow-regularity",

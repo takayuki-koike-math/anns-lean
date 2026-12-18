@@ -51,5 +51,20 @@ public import ANNS.ChapterIII.PointTransforms
 public import ANNS.ChapterIII.LogResolutions
 public import ANNS.ChapterIII.Desingularization
 public import ANNS.ChapterIII.GradientFromResolution
+public import ANNS.ChapterIII.CuspBlowups
+public import ANNS.ChapterIII.FatPointBlowups
+public import ANNS.ChapterIII.PluriharmonicFunctions
+public import ANNS.ChapterIII.PluriharmonicObstruction
+public import ANNS.ChapterIII.PlurisubharmonicFunctions
+public import ANNS.ChapterIII.PlurisubharmonicCurrents
+public import ANNS.ChapterIII.StrictPlurisubharmonic
+public import ANNS.ChapterIII.UpperEnvelopes
+public import ANNS.ChapterIII.ComplexSpacePotentials
+public import ANNS.ChapterIII.HolomorphicDiskCriterion
+public import ANNS.ChapterIII.LogarithmicPoles
+public import ANNS.ChapterIII.ComplexMaximumPrinciple
+public import ANNS.ChapterIII.TriplePointCounterexample
+public import ANNS.ChapterIII.PluripolarSets
+public import ANNS.ChapterIII.PluripolarRemoval
 
-/-! # ANNS v1.2, Chapter III. Sections 1 and 2 through III.2.72, with III.2.163, 164 and 169. -/
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2 through III.2.95, with III.2.163, 164 and 169. -/

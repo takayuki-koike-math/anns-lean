@@ -1,6 +1,6 @@
 # 岡–Cartan の定理と連接性定理を Lean で使う
 
-[English](OKA.md) · [主な18件](OKA_INDEX.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [全次数の底変換](../Examples/OkaGeneric.lean) · [最高次数の底変換と補間](../Examples/OkaBaseChange.lean) · [ソースのハッシュ](OKA_SOURCES.json)
+[English](OKA.md) · [主な23件](OKA_INDEX.md) · [定理 A・B の例](../Examples/OkaCartan.lean) · [Grauert の例](../Examples/OkaGrauert.lean) · [超コホモロジー](../Examples/OkaHyper.lean) · [全次数の底変換](../Examples/OkaGeneric.lean) · [最高次数の底変換と補間](../Examples/OkaBaseChange.lean) · [ソースのハッシュ](OKA_SOURCES.json)
 
 ## 導入
 
@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.60.0"
+rev = "v0.61.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -35,9 +35,46 @@ lake env lean Quick.lean
 
 パッケージ名は `anns`、Lean の import 名は大文字始まりの `Oka` です。上の例に必要な Oka モジュールは801本です。定理 A・B だけを使う場合は [Oka.SteinCartan](../Oka/SteinCartan.lean) をビルドして import してください。
 
+## 複体の超コホモロジー
+
+Oka 0.1135.0 で加わった次の5件は、v0.60.0 から使える連接層の底変換定理と併用できます。既存の import はそのまま使えます。下の5行の import は、その下の5件の宣言と順に対応します。
+
+```lean
+import Oka.HyperGrauert
+import Oka.HyperFlatBaseChange
+import Oka.HyperSemicontinuity
+import Oka.HyperDiscSample
+import Oka.HyperArrowOpen
+
+#check Oka.Grauert.Ringed.IsComplexSpace.hyper_grauert
+#check Oka.Grauert.AnalyticSpace.Cohomology.flat_hyperChange
+#check Oka.Grauert.AnalyticSpace.Cohomology.fibre_jump
+#check Oka.Grauert.AnalyticSpace.Cohomology.finite_disc_test
+#check Oka.Grauert.AnalyticSpace.Cohomology.derived_failure
+```
+
+[**導来順像の連接性**](../Oka/HyperGrauert.lean#L55)　複素空間の間の固有正則写像 `f : X ⟶ Y` で `X` が Hausdorff とします。`hyper_grauert` は下に有界な導来圏の対象 `K` について、各コホモロジー層が連接なら導来順像の各コホモロジー層も連接であることを示します。代表複体の各項に連接性を課す必要はありません。
+
+残る4件では、[複素解析空間](../Oka/AnalyticSpace.lean)の間の正則写像 `f : X ⟶ Y` と、`X` 上の連接層の下に有界な複体 `K` を取ります。各項の台上で `f` が固有とします。
+
+- [**平坦な底変換**](../Oka/HyperFlatBaseChange.lean#L35)　底変換の写像 `Z ⟶ Y` が平坦なら、ファイバー積の図式に対する超コホモロジーの比較射は全次数で同型です。`K` の各項の平坦性は不要です。
+- [**次元が跳ぶ集合**](../Oka/HyperSemicontinuity.lean#L67)　各項が底上平坦なら、任意の次数 `n` と非負整数 `r` について、ファイバーの `n` 次超コホモロジーの次元が `r` 以上の点全体は解析的部分集合です。底が非被約でも使えます。
+
+次の2件では、さらに各項の台の像の族が底で局所有限とします。各項の連接性、台上の固有性、この局所有限性を合わせた条件が `ProperTerms` です。
+
+- [**有限個の円板による判定**](../Oka/HyperDiscSample.lean#L71)　`y` 上のファイバーに沿って各項が底上平坦とします。`y` を中心とするすべての正則円板に引き戻した後の特殊化が同型かどうかを、`y` の任意の近傍内に選んだ有限個の円板で判定できます。同じ円板の族が全次数に使えます。元の底上の比較射の同型性は結論に含みません。
+- [**射が同型にならない点の集合**](../Oka/HyperArrowOpen.lean#L58)　二つの複体の間の射 `K ⟶ L` を考え、両複体が `ProperTerms` を満たし、各項が底上平坦とします。ファイバーの超コホモロジーに誘導される射が少なくとも一つの次数で同型にならない点全体は、解析的部分集合です。
+
+ANNS リポジトリ直下で[利用例](../Examples/OkaHyper.lean)を実行すると、5件の型と依存する公理を表示し、`hyper_grauert` を適用する例を検査できます。
+
+```sh
+lake build Oka.HyperGrauert Oka.HyperFlatBaseChange Oka.HyperSemicontinuity Oka.HyperDiscSample Oka.HyperArrowOpen
+lake env lean Examples/OkaHyper.lean
+```
+
 ## 全次数の底変換
 
-[複素解析空間](../Oka/AnalyticSpace.lean)の間の正則写像 `f : X ⟶ Y` と `X` 上の連接層 `M` を取り、`M` の台上で `f` が固有とします。Oka 0.900.0 では、全次数の高次順像が任意の解析的底変換と可換になる範囲を次の二通りで求められます。
+[複素解析空間](../Oka/AnalyticSpace.lean)の間の正則写像 `f : X ⟶ Y` と `X` 上の連接層 `M` を取り、`M` の台上で `f` が固有とします。全次数の高次順像が任意の解析的底変換と可換になる範囲を次の二通りで求められます。
 
 ```lean
 import Oka.GenericCohomologyTheorem
@@ -105,6 +142,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-[Oka 0.900.0 の全3,774モジュール](OKA_SOURCES.json)と集約ファイルを収録しました。従来の 0.750.0 の3,471本に変更はなく、[第III章が使用するモジュール](CHAPTER_III_SOURCES.json)もそのままです。各宣言の仮定と原文との対応には個別の確認が必要です。
+ANNS Lean v0.61.0 は [第III章](CHAPTER_III.ja.md)の III.2.73–95 と [Oka 0.1135.0 の全4,276モジュール](OKA_SOURCES.json)を収録しています。v0.60.0 に含まれた3,774本をすべて残し、502本を追加しました。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
 
 ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。

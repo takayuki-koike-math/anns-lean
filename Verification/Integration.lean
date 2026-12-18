@@ -23,3 +23,5 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.theorem_2_71
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72
+
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88

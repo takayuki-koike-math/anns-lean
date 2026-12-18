@@ -1,12 +1,12 @@
 {
-  "version": "0.60.0",
-  "baseline_tree": "b77350b2e117dfdfff0ef0253a84c7224bf576ae",
-  "chapter_iii_sha256": "a8f76f469dfc0d209f204d5c803bd0b9695fe46156958e87a4fba06735ab1aab",
+  "version": "0.61.0",
+  "baseline_tree": "9f63e2166a6379bf05b073bbe7e671795ff32d54",
+  "chapter_iii_sha256": "5ec62d90cc6a601c6912432f3fbc7fc2ecf55c6b60ed99e15b4bd0d08429166e",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
-  "bundled_oka_version": "0.900.0",
-  "bundled_oka_archive_sha256": "a6084627e4695cd70f9608d445deb0bef22d7ce7ca782dfd6b12c1ba8fa2a884",
-  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.900.0 library.",
+  "bundled_oka_version": "0.1135.0",
+  "bundled_oka_archive_sha256": "df405377477fb359b9cf3a29e7af827827dc52760599ca1aba153eee43aa8bcc",
+  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.1135.0 library.",
   "direct_imports": [
     "Oka.AnalyticAtlas",
     "Oka.AnalyticImage",
@@ -56,9 +56,11 @@
     "Oka.SteinChartRestriction",
     "Oka.SteinSpace",
     "Oka.SteinSubspaceSheaf",
+    "Oka.SteinSubspaces",
     "Oka.SupportReduction",
     "Oka.ThickMap",
     "Oka.Thickening",
+    "Oka.ThirdInduction",
     "Oka.UniformCompact",
     "Oka.UniformLocalSpan",
     "Oka.UniformStationary"
@@ -1518,6 +1520,98 @@
       "snapshot_status": "conditional",
       "source": "p.442、[BM1, Theorem 1.6, pp.4–6,11]、[BM2]、[Wl, Theorem 2.0.1, Proposition 4.0.2, §4.3, §§5–7]。特異集合の解析性と定義イデアルの連接性は III.2.52・III.2.163。"
     },
+    "III.2.73": {
+      "snapshot_status": "proved",
+      "source": "pp.442–444、III.2.15・69–71、式 (144)・(166)・(167)・(169)。一般の主化・特異点解消の存在仮定は不要。"
+    },
+    "III.2.74": {
+      "snapshot_status": "proved",
+      "source": "p.444、III.2.71・73、式 (168)。チャートでの計算に基づく直接証明。"
+    },
+    "III.2.75": {
+      "snapshot_status": "proved",
+      "source": "p.444、III.1.11、式 (125)。"
+    },
+    "III.2.76": {
+      "snapshot_status": "proved",
+      "source": "pp.444–445、I.8.59・66、III.1.11。"
+    },
+    "III.2.77": {
+      "snapshot_status": "proved",
+      "source": "p.445、I.8.45、III.1.18、III.2.75。mathlib の凸領域上の Poincaré 補題と Oka.Cauchy を使用。"
+    },
+    "III.2.78": {
+      "snapshot_status": "proved",
+      "source": "pp.445–446、Appendix p.901。式 (170) の連結準同型と II.3.85 の比較の単射性、I.8 の特異コホモロジーを使用。"
+    },
+    "III.2.79": {
+      "snapshot_status": "proved",
+      "source": "p.446、Appendix p.902。III.2.77・78、式 (170)。"
+    },
+    "III.2.80": {
+      "snapshot_status": "proved",
+      "source": "p.446、I.9.4–6。式 (171) の拡張平均と有限な中心での通常の積分は別項参照。"
+    },
+    "III.2.81": {
+      "snapshot_status": "proved",
+      "source": "pp.446–447、I.9.6、III.1.7(iii)。"
+    },
+    "III.2.82": {
+      "snapshot_status": "proved",
+      "source": "p.447、I.9.4・6、III.1.5–7・11、III.2.80–81。mathlib の Riesz 拡張・表現定理、積分の微分定理を使用。"
+    },
+    "III.2.83": {
+      "snapshot_status": "proved",
+      "source": "p.448、III.2.80–82、式 (125)。"
+    },
+    "III.2.84": {
+      "snapshot_status": "proved",
+      "source": "p.448、III.2.75・81–83。"
+    },
+    "III.2.85": {
+      "snapshot_status": "proved",
+      "source": "pp.448–449、III.2.81・83、Mini-Exercise I.3.3(i)、I.4.7–10、mathlib の Jensen の不等式・tube lemma。"
+    },
+    "III.2.86": {
+      "snapshot_status": "proved",
+      "source": "pp.449–450、III.2.80・83、式 (171)。円周上のコンパクトな最大値を減少させることで逆 Fatou の使用を置き換えた。"
+    },
+    "III.2.87": {
+      "snapshot_status": "proved",
+      "source": "pp.450–451、III.2.31・36・80・83・85。Oka の局所表示と持ち上げを用いる。[Gr3]・[GPR] の埋め込み独立性は追加仮定なし。[Ri] の延長定理は別の主張。"
+    },
+    "III.2.88": {
+      "snapshot_status": "conditional",
+      "source": "p.450、[FN] Math. Ann. 248 (1980), 47–72、[GPR, Chap. V, Thm. 1.5]。単位円板は III.2.23 と共通。III.2.87 の引き戻し、被約化の普遍性、I.9 の円周平均を使用。"
+    },
+    "III.2.89": {
+      "snapshot_status": "proved",
+      "source": "p.451 および Appendix III.2.89。Mini-Exercise I.9.5 と I.4.10、III.2.85 の凸合成・減少極限を使用。III.2.88 の [FN] は不要。"
+    },
+    "III.2.90": {
+      "snapshot_status": "proved",
+      "source": "p.451。Oka.Third.split_nonprime と HolGerm.noetherian、III.2.43・82・83・87、I.9.5 を使用。"
+    },
+    "III.2.91": {
+      "snapshot_status": "proved",
+      "source": "p.451、III.2.90、上半連続関数の最大値と連結性。"
+    },
+    "III.2.92": {
+      "snapshot_status": "proved",
+      "source": "p.451 の問いに対する本プロジェクトの証明。III.2.83–85、87 と III.2.163 を用い、III.2.88 の特異点での十分性は使わない。"
+    },
+    "III.2.93": {
+      "snapshot_status": "proved",
+      "source": "pp.451–452、III.2.82–83 と Mini-Exercise III.2.89 の対数構成。"
+    },
+    "III.2.94": {
+      "snapshot_status": "proved",
+      "source": "pp.452–453、III.2.82、84、86、93。交差には III.2.31(iii)、39、89、90。"
+    },
+    "III.2.95": {
+      "snapshot_status": "proved",
+      "source": "p.453、III.2.94 の有界な多重調和関数の延長と III.2.93 の稠密性。"
+    },
     "III.2.163": {
       "snapshot_status": "proved",
       "source": "pp.421・507、III.1.37・41、III.2.27・36、[GrR] Chapter 4 §2、[No1] §§6.4–6.5、Oka.Grauert.Atlas.ideal_finite"
@@ -1584,6 +1678,9 @@
     "III.2.(166)",
     "III.2.(167)",
     "III.2.(168)",
+    "III.2.(169)",
+    "III.2.(170)",
+    "III.2.(171)",
     "III.2.(395)"
   ],
   "retained_from_053": [

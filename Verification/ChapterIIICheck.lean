@@ -435,6 +435,84 @@ import ANNS.ChapterIII.DesingularizationInput
 import ANNS.ChapterIII.LocallyFiniteBlowups
 import ANNS.ChapterIII.TowerStabilization
 import ANNS.ChapterIII.CompactSingularLocus
+import ANNS.ChapterIII.CuspResolution
+import ANNS.ChapterIII.CuspTotalTransform
+import ANNS.ChapterIII.CuspObstructions
+import ANNS.ChapterIII.FatPointResolution
+import ANNS.ChapterIII.FatPointDivisor
+import ANNS.ChapterIII.PluriharmonicAtlas
+import ANNS.ChapterIII.ConformalComparison
+import ANNS.ChapterIII.EuclideanCounterexample
+import ANNS.ChapterIII.RealHodgeComparison
+import ANNS.ChapterIII.AtlasPluriharmonicSplit
+import ANNS.ChapterIII.PluriharmonicUniqueness
+import ANNS.ChapterIII.PluriharmonicWindows
+import ANNS.ChapterIII.PureImaginaryDerivative
+import ANNS.ChapterIII.AtlasPrimitive
+import ANNS.ChapterIII.LogNormPeriod
+import ANNS.ChapterIII.HarmonicSingular
+import ANNS.ChapterIII.HarmonicObstruction
+import ANNS.ChapterIII.PuncturedPlaneDecomposition
+import ANNS.ChapterIII.PuncturedQuotient
+import ANNS.ChapterIII.PuncturedConnecting
+import ANNS.ChapterIII.PuncturedAtlas
+import ANNS.ChapterIII.PshAffineLines
+import ANNS.ChapterIII.PshAlgebra
+import ANNS.ChapterIII.PshLocalization
+import ANNS.ChapterIII.PshHessian
+import ANNS.ChapterIII.AffineLeviTrace
+import ANNS.ChapterIII.SubharmonicLaplacian
+import ANNS.ChapterIII.WeakComparison
+import ANNS.ChapterIII.PshLocalIntegrability
+import ANNS.ChapterIII.PshRepresentative
+import ANNS.ChapterIII.DistributionCriterion
+import ANNS.ChapterIII.PshBallFinite
+import ANNS.ChapterIII.PshHolomorphicPull
+import ANNS.ChapterIII.PshAtlas
+import ANNS.ChapterIII.PshAtlasIntegrability
+import ANNS.ChapterIII.PshAnalyticPull
+import ANNS.ChapterIII.PshAtlasSigns
+import ANNS.ChapterIII.MeanRigidity
+import ANNS.ChapterIII.PshSmoothSigns
+import ANNS.ChapterIII.StrictTests
+import ANNS.ChapterIII.StrictHessian
+import ANNS.ChapterIII.StrictAtlas
+import ANNS.ChapterIII.StrictChartSmooth
+import ANNS.ChapterIII.JensenAtlas
+import ANNS.ChapterIII.TubeConvexity
+import ANNS.ChapterIII.AtlasEnvelope
+import ANNS.ChapterIII.LocallyBoundedSup
+import ANNS.ChapterIII.PshEnvelopes
+import ANNS.ChapterIII.MovingDiskLimit
+import ANNS.ChapterIII.PshDefinition
+import ANNS.ChapterIII.PshHolomorphicMap
+import ANNS.ChapterIII.PshManifoldAgreement
+import ANNS.ChapterIII.DiskCriterionSingular
+import ANNS.ChapterIII.HolomorphicDisks
+import ANNS.ChapterIII.DiskCriterionSmooth
+import ANNS.ChapterIII.DiskCriterionAtlas
+import ANNS.ChapterIII.LogSectionPotentials
+import ANNS.ChapterIII.LogSumPoles
+import ANNS.ChapterIII.LogAtlasPotentials
+import ANNS.ChapterIII.ComplexSpacePeak
+import ANNS.ChapterIII.PshSpaceMaximum
+import ANNS.ChapterIII.AnalyticGermPeak
+import ANNS.ChapterIII.PshBallMaximum
+import ANNS.ChapterIII.PshAtlasMaximum
+import ANNS.ChapterIII.AnalyticArcSubmean
+import ANNS.ChapterIII.NegativePluriharmonic
+import ANNS.ChapterIII.TripleIntrinsic
+import ANNS.ChapterIII.TripleExtensions
+import ANNS.ChapterIII.PluriharmonicRegularPoint
+import ANNS.ChapterIII.AnalyticPluripolar
+import ANNS.ChapterIII.PolarNeighborhood
+import ANNS.ChapterIII.PolarNull
+import ANNS.ChapterIII.RemovePluripolar
+import ANNS.ChapterIII.RemovePluriharmonic
+import ANNS.ChapterIII.CrossingNonremovable
+import ANNS.ChapterIII.PoleNeighborhood
+import ANNS.ChapterIII.CrossingJump
+import ANNS.ChapterIII.PolarConnected
 import ANNS.ChapterIII.ComplexSecondCoherence
 import ANNS.ChapterIII.SpaceAnalyticSet
 import ANNS.ChapterIII.ClosedVanishingIdeal
@@ -1486,6 +1564,226 @@ import ANNS.ChapterIII.ThickMorphism
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space
+
+-- ANNS III.2.73
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.example_2_73
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.formula_169
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.tangency_not_normal
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.triple_not_normal
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.snc
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.final_support
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.final_effective
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.pulled_ideal
+
+-- ANNS III.2.74
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.example_2_74
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.weighted_divisor
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.initial_not_principal
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.first_not_log
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.radical_log
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.snc
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.second_log
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.divisor_eq
+
+-- ANNS III.2.75
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_75
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.pluri_ddc
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicOn
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.AntiholomorphicOn
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PluriIn.comp
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicAt.comp
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.pluri_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.anti_iff
+
+-- ANNS III.2.76
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.example_2_76
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.native_lap
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.not_pluriharmonic
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.hodge_harmonic
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.linear_formula
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.h_formula
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.hodge_trace
+#check ANNS.ChapterIII.Pluriharmonic.Metrics.native_gram
+
+-- ANNS III.2.77
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77_complex
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.SplitOn
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.AsRealPart
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicOn.split_near
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.imaginary_unique
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.connected_window
+#check ANNS.ChapterIII.Pluriharmonic.imaginary_constant
+
+-- ANNS III.2.78
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.exercise_2_78_i
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_78_ii
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.exact_iff_split
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.split_iff_singular
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.exercise_2_78_vanishing
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.exercise_2_78_contractible
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.logNorm_period
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.real_of_cohomology
+
+-- ANNS III.2.79
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_79
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.coefficient_represents
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.split_iff_period
+#check ANNS.ChapterIII.Pluriharmonic.Punctured.exact_iff_period
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.quotient_formula
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.quotient_finrank
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.obstructionLine_injective
+#check ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.obstruction_period
+
+-- ANNS III.2.80
+#check ANNS.ChapterIII.Plurisubharmonic.Psh
+#check ANNS.ChapterIII.Plurisubharmonic.disk_iff
+#check ANNS.ChapterIII.Plurisubharmonic.formula_171
+#check ANNS.ChapterIII.Plurisubharmonic.finite_max
+#check ANNS.ChapterIII.Plurisubharmonic.finite_sum
+#check ANNS.ChapterIII.Plurisubharmonic.Psh.scale_pos
+#check ANNS.ChapterIII.Plurisubharmonic.decreasing
+#check ANNS.ChapterIII.Plurisubharmonic.locality
+
+-- ANNS III.2.81
+#check ANNS.ChapterIII.Plurisubharmonic.proposition_2_81
+#check ANNS.ChapterIII.Plurisubharmonic.proposition_2_81_form
+#check ANNS.ChapterIII.Plurisubharmonic.lap_line
+#check ANNS.ChapterIII.Plurisubharmonic.psh_lines
+#check ANNS.ChapterIII.Plurisubharmonic.line_hessian
+#check ANNS.ChapterIII.Plurisubharmonic.positive_line
+#check ANNS.ChapterIII.Plurisubharmonic.Plane.criterion
+#check ANNS.ChapterIII.Plurisubharmonic.hermitian
+
+-- ANNS III.2.82
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.proposition_2_82
+#check ANNS.ChapterIII.Plurisubharmonic.proposition_2_82_L1
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.psh_current
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.RepOn
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.RepOn.unique
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.current_criterion
+#check ANNS.ChapterIII.Plurisubharmonic.Representation.smooth_criterion
+#check ANNS.ChapterIII.Plurisubharmonic.unique_ae
+
+-- ANNS III.2.83
+#check ANNS.ChapterIII.Plurisubharmonic.proposition_2_83
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.psh_cover
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PshOn
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.psh_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.psh_coords
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PshOn.integrable_coords
+#check ANNS.ChapterIII.Plurisubharmonic.pull_levi
+#check ANNS.ChapterIII.Plurisubharmonic.decreasing_pull
+
+-- ANNS III.2.84
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_84
+#check ANNS.ChapterIII.Plurisubharmonic.Mollifier.lemma_2_84
+#check ANNS.ChapterIII.Plurisubharmonic.Mollifier.mean_fixed
+#check ANNS.ChapterIII.Plurisubharmonic.Mollifier.continuous_signs
+#check ANNS.ChapterIII.Plurisubharmonic.Mollifier.smooth_of_signs
+#check ANNS.ChapterIII.Plurisubharmonic.smooth_signs
+#check ANNS.ChapterIII.Plurisubharmonic.neg_form
+#check ANNS.ChapterIII.Plurisubharmonic.hessian_zero_iff
+
+-- ANNS III.2.85
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_85
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.strict_perturb_iff
+#check ANNS.ChapterIII.Plurisubharmonic.Strict.strict_form
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.StrictPshOn
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.strict_hessian
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.psh_convex
+#check ANNS.ChapterIII.Plurisubharmonic.Chain.tube_convex
+#check ANNS.ChapterIII.Plurisubharmonic.Chain.tube_strict
+
+-- ANNS III.2.86
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_86
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.least_envelope
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.envelope_chart
+#check ANNS.ChapterIII.Plurisubharmonic.Envelope.envelope
+#check ANNS.ChapterIII.Plurisubharmonic.Envelope.LocallyBounded.formula
+#check ANNS.ChapterIII.Plurisubharmonic.Envelope.LocallyBounded
+#check ANNS.ChapterIII.Plurisubharmonic.Envelope.proposition_2_86
+#check ANNS.ChapterIII.Plurisubharmonic.Envelope.moving_limit
+
+-- ANNS III.2.87
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87_strict
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87_joint
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.embedding_independence
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.pull_psh
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.manifold_psh
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.reduction_global
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.manifold_Ck_psh
+
+-- ANNS III.2.88
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.SingularDiskInput
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_necessary
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.DiskTest
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_criterion_manifold
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_criterion_smooth_reduction
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_at_smooth
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.theorem_2_88
+
+-- ANNS III.2.89
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.mini_exercise_2_89
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_pole
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_eval
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.log_sections_on
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_zero_locus
+#check ANNS.ChapterIII.Plurisubharmonic.Poles.log_sum_psh
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.log_sum_on
+
+-- ANNS III.2.90
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90_germ
+#check ANNS.ChapterIII.Plurisubharmonic.Space.PshAt.local_maximum
+#check ANNS.ChapterIII.Plurisubharmonic.Maximum.analytic_germ
+#check ANNS.ChapterIII.Plurisubharmonic.Maximum.maximum_on
+#check ANNS.ChapterIII.Plurisubharmonic.Psh.local_maximum
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.propagate_peak
+#check ANNS.ChapterIII.Plurisubharmonic.Maximum.arc_psh
+
+-- ANNS III.2.91
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_91
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.constant_real
+#check ANNS.ChapterIII.Plurisubharmonic.Space.PshOn.compact_constant
+#check ANNS.ChapterIII.Plurisubharmonic.Space.PshOn.maximum
+
+-- ANNS III.2.92
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.question_2_92
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.counterexample
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.psh_both
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.no_C1
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.no_pluriharmonic
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.any_embedding
+#check ANNS.ChapterIII.Plurisubharmonic.TriplePoint.ambient_signs
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.ph_regular
+
+-- ANNS III.2.93
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_93
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.LocallyCompletePluripolar
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.CompletePluripolar
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_pluripolar_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_polar
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.null
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.determines
+
+-- ANNS III.2.94
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.removable_iff
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94_pluriharmonic
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.removable_pluriharmonic_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.counterexample_2_94
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.no_germ
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Removal.psh_extension
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.locally_constant
+
+-- ANNS III.2.95
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.binary_constant
 
 -- ANNS III.2.163
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163

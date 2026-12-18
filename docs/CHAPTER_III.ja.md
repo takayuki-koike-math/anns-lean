@@ -2,7 +2,32 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **120項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–72、163、164、169 の75項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(168)、(395) と本文5か所に対応する宣言があります。
+[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **143項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–95、163、164、169 の98項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(171)、(395) と本文5か所に対応する宣言があります。
+
+## 多重調和関数と多重劣調和関数
+
+正則円板に引き戻して多重劣調和性を判定できるのはどのような場合でしょうか。[III.2.88](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=468) の必要性は任意の複素空間で成り立ちます。上半連続な関数について、被約化が多様体なら逆向きも成り立ちます。一般の逆向きは[特異点での局所延長](DISK_CRITERION.ja.md)を仮定します。
+
+[二つの利用例](../Examples/Potentials.lean)では、コンパクトで連結な空間上の関数が円板判定を満たすときに定数となることを示します。多様体の場合と一般の複素空間の場合を比べると、追加の仮定が必要な箇所が分かります。多重劣調和性が既に分かっていれば、III.2.90–91 の最大値原理と定数性には、特異点での円板判定も特異点解消も不要です。
+
+```sh
+lake build ANNS.ChapterIII.HolomorphicDiskCriterion ANNS.ChapterIII.ComplexMaximumPrinciple
+lake env lean Examples/Potentials.lean
+python3 scripts/lookup.py III.2.88 --lean --match disk_criterion_smooth_reduction
+python3 scripts/lookup.py 'III.2.(169)' --lean --match formula_169
+```
+
+| ANNS | 内容 | 解説と利用例 |
+| --- | --- | --- |
+| III.2.73–74、式 (169) | 尖点 $y^2=x^3$ の3回の点ブローアップで例外係数 2、3、6 を計算します。イデアル $(x,y^2)$ の主化には2回、その根基には1回の点ブローアップを使います。 | [尖点](CUSP_BLOWUPS.ja.md) · [非被約な点](FAT_POINT_BLOWUPS.ja.md) |
+| III.2.75–79、式 (170) | 多重調和関数を局所的に分解します。ℂ* では周期から大域表示の対数係数が一意に決まります。 | [局所表示](PLURIHARMONIC.ja.md) · [大域表示の障害](PLURIHARMONIC_OBSTRUCTION.ja.md) |
+| III.2.80–84、式 (171) | アフィン円板による判定と、正の次元で局所可積分な実関数が一意な多重劣調和代表をもつためのカレントの半正値条件を扱います。 | [直線による判定](PLURISUBHARMONIC.ja.md) · [カレント](PLURISUBHARMONIC_CURRENTS.ja.md) |
+| III.2.85–86 | 狭義多重劣調和性の摂動による判定と、局所一様上界のある族の上包絡の上半連続正則化を示します。 | [狭義多重劣調和性](STRICT_PLURISUBHARMONIC.ja.md) · [上包絡](UPPER_ENVELOPES.ja.md) |
+| III.2.87–89 | 局所延長による定義の埋め込みからの独立性と、共通零点で −∞ を取る対数型の例を扱います。 | [複素空間](SPACE_POTENTIALS.ja.md) · [円板判定](DISK_CRITERION.ja.md) · [対数極](LOGARITHMIC_POLES.ja.md) |
+| III.2.90–92 | 最大値原理には被約性も純次元性も不要です。平面三重点では両符号が別々に多重劣調和延長をもっても C¹ 延長をもたない例を構成します。 | [最大値原理](COMPLEX_MAXIMUM.ja.md) · [三重点](TRIPLE_POINT.ja.md) |
+| III.2.93–95 | 多様体上で閉多重極集合を越えて多重劣調和関数を延長できる条件は局所上界の存在です。連結多様体では補集合も連結です。 | [多重極集合](PLURIPOLAR.ja.md) · [除去](PLURIPOLAR_REMOVAL.ja.md) |
+
+尖点の[式 (169)](CHAPTER_III_SUPPLEMENT.md) は `III.2.(169)`、Grauert の[固有直像定理](../ANNS/ChapterIII/ProperDirectImage.lean)は `III.2.169` と入力すると区別できます。
 
 ## 因子と特異点解消
 
@@ -169,4 +194,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-[Oka 0.750.0 の全3,471モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち54本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+[Oka 0.1135.0 の全4,276モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち56本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

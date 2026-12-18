@@ -36,7 +36,8 @@ def metadata_checks():
     for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2', 'III.1.5', 'III.1.18', 'III.1.25', 'III.1.28', 'III.1.37', 'III.1.41', 'III.1.44',
                  'III.2.1', 'III.2.8', 'III.2.12', 'III.2.15', 'III.2.19', 'III.2.22', 'III.2.25', 'III.2.26',
                  'III.2.27', 'III.2.37', 'III.2.43', 'III.2.52', 'III.2.55', 'III.2.56', 'III.2.57',
-                 'III.2.64', 'III.2.65', 'III.2.66', 'III.2.67', 'III.2.68', 'III.2.69', 'III.2.70', 'III.2.71', 'III.2.72', 'III.2.163', 'III.2.164', 'III.2.169'):
+                 'III.2.64', 'III.2.65', 'III.2.66', 'III.2.67', 'III.2.68', 'III.2.69', 'III.2.70', 'III.2.71', 'III.2.72',
+                 *(f'III.2.{n}' for n in range(73, 96)), 'III.2.163', 'III.2.164', 'III.2.169'):
         if lookup(item, '--limit', '3') != entries[item][:3]:
             raise ValueError(f'Wrong order for selected citations of {item}')
         items = lookup(item, '--all')
@@ -55,7 +56,7 @@ def metadata_checks():
     oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
     implementations = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                        for p in (ROOT/'Oka').rglob('*.lean')}
-    if (oka['oka_version'] != '0.900.0' or oka['root_module'] != 'Oka.lean'
+    if (oka['oka_version'] != '0.1135.0' or oka['root_module'] != 'Oka.lean'
             or hashlib.sha256((ROOT/'Oka.lean').read_bytes()).hexdigest() != oka['root_sha256']
             or len(implementations) != oka['module_count'] or implementations != oka['oka_sources']):
         raise ValueError('Oka sources or root module do not match the recorded Oka snapshot')
@@ -86,20 +87,20 @@ def metadata_checks():
         raise ValueError('The public import closure of Oka.lean does not cover the Oka snapshot')
     chapter = {item for item in entries if item.startswith('III.')}
     if set(provenance['entries']) != chapter or chapter != (
-            {f'III.1.{n}' for n in range(1, 46)} | {f'III.2.{n}' for n in [*range(1, 73), 163, 164, 169]}):
+            {f'III.1.{n}' for n in range(1, 46)} | {f'III.2.{n}' for n in [*range(1, 96), 163, 164, 169]}):
         raise ValueError('Chapter III coverage is out of sync')
     declared = [name for item in chapter for name in rows[item]['lean_declarations']]
     sample = (ROOT/'Verification/Catalog.lean').read_text(encoding='utf-8')
     supplements = json.loads((ROOT/'docs/chapter-iii-supplement.json').read_text(encoding='utf-8'))
     expected = {f'III.1.({n})' for n in range(120, 136)} | {f'III.1.P{p}' for p in (363, 365, 369, 371, 373)}
-    expected.update(f'III.2.({n})' for n in [*range(138, 169), 395])
+    expected.update(f'III.2.({n})' for n in [*range(138, 172), 395])
     if set(supplements) != expected or set(provenance['supplemental_ids']) != expected:
         raise ValueError('Chapter III supplemental references are out of sync')
     extra = [name for item in supplements.values() for name in item['lean_declarations']]
     legacy = set(provenance['retained_from_053'])
-    if (len(declared) != 6595 or len(set(declared)) != 6520 or len(extra) != 958 or len(legacy) != 2
+    if (len(declared) != 8195 or len(set(declared)) != 8118 or len(extra) != 1026 or len(legacy) != 2
             or not legacy.issubset(rows['III.1.18']['lean_declarations'])
-            or len(set(extra + declared)) != 7345
+            or len(set(extra + declared)) != 8992
             or sorted(set(extra + declared) - legacy) != sorted(re.findall(r'^#check (\S+)', sample, re.M))):
         raise ValueError('Chapter III declaration check is out of sync')
     for key, part in supplements.items():
@@ -112,7 +113,8 @@ def metadata_checks():
                    'III.2.57': 'local-principal-resolution',
                    'III.2.(164)': 'local-principal-resolution',
                    'III.2.71': 'local-principalization',
-                   'III.2.72': 'desingularization-tower'}
+                   'III.2.72': 'desingularization-tower',
+                   'III.2.88': 'singular-disk-criterion'}
     if rows['III.2.164']['status'] != 'proved' or rows['III.2.56']['status'] != 'proved':
         raise ValueError('Unexpected status for a remark in Chapter III')
     for key, premise in conditional.items():

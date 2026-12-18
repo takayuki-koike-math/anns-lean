@@ -3,9 +3,9 @@
 [Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)
 
 Parentheses refer to printed formulas. P denotes the first printed page of a passage.
-These 53 references supplement the 120 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
+These 56 references supplement the 143 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
 
-丸括弧は式番号、P は本文の開始ページです。第III章の番号付き120項目を補う53か所の該当ページと宣言を示します。
+丸括弧は式番号、P は本文の開始ページです。第III章の番号付き143項目を補う56か所の該当ページと宣言を示します。
 
 ```sh
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
@@ -1683,6 +1683,116 @@ Given a log resolution, the extended ideal is the ideal sheaf of a unique effect
 - [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.principalized_iff`](../ANNS/ChapterIII/Principalization.lean#L69)
 - [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Principalized.monomial`](../ANNS/ChapterIII/Principalization.lean#L84)
 - [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.extend_support`](../ANNS/ChapterIII/ExtendedOperations.lean#L66)
+
+</details>
+
+## III.2.(169) · The exceptional coefficients 2, 3 and 6 for the cusp
+
+[尖点の全変換の例外係数 2, 3, 6 · p. 444](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=462)
+
+The total transform under the three specified blowups agrees with the Weil divisor and the extended ideal. Pushing forward recovers the original divisor.
+
+選んだ 3 つの中心の合成写像について Weil 因子・拡大イデアルとの一致を示し、押し出しで元の因子を回収する。
+
+<details>
+<summary>19 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.formula_169`](../ANNS/ChapterIII/CuspTotalTransform.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.total_eq`](../ANNS/ChapterIII/CuspTotalTransform.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.first_divisor`](../ANNS/ChapterIII/CuspPrimeTransforms.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.second_divisor`](../ANNS/ChapterIII/CuspPrimeTransforms.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.third_divisor`](../ANNS/ChapterIII/CuspPrimeTransforms.lean#L79)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.tangent_order`](../ANNS/ChapterIII/CuspOrders.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.triple_order`](../ANNS/ChapterIII/CuspOrders.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.coefficients`](../ANNS/ChapterIII/CuspOrders.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.uv`](../ANNS/ChapterIII/CuspEquations.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.st`](../ANNS/ChapterIII/CuspEquations.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.ab`](../ANNS/ChapterIII/CuspEquations.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.cd`](../ANNS/ChapterIII/CuspEquations.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.rt`](../ANNS/ChapterIII/CuspEquations.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.alpha_beta`](../ANNS/ChapterIII/CuspEquations.lean#L94)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.pulled_ideal`](../ANNS/ChapterIII/CuspResolution.lean#L89)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.push_cusp`](../ANNS/ChapterIII/CuspPushforward.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.push_contracted`](../ANNS/ChapterIII/CuspPushforward.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.push_exceptional`](../ANNS/ChapterIII/CuspPushforward.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.push_composite`](../ANNS/ChapterIII/CuspPushforward.lean#L82)
+
+</details>
+
+## III.2.(170) · The exact sequence for the sheaf of pluriharmonic functions
+
+[定数層、正則・反正則関数の直和と多重調和関数の層の短完全列 · p. 446](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=464)
+
+The short exact sequence uses the constant sheaf and the direct sum of the holomorphic and antiholomorphic sheaves. The results include the universal property of the direct sum, the underlying additive sequence and failure of closure under holomorphic multiplication in positive dimension.
+
+複素ベクトル空間の層の短完全列と直和の普遍性。構造層の加法層との比較、加法群版、正の次元で正則関数倍に閉じない例も含む。
+
+<details>
+<summary>45 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.formula_170`](../ANNS/ChapterIII/HarmonicSequenceExact.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.sequence`](../ANNS/ChapterIII/HarmonicSequenceExact.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.additive`](../ANNS/ChapterIII/HarmonicSequenceExact.lean#L40)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.additive_short`](../ANNS/ChapterIII/HarmonicSequenceExact.lean#L45)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.direct_bilimit`](../ANNS/ChapterIII/HarmonicBiproduct.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.linear`](../ANNS/ChapterIII/HarmonicBiproduct.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.direct`](../ANNS/ChapterIII/HarmonicBiproduct.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.hol_eq`](../ANNS/ChapterIII/HarmonicSheaves.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.constants`](../ANNS/ChapterIII/HarmonicSheaves.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.anti_smul`](../ANNS/ChapterIII/HarmonicSheaves.lean#L38)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.anti_add`](../ANNS/ChapterIII/HarmonicSheaves.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.hol`](../ANNS/ChapterIII/HarmonicSheaves.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.anti`](../ANNS/ChapterIII/HarmonicSheaves.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.pairs`](../ANNS/ChapterIII/HarmonicSheaves.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.pluriharmonic`](../ANNS/ChapterIII/HarmonicSheaves.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.not_closed_mul`](../ANNS/ChapterIII/HarmonicNonModule.lean#L36)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal`](../ANNS/ChapterIII/LinearLocalSections.lean#L33)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.sections`](../ANNS/ChapterIII/LinearLocalSections.lean#L41)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.restrict`](../ANNS/ChapterIII/LinearLocalSections.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.presheaf`](../ANNS/ChapterIII/LinearLocalSections.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.sheaf`](../ANNS/ChapterIII/LinearLocalSections.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.ab`](../ANNS/ChapterIII/LinearLocalSections.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.applyLinear`](../ANNS/ChapterIII/LinearLocalSections.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.map`](../ANNS/ChapterIII/LinearLocalSections.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.LinearLocal.abMap`](../ANNS/ChapterIII/LinearLocalSections.lean#L79)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.extZero`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.extZero_eq`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.isSection`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.section_iff`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.GermCondition.functions`](../ANNS/ChapterIII/GermwiseSubmodule.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.linear_exact_of_sections`](../ANNS/ChapterIII/ModuleSectionsExact.lean#L33)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.ι`](../ANNS/ChapterIII/HarmonicArrows.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.q`](../ANNS/ChapterIII/HarmonicArrows.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.local_ext`](../ANNS/ChapterIII/HarmonicArrows.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.ι_mem`](../ANNS/ChapterIII/HarmonicArrows.lean#L46)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.q_mem`](../ANNS/ChapterIII/HarmonicArrows.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.inc`](../ANNS/ChapterIII/HarmonicArrows.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.add`](../ANNS/ChapterIII/HarmonicArrows.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.abInc`](../ANNS/ChapterIII/HarmonicArrows.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.abAdd`](../ANNS/ChapterIII/HarmonicArrows.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.q_ι`](../ANNS/ChapterIII/HarmonicArrows.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.ι_injective`](../ANNS/ChapterIII/HarmonicKernel.lean#L34)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.pair_kernel`](../ANNS/ChapterIII/HarmonicKernel.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.q_local`](../ANNS/ChapterIII/HarmonicKernel.lean#L60)
+
+</details>
+
+## III.2.(171) · Extended means on affine disks
+
+[アフィン円板での拡張平均と有限な中心での積分 · p. 446](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=464)
+
+The infimum of the averages of lower truncations allows −∞. A finite value at the center gives finiteness almost everywhere on the circle, integrability and the ordinary mean inequality.
+
+下側切断の平均の下限により −∞ を許す。中心が有限なら円周上でほとんど至る所有限となり通常の積分が存在し、同じ不等式を満たす。
+
+<details>
+<summary>4 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Plurisubharmonic.formula_171_finite`](../ANNS/ChapterIII/AffineExtendedMean.lean#L42)
+- [`ANNS.ChapterIII.Plurisubharmonic.disk_extended_iff`](../ANNS/ChapterIII/AffineExtendedMean.lean#L32)
+- [`ANNS.ChapterIII.Plurisubharmonic.boundary`](../ANNS/ChapterIII/AffineExtendedMean.lean#L25)
+- [`ANNS.ChapterIII.Plurisubharmonic.extendedMean`](../ANNS/ChapterIII/AffineExtendedMean.lean#L28)
 
 </details>
 

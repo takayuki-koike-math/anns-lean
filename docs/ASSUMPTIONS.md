@@ -1,8 +1,10 @@
 # Assumptions and trust boundaries
 
-**v0.59.0 adds seven numbered entries in Chapter III.** III.2.71 and III.2.72 each take an existence statement as an explicit argument. Together with III.2.55 and III.2.57 this gives four conditional entries. The [input registry](external-inputs.json) lists the assumptions and the [examples](../Examples/DivisorResolution.lean) show the types. A proof that uses a theorem parameter can still pass the axiom audit.
+**v0.61.0 (2026-12-19) adds III.2.73–95.** Only one of these 23 entries is conditional. The general converse of the [disk criterion in III.2.88](#singular-disk-criterion) assumes local plurisubharmonic extension at singular points of the reduction. The forward implication on any complex space and the converse for upper semicontinuous functions on spaces with smooth reduction are proved without that input. The five conditional entries are III.2.55, 57, 71, 72 and 88. The [input registry](external-inputs.json) lists their parameters. A proof that takes a theorem as an argument can still pass the axiom audit.
 
-**Oka 0.900.0 and [generic base change](../Examples/OkaGeneric.lean).** The map is proper on the support of the coherent sheaf. A reduced base gives a dense open set on which the conclusion holds in all degrees. On an arbitrary base the [stratified statement](OKA.md) concerns the family on a stratum and further base changes. It makes no general claim that the initial comparison with the original family is an isomorphism.
+**Oka 0.1135.0 adds [five results on hypercohomology](OKA.md#hypercohomology-of-complexes).** The guide lists the properness, coherence and flatness assumptions separately for each result.
+
+For [generic base change](../Examples/OkaGeneric.lean), the following assumptions apply. The map is proper on the support of the coherent sheaf. A reduced base gives a dense open set on which the conclusion holds in all degrees. On an arbitrary base the [stratified statement](OKA.md) concerns the family on a stratum and further base changes. It makes no general claim that the initial comparison with the original family is an isomorphism.
 
 **v0.58.0 added [Oka 0.750.0](OKA.md).** Top-degree base change assumes properness on the support of a coherent sheaf and a dimension bound on the intersection of the support with the fibres over the image of the new base. It does not assert base change in lower degrees. For interpolation on infinitesimal fibres the base is Stein and the interpolation set is closed and discrete. See the [individual hypotheses](OKA_INDEX.md).
 
@@ -24,7 +26,7 @@
 
 [PrincipalResolution n](../ANNS/ChapterIII/PrincipalResolution.lean) specifies the local principal case of III.2.71, following [BM1, Remark 1.8 and Theorem 1.10]. For a nonzero holomorphic germ vanishing at the center, it supplies a proper map to a neighborhood, surjective off the zero set, with a monomial normal form over the central fiber. This input supplies no derivative estimates. The [gradient inequality](../ANNS/ChapterIII/GradientInequality.lean) is derived from it for a finite-dimensional real normed space. At noncritical points and in real dimension at most one, `noncritical` and `small_dimension` give the inequality without this input.
 
-The new [`GradientBridge.principal_resolution`](../ANNS/ChapterIII/PrincipalizationGradient.lean) derives `PrincipalResolution n` in every dimension from [the input of III.2.71](#local-principalization). It applies local principalization to a single function on a connected ball, with a singleton as the compact set. The [examples](../Examples/GradientFromResolution.lean) show how to use this path to the gradient inequality. One of these two resolution inputs suffices in the general case.
+The proof [`GradientBridge.principal_resolution`](../ANNS/ChapterIII/PrincipalizationGradient.lean) derives `PrincipalResolution n` in every dimension from [the input of III.2.71](#local-principalization). It applies local principalization to a single function on a connected ball, with a singleton as the compact set. The [examples](../Examples/GradientFromResolution.lean) show how to use this path to the gradient inequality. One of these two resolution inputs suffices in the general case.
 
 <a id="local-principalization"></a>
 
@@ -42,7 +44,19 @@ The new [`GradientBridge.principal_resolution`](../ANNS/ChapterIII/Principalizat
 
 Making the inverse image of the singular locus a simple normal crossings set is a further step. For a compact space the [examples](../Examples/Desingularization.lean) use the local principalization input. When only the singular locus is compact, this step uses `PrincipalizationWithGluing`, which includes gluing to the identity away from the support.
 
+<a id="singular-disk-criterion"></a>
+
+### III.2.88 and the maximum principle
+
+The [Fornæss–Narasimhan disk criterion](../Examples/HolomorphicDiskCriterion.lean) tests an upper semicontinuous function with values in ℝ ∪ {−∞} by pulling it back along every holomorphic map from the unit disk. Plurisubharmonicity implies subharmonicity on every such disk. The [converse for smooth reduction](../ANNS/ChapterIII/DiskCriterionSmooth.lean) also needs no external input.
+
+For the general converse, [SingularDiskInput](../ANNS/ChapterIII/DiskCriterionSingular.lean) assumes the following part of [FN] and [GPR, Chapter V, Theorem 1.5]. At a singular point of a reduced local model defined by a coherent ideal in a domain, the disk test gives a germ of a plurisubharmonic extension. The Lean proof treats regular points, changes of local presentation and passage to the reduction. See [the Japanese guide](DISK_CRITERION.ja.md).
+
+The [maximum principle and constancy](../Examples/ComplexMaximumPrinciple.lean) in III.2.90–91 use finite projections and decreasing approximation. Neither requires desingularization or the singular disk hypothesis. Starting only with a disk test on a compact connected space adds the hypothesis in the general case, as the [two examples](../Examples/Potentials.lean) show. The [triple point counterexample](../Examples/TriplePointCounterexample.lean) in III.2.92 constructs both extensions directly.
+
 ### Formulas and numbered entries
+
+Use parentheses for the exceptional multiplicities in the cusp example, III.2.(169). The separate numbered result III.2.169 gives Grauert’s direct image theorem.
 
 In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` refer to the gradient estimate, local frames, the exceptional multiplicity, pushforward and the resolved ideal. The numbered items `III.2.164` through `III.2.168` concern, respectively, vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Only III.2.164 of these five numbered items is included here.
 

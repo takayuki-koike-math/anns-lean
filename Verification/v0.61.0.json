@@ -1,0 +1,441 @@
+{
+  "version": "0.61.0",
+  "verified_on": "2026-12-19",
+  "parent": "c6c6ddde3e0459504fa86a7c6a89aad15d188898",
+  "base_tree": "9f63e2166a6379bf05b073bbe7e671795ff32d54",
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "dependencies": {
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "plausible": "0d8633efc105d6b15b59a8103614ae0291ee8827",
+    "LeanSearchClient": "146200e1ecbf7397e361475b5c0905adc5fe0670",
+    "importGraph": "cf947504529b8e2ee114e852133d13e4ac923e9b",
+    "proofwidgets": "197b8bdfd8bbfea6dff6ac04170a710b231c3aaa",
+    "aesop": "637fdbb8689a3387a82568b07355231f892144d7",
+    "Qq": "ad0c9f87cfe7b41b93446472004724a1646a22f4",
+    "batteries": "87486d547af639cb39c01f0d2f8025aa47d7dde1",
+    "Cli": "c830de39b67d5d447d854a4e390fff9bb0a9c897"
+  },
+  "type": "incremental",
+  "library_modules": 10357,
+  "oka_version": "0.1135.0",
+  "oka_archive_sha256": "df405377477fb359b9cf3a29e7af827827dc52760599ca1aba153eee43aa8bcc",
+  "oka_manifest_sha256": "4b67ad6a07c4af6fb75ef6bb3323b0769038e5215e0c60baa579629ff751876e",
+  "oka_validation": {
+    "status": "ready",
+    "version": "0.1135.0",
+    "archive_sha256": "df405377477fb359b9cf3a29e7af827827dc52760599ca1aba153eee43aa8bcc",
+    "digest_reference": [
+      "oka-lean-0.1135.0.zip.sha256"
+    ],
+    "manifest_sha256": "4b67ad6a07c4af6fb75ef6bb3323b0769038e5215e0c60baa579629ff751876e",
+    "manifest_entries": 5416,
+    "previous_modules": 3774,
+    "library_modules": 4276,
+    "added_modules": 502,
+    "chapter_iii_dependencies": 984,
+    "public_imports": 1211,
+    "lake_declarations": 32708,
+    "audited": 16443,
+    "offline_modules": 5413,
+    "readme_examples": 1141
+  },
+  "source_snapshot": "polar-1",
+  "source_archive_sha256": "5ec62d90cc6a601c6912432f3fbc7fc2ecf55c6b60ed99e15b4bd0d08429166e",
+  "saved_snapshot_replay": 1933,
+  "saved_snapshot_audits": 68,
+  "chapter_iii_inputs": {
+    "anns-lean-v0.52.0.zip": "1399d696d121974e0573e0df7d54422072ea0630b96fd3c923af741a36b86c7b",
+    "oka-lean-0.64.0.zip": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f"
+  },
+  "oka_dependency_files": 984,
+  "new_chapter_iii": 296,
+  "changed_chapter_iii": [
+    "ANNS/ChapterIII.lean"
+  ],
+  "reused": {
+    "prior_oka": 3774,
+    "snapshot_oka": 502,
+    "prior_anns": 5782,
+    "snapshot_anns": 296
+  },
+  "integrated_check_reuse": {
+    "previous_checks": 46,
+    "reused_checks": [
+      "ANNS.lean",
+      "ANNS/ChapterIII.lean",
+      "Examples/ComplexMaximumPrinciple.lean",
+      "Examples/ComplexSpacePotentials.lean",
+      "Examples/CuspBlowups.lean",
+      "Examples/FatPointBlowups.lean",
+      "Examples/HolomorphicDiskCriterion.lean",
+      "Examples/LogarithmicPoles.lean",
+      "Examples/OkaBaseChange.lean",
+      "Examples/OkaCartan.lean",
+      "Examples/OkaGeneric.lean",
+      "Examples/OkaGrauert.lean",
+      "Examples/PluriharmonicFunctions.lean",
+      "Examples/PluriharmonicObstruction.lean",
+      "Examples/PluripolarRemoval.lean",
+      "Examples/PluripolarSets.lean",
+      "Examples/PlurisubharmonicCurrents.lean",
+      "Examples/PlurisubharmonicFunctions.lean",
+      "Examples/Potentials.lean",
+      "Examples/RiemannFinite.lean",
+      "Examples/StrictPlurisubharmonic.lean",
+      "Examples/TriplePointCounterexample.lean",
+      "Examples/UpperEnvelopes.lean",
+      "Readme.lean",
+      "Verification/Catalog.lean",
+      "Verification/CatalogCheck.lean",
+      "Verification/ChapterIIICheck.lean",
+      "Verification/ComplexMaximumPrincipleAudit.lean",
+      "Verification/ComplexSpacePotentialsAudit.lean",
+      "Verification/CuspBlowupsAudit.lean",
+      "Verification/FatPointBlowupsAudit.lean",
+      "Verification/HolomorphicDiskCriterionAudit.lean",
+      "Verification/Integration.lean",
+      "Verification/LogarithmicPolesAudit.lean",
+      "Verification/PluriharmonicFunctionsAudit.lean",
+      "Verification/PluriharmonicObstructionAudit.lean",
+      "Verification/PluripolarRemovalAudit.lean",
+      "Verification/PluripolarSetsAudit.lean",
+      "Verification/PlurisubharmonicCurrentsAudit.lean",
+      "Verification/PlurisubharmonicFunctionsAudit.lean",
+      "Verification/StrictPlurisubharmonicAudit.lean",
+      "Verification/TriplePointCounterexampleAudit.lean",
+      "Verification/UpperEnvelopesAudit.lean"
+    ],
+    "repeated_checks": [
+      "Oka.lean",
+      "Verification/AxiomAudit.lean",
+      "Verification/OkaSelected.lean"
+    ],
+    "integration_checks": [
+      "Examples/OkaHyper.lean",
+      "Oka.lean",
+      "Verification/AxiomAudit.lean",
+      "Verification/OkaSelected.lean"
+    ],
+    "unchanged_sources": 10268,
+    "checked_input_manifest_sha256": "91291587a3b3c317abfd0681e37a1913a0f25ddeadf0f1bad6308625747e8ad7",
+    "candidate_lean_manifest_sha256": "b3976430bde1bc46476bc230d67709d350db0a73d951446d0ad1d55d4192b02f",
+    "affected_anns_sources": [],
+    "pins_unchanged": true
+  },
+  "compiled_roots": [
+    "Oka.lean"
+  ],
+  "reused_roots": [
+    "ANNS/ChapterIII.lean",
+    "ANNS.lean"
+  ],
+  "checks": [
+    "Examples/ComplexMaximumPrinciple.lean",
+    "Examples/ComplexSpacePotentials.lean",
+    "Examples/CuspBlowups.lean",
+    "Examples/FatPointBlowups.lean",
+    "Examples/HolomorphicDiskCriterion.lean",
+    "Examples/LogarithmicPoles.lean",
+    "Examples/OkaBaseChange.lean",
+    "Examples/OkaCartan.lean",
+    "Examples/OkaGeneric.lean",
+    "Examples/OkaGrauert.lean",
+    "Examples/PluriharmonicFunctions.lean",
+    "Examples/PluriharmonicObstruction.lean",
+    "Examples/PluripolarRemoval.lean",
+    "Examples/PluripolarSets.lean",
+    "Examples/PlurisubharmonicCurrents.lean",
+    "Examples/PlurisubharmonicFunctions.lean",
+    "Examples/Potentials.lean",
+    "Examples/RiemannFinite.lean",
+    "Examples/StrictPlurisubharmonic.lean",
+    "Examples/TriplePointCounterexample.lean",
+    "Examples/UpperEnvelopes.lean",
+    "Readme.lean",
+    "Verification/Catalog.lean",
+    "Verification/CatalogCheck.lean",
+    "Verification/ChapterIIICheck.lean",
+    "Verification/ComplexMaximumPrincipleAudit.lean",
+    "Verification/ComplexSpacePotentialsAudit.lean",
+    "Verification/CuspBlowupsAudit.lean",
+    "Verification/FatPointBlowupsAudit.lean",
+    "Verification/HolomorphicDiskCriterionAudit.lean",
+    "Verification/Integration.lean",
+    "Verification/LogarithmicPolesAudit.lean",
+    "Verification/PluriharmonicFunctionsAudit.lean",
+    "Verification/PluriharmonicObstructionAudit.lean",
+    "Verification/PluripolarRemovalAudit.lean",
+    "Verification/PluripolarSetsAudit.lean",
+    "Verification/PlurisubharmonicCurrentsAudit.lean",
+    "Verification/PlurisubharmonicFunctionsAudit.lean",
+    "Verification/StrictPlurisubharmonicAudit.lean",
+    "Verification/TriplePointCounterexampleAudit.lean",
+    "Verification/UpperEnvelopesAudit.lean",
+    "Examples/OkaHyper.lean",
+    "Verification/AxiomAudit.lean",
+    "Verification/OkaSelected.lean"
+  ],
+  "sha256": {
+    "ANNS.lean": "16aa6f038734d55bb175aa6160e95ca1caf67c380a8e9cb625ef81569c05003d",
+    "ANNS/ChapterIII.lean": "f7cf59d570ff31f966bc5fcb0cddb105f7a67ec0235087637807db1c9c81038c",
+    "Examples/ComplexMaximumPrinciple.lean": "a9af5e974e4aab77885c869236463b60b326ee174b6f5939c3f0eae81963ce1f",
+    "Examples/ComplexSpacePotentials.lean": "d86a32fb082ae5c8f13aa52a45419f07db60901f4706ac1ce2a743d58d01b1d7",
+    "Examples/CuspBlowups.lean": "ca1e88cc34f79a124ccb4a0e99a35a65683c69b832f8eb1fbcfd97da9e3a8f35",
+    "Examples/FatPointBlowups.lean": "8e36d681261df3775828a74c94c7526a47c83722adf36558f5e31c61b68520a4",
+    "Examples/HolomorphicDiskCriterion.lean": "54d156fad5e8c6c95870b03c78e373245315221b2edefe8ffba2802ae5aef3cc",
+    "Examples/LogarithmicPoles.lean": "d84ea3234c20edbd309279203b39fc6fdc13374e5aad0d42bf49f840c236d954",
+    "Examples/OkaBaseChange.lean": "b78ad15fdbd32be68405ebccc8f2101e08fe0d5482f9721f5c3c5a301f7e3260",
+    "Examples/OkaCartan.lean": "0bc810c2055a39c1b1f5ef91ee4c6105630b84c95d5e3d6abefa5d4cebf46ba8",
+    "Examples/OkaGeneric.lean": "a0a666907b89027f8052488613a17f67655290056fb8833fae6ed0ef5747b57d",
+    "Examples/OkaGrauert.lean": "8d892aea32d6e682434ecec5a1d54451457cc46f059971a27da65126456bef37",
+    "Examples/PluriharmonicFunctions.lean": "10bc9be024bd0a24297bd2418db8086d8cd51d5570d67a321cd0abdad9009629",
+    "Examples/PluriharmonicObstruction.lean": "815fc17e80f6cd105b85627314f461c77ced6711f5093ff91dda87b5aeeab40c",
+    "Examples/PluripolarRemoval.lean": "d8c34b14d25fdac146dad74d5920b57f36cc52ec41e99f7701d87451bad8ee5a",
+    "Examples/PluripolarSets.lean": "a768b87d2384bdca6f77e98d2d2201d25ef458f296cd1d7d93c18bf6ae2eb5f5",
+    "Examples/PlurisubharmonicCurrents.lean": "d8328375c410089d9932929f44636e9c7e6f0aa5bb30fe2a1bcfcd1b98613633",
+    "Examples/PlurisubharmonicFunctions.lean": "8be1db1a61a56be5f7be3efa3d03855ad09574eabb36c370a422078b3e7d0c9d",
+    "Examples/Potentials.lean": "21f116a38b41d33242ca710a01f3ac328106c11336f08ce28e612884b5052e71",
+    "Examples/RiemannFinite.lean": "70b44c38ca0e12bef0b531a67122808ce73b523deb18b84ce6be9a170e040155",
+    "Examples/StrictPlurisubharmonic.lean": "79fe7cda8486f264524eff0459861df74e51fdb3b1e693f63a966574bcc86518",
+    "Examples/TriplePointCounterexample.lean": "e9085b50b07d2634654f0e6981ad68e06af7179eb1256e73b6e4fded41f44226",
+    "Examples/UpperEnvelopes.lean": "4f3d8f12af8563d24b072b245d06abcf8d2b03b3acd7e1ba517cd19a98099f26",
+    "Readme.lean": "c1809fdf2e76cef2ac5fad70e3b42d7064a6c7cd581dc95693f306099ec2b24f",
+    "Verification/Catalog.lean": "b327b5f16e971e1eaff53d3b125d676a84ecb36bc3196f32a685c24da4f0671d",
+    "Verification/CatalogCheck.lean": "0e0fe62c73c380e4b7b47e81c46fc155fa0f5ff94420627cece668d33db678ab",
+    "Verification/ChapterIIICheck.lean": "ed3c4199f5d062bf1ded3c8cf2634d63c6c8926201f0f83567e4f489a55f42c8",
+    "Verification/ComplexMaximumPrincipleAudit.lean": "3f166f3495b48b108282fc0025fa706daf0c85c6cd8f0a62d41c514835a439b5",
+    "Verification/ComplexSpacePotentialsAudit.lean": "e92f329eb4f03551cabcbda7eebc266ee4dff9f92cea29a7b0422526cd78472a",
+    "Verification/CuspBlowupsAudit.lean": "6fcb5df788292df9b48fa78ef4233a3a2e7ad2ec7b15399c0bea083fe7d5be8b",
+    "Verification/FatPointBlowupsAudit.lean": "c519cc82409878f18ec2999c2c847642edf7699ff50a02dfec85da6894fb3de9",
+    "Verification/HolomorphicDiskCriterionAudit.lean": "8bc84a7de65852e1c871670b2cfd3d9d674ee6a6422103b8f860ab4a2170fb31",
+    "Verification/Integration.lean": "6fe4bf24946417cd63874ddaefb9fc0a6f907b8a69b4b853fe97ec4d91914c3f",
+    "Verification/LogarithmicPolesAudit.lean": "85249aa0d8186f748b8ac7a9f16ea72a309687c308581a3e5084c7e7dcbba460",
+    "Verification/PluriharmonicFunctionsAudit.lean": "4598bcdd2550c83964918a460a728ef2cb18cd2e75d10a96356cf377e01bcb4d",
+    "Verification/PluriharmonicObstructionAudit.lean": "3e9cf94236f35c795733cc09dd2f496c10cc8abf568e866619752d39cdb6d414",
+    "Verification/PluripolarRemovalAudit.lean": "6464afc2555553e57a3a8fe604acbe6c6b7ef475d0b08559cc46aabf92ada613",
+    "Verification/PluripolarSetsAudit.lean": "f2e1675c2d1c057d09e4ba35946bb88fe5bec96496af2effad381020c7d6db8b",
+    "Verification/PlurisubharmonicCurrentsAudit.lean": "534e3a12b266c3b2c00b6a83fd3c26bef52c95cbd73d40354223476230185d9b",
+    "Verification/PlurisubharmonicFunctionsAudit.lean": "5759ec82c77fe8b9ae17b5aa6a7bdc26d81a57c9dfd31c82cfe8c8b307aaee96",
+    "Verification/StrictPlurisubharmonicAudit.lean": "a0151a51437bbd4cf794f549a73c2ff5985cf7f01e798af57812551930537481",
+    "Verification/TriplePointCounterexampleAudit.lean": "74069b50bf65a780c3770201cb17b51e9e80cdcea5188406e4d9ae0db5ee0d14",
+    "Verification/UpperEnvelopesAudit.lean": "70d556ee8aa894b5a30b1503da72fdfd243747df04d77a9697c39008d079ddcc",
+    "Examples/OkaHyper.lean": "04edba01dbd0fe0ae67af31f7fc8798e5a1779094532b71afacb2eee12ce2b5a",
+    "Oka.lean": "0d267fb1598b57142243382350ffff247f4b18265addbf7351b98ef4a03e79dd",
+    "Verification/AxiomAudit.lean": "3ee69a2313bd5b6234e840ed4b21c8dccb5b152e197cf7d40fa76ec652619a2f",
+    "Verification/OkaSelected.lean": "6735c8d001aa3148a988ddbc730ba250b2425ab11bcf31641c3aabfa382f92ac"
+  },
+  "log_sha256": {
+    "snapshot/summary.json": "623ee4ada216601a2aa9f418d1c2681c029aa0ea9d7113ef53ce2af8e47bda73",
+    "snapshot/ClosureAudit.log": "4e03a59e8d373901a9976c67720b9d2e86485ef011b4623ff365168819458977",
+    "snapshot/replay.log": "0db6d963f24b4a27cbab0f00b293a2c76500a60b97de8518e4f330b6a75628e3",
+    "snapshot/default.log": "f1c80bf484805c4ecb0cf431569ce682d4500f5a71b6cbc66334f74b360bf325",
+    "oka/Lake-check.txt": "b1c2ebe9c99eb994e7361a02f1fa35bb7399e49faf752b32b05482677e802332",
+    "oka/Offline-check.txt": "fda879df64830c69434ded3bf9aa9fc0a5429c512cac1dd44074b4d267a58b2d",
+    "oka/sources.sha256": "4b67ad6a07c4af6fb75ef6bb3323b0769038e5215e0c60baa579629ff751876e",
+    "oka/evidence.json": "0ea9dd9aebbae56e6f9ec55a902865697f78da5119e0dbcb70fe10e1a2a48c96",
+    "delta.json": "fa5c809570676008592104d62dd946f7f5dc617a4a0b7ed76339e9b4a042081d",
+    "logs/OkaBaseChange.log": "e2e04f0dd20387402bd3057e8e513e0a98fc68f6bbfa986d683e3b0cce03141a",
+    "logs/OkaCartan.log": "d17f7a269a795762e192e5e7d73cd185d5a3bc3bc78e263eab316baab1a55af2",
+    "logs/OkaGeneric.log": "abc1eb305410a6a75721b57baee1fb5a43016fe6d02a2e5b3b379006a8f5de7d",
+    "logs/OkaGrauert.log": "88371a2c0ec20488f5a76939ce03bcdcddab6e7c9df733b8ba51ba6a8a538b5c",
+    "logs/Potentials.log": "9dcb9f5c1187ef288ee07ccf80d30f307468afc22e3577e02ab7b62b60c6487d",
+    "logs/RiemannFinite.log": "2210cb9fca581c5af99783401ab7453ba2c1d573e2af1e9e94ca7b97adfde910",
+    "logs/Readme.log": "8940046ccf6245e5db4b4f09762b55f31b66f40d055a8af36bb253a311a68bba",
+    "logs/Catalog.log": "041e8749a1169efa48ece24f0a8a76ddbe315f1c399fba7d132dbd8edc17a085",
+    "logs/CatalogCheck.log": "ae16c5756f8953a5ceba7348c0f95a20c05f15afe976191f35e168964b7ca8cc",
+    "logs/ChapterIIICheck.log": "def7277be3da0669c767633a9677864aa79e4044271ae833ff896cc308e53106",
+    "logs/ComplexMaximumPrincipleAudit.log": "cb339559527053f2357f3da7eb693d3383b0500aea67c8504966a91d24d102bf",
+    "logs/ComplexSpacePotentialsAudit.log": "9a09215e65ee3de697075ebd0a4ef3a3722c9f0bc2859b562411299822cad4af",
+    "logs/CuspBlowupsAudit.log": "58bed0412596e6729ab29514a0d686fae1190e2d2d003efa1d7171ae37a990eb",
+    "logs/FatPointBlowupsAudit.log": "9511a24da8501fd1ffb2094660bbed6f32aa04097de0c468b9ba03846aa18d41",
+    "logs/HolomorphicDiskCriterionAudit.log": "713fcf3076d8282e56c3477b736a9d99155fc621e78130278f4875a9bfef5cc5",
+    "logs/Integration.log": "c225867dac8262a0b144af315d04574ba5ef639628cfe4dbfa04cbfd3e689f1a",
+    "logs/LogarithmicPolesAudit.log": "1b92ff25ad1772b832e1339350e10d823f6d729cb35c168b1261373e17ff00a8",
+    "logs/PluriharmonicFunctionsAudit.log": "06d5d5da33752feed9a55815cde185dd4783994db85ea12da1db3a81966bb5f9",
+    "logs/PluriharmonicObstructionAudit.log": "8596a37baf436072a4a3de8b3a5a35d63d26d6d64432fe064a5dce1eda8ab3fd",
+    "logs/PluripolarRemovalAudit.log": "be588e5f4721dc4b32b6bc51770a600165581c92c8163be7783c297fbf767ed2",
+    "logs/PluripolarSetsAudit.log": "89996f1774bfca70b3146ce552af93a0a068c248ce008974d1177ea0d9dc6dff",
+    "logs/PlurisubharmonicCurrentsAudit.log": "184ea5611dc037d350888a22824457d1390325f49625be2acd6eadee7b7d31f1",
+    "logs/PlurisubharmonicFunctionsAudit.log": "c49936a2b8fe0863a5a2624127236c7fb556f516e0471f0d7808bcbdeb7fd032",
+    "logs/StrictPlurisubharmonicAudit.log": "800a4c4ad8a2c0101e92849c7507db585c8478b94d6e6d1ee6c3eca1bf92f9eb",
+    "logs/TriplePointCounterexampleAudit.log": "098b0f41eb1b2b0106351fc227bd8f28d60c277e2c01adb964ecb1fd1cfd2b59",
+    "logs/UpperEnvelopesAudit.log": "b33cfd4f198aa4e5964b2563f072a9ab055d4dc7473a1200763e8e664e16e776",
+    "logs/OkaHyper.log": "f2247b1d01d7aef7880f3b4ec76bc0df79f2ca8fc4b19f141b9f078fb75ded73",
+    "logs/AxiomAudit.log": "e669ca5c3545729399f2c68144618b2988f15f3e8199aa5c5c0d55699b7a6b73",
+    "logs/OkaSelected.log": "175107d1ebe8d6c6143bec7bdb6c53808b2b3c61241e9708fb287c0eea0a9582",
+    "logs/Readme.lean": "c1809fdf2e76cef2ac5fad70e3b42d7064a6c7cd581dc95693f306099ec2b24f",
+    "metadata.log": "d0d2a0cf0fad8d57b374392c95d4661475f9f5cd723ba89b09bdebc2c65afcac",
+    "finder.json": "e78eff01c544672774a84cec169515ff0659efcf651f632bccfe32b369f0ba34",
+    "web-tests.json": "736162fb04407c5b742860cfaad3907371bf8fa7c5295f0db27325c6c3e3e5b4",
+    "web-bundle.json": "dff782610f7660df7ffbfee54fa741883f776da00c12334adf40e8f809f7d5f8"
+  },
+  "axiom_audit": {
+    "ANNS": 79734,
+    "Oka": 32708,
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "additional_axioms": 0
+  },
+  "explicit_inputs": [
+    {
+      "id": "real-analytic-triangulation",
+      "name": "Triangulation adapted to real analytic zero sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "Lo1",
+        "author": "S. Lojasiewicz",
+        "title": "Triangulation of semi-analytic sets",
+        "year": 1964,
+        "statement": "§3, Theorem 2, p. 464, specialized to real analytic zero sets"
+      },
+      "anns_locations": [
+        "III.2.55, p. 431",
+        "Applications to analytic subsets in III.2.56, pp. 431–432"
+      ],
+      "formal_scope": "For a finite family of real analytic zero sets in a Hausdorff second-countable space with a real analytic atlas of fixed dimension, assume a triangulation in which each set is a union of open simplices.",
+      "used_by": [
+        "III.2.55"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair"
+      ],
+      "note": "The primary statement remark_2_56 starts with a compatible triangulation. The two analytic applications listed here use RealTriangulation."
+    },
+    {
+      "id": "local-principal-resolution",
+      "name": "Local resolution of a principal ideal",
+      "formal_declaration": "ANNS.ChapterIII.Gradient.PrincipalResolution",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10 in arXiv:alg-geom/9508005v2, local principal case"
+      },
+      "anns_locations": [
+        "III.2.57 and formula (164), p. 432",
+        "Local principal case of III.2.71"
+      ],
+      "formal_scope": "In the given dimension, assume a proper map onto a neighborhood away from the zero set for each nonzero holomorphic germ vanishing at the center, with the normal form required by ResolvedAt over the central fiber. The hypothesis contains no derivative estimates.",
+      "used_by": [
+        "III.2.57"
+      ],
+      "supplemental_ids": [
+        "III.2.(164)"
+      ],
+      "note": "The dimension-at-most-one case and noncritical points need no external input. GradientBridge.principal_resolution deduces PrincipalResolution from PrincipalizationInput in III.2.71.",
+      "alternative_input": {
+        "id": "local-principalization",
+        "via": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution"
+      }
+    },
+    {
+      "id": "local-principalization",
+      "name": "Local principalization of coherent ideals near compact sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10, as cited in III.2.71"
+      },
+      "anns_locations": [
+        "III.2.71, pp. 441–442",
+        "Alternative proof of III.2.57 and (164), p. 432"
+      ],
+      "formal_scope": "Assume PrincipalizationInput for a coherent ideal nonzero on each connected component. Near any compact set it supplies a finite sequence of blowups with smooth closed centers, an invertible extended ideal and a simple normal crossings inverse image of the support.",
+      "used_by": [
+        "III.2.71"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "Formula (168) takes an existing log resolution as its argument. For a compact singular locus in a noncompact space, the stronger PrincipalizationWithGluing also supplies the global construction when the support lies in the compact set."
+    },
+    {
+      "id": "desingularization-tower",
+      "name": "A desingularization tower for reduced complex spaces",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Theorem 1.6, as cited in III.2.72"
+      },
+      "anns_locations": [
+        "III.2.72, p. 442"
+      ],
+      "formal_scope": "For each reduced complex space, assume a complex manifold mapping to it with a locally finite tower of blowups over the singular locus, as specified by Tower.",
+      "used_by": [
+        "III.2.72"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
+    },
+    {
+      "id": "singular-disk-criterion",
+      "name": "The disk test at singular points of reduced local models",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.SingularDiskInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "FN",
+        "author": "J. E. Fornæss, R. Narasimhan",
+        "title": "The Levi problem on complex spaces with singularities",
+        "year": 1980,
+        "statement": "The local sufficiency direction in III.2.88, also cited as [GPR], Chapter V, Theorem 1.5"
+      },
+      "anns_locations": [
+        "III.2.88, p. 450"
+      ],
+      "formal_scope": "At a singular point of a reduced local model cut out by a coherent ideal, assume that an upper semicontinuous function passing the holomorphic disk test admits a local plurisubharmonic extension.",
+      "used_by": [
+        "III.2.88"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_at_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_reduced",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_iff"
+      ],
+      "note": "The forward implication is unconditional. For smooth reduction the converse also needs no such input. The maximum principle in III.2.90 and the counterexample in III.2.92 use independent proofs."
+    }
+  ],
+  "search": {
+    "numbered": 513,
+    "supplements": [
+      "Riemann"
+    ],
+    "selected_oka": 23,
+    "entries": 537,
+    "targets": 31908,
+    "citations": 4926,
+    "conditional": [
+      "III.2.55",
+      "III.2.57",
+      "III.2.71",
+      "III.2.72",
+      "III.2.88"
+    ],
+    "finder_tests": 104,
+    "web_tests": 194
+  },
+  "full_rebuild": false,
+  "full_kernel_replay": false
+}

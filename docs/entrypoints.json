@@ -5678,6 +5678,226 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
   ],
+  "III.2.73": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.example_2_73",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.formula_169",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.tangency_not_normal",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.triple_not_normal",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.snc",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.final_support",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.final_effective",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.Cusp.pulled_ideal"
+  ],
+  "III.2.74": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.example_2_74",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.weighted_divisor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.initial_not_principal",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.first_not_log",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.radical_log",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.snc",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.second_log",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Surface.FatPoint.divisor_eq"
+  ],
+  "III.2.75": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_75",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.pluri_ddc",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicOn",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.AntiholomorphicOn",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PluriIn.comp",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicAt.comp",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.pluri_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.anti_iff"
+  ],
+  "III.2.76": [
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.example_2_76",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.native_lap",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.not_pluriharmonic",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.hodge_harmonic",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.linear_formula",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.h_formula",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.hodge_trace",
+    "ANNS.ChapterIII.Pluriharmonic.Metrics.native_gram"
+  ],
+  "III.2.77": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_77_complex",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.SplitOn",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.AsRealPart",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PluriharmonicOn.split_near",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.imaginary_unique",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.connected_window",
+    "ANNS.ChapterIII.Pluriharmonic.imaginary_constant"
+  ],
+  "III.2.78": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.exercise_2_78_i",
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_78_ii",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.exact_iff_split",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.split_iff_singular",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.exercise_2_78_vanishing",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.exercise_2_78_contractible",
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.logNorm_period",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.real_of_cohomology"
+  ],
+  "III.2.79": [
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.exercise_2_79",
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.coefficient_represents",
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.split_iff_period",
+    "ANNS.ChapterIII.Pluriharmonic.Punctured.exact_iff_period",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.quotient_formula",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.quotient_finrank",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.obstructionLine_injective",
+    "ANNS.ChapterIII.ComplexGeometry.HarmonicSequence.obstruction_period"
+  ],
+  "III.2.80": [
+    "ANNS.ChapterIII.Plurisubharmonic.Psh",
+    "ANNS.ChapterIII.Plurisubharmonic.disk_iff",
+    "ANNS.ChapterIII.Plurisubharmonic.formula_171",
+    "ANNS.ChapterIII.Plurisubharmonic.finite_max",
+    "ANNS.ChapterIII.Plurisubharmonic.finite_sum",
+    "ANNS.ChapterIII.Plurisubharmonic.Psh.scale_pos",
+    "ANNS.ChapterIII.Plurisubharmonic.decreasing",
+    "ANNS.ChapterIII.Plurisubharmonic.locality"
+  ],
+  "III.2.81": [
+    "ANNS.ChapterIII.Plurisubharmonic.proposition_2_81",
+    "ANNS.ChapterIII.Plurisubharmonic.proposition_2_81_form",
+    "ANNS.ChapterIII.Plurisubharmonic.lap_line",
+    "ANNS.ChapterIII.Plurisubharmonic.psh_lines",
+    "ANNS.ChapterIII.Plurisubharmonic.line_hessian",
+    "ANNS.ChapterIII.Plurisubharmonic.positive_line",
+    "ANNS.ChapterIII.Plurisubharmonic.Plane.criterion",
+    "ANNS.ChapterIII.Plurisubharmonic.hermitian"
+  ],
+  "III.2.82": [
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.proposition_2_82",
+    "ANNS.ChapterIII.Plurisubharmonic.proposition_2_82_L1",
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.psh_current",
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.RepOn",
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.RepOn.unique",
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.current_criterion",
+    "ANNS.ChapterIII.Plurisubharmonic.Representation.smooth_criterion",
+    "ANNS.ChapterIII.Plurisubharmonic.unique_ae"
+  ],
+  "III.2.83": [
+    "ANNS.ChapterIII.Plurisubharmonic.proposition_2_83",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.psh_cover",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PshOn",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.psh_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.psh_coords",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PshOn.integrable_coords",
+    "ANNS.ChapterIII.Plurisubharmonic.pull_levi",
+    "ANNS.ChapterIII.Plurisubharmonic.decreasing_pull"
+  ],
+  "III.2.84": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_84",
+    "ANNS.ChapterIII.Plurisubharmonic.Mollifier.lemma_2_84",
+    "ANNS.ChapterIII.Plurisubharmonic.Mollifier.mean_fixed",
+    "ANNS.ChapterIII.Plurisubharmonic.Mollifier.continuous_signs",
+    "ANNS.ChapterIII.Plurisubharmonic.Mollifier.smooth_of_signs",
+    "ANNS.ChapterIII.Plurisubharmonic.smooth_signs",
+    "ANNS.ChapterIII.Plurisubharmonic.neg_form",
+    "ANNS.ChapterIII.Plurisubharmonic.hessian_zero_iff"
+  ],
+  "III.2.85": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_85",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.strict_perturb_iff",
+    "ANNS.ChapterIII.Plurisubharmonic.Strict.strict_form",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.StrictPshOn",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.strict_hessian",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.psh_convex",
+    "ANNS.ChapterIII.Plurisubharmonic.Chain.tube_convex",
+    "ANNS.ChapterIII.Plurisubharmonic.Chain.tube_strict"
+  ],
+  "III.2.86": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.proposition_2_86",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.least_envelope",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.envelope_chart",
+    "ANNS.ChapterIII.Plurisubharmonic.Envelope.envelope",
+    "ANNS.ChapterIII.Plurisubharmonic.Envelope.LocallyBounded.formula",
+    "ANNS.ChapterIII.Plurisubharmonic.Envelope.LocallyBounded",
+    "ANNS.ChapterIII.Plurisubharmonic.Envelope.proposition_2_86",
+    "ANNS.ChapterIII.Plurisubharmonic.Envelope.moving_limit"
+  ],
+  "III.2.87": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87_strict",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.definition_2_87_joint",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.embedding_independence",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.pull_psh",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.manifold_psh",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.reduction_global",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.manifold_Ck_psh"
+  ],
+  "III.2.88": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.SingularDiskInput",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_necessary",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.DiskTest",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_criterion_manifold",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_criterion_smooth_reduction",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_at_smooth",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.theorem_2_88"
+  ],
+  "III.2.89": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.mini_exercise_2_89",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_pole",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_eval",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.log_sections_on",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.logSections_zero_locus",
+    "ANNS.ChapterIII.Plurisubharmonic.Poles.log_sum_psh",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.log_sum_on"
+  ],
+  "III.2.90": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_90_germ",
+    "ANNS.ChapterIII.Plurisubharmonic.Space.PshAt.local_maximum",
+    "ANNS.ChapterIII.Plurisubharmonic.Maximum.analytic_germ",
+    "ANNS.ChapterIII.Plurisubharmonic.Maximum.maximum_on",
+    "ANNS.ChapterIII.Plurisubharmonic.Psh.local_maximum",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.propagate_peak",
+    "ANNS.ChapterIII.Plurisubharmonic.Maximum.arc_psh"
+  ],
+  "III.2.91": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.lemma_2_91",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.constant_real",
+    "ANNS.ChapterIII.Plurisubharmonic.Space.PshOn.compact_constant",
+    "ANNS.ChapterIII.Plurisubharmonic.Space.PshOn.maximum"
+  ],
+  "III.2.92": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.question_2_92",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.counterexample",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.psh_both",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.no_C1",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.no_pluriharmonic",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Triple.any_embedding",
+    "ANNS.ChapterIII.Plurisubharmonic.TriplePoint.ambient_signs",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.ph_regular"
+  ],
+  "III.2.93": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_93",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.LocallyCompletePluripolar",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.CompletePluripolar",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_pluripolar_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_polar",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.null",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.determines"
+  ],
+  "III.2.94": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.removable_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94_pluriharmonic",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Pluripolar.removable_pluriharmonic_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.counterexample_2_94",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.no_germ",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Removal.psh_extension",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.Crossing.locally_constant"
+  ],
+  "III.2.95": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.binary_constant"
+  ],
   "III.2.163": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.common_generators",

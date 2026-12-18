@@ -4,33 +4,43 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
-## Generic base change and stratification
+## From cusp blowups to plurisubharmonic functions
 
-**v0.60.0** includes Oka 0.900.0 and five new [bilingual examples](docs/OKA_INDEX.md). Let the base be reduced and the map proper on the support of a coherent sheaf. On a dense open set all higher direct images are locally free and commute with every analytic base change into that set. The [stratified version](docs/OKA.md) applies after pulling the family back to a stratum.
+**v0.61.0 (2026-12-19)** adds **23 entries in Chapter III, III.2.73–95**. These comprise 17 Lean-checked results, one conditional result and five entries for definitions and notation. The [Chapter III guide](docs/CHAPTER_III.md) links each topic to examples and hypotheses.
 
-[Lean examples](Examples/OkaGeneric.lean) · [Offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.60.0/docs/search.html)
+- **III.2.73–74** compute the exceptional multiplicities 2, 3 and 6 in the [three blowups of a cusp](Examples/CuspBlowups.lean) and show how [passing to the radical of an ideal](Examples/FatPointBlowups.lean) can change the number of blowups needed.
+- **III.2.75–86** cover [decomposition of pluriharmonic functions](Examples/PluriharmonicObstruction.lean) and the [current criterion for plurisubharmonicity](Examples/PlurisubharmonicCurrents.lean).
+- **III.2.87–95** cover the [holomorphic disk test](Examples/Potentials.lean), the [maximum principle](Examples/ComplexMaximumPrinciple.lean) and [extension across closed pluripolar sets on manifolds](Examples/PluripolarRemoval.lean).
+
+**Hypotheses in III.2.88.** On any complex space, a plurisubharmonic function pulls back to a subharmonic function on every holomorphic disk. For upper semicontinuous functions, the converse is proved when the reduction is smooth. The general converse assumes [the existence of a local plurisubharmonic extension germ at singular points of the reduction](docs/ASSUMPTIONS.md#singular-disk-criterion). Given plurisubharmonicity, the maximum principle and constancy in III.2.90–91 are independent of this assumption.
+
+[Offline finder for this release](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.61.0/docs/search.html) · [Search the lecture page](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Examples of divisor resolution](Examples/DivisorResolution.lean)
+
+### Inspect the declarations
+
+The first declaration gives the disk criterion for smooth reduction. The second is the [generic base change theorem](Examples/OkaGeneric.lean), available with the same import as in v0.60.0.
 
 ```lean
+import ANNS.ChapterIII.HolomorphicDiskCriterion
 import Oka.GenericCohomologyTheorem
 
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disk_criterion_smooth_reduction
 #check Oka.Grauert.AnalyticSpace.Cohomology.Generic.generic
 ```
 
-## Divisors and resolution of singularities
+For the base change theorem, let the base be reduced and the map proper on the support of a coherent sheaf. On a dense open set all higher direct images are locally free and commute with every analytic base change into that set. The [stratified version](docs/OKA.md) applies after pulling the family back to a stratum.
 
-**v0.59.0** adds III.2.65–66 and 68–72, bringing coverage to every entry through III.2.72. On the [quadratic cone of III.2.68](ANNS/ChapterIII/ConeIndexTwo.lean), let `D` be the specified prime divisor on `xy = z²`. Near the vertex, `mD` comes from a Cartier divisor exactly when `m` is even.
+## Hypercohomology of complexes
 
-```lean
-import ANNS.ChapterIII.ConeIndexTwo
+**Oka 0.1135.0** · [Five new declarations in Lean](Examples/OkaHyper.lean) · [Hypotheses and setup](docs/OKA.md#hypercohomology-of-complexes) · [23 selected Oka results](docs/OKA_INDEX.md)
 
-#check ANNS.ChapterIII.ComplexGeometry.QuadraticCone.index_two
-```
+For a proper holomorphic map of complex spaces with Hausdorff source, the derived direct image of a bounded-below object with coherent cohomology sheaves has coherent cohomology sheaves in every degree. Use `import Oka.HyperGrauert` for this result.
 
-The [example](Examples/DivisorResolution.lean) and [Chapter III guide](docs/CHAPTER_III.md) cover pullbacks, log resolutions and the gradient inequality. III.2.71 assumes [local principalization](docs/ASSUMPTIONS.md#local-principalization). III.2.72 assumes a [desingularization tower](docs/ASSUMPTIONS.md#desingularization-tower).
+The other four results concern bounded-below complexes of coherent sheaves. The map must be proper on the support of each term. The results cover flat base change, analytic jump loci for the dimensions of fibre hypercohomology, a finite disc test for specialization and the locus where a map fails to induce a fibrewise isomorphism. The flatness and local finiteness hypotheses vary by theorem.
 
 ## Base change and interpolation
 
-**Oka 0.900.0** · [18 selected Oka results](docs/OKA_INDEX.md) · [Hypotheses and setup](docs/OKA.md) · [Lean example](Examples/OkaBaseChange.lean)
+[Base change and interpolation in Lean](Examples/OkaBaseChange.lean)
 
 Let `f` be proper on the support of a coherent sheaf `M`. Suppose the intersection of each fibre with that support has dimension at most `q` over the image of the new base. Then the canonical base change map in degree `q` is an isomorphism. The result allows nilpotents and requires no flatness assumption.
 
@@ -54,13 +64,13 @@ import ANNS.Riemann.Triangulation
 #check ANNS.Riemann.compact_riemann_triangulable
 ```
 
-See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangulations and good covers](Examples/RiemannFinite.lean). Search for `compact_riemann_triangulable` in the [offline index](docs/search.html). This supplementary result is listed separately from the 490 numbered entries.
+See the [proof and hypotheses](docs/RIEMANN.md) and [examples of finite triangulations and good covers](Examples/RiemannFinite.lean). Search for `compact_riemann_triangulable` in the [offline index](docs/search.html). This supplementary result is listed separately from the 513 numbered entries.
 
 ## Oka–Cartan and coherence
 
-**[Use Oka 0.900.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
+**[Use Oka 0.1135.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
 
-This release includes [all 3,774 Oka modules](docs/OKA.md). Use `import Oka.GrauertLocalNormalization` for Cartan A and B, Oka’s three coherence theorems and Grauert’s direct image theorem in the atlas setting. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations.
+This release retains all 3,774 Oka modules from v0.60.0 and adds 502, bringing the [total to 4,276](docs/OKA.md). Use `import Oka.GrauertLocalNormalization` for Cartan A and B, Oka’s three coherence theorems and Grauert’s direct image theorem in the atlas setting. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations.
 
 For the **ANNS definitions** of complex spaces and direct images, build the two modules below with `lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage`. The declarations give [Oka’s second coherence theorem](Examples/LocalGeometry.lean) and [Grauert’s direct image theorem](Examples/SingularAndFinite.lean), including nonreduced spaces.
 
@@ -72,19 +82,19 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## Coverage in v0.60.0
+## Coverage in v0.61.0
 
 | ANNS v1.2 | Lean-checked | Conditional | Definitions and notation | Total |
 | --- | ---: | ---: | ---: | ---: |
 | [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 0 | 13 | 243 |
 | [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 0 | 27 | 127 |
 | [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 4 | 45 |
-| [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 49 | 4 | 22 | 75 |
-| **Total** | **420** | **4** | **66** | **490** |
+| [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 66 | 5 | 27 | 98 |
+| **Total** | **437** | **5** | **71** | **513** |
 
-The [offline finder](docs/search.html) has 509 results, including the 490 entries above, one Riemann surface supplement and 18 Oka results. A separate [Chapter III supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 48 formulas and five passages to Lean declarations. Keep the parentheses in `III.2.(164)` through `III.2.(168)` to distinguish formulas from numbered entries.
+The [offline finder](docs/search.html) has 537 results, including the 513 entries above, one Riemann surface supplement and 23 Oka results. A separate [Chapter III supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 51 formulas and five passages to Lean declarations. Keep the parentheses in `III.2.(164)` through `III.2.(171)` to distinguish formulas from numbered entries.
 
-**Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks four proofs that require additional existence results. In addition to III.2.71 and III.2.72 above, III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.57 and formula (164) use [resolution for a single holomorphic germ](docs/ASSUMPTIONS.md#local-principal-resolution), which [follows from the input of III.2.71](ANNS/ChapterIII/PrincipalizationGradient.lean). III.2.56 starts from a given triangulation.
+**Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks five results with additional hypotheses. III.2.71 and III.2.72 use [principalization and resolution](docs/ASSUMPTIONS.md), and III.2.88 uses the [local extension hypothesis](docs/ASSUMPTIONS.md#singular-disk-criterion) for the general converse. III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.57 and formula (164) use [resolution for a single holomorphic germ](docs/ASSUMPTIONS.md#local-principal-resolution), which [follows from the input of III.2.71](ANNS/ChapterIII/PrincipalizationGradient.lean). III.2.56 starts from a given triangulation.
 
 Definitions may include comparison results. III.1.37 covers the mathematical statements around (135). The seven Siegel entries in Chapter II §1 belong to a separate project. See the [roadmap](docs/ROADMAP.md) for the remaining entries. Correspondence with the notes requires separate review. Please report discrepancies with the ANNS number and Lean declaration.
 
@@ -198,7 +208,7 @@ With Python 3.11 or later, run these commands from the project root to find stat
 
 ```sh
 python3 scripts/lookup.py III.2.68 --lean --match index_two
-python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
+python3 scripts/lookup.py 'III.2.(171)' --lean --match formula_171_finite
 python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
 python3 scripts/lookup.py III.2.169 --lean --match theorem_2_169
 python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
@@ -230,7 +240,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.60.0"
+rev = "v0.61.0"
 ```
 
 ## About this project
@@ -241,6 +251,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.60.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.61.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

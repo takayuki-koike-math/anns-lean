@@ -1,10 +1,24 @@
-# Oka 0.900.0 · Selected results / 主な結果
+# Oka 0.1135.0 · Selected results / 主な結果
 
-[Setup](OKA.md) · [導入方法](OKA.ja.md) · [Examples / 利用例](../Examples/OkaGeneric.lean) · [Source hashes / ソースのハッシュ](OKA_SOURCES.json)
+[Setup](OKA.md) · [導入方法](OKA.ja.md) · [Examples / 利用例](../Examples/OkaHyper.lean) · [Source hashes / ソースのハッシュ](OKA_SOURCES.json)
 
-Oka 0.900.0 adds 303 modules to the 3,471 in 0.750.0. The earlier module sources are unchanged. These 18 results have their own index, separate from the numbered ANNS entries.
+These 23 results are indexed separately from the numbered ANNS entries. Five new entries cover complexes and hypercohomology.
 
-Oka 0.750.0 の 3,471 モジュールをそのまま保ち、303 モジュールを追加しました。次の18件は講義ノートの番号別索引と分けて収録しています。
+講義ノートの番号別索引と分けて23件を収録しています。新しい5件では複体と超コホモロジーを扱います。
+
+## Hypercohomology and base change / 超コホモロジーと底変換
+
+The first result requires coherent cohomology sheaves. The next four use complexes with coherent terms. The finite disc test concerns specialization on the pulled-back families. It makes no assertion about specialization on the original base.
+
+最初の結果ではコホモロジー層の連接性を、次の4件では複体の各項の連接性を仮定します。有限個の円板で判定するのは、円板に引き戻した族の特殊化です。元の底上の特殊化は結論に含みません。
+
+| Import and declaration / モジュールと宣言 | Scope | 仮定と結論 |
+| --- | --- | --- |
+| [`Oka.HyperGrauert`](../Oka/HyperGrauert.lean#L55)<br>`Ringed.IsComplexSpace.hyper_grauert` | Let f be a proper holomorphic map of complex spaces with Hausdorff source. For a bounded-below derived object K with coherent cohomology sheaves, every cohomology sheaf of the derived direct image of K is coherent. | 始域が Hausdorff な複素空間の間の固有正則写像 f を考えます。下に有界な導来圏の対象 K の各コホモロジー層が連接なら、K の導来順像のコホモロジー層は全次数で連接です。 |
+| [`Oka.HyperFlatBaseChange`](../Oka/HyperFlatBaseChange.lean#L35)<br>`AnalyticSpace.Cohomology.flat_hyperChange` | Let K be a bounded-below complex of coherent sheaves and f proper on the support of each term. For a Cartesian square with a flat base change map, the hypercohomology comparison is an isomorphism in every degree. No upper bound on K is required. | 連接層の下に有界な複体 K の各項の台上で f が固有とします。平坦な底変換によるファイバー積の図式では、超コホモロジーの比較射は全次数で同型です。複体の上側の有界性は仮定しません。 |
+| [`Oka.HyperSemicontinuity`](../Oka/HyperSemicontinuity.lean#L67)<br>`AnalyticSpace.Cohomology.fibre_jump` | Assume each term of a bounded-below complex is coherent and flat over the base, and f is proper on each support. For any degree n and threshold r, the points where the fibre hypercohomology in degree n has dimension at least r form an analytic subset, even on a nonreduced base. | 下に有界な複体の各項が連接で底上平坦であり、各項の台上で f が固有とします。任意の次数 n と非負整数 r について、ファイバーの n 次超コホモロジーの次元が r 以上の点全体は、底が非被約でも解析的部分集合です。 |
+| [`Oka.HyperDiscSample`](../Oka/HyperDiscSample.lean#L71)<br>`AnalyticSpace.Cohomology.finite_disc_test` | Assume a bounded-below complex has coherent terms, f is proper on each support, and their images are locally finite. Assume termwise flatness along the fibre over y. In any neighbourhood of y one finite family of discs centred at y suffices, in every degree, to test whether specialization after pullback is an isomorphism on every such disc. | 下に有界な複体の各項が連接で、各項の台上で f が固有、台の像の族が局所有限とします。y 上のファイバーに沿って各項が平坦なら、y を中心とするすべての正則円板に引き戻した後の特殊化の同型性を、y の任意の近傍内に選んだ全次数共通の有限個の円板で判定できます。 |
+| [`Oka.HyperArrowOpen`](../Oka/HyperArrowOpen.lean#L58)<br>`AnalyticSpace.Cohomology.derived_failure` | Consider a map between bounded-below complexes with coherent terms flat over the base. For both complexes assume properness on each support and local finiteness of the family of their images. The points where the induced map on fibre hypercohomology fails to be an isomorphism in at least one degree form an analytic subset. | 下に有界な二つの複体の間の射を考えます。両複体の各項が連接で底上平坦であり、各項の台上で f が固有、台の像の族が局所有限とします。ファイバーの超コホモロジーに誘導される射が、ある次数で同型にならない点全体は解析的部分集合です。 |
 
 ## Generic base change and stratification / 稠密開集合上の底変換と層別化
 
