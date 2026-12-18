@@ -22,7 +22,9 @@
       "ANNS.ChapterIII.Polydisc.partialZ",
       "ANNS.ChapterIII.Polydisc.partial_eq"
     ],
-    "scope_en": "For a function holomorphic near a closed polydisc the iterated circle integral gives partial derivatives at interior points. The estimates at the center retain the factorials and individual radii. The results include order zero, dimension zero and commutation of derivatives."
+    "scope_en": "For a function holomorphic near a closed polydisc the iterated circle integral gives partial derivatives at interior points. The estimates at the center retain the factorials and individual radii. The results include order zero, dimension zero and commutation of derivatives.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(121)": {
     "en": "The Wirtinger chain rule in the holomorphic direction",
@@ -44,7 +46,9 @@
       "ANNS.ChapterIII.Jacobian.complexified_hol_bar",
       "ANNS.ChapterIII.Jacobian.preserves_types"
     ],
-    "scope_en": "For a composition of real differentiable maps in several variables, the Wirtinger derivative in the holomorphic direction is a sum of two terms. The comparison includes real tangent vectors and preservation of type for holomorphic maps."
+    "scope_en": "For a composition of real differentiable maps in several variables, the Wirtinger derivative in the holomorphic direction is a sum of two terms. The comparison includes real tangent vectors and preservation of type for holomorphic maps.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(122)": {
     "en": "The Wirtinger chain rule in the antiholomorphic direction",
@@ -58,7 +62,9 @@
       "ANNS.ChapterIII.Jacobian.barPart_hol",
       "ANNS.ChapterIII.Jacobian.zPart_hol"
     ],
-    "scope_en": "Under real differentiability the chain rule also accounts for the antiholomorphic derivatives of the conjugate components."
+    "scope_en": "Under real differentiability the chain rule also accounts for the antiholomorphic derivatives of the conjugate components.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(123)": {
     "en": "Real-time local flow of a holomorphic vector field",
@@ -79,7 +85,9 @@
       "ANNS.ChapterIII.Flow.initial_B",
       "ANNS.ChapterIII.Flow.mixed_deriv"
     ],
-    "scope_en": "The smooth local flow satisfies the initial condition and the componentwise evolution equation. Interchanging time and initial-value derivatives and using uniqueness for the variational equation establishes holomorphy at each time. Negative time gives the local inverse."
+    "scope_en": "The smooth local flow satisfies the initial condition and the componentwise evolution equation. Interchanging time and initial-value derivatives and using uniqueness for the variational equation establishes holomorphy at each time. Negative time gives the local inverse.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(124)": {
     "en": "Real and complex Jacobian determinants",
@@ -96,7 +104,9 @@
       "ANNS.ChapterIII.Jacobian.hol_comp",
       "ANNS.ChapterIII.Jacobian.positive_det"
     ],
-    "scope_en": "For a holomorphic map the real Jacobian determinant equals the squared absolute value of the complex Jacobian determinant. Local biholomorphisms preserve orientation."
+    "scope_en": "For a holomorphic map the real Jacobian determinant equals the squared absolute value of the complex Jacobian determinant. Local biholomorphisms preserve orientation.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(125)": {
     "en": "Pullback of forms and currents, bidegrees and differential operators",
@@ -142,7 +152,9 @@
       "ANNS.ChapterIII.Bidegree.back_mul",
       "ANNS.ChapterIII.Bidegree.back_one"
     ],
-    "scope_en": "The results apply to smooth forms under holomorphic maps between arbitrary dimensions, to test forms under biholomorphisms, and to currents under biholomorphisms of equal ambient dimension. Mixed degrees are allowed."
+    "scope_en": "The results apply to smooth forms under holomorphic maps between arbitrary dimensions, to test forms under biholomorphisms, and to currents under biholomorphisms of equal ambient dimension. Mixed degrees are allowed.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(126)": {
     "en": "Coefficients, rank, inertia and closedness of (1,1)-forms",
@@ -173,7 +185,9 @@
       "ANNS.ChapterIII.NormalCoordinates.coordinates_closed",
       "ANNS.ChapterIII.NormalCoordinates.adapted_chart"
     ],
-    "scope_en": "The matrix convention linear in the first argument agrees with the exterior algebra and real alternating forms. Changes by general invertible matrices preserve rank and the counts of positive, negative and zero eigenvalues."
+    "scope_en": "The matrix convention linear in the first argument agrees with the exterior algebra and real alternating forms. Changes by general invertible matrices preserve rank and the counts of positive, negative and zero eigenvalues.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(127)": {
     "en": "Transformation of the complex Hessian under holomorphic maps",
@@ -187,7 +201,9 @@
       "ANNS.ChapterIII.Levi.Db_chain",
       "ANNS.ChapterIII.NormalCoordinates.hessian_invariants"
     ],
-    "scope_en": "The composition uses a holomorphic map between arbitrary dimensions and a complex-valued C² function. For a biholomorphic map and a real-valued function the results compare rank, inertia, positivity, semipositivity and vanishing."
+    "scope_en": "The composition uses a holomorphic map between arbitrary dimensions and a complex-valued C² function. For a biholomorphic map and a real-valued function the results compare rank, inertia, positivity, semipositivity and vanishing.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.(128)": {
     "en": "Coordinate invariance of the tangent space and the Levi form",
@@ -209,7 +225,112 @@
       "ANNS.ChapterIII.Hypersurface.leviFlat_preimage",
       "ANNS.ChapterIII.Hypersurface.leviFlat_iff"
     ],
-    "scope_en": "An invertible matrix compares the orthonormal tangent frames on the two sides. The rank is independent of the defining function. The inertia indices are preserved for consistent choices of side. Levi flatness is compared along the entire set."
+    "scope_en": "An invertible matrix compares the orthonormal tangent frames on the two sides. The rank is independent of the defining function. The inertia indices are preserved for consistent choices of side. Levi flatness is compared along the entire set.",
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(129)": {
+    "en": "Existence and converse for Kähler normal coordinates",
+    "ja": "正則な Kähler 正規座標の存在と逆",
+    "printed_page": 376,
+    "pdf_page": 394,
+    "scope_en": "Holomorphic coordinates making the metric matrix the identity with vanishing first derivatives at the point exist precisely when the fundamental form is closed at that point.",
+    "scope_ja": "計量行列を単位行列にし一次の項を消す正則座標が存在することと、その点での閉性の同値。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.NormalCoordinates.remark_1_25"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(130)": {
+    "en": "Uniform bounds for point evaluations on a smaller ball",
+    "ja": "縮小した球の上での評価の一様有界性",
+    "printed_page": 377,
+    "pdf_page": 395,
+    "scope_en": "The squared norm of point evaluation is controlled by the integral on the sphere. The same constant applies to functions in the completion.",
+    "scope_ja": "球面の二乗積分と点評価のノルムを比較する。完備化後の関数にも同じ定数を適用。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Hardy.formula_130",
+      "ANNS.ChapterIII.Hardy.formula_130_sq",
+      "ANNS.ChapterIII.Hardy.evalBoundSq_eq",
+      "ANNS.ChapterIII.Hardy.function_bound",
+      "ANNS.ChapterIII.Hardy.function_uniform"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(131)": {
+    "en": "Quotient and remainder in Weierstrass division",
+    "ja": "Weierstraß 除法の余りと商",
+    "printed_page": 379,
+    "pdf_page": 397,
+    "scope_en": "Division of a holomorphic germ gives a unique holomorphic quotient and a unique remainder of degree below the specified order.",
+    "scope_ja": "正則関数の芽を、正則な商と指定次数未満の一意な余りに分解する。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.theorem_1_28",
+      "ANNS.ChapterIII.Weierstrass.division_unique"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(132)": {
+    "en": "Weierstrass preparation",
+    "ja": "Weierstraß 準備定理の分解",
+    "printed_page": 380,
+    "pdf_page": 398,
+    "scope_en": "The factorization into a unit and a Weierstrass polynomial of the prescribed degree is unique.",
+    "scope_ja": "単元と指定次数の Weierstraß 多項式の積としての一意分解。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.theorem_1_29",
+      "ANNS.ChapterIII.Weierstrass.preparation_unique"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(133)": {
+    "en": "Quotients of polynomial rings and of rings of holomorphic germs",
+    "ja": "多項式の商環と正則関数の芽の商環",
+    "printed_page": 382,
+    "pdf_page": 400,
+    "scope_en": "The algebra isomorphism over the coefficient ring is computed on residue classes.",
+    "scope_ja": "係数環上の代数同型と剰余類での値。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra_mk"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(134)": {
+    "en": "A free basis for the quotient by a Weierstrass polynomial",
+    "ja": "Weierstraß 多項式による商の自由基底",
+    "printed_page": 382,
+    "pdf_page": 400,
+    "scope_en": "The coefficients of the remainder give a module isomorphism and a basis of consecutive powers.",
+    "scope_ja": "余りの係数による加群同型と冪基底。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_apply",
+      "ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm",
+      "ANNS.ChapterIII.Weierstrass.powerBasis"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.1.(135)": {
+    "en": "Generation of a relation sheaf at all stalks of one neighborhood",
+    "ja": "同じ近傍のすべての茎での関係層の生成",
+    "printed_page": 385,
+    "pdf_page": 403,
+    "scope_en": "Generation at every stalk is equivalent to an epimorphism of sheaves of modules. The lifting property for sections is local.",
+    "scope_ja": "各茎での生成を加群層のエピ射と同定する。切断の持ち上げは局所的。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.remark_1_37",
+      "ANNS.ChapterIII.Coherence.spans_iff_epi",
+      "ANNS.ChapterIII.Coherence.spans_iff_local_lifts"
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.P363": {
     "en": "Locally uniform limits, identity and maximum principles, Liouville and Montel",
@@ -226,7 +347,9 @@
       "ANNS.ChapterIII.Polydisc.maximum",
       "ANNS.ChapterIII.Polydisc.liouville"
     ],
-    "scope_en": "For a sequence of holomorphic functions uniformly bounded on each compact subset, one subsequence gives locally uniform convergence of the derivatives for every multi-index. A local maximum means a maximum on a neighborhood."
+    "scope_en": "For a sequence of holomorphic functions uniformly bounded on each compact subset, one subsequence gives locally uniform convergence of the derivatives for every multi-index. A local maximum means a maximum on a neighborhood.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.P365": {
     "en": "The Fréchet algebra of holomorphic functions and the kernel of ∂̄",
@@ -262,7 +385,9 @@
       "ANNS.ChapterIII.Holomorphic.montel_bounded",
       "ANNS.ChapterIII.Holomorphic.subsequence"
     ],
-    "scope_en": "The compact-open topology is described by countably many supremum seminorms. The space is complete and every closed bounded subset is compact. Expressing smooth (0,1)-forms by their coefficients identifies the kernel of ∂̄ with the ring of sections of the structure sheaf, including agreement of the topologies."
+    "scope_en": "The compact-open topology is described by countably many supremum seminorms. The space is complete and every closed bounded subset is compact. Expressing smooth (0,1)-forms by their coefficients identifies the kernel of ∂̄ with the ring of sections of the structure sheaf, including agreement of the topologies.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.P369": {
     "en": "Holomorphic inverse and implicit function theorems",
@@ -282,7 +407,9 @@
       "ANNS.ChapterIII.Implicit.block_bijective",
       "ANNS.ChapterIII.Implicit.block_inverse"
     ],
-    "scope_en": "The holomorphic inverse is defined on open neighborhoods. In a product neighborhood the implicit function describes the entire zero set and is unique there. Both constructions allow dimension zero."
+    "scope_en": "The holomorphic inverse is defined on open neighborhoods. In a product neighborhood the implicit function describes the entire zero set and is unique there. Both constructions allow dimension zero.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.P371": {
     "en": "Biholomorphisms, dimension, function algebras and vector fields",
@@ -310,7 +437,9 @@
       "ANNS.ChapterIII.Biholomorphic.pushed_analytic",
       "ANNS.ChapterIII.Biholomorphic.pushed_inverse"
     ],
-    "scope_en": "An isomorphism of tangent spaces gives equality of dimensions for biholomorphic nonempty open sets. The results include the inverse matrix, the induced isomorphism of Fréchet algebras of holomorphic functions, and pushforward of holomorphic vector fields with its inverse."
+    "scope_en": "An isomorphism of tangent spaces gives equality of dimensions for biholomorphic nonempty open sets. The results include the inverse matrix, the induced isomorphism of Fréchet algebras of holomorphic functions, and pushforward of holomorphic vector fields with its inverse.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.1.P373": {
     "en": "Pullback of currents and invariance of semipositivity",
@@ -361,7 +490,9 @@
       "ANNS.ChapterIII.Bidegree.nonnegativeTests_iff",
       "ANNS.ChapterIII.Bidegree.form_positivity_iff"
     ],
-    "scope_en": "Pulling back test forms by the inverse map defines the pullback of currents with coefficients in the strong dual of test functions. Both directions of the semipositivity criterion use the variable test matrices and locally finite positive measures of III.1.5."
+    "scope_en": "Pulling back test forms by the inverse map defines the pullback of currents with coefficients in the strong dual of test functions. Both directions of the semipositivity criterion use the variable test matrices and locally finite positive measures of III.1.5.",
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(138)": {
     "en": "Local models and holomorphic charts",
@@ -397,7 +528,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Atlas.change_id",
       "ANNS.ChapterIII.ComplexGeometry.Atlas.change",
       "ANNS.ChapterIII.ComplexGeometry.Atlas.coord_analytic"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(139)": {
     "en": "Complexification of the real tangent space and the holomorphic tangent bundle",
@@ -440,7 +573,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Tangent.forward",
       "ANNS.ChapterIII.ComplexGeometry.Tangent.backward",
       "ANNS.ChapterIII.ComplexGeometry.Tangent.vector_field_iff"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(140)": {
     "en": "The fundamental form on tangent vectors and the volume formula",
@@ -462,7 +597,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.realPair",
       "ANNS.ChapterIII.ComplexGeometry.Fundamental.PositiveForm.evaluate",
       "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.realPair_eq"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(141)": {
     "en": "Coordinate subspaces and the induced atlas",
@@ -488,7 +625,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Slice.Frame.coord_inclusion",
       "ANNS.ChapterIII.ComplexGeometry.Slice.Frame.inclusion",
       "ANNS.ChapterIII.ComplexGeometry.Slice.Frame.transition"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(142)": {
     "en": "Changes of local trivialization and holomorphic matrices",
@@ -503,7 +642,9 @@
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.matrix_iff",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.transition_apply",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.regular_cocycle"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(143)": {
     "en": "The fiber as a quotient of the stalk of sections",
@@ -519,7 +660,9 @@
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.vanish_iff",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_map",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.formula_143_linear"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(144)": {
     "en": "Local coordinates on the blow-up and the blow-down map",
@@ -553,7 +696,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Tautological.hypersurface",
       "ANNS.ChapterIII.ComplexGeometry.Tautological.dimension",
       "ANNS.ChapterIII.ComplexGeometry.Tautological.exceptionalIso"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(145)": {
     "en": "The Dolbeault operator in a holomorphic frame and restriction",
@@ -646,7 +791,9 @@
       "ANNS.ChapterIII.Bidegree.WithFrame.smooth_coordinate",
       "ANNS.ChapterIII.Bidegree.WithFrame.realize_local",
       "ANNS.ChapterIII.Bidegree.WithFrame.evaluate_type"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(146)": {
     "en": "The square of a connection and the global endomorphism-valued curvature form",
@@ -690,7 +837,9 @@
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge.explicit",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.Gauge.operate",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.gauge_of_sections"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(147)": {
     "en": "The Chern connection matrix and ∂ₕ in a holomorphic frame",
@@ -728,7 +877,9 @@
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.component_basis",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.subtract_anti",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.prescribed_iff"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(148)": {
     "en": "Type (1,1) of the Chern curvature and its Hermitian property on real vectors",
@@ -791,7 +942,9 @@
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_change",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.velocity_self",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.atFiber_overlap"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(149)": {
     "en": "Local weights, the connection and normalized curvature of a line bundle",
@@ -838,7 +991,9 @@
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq_pos",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.pair_line",
       "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.coeff_ne"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(150)": {
     "en": "Changing the metric and a global real primitive for the difference in curvature",
@@ -861,7 +1016,9 @@
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.chernScale_conj",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.normalized_real",
       "ANNS.ChapterIII.Bidegree.WithFrame.Connection.dc_total"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(151)": {
     "en": "Length of the coordinate frame and the complex Hessian",
@@ -894,7 +1051,9 @@
       "ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.real_metric",
       "ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.fundamental",
       "ANNS.ChapterIII.ComplexGeometry.Tangent.RadialCover.curvatureAt"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(152)": {
     "en": "Fubini–Study curvature, potential and area on the projective line",
@@ -982,7 +1141,9 @@
       "ANNS.ChapterIII.FubiniStudy.scale",
       "ANNS.ChapterIII.FubiniStudy.scale_pos",
       "ANNS.ChapterIII.FubiniStudy.fs_coeff"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   },
   "III.2.(153)": {
     "en": "Sign and normalization of the Poincaré metric on the unit disc",
@@ -997,6 +1158,188 @@
       "ANNS.ChapterIII.FubiniStudy.poincare_coeff",
       "ANNS.ChapterIII.FubiniStudy.flat",
       "ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_iii"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(154)": {
+    "en": "Common zeros of finitely many holomorphic functions",
+    "ja": "有限個の正則関数の共通零点",
+    "printed_page": 415,
+    "pdf_page": 433,
+    "scope_en": "The equality of sets is expressed pointwise and compared with the zero set of the ideal generated by the sections.",
+    "scope_ja": "集合の等式と、各点での零点条件。方程式を開集合の上の加群の切断とみなし、生成イデアルの零点とも照合する。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.formula_154",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.zeros",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.zeros_iff",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.generators_vanish",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.equations_zero_iff"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(155)": {
+    "en": "Sections vanishing on an analytic subset",
+    "ja": "解析的部分集合上で消える切断",
+    "printed_page": 415,
+    "pdf_page": 433,
+    "scope_en": "The membership tests for sections and germs identify the analytic subset with the support of the subspace defined by its vanishing ideal.",
+    "scope_ja": "切断と芽の所属判定、解析的集合とその消滅イデアルによる台の一致。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.formula_155",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.germ_vanish_iff",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.principal",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_atPoint",
+      "ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_support"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(156)": {
+    "en": "Support of a cokernel and the inverse image of the quotient sheaf",
+    "ja": "加群の余核の台と商層の逆像",
+    "printed_page": 416,
+    "pdf_page": 434,
+    "scope_en": "The quotient presheaf has sections 𝒪(U)/I(U). Its sheafification is compared with the direct image, and the inverse image isomorphism is compatible with projection under adjunction. The ideal need not be radical.",
+    "scope_ja": "商前層は各開集合で 𝒪(U)/I(U) と同型。層化と直像の比較、逆像の同型、随伴の下での射影との両立を検証。根基性を仮定しない。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.formula_156",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.support_eq",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotient_sections",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotientIso",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotientIso_project",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso_adjoint",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso_project",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient_mk",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.maximalIdeal",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.comap_maximalIdeal",
+      "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.residueField"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(157)": {
+    "en": "The vanishing ideal of a zero set germ",
+    "ja": "零点集合の芽の消滅イデアル",
+    "printed_page": 421,
+    "pdf_page": 439,
+    "scope_en": "In any complex space the germ of the zero set of an ideal in a local ring recovers the radical of that ideal. The description includes presentations by finitely many sections.",
+    "scope_ja": "任意の複素空間上で局所環のイデアルの根基を零点集合の芽から復元する。有限個の切断による表示も含む。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.zeroGerm_eq",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.formula_157"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(158)": {
+    "en": "Local dimension at a point of a complex space",
+    "ja": "複素空間の各点での局所次元",
+    "printed_page": 422,
+    "pdf_page": 440,
+    "scope_en": "The Krull dimension of the local ring defines local dimension. The dimension of the space is the supremum over its points.",
+    "scope_ja": "局所環の Krull 次元と全空間の上限。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_158",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.localDim",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.dim"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(159)": {
+    "en": "Dimension via reduction and minimal primes",
+    "ja": "被約化と極小素イデアルによる次元公式",
+    "printed_page": 423,
+    "pdf_page": 441,
+    "scope_en": "The dimension of a nonzero Noetherian ring equals the dimension of its reduction and the maximum of the dimensions of its quotients by minimal primes.",
+    "scope_ja": "非自明な Noether 環の次元は被約化の次元に等しく、極小素イデアルで割った次元の最大値となる。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_159",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.by_minimal_primes"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(160)": {
+    "en": "Linear coordinates and a finite local projection",
+    "ja": "座標の選択と局所有限射影",
+    "printed_page": 424,
+    "pdf_page": 442,
+    "scope_en": "After a linear change of coordinates and shrinking the domain, the projection is proper with finite fibers.",
+    "scope_ja": "線形座標を選ぶ段階と、領域を縮小したあとの固有性・有限性。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Parametrization.formula_160",
+      "ANNS.ChapterIII.Parametrization.project",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43",
+      "ANNS.ChapterIII.Parametrization.proper_projection",
+      "ANNS.ChapterIII.Parametrization.finite_fibre"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(161)": {
+    "en": "An upper bound on local dimension near a point",
+    "ja": "局所次元の近傍での上界",
+    "printed_page": 428,
+    "pdf_page": 446,
+    "scope_en": "Local dimension at the center bounds the dimensions at all points of a sufficiently small neighborhood.",
+    "scope_ja": "任意の点について、近傍での各点の局所次元をその点での局所次元で抑える。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_161",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_semicontinuous"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(162)": {
+    "en": "Codimension at a point of a complex space",
+    "ja": "複素空間の点での余次元",
+    "printed_page": 429,
+    "pdf_page": 447,
+    "scope_en": "The local codimension of an analytic subset is the ambient local dimension minus the local dimension of the subset.",
+    "scope_ja": "解析的部分集合の各点での余次元と局所次元の差。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.formula_162",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.atPoint"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(163)": {
+    "en": "Jacobian rank criterion for nonsingularity",
+    "ja": "非特異性を判定するヤコビ行列の階数",
+    "printed_page": 429,
+    "pdf_page": 447,
+    "scope_en": "The differentials of local generators of the defining ideal give the rank test for nonsingularity.",
+    "scope_ja": "イデアルを生成する局所方程式の微分から非特異性を判定する。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.formula_163",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.component_criterion"
+    ],
+    "status": "proved",
+    "external_inputs": []
+  },
+  "III.2.(164)": {
+    "en": "Gradient bound for the change in a real analytic function",
+    "ja": "実解析的関数の微分と関数値の差",
+    "printed_page": 432,
+    "pdf_page": 450,
+    "scope_en": "Assume PrincipalResolution, the local principal case of III.2.71. The bound holds in Euclidean spaces and in finite-dimensional real normed spaces. The real line and noncritical points admit independent proofs.",
+    "scope_ja": "III.2.71 の主イデアルの局所形を仮定。ユークリッド空間と一般の有限次元実ノルム空間での評価、実直線・非臨界点の無条件の形。",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Gradient.formula_164",
+      "ANNS.ChapterIII.Gradient.theorem_2_57",
+      "ANNS.ChapterIII.Gradient.real_line",
+      "ANNS.ChapterIII.Gradient.noncritical"
+    ],
+    "status": "conditional",
+    "external_inputs": [
+      "local-principal-resolution"
     ]
   },
   "III.2.(395)": {
@@ -1022,6 +1365,8 @@
       "ANNS.ChapterIII.FubiniStudy.fs_posDef",
       "ANNS.ChapterIII.FubiniStudy.fs_pos",
       "ANNS.ChapterIII.FubiniStudy.fs_positive"
-    ]
+    ],
+    "status": "proved",
+    "external_inputs": []
   }
 }

@@ -5,10 +5,11 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-Lean checked the proofs for 61 entries. The other 10 record definitions or conventions.
+Lean checked the proofs for 87 entries. 2 further proofs require explicit external inputs. The other 24 record definitions or conventions.
 Check the match with the original statement separately.
 
-The table covers III.1.1–45 in §1 and III.2.1–26 in §§2.1–2.3. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+The table covers III.1.1–45 and III.2.1–64, 67, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.56 starts with a given triangulation.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
 
@@ -92,3 +93,45 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.24](THEOREM_INDEX.md#iii-2-24) | When is curvature a constant multiple of the fundamental form? | 414 | — | [`ANNS.ChapterIII.FubiniStudy.remark_2_24`](../ANNS/ChapterIII/ThreeCoefficients.lean#L65) |
 | [III.2.25](THEOREM_INDEX.md#iii-2-25) | Degrees and signs for the tangent and tautological bundles on the projective line | 415 | — | [`ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25`](../ANNS/ChapterIII/DegreeSummary.lean#L46) |
 | [III.2.26](THEOREM_INDEX.md#iii-2-26) | The Fubini–Study metric on the quotient line and positivity of its curvature | 415 | 900 | [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26`](../ANNS/ChapterIII/FubiniStudyMetric.lean#L58) |
+| [III.2.27](THEOREM_INDEX.md#iii-2-27) | Definition · Analytic subsets and stalks of their vanishing ideals | 415 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_27`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L40) |
+| [III.2.28](THEOREM_INDEX.md#iii-2-28) | Definition · Closed analytic subspaces and their structure sheaves | 416 | — | [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.definition_2_28`](../ANNS/ChapterIII/ClosedSubspace.lean#L49) |
+| [III.2.29](THEOREM_INDEX.md#iii-2-29) | Definition · Complex spaces, singularities and reducedness | 416 | — | [`ANNS.ChapterIII.ComplexGeometry.definition_2_29`](../ANNS/ChapterIII/ComplexSpace.lean#L44) |
+| [III.2.30](THEOREM_INDEX.md#iii-2-30) | Local compactness of the analytic topology | 417 | — | [`ANNS.ChapterIII.ComplexGeometry.remark_2_30`](../ANNS/ChapterIII/ComplexLocalCompact.lean#L38) |
+| [III.2.31](THEOREM_INDEX.md#iii-2-31) | Manifolds, simple and double points, and two intersecting lines | 417 | — | [`ANNS.ChapterIII.ComplexGeometry.example_2_31_i`](../ANNS/ChapterIII/ComplexModels.lean#L26) |
+| [III.2.32](THEOREM_INDEX.md#iii-2-32) | Two closed sets that are not analytic | 418 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.example_2_32`](../ANNS/ChapterIII/NonanalyticExamples.lean#L60) |
+| [III.2.33](THEOREM_INDEX.md#iii-2-33) | Definition · Holomorphic maps of complex spaces and induced maps on quotients | 418 | — | [`ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_33`](../ANNS/ChapterIII/ComplexSpaceMaps.lean#L38) |
+| [III.2.34](THEOREM_INDEX.md#iii-2-34) | Local ambient lifts of morphisms of quotients | 419 | 900 | [`ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.mini_exercise_2_34`](../ANNS/ChapterIII/AmbientRealization.lean#L66) |
+| [III.2.35](THEOREM_INDEX.md#iii-2-35) | Definition · The category of complex spaces and endomorphisms of the double point | 419 | — | [`ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_35`](../ANNS/ChapterIII/ComplexSpaceMaps.lean#L41) |
+| [III.2.36](THEOREM_INDEX.md#iii-2-36) | Coherence of the structure sheaf and closed complex subspaces | 419 | — | [`ANNS.ChapterIII.ComplexGeometry.proposition_2_36`](../ANNS/ChapterIII/ClosedComplexSpace.lean#L54) |
+| [III.2.37](THEOREM_INDEX.md#iii-2-37) | Rückert’s Nullstellensatz and radicals of ideal sheaves | 420 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37`](../ANNS/ChapterIII/AnalyticSetGerms.lean#L68) |
+| [III.2.38](THEOREM_INDEX.md#iii-2-38) | Definition · Reduction and the canonical reduced structure on an analytic subset | 421 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.definition_2_38`](../ANNS/ChapterIII/ReductionSpace.lean#L66) |
+| [III.2.39](THEOREM_INDEX.md#iii-2-39) | Definition · Irreducibility and the finite decomposition into local branches | 422 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.definition_2_39`](../ANNS/ChapterIII/IrreducibleSpace.lean#L67) |
+| [III.2.40](THEOREM_INDEX.md#iii-2-40) | Definition · Local and global dimension and isolated common zeros | 422 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.definition_2_40`](../ANNS/ChapterIII/SpaceDimension.lean#L92) |
+| [III.2.41](THEOREM_INDEX.md#iii-2-41) | Pure dimension and a connected space of mixed dimension | 423 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.remark_2_41`](../ANNS/ChapterIII/PureDimension.lean#L56) |
+| [III.2.42](THEOREM_INDEX.md#iii-2-42) | Branched coverings and the projection of a parabola | 424 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.example_2_42`](../ANNS/ChapterIII/ParabolaProjection.lean#L60) |
+| [III.2.43](THEOREM_INDEX.md#iii-2-43) | The local parametrization theorem | 424 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43`](../ANNS/ChapterIII/DomainParametrization.lean#L41) |
+| [III.2.44](THEOREM_INDEX.md#iii-2-44) | Local connectedness and density of the regular part | 425 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.corollary_2_44`](../ANNS/ChapterIII/ConnectedRegularLocus.lean#L59) |
+| [III.2.45](THEOREM_INDEX.md#iii-2-45) | Global irreducible components and connected components of the regular locus | 426 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.theorem_2_45`](../ANNS/ChapterIII/IrreducibleComponents.lean#L65) |
+| [III.2.46](THEOREM_INDEX.md#iii-2-46) | Pure dimension of irreducible spaces and the branch criterion | 426 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_46`](../ANNS/ChapterIII/PureByBranches.lean#L67) |
+| [III.2.47](THEOREM_INDEX.md#iii-2-47) | An irreducible nodal cubic with two local branches | 427 | — | [`ANNS.ChapterIII.ComplexGeometry.NodalCubic.example_2_47`](../ANNS/ChapterIII/CubicExample.lean#L42) |
+| [III.2.48](THEOREM_INDEX.md#iii-2-48) | Upper semicontinuity of local dimension | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_48`](../ANNS/ChapterIII/UpperLocalDimension.lean#L83) |
+| [III.2.49](THEOREM_INDEX.md#iii-2-49) | The double line, crossing axes and a plane meeting a transverse line | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.example_2_49`](../ANNS/ChapterIII/DimensionIllustrations.lean#L52) |
+| [III.2.50](THEOREM_INDEX.md#iii-2-50) | Complex curves, complex surfaces and Riemann surfaces | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_50`](../ANNS/ChapterIII/CurvesAndSurfaces.lean#L55) |
+| [III.2.51](THEOREM_INDEX.md#iii-2-51) | Definition · Codimension, pure codimension and complex hypersurfaces | 429 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.definition_2_51`](../ANNS/ChapterIII/Hypersurfaces.lean#L46) |
+| [III.2.52](THEOREM_INDEX.md#iii-2-52) | Analyticity of the singular locus and the Jacobian rank criterion | 429 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_52`](../ANNS/ChapterIII/SingularLocus.lean#L71) |
+| [III.2.53](THEOREM_INDEX.md#iii-2-53) | Nonsingularity of the Fermat cubic | 430 | — | [`ANNS.ChapterIII.ComplexGeometry.Fermat.example_2_53`](../ANNS/ChapterIII/FermatCubic.lean#L50) |
+| [III.2.54](THEOREM_INDEX.md#iii-2-54) | Dimension under a finite holomorphic map | 430 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.lemma_2_54`](../ANNS/ChapterIII/FiniteMapDimension.lean#L68) |
+| [III.2.55](THEOREM_INDEX.md#iii-2-55) | Conditional · Real analytic triangulation compatible with analytic subsets | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55`](../ANNS/ChapterIII/AnalyticTriangulation.lean#L67) |
+| [III.2.56](THEOREM_INDEX.md#iii-2-56) | Strong deformation retractions and integral homology from a given triangulation | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_56`](../ANNS/ChapterIII/AnalyticNeighborhood.lean#L43) |
+| [III.2.57](THEOREM_INDEX.md#iii-2-57) | Conditional · The Łojasiewicz gradient inequality | 432 | — | [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59) |
+| [III.2.58](THEOREM_INDEX.md#iii-2-58) | Holomorphic vector bundles and locally free sheaves on reduced complex spaces | 432 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58`](../ANNS/ChapterIII/SpaceBundleClasses.lean#L68) |
+| [III.2.59](THEOREM_INDEX.md#iii-2-59) | Definition · Weil divisors, support, effectivity and restriction to open sets | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.definition_2_59`](../ANNS/ChapterIII/WeilDivisor.lean#L68) |
+| [III.2.60](THEOREM_INDEX.md#iii-2-60) | Local equations of hypersurfaces and prime factors of branches | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.proposition_2_60`](../ANNS/ChapterIII/HypersurfaceEquation.lean#L56) |
+| [III.2.61](THEOREM_INDEX.md#iii-2-61) | Definition · Order at a point, powers of the maximal ideal and total Taylor degree | 434 | — | [`ANNS.ChapterIII.VanishingOrder.definition_2_61`](../ANNS/ChapterIII/PointMultiplicity.lean#L40) |
+| [III.2.62](THEOREM_INDEX.md#iii-2-62) | Definition · Order along an irreducible hypersurface and transverse multiplicity | 435 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62`](../ANNS/ChapterIII/HypersurfaceOrder.lean#L54) |
+| [III.2.63](THEOREM_INDEX.md#iii-2-63) | Local square integrability with logarithmic weights on polydiscs and balls | 435 | 901 | [`ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i`](../ANNS/ChapterIII/WeightedPolydisc.lean#L58) |
+| [III.2.64](THEOREM_INDEX.md#iii-2-64) | Definition · Meromorphic functions, divisors of zeros, principal divisors and poles | 436 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64`](../ANNS/ChapterIII/PrincipalQuotient.lean#L57) |
+| [III.2.67](THEOREM_INDEX.md#iii-2-67) | Definition · Cartier divisors, local equations and comparison with Weil divisors | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67`](../ANNS/ChapterIII/CartierGluing.lean#L64) |
+| [III.2.163](THEOREM_INDEX.md#iii-2-163) | Oka’s second coherence theorem on complex spaces | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
+| [III.2.164](THEOREM_INDEX.md#iii-2-164) | The quotient of ambient ideals and the inverse image sheaf | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
+| [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert’s direct image theorem for proper holomorphic maps | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

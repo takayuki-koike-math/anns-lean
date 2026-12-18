@@ -8,8 +8,9 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-§1 の III.1.1–45 と §2.1–2.3 の III.2.1–26 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
-[式 (120)–(128)、(138)–(153)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
+III.1.1–45 と III.2.1–64、67、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
+「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。
+[式 (120)–(135)、(138)–(164)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
 ## §1
 
@@ -91,3 +92,45 @@
 | [III.2.24](THEOREM_INDEX.md#iii-2-24) | 曲率と基本形式が定数倍になる場合とならない場合 | 414 | — | [`ANNS.ChapterIII.FubiniStudy.remark_2_24`](../ANNS/ChapterIII/ThreeCoefficients.lean#L65) |
 | [III.2.25](THEOREM_INDEX.md#iii-2-25) | 射影直線の接束・普遍直線束の符号と整数次数 | 415 | — | [`ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25`](../ANNS/ChapterIII/DegreeSummary.lean#L46) |
 | [III.2.26](THEOREM_INDEX.md#iii-2-26) | 商直線の Fubini–Study 計量と曲率の正値性 | 415 | 900 | [`ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26`](../ANNS/ChapterIII/FubiniStudyMetric.lean#L58) |
+| [III.2.27](THEOREM_INDEX.md#iii-2-27) | 定義　解析的部分集合と消滅イデアルの茎 | 415 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_27`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L40) |
+| [III.2.28](THEOREM_INDEX.md#iii-2-28) | 定義　閉解析的部分空間の台・構造層・包含射 | 416 | — | [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.definition_2_28`](../ANNS/ChapterIII/ClosedSubspace.lean#L49) |
+| [III.2.29](THEOREM_INDEX.md#iii-2-29) | 定義　複素空間・特異点・被約性 | 416 | — | [`ANNS.ChapterIII.ComplexGeometry.definition_2_29`](../ANNS/ChapterIII/ComplexSpace.lean#L44) |
+| [III.2.30](THEOREM_INDEX.md#iii-2-30) | 解析的な位相の局所コンパクト性 | 417 | — | [`ANNS.ChapterIII.ComplexGeometry.remark_2_30`](../ANNS/ChapterIII/ComplexLocalCompact.lean#L38) |
+| [III.2.31](THEOREM_INDEX.md#iii-2-31) | 複素多様体・一点と二重点・二直線の交差 | 417 | — | [`ANNS.ChapterIII.ComplexGeometry.example_2_31_i`](../ANNS/ChapterIII/ComplexModels.lean#L26) |
+| [III.2.32](THEOREM_INDEX.md#iii-2-32) | 解析的でない二つの閉集合 | 418 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.example_2_32`](../ANNS/ChapterIII/NonanalyticExamples.lean#L60) |
+| [III.2.33](THEOREM_INDEX.md#iii-2-33) | 定義　複素空間の正則写像と商上に誘導される射 | 418 | — | [`ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_33`](../ANNS/ChapterIII/ComplexSpaceMaps.lean#L38) |
+| [III.2.34](THEOREM_INDEX.md#iii-2-34) | 商の射の局所持ち上げと全正則関数芽での等式 | 419 | 900 | [`ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.mini_exercise_2_34`](../ANNS/ChapterIII/AmbientRealization.lean#L66) |
+| [III.2.35](THEOREM_INDEX.md#iii-2-35) | 定義　複素空間の圏と二重点の自己射 | 419 | — | [`ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_35`](../ANNS/ChapterIII/ComplexSpaceMaps.lean#L41) |
+| [III.2.36](THEOREM_INDEX.md#iii-2-36) | 構造層の連接性と閉複素部分空間 | 419 | — | [`ANNS.ChapterIII.ComplexGeometry.proposition_2_36`](../ANNS/ChapterIII/ClosedComplexSpace.lean#L54) |
+| [III.2.37](THEOREM_INDEX.md#iii-2-37) | リュッケルトの零点定理とイデアル層の根基 | 420 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37`](../ANNS/ChapterIII/AnalyticSetGerms.lean#L68) |
+| [III.2.38](THEOREM_INDEX.md#iii-2-38) | 定義　被約化と解析的部分集合の標準構造 | 421 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.definition_2_38`](../ANNS/ChapterIII/ReductionSpace.lean#L66) |
+| [III.2.39](THEOREM_INDEX.md#iii-2-39) | 定義　既約性と局所分枝の有限分解 | 422 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.definition_2_39`](../ANNS/ChapterIII/IrreducibleSpace.lean#L67) |
+| [III.2.40](THEOREM_INDEX.md#iii-2-40) | 定義　局所次元・大域次元と孤立した共通零点 | 422 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.definition_2_40`](../ANNS/ChapterIII/SpaceDimension.lean#L92) |
+| [III.2.41](THEOREM_INDEX.md#iii-2-41) | 純次元と連結な非純次元の例 | 423 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.remark_2_41`](../ANNS/ChapterIII/PureDimension.lean#L56) |
+| [III.2.42](THEOREM_INDEX.md#iii-2-42) | 分岐被覆と放物線の射影 | 424 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.example_2_42`](../ANNS/ChapterIII/ParabolaProjection.lean#L60) |
+| [III.2.43](THEOREM_INDEX.md#iii-2-43) | 局所パラメータ表示定理 | 424 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43`](../ANNS/ChapterIII/DomainParametrization.lean#L41) |
+| [III.2.44](THEOREM_INDEX.md#iii-2-44) | 正則部分の局所連結性と稠密性 | 425 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.corollary_2_44`](../ANNS/ChapterIII/ConnectedRegularLocus.lean#L59) |
+| [III.2.45](THEOREM_INDEX.md#iii-2-45) | 大域既約成分と正則部分の連結成分 | 426 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.theorem_2_45`](../ANNS/ChapterIII/IrreducibleComponents.lean#L65) |
+| [III.2.46](THEOREM_INDEX.md#iii-2-46) | 既約空間の純次元性と局所枝による判定 | 426 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_46`](../ANNS/ChapterIII/PureByBranches.lean#L67) |
+| [III.2.47](THEOREM_INDEX.md#iii-2-47) | 節点三次曲線の大域既約性と二つの局所枝 | 427 | — | [`ANNS.ChapterIII.ComplexGeometry.NodalCubic.example_2_47`](../ANNS/ChapterIII/CubicExample.lean#L42) |
+| [III.2.48](THEOREM_INDEX.md#iii-2-48) | 局所次元の上半連続性 | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_48`](../ANNS/ChapterIII/UpperLocalDimension.lean#L83) |
+| [III.2.49](THEOREM_INDEX.md#iii-2-49) | 二重直線、座標軸の交差、平面と横断直線の和 | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.example_2_49`](../ANNS/ChapterIII/DimensionIllustrations.lean#L52) |
+| [III.2.50](THEOREM_INDEX.md#iii-2-50) | 複素曲線・複素曲面と Riemann 面 | 428 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_50`](../ANNS/ChapterIII/CurvesAndSurfaces.lean#L55) |
+| [III.2.51](THEOREM_INDEX.md#iii-2-51) | 定義　余次元・純余次元と複素超曲面 | 429 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.definition_2_51`](../ANNS/ChapterIII/Hypersurfaces.lean#L46) |
+| [III.2.52](THEOREM_INDEX.md#iii-2-52) | 特異点集合の解析性とヤコビ行列の階数 | 429 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_52`](../ANNS/ChapterIII/SingularLocus.lean#L71) |
+| [III.2.53](THEOREM_INDEX.md#iii-2-53) | フェルマー三次曲線の非特異性 | 430 | — | [`ANNS.ChapterIII.ComplexGeometry.Fermat.example_2_53`](../ANNS/ChapterIII/FermatCubic.lean#L50) |
+| [III.2.54](THEOREM_INDEX.md#iii-2-54) | 有限正則写像の次元比較 | 430 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.lemma_2_54`](../ANNS/ChapterIII/FiniteMapDimension.lean#L68) |
+| [III.2.55](THEOREM_INDEX.md#iii-2-55) | 仮定付き　実解析的な三角形分割と解析的部分集合の同時細分 | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55`](../ANNS/ChapterIII/AnalyticTriangulation.lean#L67) |
+| [III.2.56](THEOREM_INDEX.md#iii-2-56) | 三角形分割からの近傍の強変形収縮と整係数ホモロジー | 431 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_56`](../ANNS/ChapterIII/AnalyticNeighborhood.lean#L43) |
+| [III.2.57](THEOREM_INDEX.md#iii-2-57) | 仮定付き　Łojasiewicz の勾配不等式 | 432 | — | [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59) |
+| [III.2.58](THEOREM_INDEX.md#iii-2-58) | 被約複素空間上の正則ベクトル束と局所自由層 | 432 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58`](../ANNS/ChapterIII/SpaceBundleClasses.lean#L68) |
+| [III.2.59](THEOREM_INDEX.md#iii-2-59) | 定義　Weil 因子、台、有効性と開集合への制限 | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.definition_2_59`](../ANNS/ChapterIII/WeilDivisor.lean#L68) |
+| [III.2.60](THEOREM_INDEX.md#iii-2-60) | 複素超曲面の局所方程式と局所枝の素因数分解 | 433 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.proposition_2_60`](../ANNS/ChapterIII/HypersurfaceEquation.lean#L56) |
+| [III.2.61](THEOREM_INDEX.md#iii-2-61) | 定義　点での消滅次数、極大イデアルの冪、Taylor 係数の最小全次数 | 434 | — | [`ANNS.ChapterIII.VanishingOrder.definition_2_61`](../ANNS/ChapterIII/PointMultiplicity.lean#L40) |
+| [III.2.62](THEOREM_INDEX.md#iii-2-62) | 定義　既約超曲面に沿う次数、各局所枝の重複度と横断変数の指数 | 435 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62`](../ANNS/ChapterIII/HypersurfaceOrder.lean#L54) |
+| [III.2.63](THEOREM_INDEX.md#iii-2-63) | 対数型の重みを持つ多重円板・球での局所二乗可積分性 | 435 | 901 | [`ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i`](../ANNS/ChapterIII/WeightedPolydisc.lean#L58) |
+| [III.2.64](THEOREM_INDEX.md#iii-2-64) | 定義　有理型関数の層、零因子と主因子、極、開集合上の局所方程式 | 436 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64`](../ANNS/ChapterIII/PrincipalQuotient.lean#L57) |
+| [III.2.67](THEOREM_INDEX.md#iii-2-67) | 定義　Cartier 因子の局所方程式と商の層、複素多様体上の Weil 因子との群同型 | 438 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67`](../ANNS/ChapterIII/CartierGluing.lean#L64) |
+| [III.2.163](THEOREM_INDEX.md#iii-2-163) | 岡の第二連接定理を一般の複素空間に移す | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
+| [III.2.164](THEOREM_INDEX.md#iii-2-164) | 周囲のイデアルの商と逆像層の比較 | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
+| [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert の固有直像定理 | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |

@@ -19,7 +19,7 @@ def render():
     # Share module and source data between entries to keep the offline file small.
     modules, declarations = {}, {}
     for r in read("catalog"):
-        if r["status"] not in ("proved", "definition", "mathematics"):
+        if r["status"] not in ("proved", "definition", "mathematics", "conditional"):
             continue
         key = r["id"]
         by_name = {x["name"]: x for x in r["lean_locations"]}
@@ -40,8 +40,11 @@ def render():
                          ap=solution.get("printed_page"), loc=loc, preferred=len(selected)))
         if r.get("scope_ja"):
             rows[-1]["scopeJa"] = r["scope_ja"]
+        if r["external_inputs"]:
+            rows[-1]["externalInputs"] = r["external_inputs"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 441 and sum(r["preferred"] for r in rows) == 4339
+    assert len(rows) == 483 and sum(r["preferred"] for r in rows) == 4672
+    assert {r["id"] for r in rows if r["status"] == "conditional"} == {"III.2.55", "III.2.57"}
     index = dict(rows=rows, modules=list(modules), declarations=list(declarations))
     data = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (ROOT / "scripts/search_template.html").read_text(encoding="utf-8").replace("@ROWS@", data)
@@ -58,4 +61,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("Chapters I–III: 441 entries, 4,339 selected citations")
+    print("Chapters I–III: 483 entries, 4,672 selected citations")

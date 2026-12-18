@@ -18,3 +18,5 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.proposition_2_22
 #check ANNS.ChapterIII.ComplexGeometry.LineDegree.remark_2_25
 #check ANNS.ChapterIII.ComplexGeometry.ProjectiveMetric.QuotientLine.mini_2_26
+
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169

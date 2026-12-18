@@ -5219,5 +5219,422 @@
     "ANNS.ChapterIII.FubiniStudy.quotient_sq",
     "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.iCurvature_eq",
     "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.positive_of_cover"
+  ],
+  "III.2.27": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_27",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.closed_of_analytic",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.radical_stalk",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.strict",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.equations_coherent",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.equations_le",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_coherent",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.idealStalk_union"
+  ],
+  "III.2.28": [
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.definition_2_28",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.formula_156",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.universal",
+    "ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.closedIso",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.support_eqns",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.local_lifts",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.residueField"
+  ],
+  "III.2.29": [
+    "ANNS.ChapterIII.ComplexGeometry.definition_2_29",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexSpace",
+    "ANNS.ChapterIII.ComplexGeometry.SingularAt",
+    "ANNS.ChapterIII.ComplexGeometry.Reduced",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.reduced_iff",
+    "ANNS.ChapterIII.ComplexGeometry.manifold_iff_nonSingular",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.isComplexSpace",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_space"
+  ],
+  "III.2.30": [
+    "ANNS.ChapterIII.ComplexGeometry.remark_2_30",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.locallyCompact",
+    "ANNS.ChapterIII.ComplexGeometry.QuotientModeledAt.compact_chart",
+    "ANNS.ChapterIII.ComplexGeometry.underlyingHomeo",
+    "ANNS.ChapterIII.ComplexGeometry.CoherentAnalyticSheaf",
+    "ANNS.ChapterIII.ComplexGeometry.CoherentAnalyticIdeal"
+  ],
+  "III.2.31": [
+    "ANNS.ChapterIII.ComplexGeometry.example_2_31_i",
+    "ANNS.ChapterIII.ComplexGeometry.example_2_31_i_submanifold",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.example_2_31_ii",
+    "ANNS.ChapterIII.ComplexGeometry.Node.example_2_31_iii",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.infinitesimal_ne",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.polynomialStalk",
+    "ANNS.ChapterIII.ComplexGeometry.Node.intersection",
+    "ANNS.ChapterIII.ComplexGeometry.Node.reduced"
+  ],
+  "III.2.32": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.example_2_32",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.no_accumulation",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.not_analytic_at_boundary",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.no_closed_model",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.sequence",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.closed_disk",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.openDisc_manifold",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_preimage"
+  ],
+  "III.2.33": [
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_33",
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.HolomorphicMap",
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.Biholomorphism",
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.biholomorphic_iff",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induces_iff",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induced",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induced_comp",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.pulls_germs"
+  ],
+  "III.2.34": [
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.mini_exercise_2_34",
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.realizes_iff",
+    "ANNS.ChapterIII.ComplexGeometry.FiniteTaylor.hom_ext",
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.morphism_ext",
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.finite_taylor",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.common_lift",
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.extend",
+    "ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.inducesOn_iff"
+  ],
+  "III.2.35": [
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_35",
+    "ANNS.ChapterIII.ComplexGeometry.CpxSp.inclusion",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.example_2_35",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.scale_comp",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.endEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.stalk_action",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.scale_eps",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.same_base"
+  ],
+  "III.2.36": [
+    "ANNS.ChapterIII.ComplexGeometry.proposition_2_36",
+    "ANNS.ChapterIII.ComplexGeometry.proposition_2_36_i",
+    "ANNS.ChapterIII.ComplexGeometry.proposition_2_36_ii",
+    "ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.closed_space",
+    "ANNS.ChapterIII.ComplexGeometry.IsComplexSpace.coherent",
+    "ANNS.ChapterIII.ComplexGeometry.QuotientCoherence.coherent_iff",
+    "ANNS.ChapterIII.ComplexGeometry.QuotientCoherence.local_presentation",
+    "ANNS.ChapterIII.ComplexGeometry.IteratedQuotient.iso_comp"
+  ],
+  "III.2.37": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37_sheaf",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.formula_157",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nullstellensatz",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.local_power",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.unique_zero_germ",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.local_radical",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.independent"
+  ],
+  "III.2.38": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.definition_2_38",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.topology",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.localRing",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.canonical",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.universal",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.functor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.regular_open",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.nil_values"
+  ],
+  "III.2.39": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.definition_2_39",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.duality",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.irreducible_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.local_decomposition",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.uniqueness",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.domain_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.NodeBranches.exact_branches",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.finite_components"
+  ],
+  "III.2.40": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.definition_2_40",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_158",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_159",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.empty",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.smooth",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.component_max",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.least_equations",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.maximum"
+  ],
+  "III.2.41": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.remark_2_41",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Pure",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.manifold_component",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.reduction_pure",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.hypersurface",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.connected_example",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.not_pure",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.union"
+  ],
+  "III.2.42": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.example_2_42",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.projection_branched",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.ramifies",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.projection_connected",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.no_branch",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.FiniteMap",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Branched",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.ChartOver.sheetIso"
+  ],
+  "III.2.43": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43",
+    "ANNS.ChapterIII.Parametrization.theorem_2_43",
+    "ANNS.ChapterIII.Parametrization.stable_degree",
+    "ANNS.ChapterIII.Parametrization.central_singleton",
+    "ANNS.ChapterIII.Parametrization.Parametrized.unramified",
+    "ANNS.ChapterIII.Parametrization.Plane.plane_curve",
+    "ANNS.ChapterIII.Parametrization.formula_160",
+    "ANNS.ChapterIII.Parametrization.count_upper"
+  ],
+  "III.2.44": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.corollary_2_44",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.regular_avoiding",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.regular_neighbourhoods",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.regular_basis",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.on_quotient",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.regularPart_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.regular_sheet",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.closed_irreducible"
+  ],
+  "III.2.45": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.theorem_2_45",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.piece_properties",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.family_properties",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.maximal_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.on_compact",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.regularSet_dense",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.manifold_complement",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.analytic_closure"
+  ],
+  "III.2.46": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_46",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.pure_iff_components",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.irreducible_iff_connected",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.regular_constant",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.canonical_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.space_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.Irreducible.pure",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.Irreducible.constant"
+  ],
+  "III.2.47": [
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.example_2_47",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.parametrization",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.global_irreducible",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.tangent",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.two_branches",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.pure",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.fibre_node",
+    "ANNS.ChapterIII.ComplexGeometry.NodalCubic.singular_iff"
+  ],
+  "III.2.48": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_48",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.maximum_components",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_161",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_semicontinuous",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_closed",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.integer_closed",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.component_dim",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.dim_at_regular"
+  ],
+  "III.2.49": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.example_2_49",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.double_line",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.NodeBranches.crossing_dimension",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.reduction",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.w_ne",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.singular",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.components_vertex",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.max_eq"
+  ],
+  "III.2.50": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_50",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ComplexCurve",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ComplexSurface",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nonsingular_curve",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nonsingular_surface",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.double_curve",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.crossing_curve",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.cubic_curve"
+  ],
+  "III.2.51": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.definition_2_51",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.formula_162",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.PureCodim",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.Hypersurface",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.attained",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.pure_iff_branches",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.mixed_not_hypersurface",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.singular_hypersurface"
+  ],
+  "III.2.52": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_52",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.analytic",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.analytic_via_reduction",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.formula_163",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.component_criterion",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.decomposition",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.dense",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.tangent_criterion"
+  ],
+  "III.2.53": [
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.example_2_53",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.manifold",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.singular_empty",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.chart_iff",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.partial_derivative",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.independent",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.submanifold",
+    "ANNS.ChapterIII.ComplexGeometry.Fermat.dimension"
+  ],
+  "III.2.54": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.lemma_2_54",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.maximum",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.finite_local",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.stalk",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.finite_quotient",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.local_dimension",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.pointwise",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.dim_le"
+  ],
+  "III.2.55": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Triangulates",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ambient_triangulation",
+    "ANNS.ChapterIII.Triangulations.finite_selected",
+    "ANNS.ChapterIII.Triangulations.restricted",
+    "ANNS.ChapterIII.Triangulations.nested_carrier",
+    "ANNS.ChapterIII.Triangulations.compatible"
+  ],
+  "III.2.56": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_56",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Neighborhoods",
+    "ANNS.ChapterIII.FiniteHomology.triangulated",
+    "ANNS.ChapterIII.FiniteHomology.finite_cover",
+    "ANNS.ChapterIII.FiniteHomology.good",
+    "ANNS.ChapterIII.FiniteHomology.two_sets",
+    "ANNS.ChapterIII.FiniteHomology.union",
+    "ANNS.ChapterIII.FiniteHomology.FiniteGroups"
+  ],
+  "III.2.57": [
+    "ANNS.ChapterIII.Gradient.theorem_2_57",
+    "ANNS.ChapterIII.Gradient.formula_164",
+    "ANNS.ChapterIII.Gradient.PrincipalResolution",
+    "ANNS.ChapterIII.Gradient.noncritical",
+    "ANNS.ChapterIII.Gradient.small_dimension",
+    "ANNS.ChapterIII.Gradient.real_line",
+    "ANNS.ChapterIII.Gradient.holomorphic_squares",
+    "ANNS.ChapterIII.Gradient.low_dimension"
+  ],
+  "III.2.58": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.classification",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.lines",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.lineCech",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.holomorphic_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.values",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.continuous",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.nonreduced"
+  ],
+  "III.2.59": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.definition_2_59",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.Divisor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.Effective",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.IsPrimeDivisor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.analytic_support",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.restrict",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.support_restrict",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.restrict_comp"
+  ],
+  "III.2.60": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.proposition_2_60",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.exists_generator",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.overlap",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.prime_equation",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.factorization",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.reduced_product",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.Generates.quotient",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.Generates.associated"
+  ],
+  "III.2.61": [
+    "ANNS.ChapterIII.VanishingOrder.definition_2_61",
+    "ANNS.ChapterIII.VanishingOrder.minimum_degree",
+    "ANNS.ChapterIII.VanishingOrder.disc_order",
+    "ANNS.ChapterIII.VanishingOrder.pointOrder_equiv",
+    "ANNS.ChapterIII.VanishingOrder.pointOrder_eq_top",
+    "ANNS.ChapterIII.VanishingOrder.mem_iff_coefficients",
+    "ANNS.ChapterIII.VanishingOrder.taylorOrder_min",
+    "ANNS.ChapterIII.VanishingOrder.pointOrder_mul"
+  ],
+  "III.2.62": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.branch_order",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.ord_mul",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.general_point",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.transverse",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.proper_exceptional",
+    "ANNS.ChapterIII.VanishingOrder.first_jet",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.coordinate_min"
+  ],
+  "III.2.63": [
+    "ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i",
+    "ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_ii",
+    "ANNS.ChapterIII.WeightedIntegral.ball_point_order",
+    "ANNS.ChapterIII.WeightedIntegral.product_series",
+    "ANNS.ChapterIII.WeightedIntegral.ball_series",
+    "ANNS.ChapterIII.WeightedIntegral.product_endpoint",
+    "ANNS.ChapterIII.WeightedIntegral.ball_endpoint",
+    "ANNS.ChapterIII.WeightedIntegral.compare_small"
+  ],
+  "III.2.64": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.divisorOn",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.divisorOn_ker",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.overlap_unit",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.no_poles",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Fractions.sheaf",
+    "ANNS.ChapterIII.ComplexGeometry.PlaneCusp.divisor_cusp",
+    "ANNS.ChapterIII.ComplexGeometry.PlaneCusp.example_2_64_monomial"
+  ],
+  "III.2.67": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Divisor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.sheaf",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.local_equation",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.weilEquiv",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_compare",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.toWeil"
+  ],
+  "III.2.163": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.common_generators",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_iff_finite",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.finite_vanishing",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.AnalyticSubset",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.atlas_vanishing",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.quotient_generators",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.support_vanishing"
+  ],
+  "III.2.164": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.shortExact",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.quotientIso",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.inverseImage",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.image_analytic",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.coherentImage",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.epi_of_local",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.AdditiveEmbedding.counit_iso"
+  ],
+  "III.2.169": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.coherent_direct",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.pull_reduced",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.reducedMap",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.ringed",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.lift",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq"
   ]
 }

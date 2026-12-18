@@ -8,23 +8,33 @@
 
 **[Oka 0.640.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
 
-現在のブランチには Oka の全3,228モジュールを収録しています。岡–Cartan A・B、岡の三連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間の場合は `import Oka.RingedAnalyticTheorem` を使えます。今回の追加分には[こちらの導入手順](docs/OKA.ja.md)をお使いください。タグ v0.55.0 の内容は従来通りです。
+本版には [Oka の全3,228モジュール](docs/OKA.ja.md)を収録しています。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
 
-## v0.55.0 の収録範囲
+**ANNS の複素空間と直像関手**を使う場合は、`lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage` で次の2本をビルドします。[岡の第二連接定理](Examples/LocalGeometry.lean)と [Grauert の固有直像定理](Examples/SingularAndFinite.lean)はいずれも非被約空間に適用できます。
 
-| ANNS v1.2 | Lean検証済み | 定義・記法 | 合計 |
-| --- | ---: | ---: | ---: |
-| [第I章](docs/CHAPTER_I.md) | 230 | 13 | 243 |
-| [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 27 | 127 |
-| [第III章 §1（III.1.1–45）](docs/CHAPTER_III.ja.md) | 41 | 4 | 45 |
-| [第III章 §2.1–2.3（III.2.1–26）](docs/CHAPTER_III.ja.md) | 20 | 6 | 26 |
-| **合計** | **391** | **50** | **441** |
+```lean
+import ANNS.ChapterIII.ComplexSecondCoherence
+import ANNS.ChapterIII.ProperDirectImage
 
-本版では、[複素多様体・正則ベクトル束・Chern 曲率](docs/CHAPTER_III.ja.md)を扱う **III.2.1–26** を追加しました。番号付き項目とは別に、式26個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
+```
 
-「定義・記法」には比較命題を伴う項目もあります。III.1.37 は式 (135) 周辺の数学的内容に限ります。第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。第III章 §2.4 以降については[今後の予定](docs/ROADMAP.md)を参照してください。
+## v0.56.0 の収録範囲
 
-**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。原文との対応には別途吟味が必要です。相違にお気づきの際は番号と宣言名をお知らせください。
+| ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
+| --- | ---: | ---: | ---: | ---: |
+| [第I章](docs/CHAPTER_I.md) | 230 | 0 | 13 | 243 |
+| [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 0 | 27 | 127 |
+| [第III章 §1](docs/CHAPTER_III.ja.md) | 41 | 0 | 4 | 45 |
+| [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 46 | 2 | 20 | 68 |
+| **合計** | **417** | **2** | **64** | **483** |
+
+本版では[複素空間・因子・連接層](docs/CHAPTER_III.ja.md)に関する **III.2.27–64、67、163、164、169** を追加しました。番号付き項目とは別に、式44個と本文5か所に対応する宣言を[補足表](docs/CHAPTER_III_SUPPLEMENT.md)にまとめました。
+
+**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の2件は、別の存在定理を明示的に仮定した証明です。III.2.55 は[実解析的な三角形分割の存在](docs/ASSUMPTIONS.md#real-analytic-triangulation)を仮定し、III.2.56 は分割が与えられた場合を扱います。III.2.57 と式 (164) には[局所主化の仮定](docs/ASSUMPTIONS.md#local-principal-resolution)があります。[仮定の詳細と適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)をご確認ください。
+
+「定義・記法」には比較命題を伴う項目もあります。III.1.37 は式 (135) 周辺の数学的内容に限ります。第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。残りの項目については[今後の予定](docs/ROADMAP.md)を参照してください。原文との対応には別途吟味が必要です。相違にお気づきの際は番号と宣言名をお知らせください。
 
 ## 射影直線上で次数の符号を確かめる
 
@@ -132,6 +142,8 @@ import ANNS.ChapterII.LocalDRIntegrationClass
 Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
+python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
+python3 scripts/lookup.py III.2.169 --lean --match theorem_2_169
 python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
 python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
 python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
@@ -163,6 +175,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.55.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.56.0 (2026). 引用時にはコミットID、ANNS v1.2 の番号、宣言の完全修飾名を併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

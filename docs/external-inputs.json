@@ -5,8 +5,60 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "inputs": [],
-  "note": "No active external mathematical inputs. Smooth triangulation existence is authorized and documented under authorized_pending_inputs; its topological contract and consequences are explicit, but no manifold instance is asserted. Lee D.5 in the required positive finite-order autonomous form is proved. No extra global axioms are introduced; the separate Siegel project is not imported.",
+  "inputs": [
+    {
+      "id": "real-analytic-triangulation",
+      "name": "Triangulation adapted to real analytic zero sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "Lo1",
+        "author": "S. Lojasiewicz",
+        "title": "Triangulation of semi-analytic sets",
+        "year": 1964,
+        "statement": "§3, Theorem 2, p. 464, specialized to real analytic zero sets"
+      },
+      "anns_locations": [
+        "III.2.55, p. 431",
+        "Applications to analytic subsets in III.2.56, pp. 431–432"
+      ],
+      "formal_scope": "For a finite family of real analytic zero sets in a Hausdorff second-countable space with a real analytic atlas of fixed dimension, assume a triangulation in which each set is a union of open simplices.",
+      "used_by": [
+        "III.2.55"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair"
+      ],
+      "note": "The primary statement remark_2_56 starts with a compatible triangulation. The two analytic applications listed here use RealTriangulation."
+    },
+    {
+      "id": "local-principal-resolution",
+      "name": "Local resolution of a principal ideal",
+      "formal_declaration": "ANNS.ChapterIII.Gradient.PrincipalResolution",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10 in arXiv:alg-geom/9508005v2, local principal case"
+      },
+      "anns_locations": [
+        "III.2.57 and formula (164), p. 432",
+        "Local principal case of III.2.71"
+      ],
+      "formal_scope": "In the given dimension, assume a proper map onto a neighborhood away from the zero set for each nonzero holomorphic germ vanishing at the center, with the normal form required by ResolvedAt over the central fiber. The hypothesis contains no derivative estimates.",
+      "used_by": [
+        "III.2.57"
+      ],
+      "supplemental_ids": [
+        "III.2.(164)"
+      ],
+      "note": "The dimension-at-most-one case and noncritical points do not require an external input."
+    }
+  ],
+  "note": "Chapter III has two explicit hypotheses, each passed as a Lean argument. The used_by lists track the primary numbered statements. Applications and supplemental references are listed separately. These hypotheses introduce no new global axioms. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
   "discharged_inputs": [
     {
       "id": "lee-jo2-d5-flow-regularity",

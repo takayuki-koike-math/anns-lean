@@ -98,7 +98,7 @@ def chapter_products(rows, number):
     english = read_json(f'chapter-{number.lower()}-en.json')
     selected = read_json('entrypoints.json')
     chapter = [r for r in rows if r['chapter'] == number and
-               r['status'] in ('proved', 'definition', 'mathematics')]
+               r['status'] in ('proved', 'definition', 'mathematics', 'conditional')]
     expected = {r['id'] for r in chapter}
     if set(english) != expected or set(labels) != expected or not expected.issubset(selected):
         raise ValueError(f'Missing or unexpected item in Chapter {number} lookup')
@@ -121,19 +121,27 @@ def chapter_products(rows, number):
     body += [f'[English](CHAPTER_{number}_LOOKUP.en.md)', '']
     total = len(chapter)
     definitions = sum(r['status'] == 'definition' for r in chapter)
+    conditional = sum(r['status'] == 'conditional' for r in chapter)
+    summary = (f'Lean checked the proofs for {total - definitions - conditional} entries. '
+               f'{conditional} further proofs require explicit external inputs. '
+               f'The other {definitions} record definitions or conventions.'
+               if conditional else
+               f'Lean checked the proofs for {total - definitions} entries. The other {definitions} record definitions or conventions.')
     en = [f'# Chapter {number} by number', '',
              f'[日本語](CHAPTER_{number}_LOOKUP.md) · [All chapters](THEOREM_INDEX.md)', '',
              'Select a number for the scope and a declaration for its source. Pages refer to the printed notes.',
              'The headings summarize each topic. The Appendix column points to solutions.', '',
-             f'Lean checked the proofs for {total - definitions} entries. The other {definitions} record definitions or conventions.',
+             summary,
              'Check the match with the original statement separately.', '']
     if number == 'II':
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     if number == 'III':
-        body.extend(['§1 の III.1.1–45 と §2.1–2.3 の III.2.1–26 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
-                     '[式 (120)–(128)、(138)–(153)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
-        en.extend(['The table covers III.1.1–45 in §1 and III.2.1–26 in §§2.1–2.3. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
+        body.extend(['III.1.1–45 と III.2.1–64、67、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     '「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。',
+                     '[式 (120)–(135)、(138)–(164)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
+        en.extend(['The table covers III.1.1–45 and III.2.1–64, 67, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
+                   'III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.56 starts with a given triangulation.',
                    'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
@@ -156,7 +164,7 @@ def chapter_products(rows, number):
         if row['kind'] in {'Mini-Exercise', 'Exercise'} and not solution:
             raise ValueError('Missing Appendix reference for ' + ident)
         page = solution['printed_page'] if solution else '—'
-        tag = {'definition': '定義　', 'partial': '部分　', 'mathematics': '数学的内容　', 'proved': ''}.get(row['status'], row['status'] + '　')
+        tag = {'definition': '定義　', 'conditional': '仮定付き　', 'partial': '部分　', 'mathematics': '数学的内容　', 'proved': ''}.get(row['status'], row['status'] + '　')
         link = 'THEOREM_INDEX.md#' + ident.replace('.', '-').lower()
         lead = by_name[entries[0]]
         body.append(f'| [{ident}]({link}) | {tag}{labels[ident]} | {row["printed_page"]} | {page} | '
@@ -164,6 +172,8 @@ def chapter_products(rows, number):
         label = 'Definition · ' if row['status'] == 'definition' else ''
         if row['status'] == 'mathematics':
             label = 'Mathematical content · '
+        elif row['status'] == 'conditional':
+            label = 'Conditional · '
         en.append(body[-1].replace(tag + labels[ident], label + english[ident], 1))
         checks.extend(['', '-- ANNS ' + ident])
         for name in entries:
@@ -182,8 +192,8 @@ def supplement_products(api):
     guide = ['# Chapter III · Formulas and text passages', '',
              '[Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)', '',
              'Parentheses refer to printed formulas. P denotes the first printed page of a passage.',
-             'These 31 references supplement the 71 numbered entries from §1 and §§2.1–2.3. Choose a page to read the notes or expand a list to open a declaration.', '',
-             '丸括弧は式番号、P は本文の開始ページです。§1 と §2.1–2.3 の番号付き71項目を補う31か所の該当ページと宣言を示します。', '',
+             'These 49 references supplement the 113 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.', '',
+             '丸括弧は式番号、P は本文の開始ページです。第III章の番号付き113項目を補う49か所の該当ページと宣言を示します。', '',
              '```sh', "python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2",
              'python3 scripts/lookup.py III.1.P369 --lean --all',
              "python3 scripts/lookup.py 'III.2.(145)' --lean --limit 2", '```', '']
@@ -191,7 +201,11 @@ def supplement_products(api):
         locations = [api[name] for name in data['lean_declarations']]
         page = data['printed_page']
         url = f'https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page={data["pdf_page"]}'
-        guide += [f'## {key} · {data["en"]}', '', f'[{data["ja"]} · p. {page}]({url})', '',
+        guide += [f'## {key} · {data["en"]}', '', f'[{data["ja"]} · p. {page}]({url})', '']
+        if data['status'] == 'conditional':
+            guide += ['**Conditional / 仮定付き** · ' + ', '.join(
+                f'[{item}](ASSUMPTIONS.md#{item})' for item in data['external_inputs']), '']
+        guide += [
                   *([data['scope_en'], ''] if data.get('scope_en') else []),
                   data['scope_ja'], '', '<details>', f'<summary>{len(locations)} Lean declarations / 宣言</summary>', '']
         guide += [f'- [`{x["name"]}`](../{x["file"]}#L{x["line"]})' for x in locations]
@@ -313,7 +327,7 @@ def products():
             lines += [f'Remaining: {row["remaining"]}', '']
         if row['external_inputs']:
             lines += ['External inputs: '+', '.join(
-                f'`{key}` ([source and formal type](ASSUMPTIONS.md#ode-flow-regularity))'
+                f'`{key}` ([source and formal type](ASSUMPTIONS.md#{key}))'
                 for key in row['external_inputs'])+'.', '']
         if row['mathlib_basis']:
             lines += ['mathlib: '+', '.join(f'`{name}`' for name in row['mathlib_basis'])+'.', '']

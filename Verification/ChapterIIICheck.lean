@@ -222,6 +222,192 @@ import ANNS.ChapterIII.QuotientLengthMinimum
 import ANNS.ChapterIII.QuotientEvaluation
 import ANNS.ChapterIII.EuclideanPair
 import ANNS.ChapterIII.PositiveLine
+import ANNS.ChapterIII.AnalyticZeroSet
+import ANNS.ChapterIII.RadicalGerms
+import ANNS.ChapterIII.DoublePointGerm
+import ANNS.ChapterIII.DefiningEquations
+import ANNS.ChapterIII.VanishingSubspace
+import ANNS.ChapterIII.VanishingUnion
+import ANNS.ChapterIII.ClosedSubspace
+import ANNS.ChapterIII.ClosedUniversal
+import ANNS.ChapterIII.SupportEquations
+import ANNS.ChapterIII.ClosedLocalLifts
+import ANNS.ChapterIII.ClosedStalk
+import ANNS.ChapterIII.ClosedObject
+import ANNS.ChapterIII.ComplexSpace
+import ANNS.ChapterIII.ManifoldQuotients
+import ANNS.ChapterIII.ComplexLocalCompact
+import ANNS.ChapterIII.ComplexModels
+import ANNS.ChapterIII.DoublePointExample
+import ANNS.ChapterIII.NodeSmoothLocus
+import ANNS.ChapterIII.InfinitesimalSection
+import ANNS.ChapterIII.DualPolynomial
+import ANNS.ChapterIII.AxisIntersection
+import ANNS.ChapterIII.AxisAway
+import ANNS.ChapterIII.NonanalyticExamples
+import ANNS.ChapterIII.PlaneAccumulation
+import ANNS.ChapterIII.AnalyticIn
+import ANNS.ChapterIII.ComplexSpaceMaps
+import ANNS.ChapterIII.SubspaceMap
+import ANNS.ChapterIII.AmbientRealization
+import ANNS.ChapterIII.TaylorSeparation
+import ANNS.ChapterIII.CoordinateExt
+import ANNS.ChapterIII.ModelTaylor
+import ANNS.ChapterIII.SimultaneousLifts
+import ANNS.ChapterIII.LocalAmbientMap
+import ANNS.ChapterIII.WindowPullback
+import ANNS.ChapterIII.DoubleEndomorphisms
+import ANNS.ChapterIII.DoubleStalkAction
+import ANNS.ChapterIII.PointDilation
+import ANNS.ChapterIII.ClosedComplexSpace
+import ANNS.ChapterIII.SpaceCoherence
+import ANNS.ChapterIII.StalkCoherenceCriterion
+import ANNS.ChapterIII.LocalPresentation
+import ANNS.ChapterIII.TwoQuotients
+import ANNS.ChapterIII.AnalyticSetGerms
+import ANNS.ChapterIII.SheafNullstellensatz
+import ANNS.ChapterIII.GermZeroLocus
+import ANNS.ChapterIII.LocalNullstellensatz
+import ANNS.ChapterIII.ZeroRepresentatives
+import ANNS.ChapterIII.ReductionSpace
+import ANNS.ChapterIII.ReductionMap
+import ANNS.ChapterIII.RegularLocus
+import ANNS.ChapterIII.NilradicalSheaf
+import ANNS.ChapterIII.IrreducibleSpace
+import ANNS.ChapterIII.GermDuality
+import ANNS.ChapterIII.PrimeGerm
+import ANNS.ChapterIII.BranchUniqueness
+import ANNS.ChapterIII.NodeComponents
+import ANNS.ChapterIII.LocalBranch
+import ANNS.ChapterIII.SpaceDimension
+import ANNS.ChapterIII.MinimalPrimeDimension
+import ANNS.ChapterIII.HolomorphicDimension
+import ANNS.ChapterIII.DimensionReduction
+import ANNS.ChapterIII.IsolatedDimension
+import ANNS.ChapterIII.BoundedDimension
+import ANNS.ChapterIII.PureDimension
+import ANNS.ChapterIII.HypersurfaceDimension
+import ANNS.ChapterIII.MixedDimension
+import ANNS.ChapterIII.DimensionOfUnion
+import ANNS.ChapterIII.ParabolaProjection
+import ANNS.ChapterIII.FiniteHolomorphicMap
+import ANNS.ChapterIII.BiholomorphicSheets
+import ANNS.ChapterIII.DomainParametrization
+import ANNS.ChapterIII.LocalParametrization
+import ANNS.ChapterIII.FinitePresentation
+import ANNS.ChapterIII.RamifiedDescription
+import ANNS.ChapterIII.PlaneParametrization
+import ANNS.ChapterIII.ProjectionCoordinates
+import ANNS.ChapterIII.FibreCardinality
+import ANNS.ChapterIII.ConnectedRegularLocus
+import ANNS.ChapterIII.RegularBranchBasis
+import ANNS.ChapterIII.SmoothSubspace
+import ANNS.ChapterIII.RegularSheetPoint
+import ANNS.ChapterIII.ClosedGermDimension
+import ANNS.ChapterIII.IrreducibleComponents
+import ANNS.ChapterIII.RegularBranchPiece
+import ANNS.ChapterIII.ConnectedComplement
+import ANNS.ChapterIII.AssignedBranches
+import ANNS.ChapterIII.PureByBranches
+import ANNS.ChapterIII.RegularDimension
+import ANNS.ChapterIII.IrreducibleClosedSpace
+import ANNS.ChapterIII.CubicExample
+import ANNS.ChapterIII.CubicGlobal
+import ANNS.ChapterIII.CubicRoot
+import ANNS.ChapterIII.CubicIntrinsic
+import ANNS.ChapterIII.CubicFinite
+import ANNS.ChapterIII.CubicRegular
+import ANNS.ChapterIII.UpperLocalDimension
+import ANNS.ChapterIII.ComponentMaximum
+import ANNS.ChapterIII.DimensionIllustrations
+import ANNS.ChapterIII.CrossingDimension
+import ANNS.ChapterIII.ThickLine
+import ANNS.ChapterIII.ThickLineNilpotent
+import ANNS.ChapterIII.MixedBranches
+import ANNS.ChapterIII.CurvesAndSurfaces
+import ANNS.ChapterIII.CurveExamples
+import ANNS.ChapterIII.Hypersurfaces
+import ANNS.ChapterIII.LocalCodimension
+import ANNS.ChapterIII.PureCodimension
+import ANNS.ChapterIII.MixedCodimension
+import ANNS.ChapterIII.CurveHypersurfaces
+import ANNS.ChapterIII.SingularLocus
+import ANNS.ChapterIII.RankCriterion
+import ANNS.ChapterIII.NonreducedSingular
+import ANNS.ChapterIII.TangentDimension
+import ANNS.ChapterIII.FermatCubic
+import ANNS.ChapterIII.FermatEquation
+import ANNS.ChapterIII.FermatDifferential
+import ANNS.ChapterIII.FermatCharts
+import ANNS.ChapterIII.FiniteMapDimension
+import ANNS.ChapterIII.FiniteLocalRing
+import ANNS.ChapterIII.FibreKernels
+import ANNS.ChapterIII.DimensionOfFiniteStalk
+import ANNS.ChapterIII.AnalyticTriangulation
+import ANNS.ChapterIII.AdaptedCells
+import ANNS.ChapterIII.RestrictTriangulation
+import ANNS.ChapterIII.NestedCells
+import ANNS.ChapterIII.CompatibleFamily
+import ANNS.ChapterIII.AnalyticNeighborhood
+import ANNS.ChapterIII.HomologyOfGoodCover
+import ANNS.ChapterIII.IntegralFiniteUnion
+import ANNS.ChapterIII.GradientInequality
+import ANNS.ChapterIII.PrincipalResolution
+import ANNS.ChapterIII.OneVariableResolution
+import ANNS.ChapterIII.SpaceBundleClasses
+import ANNS.ChapterIII.BundleRead
+import ANNS.ChapterIII.BundleValueOperations
+import ANNS.ChapterIII.SpaceBundleSections
+import ANNS.ChapterIII.BundleNilpotents
+import ANNS.ChapterIII.WeilDivisor
+import ANNS.ChapterIII.PrimeDivisor
+import ANNS.ChapterIII.DivisorSupport
+import ANNS.ChapterIII.DivisorRestriction
+import ANNS.ChapterIII.SuccessiveRestrictions
+import ANNS.ChapterIII.HypersurfaceEquation
+import ANNS.ChapterIII.PrimeEquations
+import ANNS.ChapterIII.ProductEquation
+import ANNS.ChapterIII.PrincipalSections
+import ANNS.ChapterIII.PointMultiplicity
+import ANNS.ChapterIII.IdealOrder
+import ANNS.ChapterIII.TaylorOrder
+import ANNS.ChapterIII.OrderProduct
+import ANNS.ChapterIII.HypersurfaceOrder
+import ANNS.ChapterIII.BranchOrder
+import ANNS.ChapterIII.SectionOrder
+import ANNS.ChapterIII.GenericOrder
+import ANNS.ChapterIII.NormalJets
+import ANNS.ChapterIII.CoordinateExponent
+import ANNS.ChapterIII.WeightedPolydisc
+import ANNS.ChapterIII.WeightedBall
+import ANNS.ChapterIII.WeightedSeries
+import ANNS.ChapterIII.WeightEndpoints
+import ANNS.ChapterIII.WeightComparison
+import ANNS.ChapterIII.PrincipalQuotient
+import ANNS.ChapterIII.DivisorOnOpen
+import ANNS.ChapterIII.WeilLocalEquations
+import ANNS.ChapterIII.PrincipalMap
+import ANNS.ChapterIII.MeromorphicSheaf
+import ANNS.ChapterIII.CuspDivisor
+import ANNS.ChapterIII.MonomialDivisor
+import ANNS.ChapterIII.CartierGluing
+import ANNS.ChapterIII.CartierSheaf
+import ANNS.ChapterIII.CartierLocal
+import ANNS.ChapterIII.WeilCartier
+import ANNS.ChapterIII.CartierEffective
+import ANNS.ChapterIII.WeilComparison
+import ANNS.ChapterIII.ComplexSecondCoherence
+import ANNS.ChapterIII.SpaceAnalyticSet
+import ANNS.ChapterIII.ClosedVanishingIdeal
+import ANNS.ChapterIII.SpaceZeroSets
+import ANNS.ChapterIII.IdealInverseImage
+import ANNS.ChapterIII.IdealRestrictionExact
+import ANNS.ChapterIII.ClosedAnalyticImage
+import ANNS.ChapterIII.ExactBySections
+import ANNS.ChapterIII.EmbeddingCounit
+import ANNS.ChapterIII.ProperDirectImage
+import ANNS.ChapterIII.ReducedPull
+import ANNS.ChapterIII.ThickMorphism
 
 -- ANNS III.1.1
 #check ANNS.ChapterIII.ComplexTangent.remark_1_1
@@ -803,3 +989,420 @@ import ANNS.ChapterIII.PositiveLine
 #check ANNS.ChapterIII.FubiniStudy.quotient_sq
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.iCurvature_eq
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.positive_of_cover
+
+-- ANNS III.2.27
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_27
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.closed_of_analytic
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.radical_stalk
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.strict
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.equations_coherent
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.equations_le
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_coherent
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.idealStalk_union
+
+-- ANNS III.2.28
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.definition_2_28
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.formula_156
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.universal
+#check ANNS.ChapterIII.ComplexGeometry.IsSubmanifold.closedIso
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.support_eqns
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.local_lifts
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.residueField
+
+-- ANNS III.2.29
+#check ANNS.ChapterIII.ComplexGeometry.definition_2_29
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexSpace
+#check ANNS.ChapterIII.ComplexGeometry.SingularAt
+#check ANNS.ChapterIII.ComplexGeometry.Reduced
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.reduced_iff
+#check ANNS.ChapterIII.ComplexGeometry.manifold_iff_nonSingular
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.isComplexSpace
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_space
+
+-- ANNS III.2.30
+#check ANNS.ChapterIII.ComplexGeometry.remark_2_30
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.locallyCompact
+#check ANNS.ChapterIII.ComplexGeometry.QuotientModeledAt.compact_chart
+#check ANNS.ChapterIII.ComplexGeometry.underlyingHomeo
+#check ANNS.ChapterIII.ComplexGeometry.CoherentAnalyticSheaf
+#check ANNS.ChapterIII.ComplexGeometry.CoherentAnalyticIdeal
+
+-- ANNS III.2.31
+#check ANNS.ChapterIII.ComplexGeometry.example_2_31_i
+#check ANNS.ChapterIII.ComplexGeometry.example_2_31_i_submanifold
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.example_2_31_ii
+#check ANNS.ChapterIII.ComplexGeometry.Node.example_2_31_iii
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.infinitesimal_ne
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.polynomialStalk
+#check ANNS.ChapterIII.ComplexGeometry.Node.intersection
+#check ANNS.ChapterIII.ComplexGeometry.Node.reduced
+
+-- ANNS III.2.32
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.example_2_32
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.no_accumulation
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.not_analytic_at_boundary
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.no_closed_model
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.sequence
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.closed_disk
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.PlaneAnalytic.openDisc_manifold
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.analytic_preimage
+
+-- ANNS III.2.33
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_33
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.HolomorphicMap
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.Biholomorphism
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.biholomorphic_iff
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induces_iff
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induced
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.induced_comp
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.pulls_germs
+
+-- ANNS III.2.34
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.mini_exercise_2_34
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.realizes_iff
+#check ANNS.ChapterIII.ComplexGeometry.FiniteTaylor.hom_ext
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.morphism_ext
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.finite_taylor
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.common_lift
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.extend
+#check ANNS.ChapterIII.ComplexGeometry.LocalCoordinates.inducesOn_iff
+
+-- ANNS III.2.35
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.definition_2_35
+#check ANNS.ChapterIII.ComplexGeometry.CpxSp.inclusion
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.example_2_35
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.scale_comp
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.endEquiv
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.stalk_action
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.scale_eps
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.same_base
+
+-- ANNS III.2.36
+#check ANNS.ChapterIII.ComplexGeometry.proposition_2_36
+#check ANNS.ChapterIII.ComplexGeometry.proposition_2_36_i
+#check ANNS.ChapterIII.ComplexGeometry.proposition_2_36_ii
+#check ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.closed_space
+#check ANNS.ChapterIII.ComplexGeometry.IsComplexSpace.coherent
+#check ANNS.ChapterIII.ComplexGeometry.QuotientCoherence.coherent_iff
+#check ANNS.ChapterIII.ComplexGeometry.QuotientCoherence.local_presentation
+#check ANNS.ChapterIII.ComplexGeometry.IteratedQuotient.iso_comp
+
+-- ANNS III.2.37
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37_sheaf
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.formula_157
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nullstellensatz
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.local_power
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.unique_zero_germ
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.local_radical
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.independent
+
+-- ANNS III.2.38
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.definition_2_38
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.topology
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.localRing
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.canonical
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.universal
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.functor
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.regular_open
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Reduction.nil_values
+
+-- ANNS III.2.39
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.definition_2_39
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.duality
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.irreducible_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.local_decomposition
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.uniqueness
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.domain_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.NodeBranches.exact_branches
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.finite_components
+
+-- ANNS III.2.40
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.definition_2_40
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_158
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_159
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.empty
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.smooth
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.component_max
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.least_equations
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.maximum
+
+-- ANNS III.2.41
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.remark_2_41
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Pure
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.manifold_component
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.reduction_pure
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.hypersurface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.connected_example
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.not_pure
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.union
+
+-- ANNS III.2.42
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.example_2_42
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.projection_branched
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.ramifies
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.projection_connected
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Square.no_branch
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.FiniteMap
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.Branched
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Ramification.ChartOver.sheetIso
+
+-- ANNS III.2.43
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43
+#check ANNS.ChapterIII.Parametrization.theorem_2_43
+#check ANNS.ChapterIII.Parametrization.stable_degree
+#check ANNS.ChapterIII.Parametrization.central_singleton
+#check ANNS.ChapterIII.Parametrization.Parametrized.unramified
+#check ANNS.ChapterIII.Parametrization.Plane.plane_curve
+#check ANNS.ChapterIII.Parametrization.formula_160
+#check ANNS.ChapterIII.Parametrization.count_upper
+
+-- ANNS III.2.44
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.corollary_2_44
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.regular_avoiding
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.regular_neighbourhoods
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.regular_basis
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.on_quotient
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SmoothLocus.regularPart_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.regular_sheet
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.closed_irreducible
+
+-- ANNS III.2.45
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.theorem_2_45
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.piece_properties
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.family_properties
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.maximal_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.on_compact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.regularSet_dense
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.manifold_complement
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.analytic_closure
+
+-- ANNS III.2.46
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_46
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.pure_iff_components
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.irreducible_iff_connected
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.regular_constant
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.canonical_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.space_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.Irreducible.pure
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Components.Irreducible.constant
+
+-- ANNS III.2.47
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.example_2_47
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.parametrization
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.global_irreducible
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.tangent
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.two_branches
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.pure
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.fibre_node
+#check ANNS.ChapterIII.ComplexGeometry.NodalCubic.singular_iff
+
+-- ANNS III.2.48
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.corollary_2_48
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.maximum_components
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_161
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_semicontinuous
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_closed
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.integer_closed
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.component_dim
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.dim_at_regular
+
+-- ANNS III.2.49
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.example_2_49
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.double_line
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.NodeBranches.crossing_dimension
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.reduction
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.w_ne
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.ThickLine.singular
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.components_vertex
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.Mixed.max_eq
+
+-- ANNS III.2.50
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_50
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ComplexCurve
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ComplexSurface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nonsingular_curve
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.nonsingular_surface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.double_curve
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.crossing_curve
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.cubic_curve
+
+-- ANNS III.2.51
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.definition_2_51
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.formula_162
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.PureCodim
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.Hypersurface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.attained
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.pure_iff_branches
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.mixed_not_hypersurface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.singular_hypersurface
+
+-- ANNS III.2.52
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_52
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.analytic
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.analytic_via_reduction
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.formula_163
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.component_criterion
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.decomposition
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.dense
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.tangent_criterion
+
+-- ANNS III.2.53
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.example_2_53
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.manifold
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.singular_empty
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.chart_iff
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.partial_derivative
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.independent
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.submanifold
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.dimension
+
+-- ANNS III.2.54
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.lemma_2_54
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.maximum
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.finite_local
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.stalk
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.finite_quotient
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.local_dimension
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.pointwise
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.FiniteDimension.dim_le
+
+-- ANNS III.2.55
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Triangulates
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ambient_triangulation
+#check ANNS.ChapterIII.Triangulations.finite_selected
+#check ANNS.ChapterIII.Triangulations.restricted
+#check ANNS.ChapterIII.Triangulations.nested_carrier
+#check ANNS.ChapterIII.Triangulations.compatible
+
+-- ANNS III.2.56
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.remark_2_56
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Neighborhoods
+#check ANNS.ChapterIII.FiniteHomology.triangulated
+#check ANNS.ChapterIII.FiniteHomology.finite_cover
+#check ANNS.ChapterIII.FiniteHomology.good
+#check ANNS.ChapterIII.FiniteHomology.two_sets
+#check ANNS.ChapterIII.FiniteHomology.union
+#check ANNS.ChapterIII.FiniteHomology.FiniteGroups
+
+-- ANNS III.2.57
+#check ANNS.ChapterIII.Gradient.theorem_2_57
+#check ANNS.ChapterIII.Gradient.formula_164
+#check ANNS.ChapterIII.Gradient.PrincipalResolution
+#check ANNS.ChapterIII.Gradient.noncritical
+#check ANNS.ChapterIII.Gradient.small_dimension
+#check ANNS.ChapterIII.Gradient.real_line
+#check ANNS.ChapterIII.Gradient.holomorphic_squares
+#check ANNS.ChapterIII.Gradient.low_dimension
+
+-- ANNS III.2.58
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.proposition_2_58
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.classification
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.lines
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.lineCech
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.holomorphic_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.values
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Object.continuous
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.nonreduced
+
+-- ANNS III.2.59
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.definition_2_59
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.Divisor
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.Effective
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.IsPrimeDivisor
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.analytic_support
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.restrict
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.support_restrict
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Weil.restrict_comp
+
+-- ANNS III.2.60
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.proposition_2_60
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.exists_generator
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.overlap
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.prime_equation
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.factorization
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Branches.reduced_product
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.Generates.quotient
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.LocalEquation.Generates.associated
+
+-- ANNS III.2.61
+#check ANNS.ChapterIII.VanishingOrder.definition_2_61
+#check ANNS.ChapterIII.VanishingOrder.minimum_degree
+#check ANNS.ChapterIII.VanishingOrder.disc_order
+#check ANNS.ChapterIII.VanishingOrder.pointOrder_equiv
+#check ANNS.ChapterIII.VanishingOrder.pointOrder_eq_top
+#check ANNS.ChapterIII.VanishingOrder.mem_iff_coefficients
+#check ANNS.ChapterIII.VanishingOrder.taylorOrder_min
+#check ANNS.ChapterIII.VanishingOrder.pointOrder_mul
+
+-- ANNS III.2.62
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.definition_2_62
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.branch_order
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.ord_mul
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.general_point
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.transverse
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.proper_exceptional
+#check ANNS.ChapterIII.VanishingOrder.first_jet
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Along.coordinate_min
+
+-- ANNS III.2.63
+#check ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_i
+#check ANNS.ChapterIII.WeightedIntegral.mini_exercise_2_63_ii
+#check ANNS.ChapterIII.WeightedIntegral.ball_point_order
+#check ANNS.ChapterIII.WeightedIntegral.product_series
+#check ANNS.ChapterIII.WeightedIntegral.ball_series
+#check ANNS.ChapterIII.WeightedIntegral.product_endpoint
+#check ANNS.ChapterIII.WeightedIntegral.ball_endpoint
+#check ANNS.ChapterIII.WeightedIntegral.compare_small
+
+-- ANNS III.2.64
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.definition_2_64
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.divisorOn
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.divisorOn_ker
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.overlap_unit
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Principal.no_poles
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Fractions.sheaf
+#check ANNS.ChapterIII.ComplexGeometry.PlaneCusp.divisor_cusp
+#check ANNS.ChapterIII.ComplexGeometry.PlaneCusp.example_2_64_monomial
+
+-- ANNS III.2.67
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.definition_2_67
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.Divisor
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.sheaf
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.local_equation
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.weilEquiv
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_compare
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.effective_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Cartier.toWeil
+
+-- ANNS III.2.163
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.common_generators
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_iff_finite
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.finite_vanishing
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.AnalyticSubset
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.atlas_vanishing
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.quotient_generators
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.support_vanishing
+
+-- ANNS III.2.164
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.shortExact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.quotientIso
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.inverseImage
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.image_analytic
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.coherentImage
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.epi_of_local
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.AdditiveEmbedding.counit_iso
+
+-- ANNS III.2.169
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.coherent_direct
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.pull_reduced
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.reducedMap
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.ringed
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.lift
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq

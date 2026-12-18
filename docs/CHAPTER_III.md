@@ -2,7 +2,48 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **71 entries** in ANNS v1.2. There are 45 entries in [§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) and 26 in [§§2.1–2.3](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414). The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(128), (138)–(153) and (395), and five passages by page.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **113 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 68 here, covering III.2.1–64, 67, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(164) and (395), and five passages by page.
+
+## Complex spaces, divisors and coherent sheaves
+
+Start with the [ANNS formulation of Oka’s second coherence theorem](../ANNS/ChapterIII/ComplexSecondCoherence.lean), III.2.163. The following example also covers the local Nullstellensatz, reduction, branches and dimension.
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.LocalGeometry
+lake env lean Examples/LocalGeometry.lean
+```
+
+To try another example, replace `LocalGeometry` in both commands with its name in the table.
+
+| ANNS | Topic | Example |
+| --- | --- | --- |
+| III.2.27–32 | Analytic subsets, closed subspaces and the double point | [ComplexSpaces](../Examples/ComplexSpaces.lean) |
+| III.2.33–36 | Lifting maps and coherence of the structure sheaf | [HolomorphicMaps](../Examples/HolomorphicMaps.lean) |
+| III.2.37–41, 163–164 | Rückert’s Nullstellensatz, reduction, local branches and Oka’s second coherence theorem | [LocalGeometry](../Examples/LocalGeometry.lean) |
+| III.2.42–43 | Branched coverings and local parametrization | [FiniteProjections](../Examples/FiniteProjections.lean) |
+| III.2.44–46, 48 | The regular locus, global components and upper semicontinuity of local dimension | [GlobalGeometry](../Examples/GlobalGeometry.lean) |
+| III.2.47, 49–51 | A nodal cubic, mixed dimensions and codimension | [CurvesAndCodimension](../Examples/CurvesAndCodimension.lean) |
+| III.2.52–54, 169 | The singular locus, finite maps and Grauert’s direct image theorem | [SingularAndFinite](../Examples/SingularAndFinite.lean) |
+| III.2.55–57 | Triangulations and the gradient inequality under explicit hypotheses | [RealAnalyticTools](../Examples/RealAnalyticTools.lean) |
+| III.2.58 | Bundles and locally free sheaves on reduced complex spaces | [BundlesOnSpaces](../Examples/BundlesOnSpaces.lean) |
+| III.2.59–60 | Weil divisors and local equations of hypersurfaces | [DivisorsAndEquations](../Examples/DivisorsAndEquations.lean) |
+| III.2.61–62 | Orders of vanishing at a point and along a hypersurface | [OrdersOfVanishing](../Examples/OrdersOfVanishing.lean) |
+| III.2.63 | Local square integrability with logarithmic weights | [WeightedIntegrability](../Examples/WeightedIntegrability.lean) |
+| III.2.64, 67 | Meromorphic functions, principal divisors and Cartier divisors | [PrincipalDivisors](../Examples/PrincipalDivisors.lean) |
+| III.2.64 | Monomials and a plane cusp | [PlaneDivisors](../Examples/PlaneDivisors.lean) |
+
+### Oka and Grauert in ANNS notation
+
+- [III.2.163](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=525) gives coherence of the full vanishing ideal sheaf of an analytic subset, even on a nonreduced complex space. The accompanying theorem `common_generators` gives a single finite family of sections whose germs generate the ideal at every point of one neighborhood. III.2.164 compares the ideal on a closed subspace with the ambient ideal via a short exact sequence.
+- [III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) uses the direct image functor of II.3.99. For a proper holomorphic map between ANNS complex spaces and a coherent module, `theorem_2_169` gives coherence of all higher direct images, including degree zero. Use `coherent_direct` for the ordinary direct image. Both spaces may be nonreduced. III.2.54 uses the degree-zero case to compare local dimensions for finite maps.
+- Both theorems use the [ANNS definition of a complex space](../Examples/ComplexSpaces.lean), which includes the Hausdorff and second-countability conditions. For the formulation of Grauert’s theorem by local equations without second countability, see the [Oka guide](OKA.md).
+
+### Which hypotheses do the examples use?
+
+- [III.2.55](ASSUMPTIONS.md#real-analytic-triangulation) assumes the existence of a compatible real analytic triangulation. In III.2.56, `remark_2_56` starts with a given triangulation. Applying this result to analytic subsets via `analytic_pair` or `compact_homology` uses the assumption of III.2.55.
+- [III.2.57 and formula (164)](ASSUMPTIONS.md#local-principal-resolution) use local principalization for a single holomorphic germ. The proof of the gradient inequality also has versions for noncritical points and for real dimension at most one that require no such input.
+- [III.2.67](../Examples/PrincipalDivisors.lean) identifies Cartier and Weil divisors on a complex **manifold**. The construction of local fractions also works on singular and nonreduced spaces. The comparison of divisor groups here is limited to manifolds.
 
 ## §§2.1–2.3 · Complex manifolds, holomorphic vector bundles and Chern curvature
 
@@ -143,4 +184,4 @@ For III.1.44–45 the [stabilization proof](../ANNS/ChapterIII/StrongNoetherian.
 
 ## Sources and checks
 
-Chapter III uses 917 modules from Oka 0.64.0. The current branch includes [all of Oka 0.640.0](OKA.md), retaining these modules unchanged in a separate Lean namespace with no dependency on ANNS. The [source record](CHAPTER_III_SOURCES.json) lists the direct imports, all 917 Oka source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).
+This release includes [all 3,228 modules of Oka 0.640.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 54 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).

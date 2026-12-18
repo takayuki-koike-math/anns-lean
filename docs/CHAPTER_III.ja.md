@@ -2,7 +2,48 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)には、ANNS v1.2 の [§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と [§2.1–2.3](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) の26項目、計 **71項目** を収録しています。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(128)、(138)–(153)、(395) と本文5か所に対応する宣言があります。
+[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **113項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–64、67、163、164、169 の68項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(164)、(395) と本文5か所に対応する宣言があります。
+
+## 複素空間、因子と連接層
+
+[定理 III.2.163 岡の第二連接定理](../ANNS/ChapterIII/ComplexSecondCoherence.lean)を使うには、プロジェクトのルートで次を実行します。この例では零点定理、被約化、局所分枝と次元も扱います。
+
+```sh
+lake exe cache get
+lake build ANNS.ChapterIII.LocalGeometry
+lake env lean Examples/LocalGeometry.lean
+```
+
+別の項目を試すには、2か所の `LocalGeometry` を表の「利用例」欄の名前に置き換えます。番号のリンク先で仮定を確認できます。
+
+| 対応と仮定 | 内容 | 利用例 |
+| --- | --- | --- |
+| [III.2.27–32](COMPLEX_SPACES.ja.md) | 解析的部分集合、閉部分空間と二重点 | [ComplexSpaces](../Examples/ComplexSpaces.lean) |
+| [III.2.33–36](HOLOMORPHIC_MAPS.ja.md) | 正則写像の局所持ち上げと構造層の連接性 | [HolomorphicMaps](../Examples/HolomorphicMaps.lean) |
+| [III.2.37–41、163–164](LOCAL_GEOMETRY.ja.md) | 零点定理、被約化、局所分枝と岡の第二連接定理 | [LocalGeometry](../Examples/LocalGeometry.lean) |
+| [III.2.42–43](FINITE_PROJECTIONS.ja.md) | 有限分岐被覆と局所パラメータ表示 | [FiniteProjections](../Examples/FiniteProjections.lean) |
+| [III.2.44–46、48](GLOBAL_GEOMETRY.ja.md) | 正則部分、大域既約成分と局所次元の上半連続性 | [GlobalGeometry](../Examples/GlobalGeometry.lean) |
+| [III.2.47、49–51](CURVES_CODIMENSION.ja.md) | 節点三次曲線、次元の異なる成分と余次元 | [CurvesAndCodimension](../Examples/CurvesAndCodimension.lean) |
+| [III.2.52–54、169](SINGULAR_FINITE.ja.md) | 特異点集合、有限写像と Grauert の固有直像定理 | [SingularAndFinite](../Examples/SingularAndFinite.lean) |
+| [III.2.55–57](REAL_ANALYTIC_TOOLS.ja.md) | 仮定を明示した三角形分割と勾配不等式 | [RealAnalyticTools](../Examples/RealAnalyticTools.lean) |
+| [III.2.58](BUNDLES_ON_SPACES.ja.md) | 被約複素空間の正則ベクトル束と局所自由層 | [BundlesOnSpaces](../Examples/BundlesOnSpaces.lean) |
+| [III.2.59–60](DIVISORS_EQUATIONS.ja.md) | Weil 因子と超曲面の局所方程式 | [DivisorsAndEquations](../Examples/DivisorsAndEquations.lean) |
+| [III.2.61–62](ORDERS_OF_VANISHING.ja.md) | 点と超曲面に沿う消滅次数 | [OrdersOfVanishing](../Examples/OrdersOfVanishing.lean) |
+| [III.2.63](WEIGHTED_INTEGRABILITY.ja.md) | 対数型の重みに関する局所二乗可積分性 | [WeightedIntegrability](../Examples/WeightedIntegrability.lean) |
+| [III.2.64、67](PRINCIPAL_DIVISORS.ja.md) | 有理型関数、主因子と Cartier 因子 | [PrincipalDivisors](../Examples/PrincipalDivisors.lean) |
+| [III.2.64](PLANE_DIVISORS.ja.md) | 平面上の単項式とカスプの主因子 | [PlaneDivisors](../Examples/PlaneDivisors.lean) |
+
+### ANNS の定義で岡と Grauert の定理を使う
+
+- [III.2.163](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=525) は、非被約空間を含む複素空間上で、解析的部分集合の全消滅イデアル層の連接性を与えます。`common_generators` では一つの近傍と有限個の切断を選び、その近傍内の全点で茎を生成できます。III.2.164 では、閉部分空間のイデアルを短完全列で周囲のイデアルと比較します。
+- [III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) は II.3.99 の直像関手を使います。固有正則写像と連接層が与えられると、`theorem_2_169` は次数零を含む全次数の高次直像の連接性を与えます。通常の直像には `coherent_direct` を使います。始域と終域は非被約でも構いません。III.2.54 は次数零の場合を使い、有限写像のもとで局所次元を比較します。
+- どちらも [III.2.29 の複素空間](COMPLEX_SPACES.ja.md)を用い、Hausdorff 性と第二可算性を仮定します。局所方程式を用いて第二可算性を外した Grauert の定理は [Oka の案内](OKA.ja.md)にあります。
+
+### 利用時に確かめる仮定
+
+- [III.2.55](REAL_ANALYTIC_TOOLS.ja.md) では実解析的な三角形分割の存在を仮定します。III.2.56 の `remark_2_56` は与えられた分割からの帰結です。解析的部分集合に適用する `analytic_pair` と `compact_homology` は III.2.55 と同じ存在仮定を使います。
+- [III.2.57 と式 (164)](REAL_ANALYTIC_TOOLS.ja.md) の勾配不等式には、正則関数の芽一つに対する局所主化を仮定します。非臨界点の場合と実次元が1以下の場合はこの仮定を使わずに証明できます。
+- [III.2.67](PRINCIPAL_DIVISORS.ja.md) の Cartier 因子と Weil 因子の群同型は**複素多様体上**で示しています。局所分数の構成は特異空間や非被約空間でも使えます。
 
 ## §2.1–2.3　複素多様体、正則ベクトル束と Chern 曲率
 
@@ -100,4 +141,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-第III章が使用する Oka 0.64.0 の917本をそのまま含む [Oka 0.640.0 の全モジュール](OKA.ja.md)を独立した名前空間で収めています。[出典記録](CHAPTER_III_SOURCES.json)に直接の import と917ファイルのハッシュを掲載しました。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+[Oka 0.640.0 の全3,228モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち54本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

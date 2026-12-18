@@ -8,23 +8,33 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 **[Use Oka 0.640.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
 
-The current branch includes all 3,228 Oka modules. For Cartan A and B, the three Oka coherence theorems and Grauert’s proper mapping theorem in the atlas setting, try `import Oka.GrauertLocalNormalization`. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations. Choose the [Oka dependency instructions](docs/OKA.md) for these additions. The v0.55.0 tag below remains the earlier ANNS release.
+This release includes [all 3,228 Oka modules](docs/OKA.md). Use `import Oka.GrauertLocalNormalization` for Cartan A and B, Oka’s three coherence theorems and Grauert’s direct image theorem in the atlas setting. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations.
 
-## Coverage in v0.55.0
+For the **ANNS definitions** of complex spaces and direct images, build the two modules below with `lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage`. The declarations give [Oka’s second coherence theorem](Examples/LocalGeometry.lean) and [Grauert’s direct image theorem](Examples/SingularAndFinite.lean), including nonreduced spaces.
 
-| ANNS v1.2 | Lean-checked | Definitions and notation | Total |
-| --- | ---: | ---: | ---: |
-| [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 13 | 243 |
-| [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 27 | 127 |
-| [Chapter III, §1 (III.1.1–45)](docs/CHAPTER_III.md) | 41 | 4 | 45 |
-| [Chapter III, §§2.1–2.3 (III.2.1–26)](docs/CHAPTER_III.md) | 20 | 6 | 26 |
-| **Total** | **391** | **50** | **441** |
+```lean
+import ANNS.ChapterIII.ComplexSecondCoherence
+import ANNS.ChapterIII.ProperDirectImage
 
-This release adds **III.2.1–26** on [complex manifolds, holomorphic vector bundles and Chern curvature](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 26 formulas and five passages to Lean declarations. These references are separate from the numbered entries.
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
+```
 
-Definitions may include comparison results. III.1.37 covers the mathematical statements around (135). The seven Siegel entries in Chapter II §1 belong to a separate project. See the [roadmap](docs/ROADMAP.md) for later sections of Chapter III.
+## Coverage in v0.56.0
 
-**Lean-checked** means Lean verified a proof of the formal statement under its stated hypotheses. Correspondence with the notes requires separate review. Please report discrepancies with the ANNS number and Lean declaration.
+| ANNS v1.2 | Lean-checked | Conditional | Definitions and notation | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 0 | 13 | 243 |
+| [Chapter II, §§2–3 and end exercises](docs/CHAPTER_II_LOOKUP.en.md) | 100 | 0 | 27 | 127 |
+| [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 4 | 45 |
+| [Chapter III, selected entries in §2](docs/CHAPTER_III.md) | 46 | 2 | 20 | 68 |
+| **Total** | **417** | **2** | **64** | **483** |
+
+This release adds **III.2.27–64, 67, 163, 164 and 169** on [complex spaces, divisors and coherent sheaves](docs/CHAPTER_III.md). The [supplement](docs/CHAPTER_III_SUPPLEMENT.md) links 44 formulas and five passages to Lean declarations outside the numbered count.
+
+**Lean-checked** means Lean checked the proof under the stated hypotheses. **Conditional** marks two proofs that require additional existence results. III.2.55 takes [real analytic triangulation](docs/ASSUMPTIONS.md#real-analytic-triangulation) as an input. III.2.56 starts from a given triangulation. III.2.57 and formula (164) use [local principalization](docs/ASSUMPTIONS.md#local-principal-resolution). Check the declaration’s type before reuse.
+
+Definitions may include comparison results. III.1.37 covers the mathematical statements around (135). The seven Siegel entries in Chapter II §1 belong to a separate project. See the [roadmap](docs/ROADMAP.md) for the remaining entries. Correspondence with the notes requires separate review. Please report discrepancies with the ANNS number and Lean declaration.
 
 ## Check the signs on the projective line
 
@@ -135,6 +145,8 @@ Search online on the [lecture page](https://tkoike.com/lecture/komaba2026/?lang=
 With Python 3.11 or later, run these commands from the project root to find statements, source locations and usage examples before building Lean.
 
 ```sh
+python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
+python3 scripts/lookup.py III.2.169 --lean --match theorem_2_169
 python3 scripts/lookup.py III.2.22 --lean --match proposition_2_22
 python3 scripts/lookup.py III.2.25 --lean --match degree_tangent
 python3 scripts/lookup.py 'III.2.(395)' --lean --match formula_395
@@ -164,7 +176,7 @@ To use ANNS in another Lake project, match the toolchain and add this dependency
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.55.0"
+rev = "v0.56.0"
 ```
 
 ## About this project
@@ -175,6 +187,6 @@ At the time of this snapshot, Koike could not yet read Lean code independently a
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, v0.55.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, v0.56.0 (2026). Please include the commit ID, item number in ANNS v1.2 and full Lean declaration name. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

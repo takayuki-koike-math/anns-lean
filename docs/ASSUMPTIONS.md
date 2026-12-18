@@ -1,5 +1,25 @@
 # Assumptions and trust boundaries
 
+**v0.56.0 adds 42 numbered entries in Chapter III.** Two of these use external mathematical inputs. Lean checks the implications with explicit parameters. The existence assertions themselves remain assumptions. The [registry](external-inputs.json) records their types, references and uses. The [examples](../Examples/RealAnalyticTools.lean) and [Japanese guide](REAL_ANALYTIC_TOOLS.ja.md) distinguish the versions with and without those inputs.
+
+<a id="real-analytic-triangulation"></a>
+
+### III.2.55 and applications of III.2.56
+
+[RealTriangulation](../ANNS/ChapterIII/AnalyticTriangulation.lean) is the part of [Lo1, §3, Theorem 2, p. 464] used for real analytic zero sets. In a Hausdorff second-countable space with the specified real analytic atlas of even real dimension, a finite family of such sets admits a triangulation in which each set is a union of open simplices. III.2.55 uses this input for analytic subsets of a complex manifold of fixed dimension. The proof constructs compatible subcomplexes and proves finiteness under compactness.
+
+[Remark III.2.56](../ANNS/ChapterIII/AnalyticNeighborhood.lean) is indexed for `remark_2_56`, which takes a compatible triangulation as data. It yields strong deformation retract neighborhoods and, in the compact case, finite generation of integral singular homology in all degrees. The applications `analytic_pair` and `compact_homology` use `RealTriangulation` to obtain the required triangulation. The [smooth triangulation question in Chapter I](#smooth-triangulation-status) remains separate.
+
+<a id="local-principal-resolution"></a>
+
+### III.2.57 and formula (164)
+
+[PrincipalResolution n](../ANNS/ChapterIII/PrincipalResolution.lean) specifies the local principal case of III.2.71, following [BM1, Remark 1.8 and Theorem 1.10]. For a nonzero holomorphic germ vanishing at the center, it supplies a proper map to a neighborhood, surjective off the zero set, with a monomial normal form over the central fiber. This input supplies no derivative estimates. The [gradient inequality](../ANNS/ChapterIII/GradientInequality.lean) is derived from it for a finite-dimensional real normed space. At noncritical points and in real dimension at most one, `noncritical` and `small_dimension` give the inequality without this input.
+
+The supplemental reference **III.2.(164)** is a formula on p. 432. **III.2.164** on p. 507 is a separate remark on the vanishing ideal of an analytic subset of a closed subspace. The latter requires neither input.
+
+## Earlier releases
+
 **v0.55.0 adds III.2.1–26.** The point blow-up in III.2.15 requires positive local dimension at its center. In dimension one the projection is an isomorphism. III.2.20 constructs the Chern connection for a given smooth Hermitian metric. Existence of such a metric and the de Rham comparison in III.2.22 use a Hausdorff, paracompact base. The integral in III.2.25 uses the complex orientation on the projective line. See the [Chapter III guide](CHAPTER_III.md) for conventions and examples. No new external mathematical hypothesis is registered for this release.
 
 **v0.54.0 covers the numbered entries of Chapter III §1.** For III.1.18–19 the weak condition is local square integrability with vanishing weak antiholomorphic derivatives. The conclusion gives a unique holomorphic representative. Equality everywhere with the original function follows under continuity. III.1.6 compares positivity at the two endpoint degrees. See the [scope of each entry](CHAPTER_III_LOOKUP.en.md). No new external mathematical hypothesis is registered for this release.
@@ -24,7 +44,7 @@
 
 The latest I.8 trust boundary is recorded in [v0.45.0 scope and remaining hypotheses](I8_ELLIPTIC_HODGE.md). Versioned sections below preserve the scope at the corresponding historical increment.
 
-There are **no active external mathematical inputs**. Smooth triangulability is explicitly authorized but not instantiated; see [its exact status](#smooth-triangulation-status). The former Lee D.5 premise is proved in the positive finite-order autonomous form required by ANNS, and I.4.17–I.4.19 no longer take it as a parameter. The machine-readable registry [external-inputs.json](external-inputs.json) retains its source provenance and former uses under `discharged_inputs`. Standard assumptions such as completeness, graph connectivity and Noetherianity remain ordinary explicit theorem hypotheses.
+The two active mathematical inputs concern [triangulation of zero sets](#real-analytic-triangulation) and [local principalization](#local-principal-resolution). The separate [smooth triangulability result](#smooth-triangulation-status) remains pending. The former Lee D.5 premise is proved in the positive finite-order autonomous form required by ANNS, and I.4.17–I.4.19 no longer take it as a parameter. The machine-readable registry [external-inputs.json](external-inputs.json) retains its source provenance and former uses under `discharged_inputs`. Standard assumptions such as completeness, graph connectivity and Noetherianity remain ordinary explicit theorem hypotheses.
 
 `Verification/AxiomAudit.lean` checks every exported declaration in the `ANNS` and `Oka` namespaces, including definitions and generated auxiliaries, with Lean's `collectAxioms`. Its allowlist is exactly:
 
@@ -259,7 +279,7 @@ ANNS v1.2, Chapter I §8.4, printed p.124 / PDF p.142, cites **[Mu1, Theorem 10.
 
 The user explicitly authorized accepting smooth triangulability on 2026-12-08. This authorization is retained under `authorized_pending_inputs`, with status `authorized-not-instantiated`. The prepared contract [Triangulable](../ANNS/ChapterI/TriangulatedGoodCover.lean) says only that a locally finite simplicial realization and a homeomorphism exist. Its ordinary geometric data include no good-cover, Stokes, cohomology or duality conclusion. Open stars, their actual finite-intersection homeomorphisms and contractibility, finite intersection with compact sets, and finite vertices/faces for a compact space are proved from those data. `goodCover_of_triangulable` keeps the existence parameter explicit.
 
-**No general smooth manifold has yet been assigned an instance of that contract.** Thus the active input list is still empty. When the existence theorem is used for a numbered result, move this entry into the active list and mark every dependent catalog row conditional. For smooth singular chains, the topological payload alone is insufficient: smooth face compatibility must also be supplied in the exact required form. Čech/singular comparison, smooth/continuous chain comparison, de Rham comparison, Poincaré duality and boundary-manifold realization are not part of this accepted existence statement. Compactness-to-finiteness is already proved and need not be admitted separately.
+**No general smooth manifold has yet been assigned an instance of that contract.** This smooth triangulation input remains outside the active list. When the existence theorem is used for a numbered result, move this entry into the active list and mark every dependent catalog row conditional. For smooth singular chains, the topological payload alone is insufficient: smooth face compatibility must also be supplied in the exact required form. Čech/singular comparison, smooth/continuous chain comparison, de Rham comparison, Poincaré duality and boundary-manifold realization are not part of this accepted existence statement. Compactness-to-finiteness is already proved and need not be admitted separately.
 
 ## v0.29.0: Sobolev choice independence and local L2
 

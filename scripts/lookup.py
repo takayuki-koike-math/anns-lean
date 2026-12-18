@@ -57,13 +57,22 @@ def main():
         for key, part in extra.items():
             if key.casefold() == query:
                 labels[key], english[key] = part['ja'], part['en']
-                rows.append(dict(**part, id=key, chapter='III', kind='Supplement', status='proved',
-                                 title='', scope=part.get('scope_en', part['scope_ja']), remaining='', external_inputs=[],
+                rows.append(dict(**part, id=key, chapter='III', kind='Supplement',
+                                 title='', scope=part.get('scope_en', part['scope_ja']), remaining='',
                                  mathlib_basis=[], lean_locations=[api[n] for n in part['lean_declarations']]))
     exact = [r for r in rows if r['id'].casefold() == query]
     found = exact or [r for r in rows if query in normalized(' '.join([r['id'], r['title'], labels.get(r['id'], ''), english.get(r['id'], ''), r['scope'], r.get('scope_ja', ''), *r['mathlib_basis'], *r['lean_declarations']]))]
     if args.status:
         found = [r for r in found if r['status'] == args.status]
+    # Keep number ranges in book order. For a topic, show usable Lean entries
+    # before inventory-only matches, e.g. III.2.169 before III.2.158 for Grauert.
+    if query and not exact and not re.match(r'^i{1,3}\.', query):
+        def rank(row):
+            names = row['lean_declarations']
+            heading = ' '.join([row['title'], labels.get(row['id'], ''), english.get(row['id'], '')])
+            return (not names, not any(normalized(n) == query for n in names),
+                    query not in normalized(heading))
+        found.sort(key=rank)
     if args.lean:
         if not exact or len(found) != 1:
             parser.error('--lean needs one matching ANNS number, e.g. I.8.49 or I.Ex.1')
@@ -86,6 +95,11 @@ def main():
         for module in dict.fromkeys(by_name[name]['module'] for name in names):
             print('import ' + module)
         print(f"\n-- ANNS {row['id']} [{status_label(row['status'])}]")
+        if row['external_inputs']:
+            for key in row['external_inputs']:
+                print(f'-- Assumption documented in docs/ASSUMPTIONS.md#{key}')
+            for line in row['scope'].splitlines():
+                print('-- ' + line)
         if row['remaining']:
             for line in row['remaining'].splitlines():
                 print('-- Remaining work: ' + line)

@@ -3,9 +3,9 @@
 [Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)
 
 Parentheses refer to printed formulas. P denotes the first printed page of a passage.
-These 31 references supplement the 71 numbered entries from §1 and §§2.1–2.3. Choose a page to read the notes or expand a list to open a declaration.
+These 49 references supplement the 113 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
 
-丸括弧は式番号、P は本文の開始ページです。§1 と §2.1–2.3 の番号付き71項目を補う31か所の該当ページと宣言を示します。
+丸括弧は式番号、P は本文の開始ページです。第III章の番号付き113項目を補う49か所の該当ページと宣言を示します。
 
 ```sh
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
@@ -258,6 +258,123 @@ An invertible matrix compares the orthonormal tangent frames on the two sides. T
 - [`ANNS.ChapterIII.Hypersurface.chart_invariants`](../ANNS/ChapterIII/ChartInertia.lean#L43)
 - [`ANNS.ChapterIII.Hypersurface.leviFlat_preimage`](../ANNS/ChapterIII/ChartInertia.lean#L58)
 - [`ANNS.ChapterIII.Hypersurface.leviFlat_iff`](../ANNS/ChapterIII/ChartInertia.lean#L65)
+
+</details>
+
+## III.1.(129) · Existence and converse for Kähler normal coordinates
+
+[正則な Kähler 正規座標の存在と逆 · p. 376](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=394)
+
+Holomorphic coordinates making the metric matrix the identity with vanishing first derivatives at the point exist precisely when the fundamental form is closed at that point.
+
+計量行列を単位行列にし一次の項を消す正則座標が存在することと、その点での閉性の同値。
+
+<details>
+<summary>1 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.NormalCoordinates.remark_1_25`](../ANNS/ChapterIII/HolomorphicCoordinates.lean#L50)
+
+</details>
+
+## III.1.(130) · Uniform bounds for point evaluations on a smaller ball
+
+[縮小した球の上での評価の一様有界性 · p. 377](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=395)
+
+The squared norm of point evaluation is controlled by the integral on the sphere. The same constant applies to functions in the completion.
+
+球面の二乗積分と点評価のノルムを比較する。完備化後の関数にも同じ定数を適用。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Hardy.formula_130`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L79)
+- [`ANNS.ChapterIII.Hardy.formula_130_sq`](../ANNS/ChapterIII/HardyAnalyticBound.lean#L65)
+- [`ANNS.ChapterIII.Hardy.evalBoundSq_eq`](../ANNS/ChapterIII/HardyEvaluationBound.lean#L36)
+- [`ANNS.ChapterIII.Hardy.function_bound`](../ANNS/ChapterIII/HardyFunction.lean#L39)
+- [`ANNS.ChapterIII.Hardy.function_uniform`](../ANNS/ChapterIII/HardyFunction.lean#L44)
+
+</details>
+
+## III.1.(131) · Quotient and remainder in Weierstrass division
+
+[Weierstraß 除法の余りと商 · p. 379](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=397)
+
+Division of a holomorphic germ gives a unique holomorphic quotient and a unique remainder of degree below the specified order.
+
+正則関数の芽を、正則な商と指定次数未満の一意な余りに分解する。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Weierstrass.theorem_1_28`](../ANNS/ChapterIII/WeierstrassDivision.lean#L80)
+- [`ANNS.ChapterIII.Weierstrass.division_unique`](../ANNS/ChapterIII/WeierstrassDivision.lean#L50)
+
+</details>
+
+## III.1.(132) · Weierstrass preparation
+
+[Weierstraß 準備定理の分解 · p. 380](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=398)
+
+The factorization into a unit and a Weierstrass polynomial of the prescribed degree is unique.
+
+単元と指定次数の Weierstraß 多項式の積としての一意分解。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Weierstrass.theorem_1_29`](../ANNS/ChapterIII/Preparation.lean#L72)
+- [`ANNS.ChapterIII.Weierstrass.preparation_unique`](../ANNS/ChapterIII/Preparation.lean#L62)
+
+</details>
+
+## III.1.(133) · Quotients of polynomial rings and of rings of holomorphic germs
+
+[多項式の商環と正則関数の芽の商環 · p. 382](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=400)
+
+The algebra isomorphism over the coefficient ring is computed on residue classes.
+
+係数環上の代数同型と剰余類での値。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L84)
+- [`ANNS.ChapterIII.Weierstrass.proposition_1_31_algebra_mk`](../ANNS/ChapterIII/WeierstrassQuotient.lean#L87)
+
+</details>
+
+## III.1.(134) · A free basis for the quotient by a Weierstrass polynomial
+
+[Weierstraß 多項式による商の自由基底 · p. 382](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=400)
+
+The coefficients of the remainder give a module isomorphism and a basis of consecutive powers.
+
+余りの係数による加群同型と冪基底。
+
+<details>
+<summary>4 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Weierstrass.proposition_1_31_module`](../ANNS/ChapterIII/WeierstrassBasis.lean#L48)
+- [`ANNS.ChapterIII.Weierstrass.proposition_1_31_module_apply`](../ANNS/ChapterIII/WeierstrassBasis.lean#L52)
+- [`ANNS.ChapterIII.Weierstrass.proposition_1_31_module_symm`](../ANNS/ChapterIII/WeierstrassBasis.lean#L59)
+- [`ANNS.ChapterIII.Weierstrass.powerBasis`](../ANNS/ChapterIII/WeierstrassBasis.lean#L66)
+
+</details>
+
+## III.1.(135) · Generation of a relation sheaf at all stalks of one neighborhood
+
+[同じ近傍のすべての茎での関係層の生成 · p. 385](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=403)
+
+Generation at every stalk is equivalent to an epimorphism of sheaves of modules. The lifting property for sections is local.
+
+各茎での生成を加群層のエピ射と同定する。切断の持ち上げは局所的。
+
+<details>
+<summary>3 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.remark_1_37`](../ANNS/ChapterIII/GenerationEpi.lean#L93)
+- [`ANNS.ChapterIII.Coherence.spans_iff_epi`](../ANNS/ChapterIII/GenerationEpi.lean#L65)
+- [`ANNS.ChapterIII.Coherence.spans_iff_local_lifts`](../ANNS/ChapterIII/GenerationEpi.lean#L79)
 
 </details>
 
@@ -1130,6 +1247,208 @@ For the real metric with coefficient 4/(1−|z|²)² on the disc, the coefficien
 - [`ANNS.ChapterIII.FubiniStudy.poincare_coeff`](../ANNS/ChapterIII/ThreeCoefficients.lean#L37)
 - [`ANNS.ChapterIII.FubiniStudy.flat`](../ANNS/ChapterIII/ThreeCoefficients.lean#L45)
 - [`ANNS.ChapterIII.ComplexGeometry.Tangent.example_2_23_iii`](../ANNS/ChapterIII/PlaneAndDiskFormula.lean#L46)
+
+</details>
+
+## III.2.(154) · Common zeros of finitely many holomorphic functions
+
+[有限個の正則関数の共通零点 · p. 415](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=433)
+
+The equality of sets is expressed pointwise and compared with the zero set of the ideal generated by the sections.
+
+集合の等式と、各点での零点条件。方程式を開集合の上の加群の切断とみなし、生成イデアルの零点とも照合する。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.formula_154`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L44)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.zeros`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L32)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.zeros_iff`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.generators_vanish`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.equations_zero_iff`](../ANNS/ChapterIII/DefiningEquations.lean#L55)
+
+</details>
+
+## III.2.(155) · Sections vanishing on an analytic subset
+
+[解析的部分集合上で消える切断 · p. 415](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=433)
+
+The membership tests for sections and germs identify the analytic subset with the support of the subspace defined by its vanishing ideal.
+
+切断と芽の所属判定、解析的集合とその消滅イデアルによる台の一致。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.formula_155`](../ANNS/ChapterIII/AnalyticZeroSet.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.germ_vanish_iff`](../ANNS/ChapterIII/RadicalGerms.lean#L30)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.principal`](../ANNS/ChapterIII/PointEquation.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_atPoint`](../ANNS/ChapterIII/VanishingSubspace.lean#L37)
+- [`ANNS.ChapterIII.ComplexGeometry.Atlas.vanishing_support`](../ANNS/ChapterIII/VanishingSubspace.lean#L40)
+
+</details>
+
+## III.2.(156) · Support of a cokernel and the inverse image of the quotient sheaf
+
+[加群の余核の台と商層の逆像 · p. 416](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=434)
+
+The quotient presheaf has sections 𝒪(U)/I(U). Its sheafification is compared with the direct image, and the inverse image isomorphism is compatible with projection under adjunction. The ideal need not be radical.
+
+商前層は各開集合で 𝒪(U)/I(U) と同型。層化と直像の比較、逆像の同型、随伴の下での射影との両立を検証。根基性を仮定しない。
+
+<details>
+<summary>13 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.formula_156`](../ANNS/ChapterIII/ClosedSubspace.lean#L30)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.support_eq`](../ANNS/ChapterIII/IdealSupport.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotient_sections`](../ANNS/ChapterIII/ClosedLocalLifts.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotientIso`](../ANNS/ChapterIII/ClosedLocalLifts.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.quotientIso_project`](../ANNS/ChapterIII/ClosedLocalLifts.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso`](../ANNS/ChapterIII/ClosedInverseImage.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso_adjoint`](../ANNS/ChapterIII/ClosedInverseImage.lean#L49)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.restrictionIso_project`](../ANNS/ChapterIII/ClosedInverseImage.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient`](../ANNS/ChapterIII/ClosedStalk.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.stalkQuotient_mk`](../ANNS/ChapterIII/ClosedStalk.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.maximalIdeal`](../ANNS/ChapterIII/ClosedLocalRing.lean#L47)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.comap_maximalIdeal`](../ANNS/ChapterIII/ClosedLocalRing.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.DefiningIdeal.residueField`](../ANNS/ChapterIII/ClosedObject.lean#L58)
+
+</details>
+
+## III.2.(157) · The vanishing ideal of a zero set germ
+
+[零点集合の芽の消滅イデアル · p. 421](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=439)
+
+In any complex space the germ of the zero set of an ideal in a local ring recovers the radical of that ideal. The description includes presentations by finitely many sections.
+
+任意の複素空間上で局所環のイデアルの根基を零点集合の芽から復元する。有限個の切断による表示も含む。
+
+<details>
+<summary>3 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_37`](../ANNS/ChapterIII/AnalyticSetGerms.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.zeroGerm_eq`](../ANNS/ChapterIII/AnalyticSetGerms.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.formula_157`](../ANNS/ChapterIII/GermZeroLocus.lean#L50)
+
+</details>
+
+## III.2.(158) · Local dimension at a point of a complex space
+
+[複素空間の各点での局所次元 · p. 422](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=440)
+
+The Krull dimension of the local ring defines local dimension. The dimension of the space is the supremum over its points.
+
+局所環の Krull 次元と全空間の上限。
+
+<details>
+<summary>3 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_158`](../ANNS/ChapterIII/SpaceDimension.lean#L43)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.localDim`](../ANNS/ChapterIII/SpaceDimension.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.dim`](../ANNS/ChapterIII/SpaceDimension.lean#L41)
+
+</details>
+
+## III.2.(159) · Dimension via reduction and minimal primes
+
+[被約化と極小素イデアルによる次元公式 · p. 423](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=441)
+
+The dimension of a nonzero Noetherian ring equals the dimension of its reduction and the maximum of the dimensions of its quotients by minimal primes.
+
+非自明な Noether 環の次元は被約化の次元に等しく、極小素イデアルで割った次元の最大値となる。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_159`](../ANNS/ChapterIII/MinimalPrimeDimension.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.by_minimal_primes`](../ANNS/ChapterIII/MinimalPrimeDimension.lean#L45)
+
+</details>
+
+## III.2.(160) · Linear coordinates and a finite local projection
+
+[座標の選択と局所有限射影 · p. 424](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=442)
+
+After a linear change of coordinates and shrinking the domain, the projection is proper with finite fibers.
+
+線形座標を選ぶ段階と、領域を縮小したあとの固有性・有限性。
+
+<details>
+<summary>5 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Parametrization.formula_160`](../ANNS/ChapterIII/ProjectionCoordinates.lean#L49)
+- [`ANNS.ChapterIII.Parametrization.project`](../ANNS/ChapterIII/ProjectionCoordinates.lean#L28)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Euclidean.theorem_2_43`](../ANNS/ChapterIII/DomainParametrization.lean#L41)
+- [`ANNS.ChapterIII.Parametrization.proper_projection`](../ANNS/ChapterIII/RestrictedProjection.lean#L58)
+- [`ANNS.ChapterIII.Parametrization.finite_fibre`](../ANNS/ChapterIII/RestrictedProjection.lean#L40)
+
+</details>
+
+## III.2.(161) · An upper bound on local dimension near a point
+
+[局所次元の近傍での上界 · p. 428](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=446)
+
+Local dimension at the center bounds the dimensions at all points of a sufficiently small neighborhood.
+
+任意の点について、近傍での各点の局所次元をその点での局所次元で抑える。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.formula_161`](../ANNS/ChapterIII/UpperLocalDimension.lean#L53)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Dimension.upper_semicontinuous`](../ANNS/ChapterIII/UpperLocalDimension.lean#L58)
+
+</details>
+
+## III.2.(162) · Codimension at a point of a complex space
+
+[複素空間の点での余次元 · p. 429](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=447)
+
+The local codimension of an analytic subset is the ambient local dimension minus the local dimension of the subset.
+
+解析的部分集合の各点での余次元と局所次元の差。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.formula_162`](../ANNS/ChapterIII/LocalCodimension.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Codimension.atPoint`](../ANNS/ChapterIII/LocalCodimension.lean#L47)
+
+</details>
+
+## III.2.(163) · Jacobian rank criterion for nonsingularity
+
+[非特異性を判定するヤコビ行列の階数 · p. 429](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=447)
+
+The differentials of local generators of the defining ideal give the rank test for nonsingularity.
+
+イデアルを生成する局所方程式の微分から非特異性を判定する。
+
+<details>
+<summary>2 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.formula_163`](../ANNS/ChapterIII/RankCriterion.lean#L50)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Jacobian.component_criterion`](../ANNS/ChapterIII/RankCriterion.lean#L62)
+
+</details>
+
+## III.2.(164) · Gradient bound for the change in a real analytic function
+
+[実解析的関数の微分と関数値の差 · p. 432](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=450)
+
+**Conditional / 仮定付き** · [local-principal-resolution](ASSUMPTIONS.md#local-principal-resolution)
+
+Assume PrincipalResolution, the local principal case of III.2.71. The bound holds in Euclidean spaces and in finite-dimensional real normed spaces. The real line and noncritical points admit independent proofs.
+
+III.2.71 の主イデアルの局所形を仮定。ユークリッド空間と一般の有限次元実ノルム空間での評価、実直線・非臨界点の無条件の形。
+
+<details>
+<summary>4 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Gradient.formula_164`](../ANNS/ChapterIII/GradientInequality.lean#L55)
+- [`ANNS.ChapterIII.Gradient.theorem_2_57`](../ANNS/ChapterIII/GradientInequality.lean#L59)
+- [`ANNS.ChapterIII.Gradient.real_line`](../ANNS/ChapterIII/GradientInequality.lean#L71)
+- [`ANNS.ChapterIII.Gradient.noncritical`](../ANNS/ChapterIII/GradientInequality.lean#L42)
 
 </details>
 

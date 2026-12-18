@@ -25,5 +25,19 @@ public import ANNS.ChapterIII.LineCurvatureForms
 public import ANNS.ChapterIII.ChernComparison
 public import ANNS.ChapterIII.SurfaceMetrics
 public import ANNS.ChapterIII.ProjectiveDegrees
+public import ANNS.ChapterIII.ComplexSpaces
+public import ANNS.ChapterIII.HolomorphicMaps
+public import ANNS.ChapterIII.LocalGeometry
+public import ANNS.ChapterIII.FiniteProjections
+public import ANNS.ChapterIII.GlobalGeometry
+public import ANNS.ChapterIII.CurvesAndCodimension
+public import ANNS.ChapterIII.SingularAndFinite
+public import ANNS.ChapterIII.RealAnalyticTools
+public import ANNS.ChapterIII.BundlesOnSpaces
+public import ANNS.ChapterIII.DivisorsAndEquations
+public import ANNS.ChapterIII.OrdersOfVanishing
+public import ANNS.ChapterIII.WeightedIntegrability
+public import ANNS.ChapterIII.PrincipalDivisors
+public import ANNS.ChapterIII.PlaneDivisors
 
-/-! # ANNS v1.2, Chapter III. Sections 1 and 2.1 through 2.3. -/
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2 through III.2.64, with III.2.67, 163, 164 and 169. -/

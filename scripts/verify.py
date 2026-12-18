@@ -12,6 +12,7 @@ import tomllib
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'scripts'))
 from build_index import products, without_comments_and_strings
+from search_index import render
 
 
 def metadata_checks():
@@ -19,6 +20,8 @@ def metadata_checks():
         path = ROOT/relative
         if not path.exists() or path.read_text(encoding='utf-8') != expected:
             raise ValueError(f'Stale generated file: {relative}; run scripts/build_index.py')
+    if (ROOT/'docs/search.html').read_text(encoding='utf-8') != render():
+        raise ValueError('Stale search page. Run scripts/search_index.py')
     rows = {row['id']: row for row in json.loads((ROOT/'docs/catalog.json').read_text(encoding='utf-8'))}
     entries = json.loads((ROOT/'docs/entrypoints.json').read_text(encoding='utf-8'))
     for item, names in entries.items():
@@ -31,7 +34,9 @@ def metadata_checks():
                                       cwd=ROOT, encoding='utf-8')
         return [s[7:] for s in out.splitlines() if s.startswith('#check ')]
     for item in ('I.8.53', 'II.3.65', 'II.3.73', 'II.Ex.2', 'III.1.5', 'III.1.18', 'III.1.25', 'III.1.28', 'III.1.37', 'III.1.41', 'III.1.44',
-                 'III.2.1', 'III.2.8', 'III.2.12', 'III.2.15', 'III.2.19', 'III.2.22', 'III.2.25', 'III.2.26'):
+                 'III.2.1', 'III.2.8', 'III.2.12', 'III.2.15', 'III.2.19', 'III.2.22', 'III.2.25', 'III.2.26',
+                 'III.2.27', 'III.2.37', 'III.2.43', 'III.2.52', 'III.2.55', 'III.2.56', 'III.2.57',
+                 'III.2.64', 'III.2.67', 'III.2.163', 'III.2.164', 'III.2.169'):
         if lookup(item, '--limit', '3') != entries[item][:3]:
             raise ValueError(f'Wrong order for selected citations of {item}')
         items = lookup(item, '--all')
@@ -40,6 +45,11 @@ def metadata_checks():
     if lookup('II.3.73', '--match', 'FORMULA73_REPRESENTATIVE', '--limit', '1') != [
             'ANNS.ChapterII.LocalDeRham.Supported.formula73_representative']:
         raise ValueError('Filtering declarations by suffix failed')
+    for topic, first in [('Grauert', 'III.2.169'), ('岡の第二連接定理', 'III.2.163')]:
+        hits = json.loads(subprocess.check_output([sys.executable, 'scripts/lookup.py', topic, '--json'],
+                                                 cwd=ROOT, encoding='utf-8'))
+        if not hits or hits[0]['id'] != first:
+            raise ValueError(f'Wrong first match for {topic}')
     # Chapter III depends on a fixed subset of the independently importable Oka library.
     provenance = json.loads((ROOT/'docs/CHAPTER_III_SOURCES.json').read_text(encoding='utf-8'))
     oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
@@ -76,25 +86,41 @@ def metadata_checks():
         raise ValueError('The public import closure of Oka.lean does not cover the Oka snapshot')
     chapter = {item for item in entries if item.startswith('III.')}
     if set(provenance['entries']) != chapter or chapter != (
-            {f'III.1.{n}' for n in range(1, 46)} | {f'III.2.{n}' for n in range(1, 27)}):
+            {f'III.1.{n}' for n in range(1, 46)} | {f'III.2.{n}' for n in [*range(1, 65), 67, 163, 164, 169]}):
         raise ValueError('Chapter III coverage is out of sync')
     declared = [name for item in chapter for name in rows[item]['lean_declarations']]
     sample = (ROOT/'Verification/Catalog.lean').read_text(encoding='utf-8')
     supplements = json.loads((ROOT/'docs/chapter-iii-supplement.json').read_text(encoding='utf-8'))
-    expected = {f'III.1.({n})' for n in range(120, 129)} | {f'III.1.P{p}' for p in (363, 365, 369, 371, 373)}
-    expected.update(f'III.2.({n})' for n in [*range(138, 154), 395])
+    expected = {f'III.1.({n})' for n in range(120, 136)} | {f'III.1.P{p}' for p in (363, 365, 369, 371, 373)}
+    expected.update(f'III.2.({n})' for n in [*range(138, 165), 395])
     if set(supplements) != expected or set(provenance['supplemental_ids']) != expected:
         raise ValueError('Chapter III supplemental references are out of sync')
     extra = [name for item in supplements.values() for name in item['lean_declarations']]
     legacy = set(provenance['retained_from_053'])
-    if (len(declared) != 3012 or len(set(declared)) != 3011 or len(extra) != 715 or len(legacy) != 2
+    if (len(declared) != 5713 or len(set(declared)) != 5682 or len(extra) != 780 or len(legacy) != 2
             or not legacy.issubset(rows['III.1.18']['lean_declarations'])
-            or len(set(extra + declared)) != 3683
+            or len(set(extra + declared)) != 6355
             or sorted(set(extra + declared) - legacy) != sorted(re.findall(r'^#check (\S+)', sample, re.M))):
         raise ValueError('Chapter III declaration check is out of sync')
     for key, part in supplements.items():
         if part['pdf_page'] != part['printed_page'] + 18 or lookup(key, '--all') != part['lean_declarations']:
             raise ValueError(f'Invalid supplemental lookup for {key}')
+        if key != 'III.2.(164)' and (part['status'] != 'proved' or part['external_inputs']):
+            raise ValueError(f'Unexpected status or assumption for {key}')
+    # III.2.164 is a remark. The formula III.2.(164) belongs to the gradient inequality III.2.57.
+    conditional = {'III.2.55': 'real-analytic-triangulation',
+                   'III.2.57': 'local-principal-resolution',
+                   'III.2.(164)': 'local-principal-resolution'}
+    if rows['III.2.164']['status'] != 'proved' or rows['III.2.56']['status'] != 'proved':
+        raise ValueError('Unexpected status for a remark in Chapter III')
+    for key, premise in conditional.items():
+        part = supplements[key] if key in supplements else rows[key]
+        if part['status'] != 'conditional' or part['external_inputs'] != [premise]:
+            raise ValueError(f'Missing external input for {key}')
+        code = subprocess.check_output([sys.executable, 'scripts/lookup.py', key, '--lean',
+                                        '--status', 'conditional', '--limit', '1'], cwd=ROOT, encoding='utf-8')
+        if f'-- ANNS {key} [conditional]' not in code or 'docs/ASSUMPTIONS.md#'+premise not in code:
+            raise ValueError(f'Conditional lookup failed for {key}')
     print(f"OKA_OK: {len(public)} public imports, {len(implementations)} modules. "
           f"Chapter III uses {len(start)} direct imports, {len(provenance['oka_sources'])} modules, "
           f"{len(set(declared))} distinct declarations and {len(extra)} supplemental declarations.")

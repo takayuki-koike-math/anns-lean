@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "main"
+rev = "v0.56.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -24,7 +24,7 @@ import Oka.GrauertLocalNormalization
 #check Oka.Grauert.grauert_hausdorff
 ```
 
-Run the following from that directory. Keep the resulting `lake-manifest.json` or replace `main` with the resolved commit ID to pin the version.
+Run the following from that directory. Keep the resulting `lake-manifest.json`. To reproduce the [earlier Oka 0.640.0 snapshot](https://github.com/takayuki-koike-math/anns-lean/tree/2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62), set `rev` to `"2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62"`.
 
 ```sh
 lake update anns
@@ -50,8 +50,12 @@ import Oka.RingedAnalyticTheorem
 
 Build the last example with `lake build Oka.RingedAnalyticTheorem`. For a project pinned to **v0.55.0**, `import Oka.GrauertTheorem` already provides Cartan A and B, the three theorems on open sets and `Oka.Grauert.grauert` in the second-countable atlas setting.
 
+## Using the ANNS definitions
+
+The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second coherence theorem, III.2.163](../ANNS/ChapterIII/ComplexSecondCoherence.lean) and [Grauert’s direct image theorem, III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) on ANNS complex spaces. Both allow nonreduced spaces. The ANNS definition includes the Hausdorff and second-countability conditions, and III.2.169 uses the direct image functor of II.3.99. Cartan A and B are available through the Oka imports above. Comparison with III.2.165 is pending.
+
 ## Scope and verification
 
-Oka 0.640.0 adds 2,311 modules to the 917 already used by [ANNS Chapter III](CHAPTER_III_SOURCES.json). The ANNS index remains at 441 entries. Each declaration has its own hypotheses. An exact match to a particular ANNS statement requires separate review.
+The release retains the root and [all 3,228 Oka 0.640.0 modules](OKA_SOURCES.json) unchanged. [Chapter III uses 984 of these modules](CHAPTER_III_SOURCES.json) whose sources match Oka 0.64.0. The ANNS index covers 483 entries. Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
-The standalone Oka snapshot passed a fresh Lake build and an offline check. We matched the root and all 3,228 module hashes, reused compiled modules with identical sources and pins, recompiled the root and checked both examples. Importing ANNS and Oka together passed the [axiom audit](../Verification/AxiomAudit.lean) for 71,683 ANNS and 25,994 Oka declarations. The only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. See the [ANNS release checks](VERIFICATION.md) for the original v0.55.0 results.
+The standalone Oka snapshot passed a fresh Lake build and an offline check. See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "main"
+rev = "v0.56.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -24,7 +24,7 @@ import Oka.GrauertLocalNormalization
 #check Oka.Grauert.grauert_hausdorff
 ```
 
-同じ場所で以下を実行します。版を固定するには、生成した `lake-manifest.json` を保存するか、取得したコミット ID を `main` の代わりに指定します。
+同じ場所で以下を実行します。生成した `lake-manifest.json` を保存してください。Oka 0.640.0 の[先行公開版](https://github.com/takayuki-koike-math/anns-lean/tree/2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62)を再現する場合は、`rev` に `"2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62"` を指定できます。
 
 ```sh
 lake update anns
@@ -50,8 +50,12 @@ import Oka.RingedAnalyticTheorem
 
 この例のビルドは `lake build Oka.RingedAnalyticTheorem` です。従来の **v0.55.0** に固定したプロジェクトでも、`import Oka.GrauertTheorem` により A・B、開集合上の三定理、第二可算性を仮定したアトラス版の `Oka.Grauert.grauert` を利用できます。
 
+## ANNS の定義を使う場合
+
+[第III章の案内](CHAPTER_III.ja.md)に、ANNS の複素空間に対する [III.2.163 岡の第二連接定理](../ANNS/ChapterIII/ComplexSecondCoherence.lean)と [III.2.169 Grauert の固有直像定理](../ANNS/ChapterIII/ProperDirectImage.lean)の使い方をまとめています。どちらも非被約空間を扱えます。ANNS の複素空間は Hausdorff 性と第二可算性を仮定し、III.2.169 は II.3.99 の直像関手を使います。岡–Cartan の定理 A・B は上記の Oka モジュールで利用できます。ANNS の III.2.165 との照合は今後の課題です。
+
 ## 収録範囲と検証
 
-Oka 0.640.0 は、[第III章が使用する917本](CHAPTER_III_SOURCES.json)を変更せずに2,311本を追加します。講義ノートとの対応を掲載した索引は441項目のままです。各定理の仮定と原文との対応には個別の確認が必要です。
+本版も [Oka 0.640.0 の全3,228モジュール](OKA_SOURCES.json)と集約ファイルをそのまま含みます。[第III章が使用する984本](CHAPTER_III_SOURCES.json)のソースは Oka 0.64.0 と一致します。ANNS の索引は483項目です。形式化した命題の仮定と原文との対応には個別の確認が必要です。
 
-Oka 単体で新規 Lake ビルドとオフライン検査が通った版を使いました。全3,228本と集約ファイルのハッシュを照合し、同じソースと依存関係のビルド済みモジュールを利用して集約ファイルを再コンパイルし、上の使用例を検査しました。ANNS と Oka を同時に import した[公理監査](../Verification/AxiomAudit.lean)では ANNS 71,683宣言と Oka 25,994宣言に標準の3公理以外への依存はありませんでした。[v0.55.0 の検証記録](VERIFICATION.md)も参照してください。
+Oka 0.640.0 単体では新規 Lake ビルドとオフライン検査を実施済みです。ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。
