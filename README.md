@@ -4,6 +4,12 @@ Find Lean 4 statements and proofs by their numbers in Takayuki Koike’s [*Compl
 
 [日本語](README.ja.md) · [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md) · [Search](#search) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
 
+## Oka–Cartan and coherence
+
+**[Use Oka 0.640.0 in your project](docs/OKA.md)** · [日本語](docs/OKA.ja.md) · [Cartan A and B in Lean](Examples/OkaCartan.lean) · [Grauert in Lean](Examples/OkaGrauert.lean)
+
+The current branch includes all 3,228 Oka modules. For Cartan A and B, the three Oka coherence theorems and Grauert’s proper mapping theorem in the atlas setting, try `import Oka.GrauertLocalNormalization`. Use `import Oka.RingedAnalyticTheorem` for complex spaces given by local equations. Choose the [Oka dependency instructions](docs/OKA.md) for these additions. The v0.55.0 tag below remains the earlier ANNS release.
+
 ## Coverage in v0.55.0
 
 | ANNS v1.2 | Lean-checked | Definitions and notation | Total |

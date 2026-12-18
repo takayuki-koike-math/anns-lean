@@ -4,6 +4,12 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
+## 岡–Cartan の定理と連接性定理
+
+**[Oka 0.640.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
+
+現在のブランチには Oka の全3,228モジュールを収録しています。岡–Cartan A・B、岡の三連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間の場合は `import Oka.RingedAnalyticTheorem` を使えます。今回の追加分には[こちらの導入手順](docs/OKA.ja.md)をお使いください。タグ v0.55.0 の内容は従来通りです。
+
 ## v0.55.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 定義・記法 | 合計 |

@@ -100,4 +100,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-必要な Oka 0.64.0 のソースを同じリポジトリの [Oka](../Oka) に独立した名前空間で収めています。[出典記録](CHAPTER_III_SOURCES.json)に直接の import と917ファイルのハッシュを掲載しました。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+第III章が使用する Oka 0.64.0 の917本をそのまま含む [Oka 0.640.0 の全モジュール](OKA.ja.md)を独立した名前空間で収めています。[出典記録](CHAPTER_III_SOURCES.json)に直接の import と917ファイルのハッシュを掲載しました。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

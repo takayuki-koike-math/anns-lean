@@ -40,27 +40,40 @@ def metadata_checks():
     if lookup('II.3.73', '--match', 'FORMULA73_REPRESENTATIVE', '--limit', '1') != [
             'ANNS.ChapterII.LocalDeRham.Supported.formula73_representative']:
         raise ValueError('Filtering declarations by suffix failed')
-    # Check that the distributed Oka files are exactly the import closure used by ANNS.
+    # Chapter III depends on a fixed subset of the independently importable Oka library.
     provenance = json.loads((ROOT/'docs/CHAPTER_III_SOURCES.json').read_text(encoding='utf-8'))
+    oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
     implementations = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                        for p in (ROOT/'Oka').rglob('*.lean')}
-    if implementations != provenance['oka_sources']:
-        raise ValueError('Oka sources do not match the recorded snapshot')
-    def imports(path):
+    if (oka['oka_version'] != '0.640.0' or oka['root_module'] != 'Oka.lean'
+            or hashlib.sha256((ROOT/'Oka.lean').read_bytes()).hexdigest() != oka['root_sha256']
+            or len(implementations) != oka['module_count'] or implementations != oka['oka_sources']):
+        raise ValueError('Oka sources or root module do not match the recorded Oka snapshot')
+
+    def imports(path, public_only=False):
         text = without_comments_and_strings(path.read_text(encoding='utf-8'))
-        return set(re.findall(r'^(?:public )?import (Oka\.[\w.]+)', text, re.M))
+        prefix = r'public ' if public_only else r'(?:public )?'
+        return set(re.findall(r'^' + prefix + r'import (Oka\.[\w.]+)', text, re.M))
+
+    def closure(roots, public_only=False):
+        seen, pending = {}, list(roots)
+        while pending:
+            name = pending.pop()
+            path = name.replace('.', '/') + '.lean'
+            if path not in implementations:
+                raise ValueError(f'Missing Oka module {name}')
+            if path not in seen:
+                seen[path] = implementations[path]
+                pending.extend(imports(ROOT/path, public_only))
+        return seen
+
     start = set().union(*(imports(path) for path in (ROOT/'ANNS/ChapterIII').rglob('*.lean')))
-    if sorted(start) != provenance['direct_imports'] or imports(ROOT/'Oka.lean') != start:
-        raise ValueError('Oka entry modules do not match Chapter III imports')
-    seen, pending = set(), list(start)
-    while pending:
-        name = pending.pop()
-        path = name.replace('.', '/')+'.lean'
-        if path not in seen:
-            seen.add(path)
-            pending.extend(imports(ROOT/path))
-    if seen != set(implementations):
-        raise ValueError('Unexpected Oka import closure')
+    if sorted(start) != provenance['direct_imports'] or closure(start) != provenance['oka_sources']:
+        raise ValueError('Chapter III imports or transitive Oka dependencies have changed')
+    public = imports(ROOT/'Oka.lean', public_only=True)
+    if (sorted(public) != oka['direct_imports'] or len(public) != oka['direct_import_count']
+            or closure(public, public_only=True) != implementations):
+        raise ValueError('The public import closure of Oka.lean does not cover the Oka snapshot')
     chapter = {item for item in entries if item.startswith('III.')}
     if set(provenance['entries']) != chapter or chapter != (
             {f'III.1.{n}' for n in range(1, 46)} | {f'III.2.{n}' for n in range(1, 27)}):
@@ -82,7 +95,9 @@ def metadata_checks():
     for key, part in supplements.items():
         if part['pdf_page'] != part['printed_page'] + 18 or lookup(key, '--all') != part['lean_declarations']:
             raise ValueError(f'Invalid supplemental lookup for {key}')
-    print(f'OKA_OK: {len(start)} direct imports, {len(seen)} modules. Chapter III has {len(set(declared))} distinct declarations and {len(extra)} supplemental declarations.')
+    print(f"OKA_OK: {len(public)} public imports, {len(implementations)} modules. "
+          f"Chapter III uses {len(start)} direct imports, {len(provenance['oka_sources'])} modules, "
+          f"{len(set(declared))} distinct declarations and {len(extra)} supplemental declarations.")
     forbidden = re.compile(r'\b(sorry|admit|axiom|unsafe|native_decide)\b')
     lean_files = [ROOT/'ANNS.lean', ROOT/'Oka.lean', *sorted((ROOT/'Oka').rglob('*.lean')), *sorted((ROOT/'ANNS').rglob('*.lean')),
                   *sorted((ROOT/'Examples').rglob('*.lean'))]
