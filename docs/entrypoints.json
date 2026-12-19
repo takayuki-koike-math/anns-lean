@@ -5898,6 +5898,321 @@
     "ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95",
     "ANNS.ChapterIII.ComplexGeometry.Atlas.binary_constant"
   ],
+  "III.2.96": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.standard_current",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.of_source",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_smooth",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_zero",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.formula_172_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.current_unique",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.current_positive"
+  ],
+  "III.2.97": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.remark_2_97",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.cutoff_independent",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.along_eq_current",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.along_unique",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.trace_compact",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.current_compact"
+  ],
+  "III.2.98": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98_hom",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.of_active_sources",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.smooth",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.small",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.IsDivisorIntegral.closed",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.IsDivisorIntegral.measures",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.IsDivisorIntegral.positive"
+  ],
+  "III.2.99": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.of_divisor",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.formula_173",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.of_smooth",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.of_small",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.formula_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.Formula.coefficients",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.ddc_identity"
+  ],
+  "III.2.100": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.remark_2_100",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.restriction",
+    "ANNS.ChapterIII.Plurisubharmonic.PotentialCurrent.admissible_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.restriction_2_100",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.integrableAlong_iff_components",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.IsWedge.smooth_limit",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.resolution_independent",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.crossing_2_100"
+  ],
+  "III.2.101": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.example_2_101",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.product_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.axis_potential",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.pulls",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.lelong_poincare",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.support",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.mass",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.global_formula"
+  ],
+  "III.2.102": [
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_102",
+    "ANNS.ChapterIII.Plurisubharmonic.LelongNumber.formula_174",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.lelong_change",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.number_ddc",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.principal_number",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.reduced_one",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.Cusp.cusp_number",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.level_nowhere_dense"
+  ],
+  "III.2.103": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103_of_analyticity",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103_curve",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.unique_potential",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.maximal_coefficient",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.with_given_terms",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.smooth_primes",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.Result.decomposition",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.AnalyticInput"
+  ],
+  "III.2.104": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.remark_2_104",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.system_generic",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.system_current_number",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.min_independent",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.PlaneExample.residual_example",
+    "ANNS.ChapterIII.Plurisubharmonic.LelongNumber.DifferentIdeals.strict_with_bounded_difference",
+    "ANNS.ChapterIII.Plurisubharmonic.LelongNumber.generator_bound",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.system_levels"
+  ],
+  "III.2.105": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.mini_2_105",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.anti_formal",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.hol_formal",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lambda_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.hol_green",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.anti_green",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.star_square",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lambda_adjoint"
+  ],
+  "III.2.106": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_106",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.typed_identity",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.curvatureA_value",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.laplace",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.laplacePrime",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.curvatureA",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano_values"
+  ],
+  "III.2.107": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_107",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_180",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.compact_existence",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.core_of_complete",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.adjoint_of_complete",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.hol_adjoint_of_complete",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.weak_iff",
+    "ANNS.ChapterIII.ExtendedCutoff.complete_small_cutoffs"
+  ],
+  "III.2.108": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.remark_2_108",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_solution",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.minimal_solution",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_181",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.cost_181",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_cost",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.cost_estimate"
+  ],
+  "III.2.109": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.mini_2_109",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_183",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano_monomial",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.eigenvalue",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.eigenvalue_chart",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.continuous_eigenvalue",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.monotone_eigenvalue",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.positive_curvature_iff"
+  ],
+  "III.2.110": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lemma_2_110",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lemma_2_110_norm",
+    "ANNS.ChapterIII.ComplexGeometry.HodgeVolume.change_volume",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.changeFibre",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_185",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_185_eq",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_186",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_186_eq"
+  ],
+  "III.2.111": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_111",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.estimate_rep",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.complete_2_111",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverseWeight_le",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.perturb_complete",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.solve_of_approximable",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.original_test_bound",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.changeL2"
+  ],
+  "III.2.112": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.definition_2_112",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.form_class",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.rebase_curvature",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.curvature_formula",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.semipositive_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.globalCurvature_eq",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.regularization",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.weighted_top_square"
+  ],
+  "III.2.113": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_113",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_113_smooth",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.equation_187",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.RegularizationInput",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.solve_measured",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lower_current_criterion",
+    "ANNS.ChapterIII.ComplexGeometry.Fundamental.Metric.ofExhaustion_complete",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.weakDerivative_iff"
+  ],
+  "III.2.114": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.lemma_2_114",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.lemma_2_114_smooth",
+    "ANNS.ChapterIII.LocalDolbeault.current_local_exact",
+    "ANNS.ChapterIII.LocalDolbeault.smooth_local_exact",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.current_kernel_zero",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.resolutionA",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.resolutionK",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.comparison"
+  ],
+  "III.2.115": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.Dol",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.Dolc",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.DolK",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.DolKc",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.omegaZero",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.omegaZeroC",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.FormTopology.Cover.hausdorff_succ",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.FormTopology.Cover.hausdorff_succC"
+  ],
+  "III.2.116": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.theorem_2_116",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.dolbeaultIso",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.dolbeaultIsoC",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.currentIso",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.currentIsoC",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.forget_omega",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ordinary_commutes",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.support_commutes"
+  ],
+  "III.2.117": [
+    "ANNS.ChapterIII.ComplexGeometry.Domains.example_2_117",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.ball_bundle",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.ball_solve",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.ball_solve_current",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.domain_vanishing",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.domain_currents",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.solve",
+    "ANNS.ChapterIII.ComplexGeometry.Domains.solve_currents"
+  ],
+  "III.2.118": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.lemma_2_118_general",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Distribution.lemma_2_118_general",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.lemma_2_118_general_real",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Distribution.lemma_2_118_general_real",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Distribution.local_psh",
+    "ANNS.ChapterIII.LocalDolbeault.Regularization.difference_smooth",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.local_real",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Distribution.local_real"
+  ],
+  "III.2.119": [
+    "ANNS.ChapterIII.ComplexGeometry.Kodaira.theorem_2_119",
+    "ANNS.ChapterIII.ComplexGeometry.Kodaira.canonicalSheaf",
+    "ANNS.ChapterIII.ComplexGeometry.Kodaira.canonical_vanishes",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_119_pure",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.kodaira_dol",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.canonicalTwist",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.kodaira_linear",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano_curvature"
+  ],
+  "III.2.120": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_120",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.orthogonal_split",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.unique_harmonic",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.harmonicIso",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.harmonicSheaf",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.finite_harmonic",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.hausdorffTop",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.closedRange"
+  ],
+  "III.2.121": [
+    "ANNS.ChapterIII.ComplexGeometry.Serre.duality",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.lemma_2_121_i",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.lemma_2_121_ii",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.duality_apply",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.duality_class",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.representatives",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.forRank",
+    "ANNS.ChapterIII.ComplexGeometry.Serre.induced_metric"
+  ],
+  "III.2.123": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.definition_2_123",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.reduced_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.double_point",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.flat_bundle_iff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.Structure.dual",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.line_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.IsUnitaryFlat.metric",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.IsUnitaryFlat.theta_zero"
+  ],
+  "III.2.124": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.proposition_2_124",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_188",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.total_formal",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.harmonicSum",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.harmonic_sum_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.conjugateDual",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.conjugateScalar",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.finite_total_harmonic"
+  ],
+  "III.2.125": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lemma_2_125",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.typed_potential",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.edge_exact_zero",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.real_function_potential",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.lemma_2_125_real",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.flat_potential",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.pure_closed_iff",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DoubleExact"
+  ],
+  "III.2.126": [
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.corollary_2_126",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.decomposition",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.metric_independent",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.sheafComparison",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.symmetry",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.singular_hodge_sum",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.odd_betti_even",
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.singular_power_ne_zero"
+  ],
+  "III.2.157": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.definition_2_157",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.stein_iff_oka",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.mem_hull_iff_sup",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinSpace",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinManifold",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.HolomorphicallyConvex",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.hull_empty",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.lift_reduced_global"
+  ],
+  "III.2.162": [
+    "ANNS.ChapterIII.Cartan.theorem_2_162",
+    "ANNS.ChapterIII.Cartan.theorem_2_162_A",
+    "ANNS.ChapterIII.Cartan.theorem_2_162_B",
+    "ANNS.ChapterIII.Cartan.DomainConvex",
+    "ANNS.ChapterIII.Cartan.domain_convex_iff",
+    "ANNS.ChapterIII.Cartan.domain_stein",
+    "ANNS.ChapterIII.Cartan.domain_compact"
+  ],
   "III.2.163": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.common_generators",
@@ -5918,6 +6233,13 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.epi_of_local",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.AdditiveEmbedding.counit_iso"
   ],
+  "III.2.165": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165_A",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165_B",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.cartan_compact",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.cartan"
+  ],
   "III.2.169": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.coherent_direct",
@@ -5926,5 +6248,14 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.ringed",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.lift",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq"
+  ],
+  "III.2.174": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.theorem_2_174",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.finite_hausdorff_of_support",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.finite_hausdorff",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.comparison_quotient",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.topology",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.linearComparison",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.quotient_model"
   ]
 }

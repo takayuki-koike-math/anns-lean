@@ -1,12 +1,12 @@
 {
-  "version": "0.61.0",
-  "baseline_tree": "9f63e2166a6379bf05b073bbe7e671795ff32d54",
-  "chapter_iii_sha256": "5ec62d90cc6a601c6912432f3fbc7fc2ecf55c6b60ed99e15b4bd0d08429166e",
+  "version": "0.62.0",
+  "baseline_tree": "ef1de892248a8650eb0bdd756ea3ac80860838fa",
+  "chapter_iii_sha256": "625e7d910f1cd5427644cd933e3edfcca1a95ab2788d4be3875b0517f33e62bb",
   "oka_version": "0.64.0",
   "oka_archive_sha256": "2d277d44a67c02304634cf588d31c94cbcddb0d217419af8c9f03c23cefcd94f",
   "bundled_oka_version": "0.1135.0",
   "bundled_oka_archive_sha256": "df405377477fb359b9cf3a29e7af827827dc52760599ca1aba153eee43aa8bcc",
-  "dependency_check": "All 984 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.1135.0 library.",
+  "dependency_check": "All 985 transitive Oka dependencies from the 0.64.0 input are byte-identical to their counterparts in the bundled 0.1135.0 library.",
   "direct_imports": [
     "Oka.AnalyticAtlas",
     "Oka.AnalyticImage",
@@ -15,8 +15,12 @@
     "Oka.AnalyticSetsIdentity",
     "Oka.AtlasIdeal",
     "Oka.Bounded",
+    "Oka.ClosedSupportCohomology",
+    "Oka.ClosedSupportOpens",
     "Oka.CoefficientMatrix",
     "Oka.CoherentExtensions",
+    "Oka.CohomologyScalars",
+    "Oka.ConvexUniqueness",
     "Oka.CoordinateKernel",
     "Oka.CoordinateProjection",
     "Oka.Cusp",
@@ -25,6 +29,7 @@
     "Oka.Family",
     "Oka.FibreStalkPieces",
     "Oka.FiniteAlgebra",
+    "Oka.FiniteComparisonLinear",
     "Oka.FiniteModelAtlas",
     "Oka.FirstCoherence",
     "Oka.Germ",
@@ -48,18 +53,23 @@
     "Oka.Removable",
     "Oka.SectionCalculus",
     "Oka.SectionValues",
+    "Oka.SerreSupport",
     "Oka.SiteSections",
     "Oka.Slope",
     "Oka.SolvedRelations",
     "Oka.StalkModel",
     "Oka.SteinCartan",
     "Oka.SteinChartRestriction",
+    "Oka.SteinDomains",
+    "Oka.SteinExtension",
     "Oka.SteinSpace",
     "Oka.SteinSubspaceSheaf",
     "Oka.SteinSubspaces",
     "Oka.SupportReduction",
     "Oka.ThickMap",
     "Oka.Thickening",
+    "Oka.ThickeningA",
+    "Oka.ThickeningFunctions",
     "Oka.ThirdInduction",
     "Oka.UniformCompact",
     "Oka.UniformLocalSpan",
@@ -430,6 +440,7 @@
     "Oka/FiniteAlgebra.lean": "6295963e70b6aecd846eeb54abc1460ace6413211f48877485102d735a8ee304",
     "Oka/FiniteCohomology.lean": "5bf8655b05bad26f64237efee22063e60d9fb8b8828a2b983062efa5ba360c7c",
     "Oka/FiniteComparisonCohomology.lean": "dc7f3f3fc24fbda2129ab2a530a20218ffa0295f97ab0a92a1ec9c12c41aef9f",
+    "Oka/FiniteComparisonLinear.lean": "9c0177013d9fea680947839b9c6ad95475029f658499d07bfc9608eb10409963",
     "Oka/FiniteComparisonStep.lean": "e68d26750485f1428f9c13d2480047ea37fa1ae277611265dece55a9bb47a2bf",
     "Oka/FiniteEvaluations.lean": "7f57dab3d7761e5c02e4a543ce0dbbe12203c1ccd691e68b697ce643bfe185c0",
     "Oka/FiniteFibreShrink.lean": "b5c0c840cd87e2fbfa940964e39d436e82bf6d71a99f0a1c4ffc68ad4c418fef",
@@ -1612,6 +1623,134 @@
       "snapshot_status": "proved",
       "source": "p.453、III.2.94 の有界な多重調和関数の延長と III.2.93 の稠密性。"
     },
+    "III.2.96": {
+      "snapshot_status": "conditional",
+      "source": "pp.453–454。III.1.5–7、III.2.41・52・72・93、I.8.19・21・22。特異点での閉性は固有写像と Stokes から示し、[De3, §1.C] の延長定理を追加しない。"
+    },
+    "III.2.97": {
+      "snapshot_status": "proved",
+      "source": "p.454。式 (172)、I.8.19、I.8.21。"
+    },
+    "III.2.98": {
+      "snapshot_status": "conditional",
+      "source": "p.454。III.2.59、III.2.96、I.8.21–22。正の周囲次元で双次数 (1,1)。"
+    },
+    "III.2.99": {
+      "snapshot_status": "conditional",
+      "source": "pp.454–455。III.2.59、III.2.82、III.2.89、III.2.96–98、I.9 の (58)。ほとんどすべての平行直線で交点の位数を照合し、全方向のテストから偏極で復元。"
+    },
+    "III.2.100": {
+      "snapshot_status": "proved",
+      "source": "pp.455–456。III.2.82・84・96、III.1 の (124)・(125)、I.8。解消または積分カレントを与えた後の比較。本文参照 [De3, §2.A, Prop. (2.1)] の引用を仮定しない。"
+    },
+    "III.2.101": {
+      "snapshot_status": "proved",
+      "source": "p.456。I.9 の (58)、III.2.64・69・99・100。座標での積の計算は Oka の定理 B と解消を使わない。環付き空間での補足 global_formula は III.2.99 の of_smooth。"
+    },
+    "III.2.102": {
+      "snapshot_status": "proved",
+      "source": "pp.456–457。III.2.61、III.2.82、III.2.99–100。I.9 の比較原理で正の上位集合の閉性と疎性も導く。"
+    },
+    "III.2.103": {
+      "snapshot_status": "conditional",
+      "source": "p.457、pp.470–471。[De3, Theorem (2.10), Lemma (2.17), Theorem (2.18)]。I.9、III.2.45、III.2.96–102、III.2.118。"
+    },
+    "III.2.104": {
+      "snapshot_status": "proved",
+      "source": "pp.457–458。III.2.82、89、99–103。Zariski 分解への言及は背景。"
+    },
+    "III.2.105": {
+      "snapshot_status": "proved",
+      "source": "p.459、Appendix pp.902–903。式 (124)、(140)、(145)–(148) と I.8.19 の 1 の分割を使用。"
+    },
+    "III.2.106": {
+      "snapshot_status": "proved",
+      "source": "pp.459–460、III.2.20–21、105。"
+    },
+    "III.2.107": {
+      "snapshot_status": "proved",
+      "source": "pp.460–461。I.6.19–20、I.8.63、III.2.105–106。"
+    },
+    "III.2.108": {
+      "snapshot_status": "proved",
+      "source": "p.461。III.2.107 と共通の同時近似、(181)。"
+    },
+    "III.2.109": {
+      "snapshot_status": "proved",
+      "source": "p.462。Appendix p.903、III.1.8、I.2 章末問題。"
+    },
+    "III.2.110": {
+      "snapshot_status": "proved",
+      "source": "pp.462–463。III.2.105、108–109。"
+    },
+    "III.2.111": {
+      "snapshot_status": "proved",
+      "source": "p.463。III.2.107–110、実際の長さ距離とコンパクト台付き試験形式。"
+    },
+    "III.2.112": {
+      "snapshot_status": "proved",
+      "source": "p.464。III.2.21–23、81–84、100、110。大域正則化は III.2.113 で扱う。"
+    },
+    "III.2.113": {
+      "snapshot_status": "conditional",
+      "source": "pp.464–468。III.2.105–112。[De1, Theorem 9.1, pp.504–505] の正則化のみ RegularizationInput。一般評価 [De1, Theorem 5.1] は使わない。"
+    },
+    "III.2.114": {
+      "snapshot_status": "proved",
+      "source": "p.468。問題 II.1(i) の一変数の公式を各座標に適用して証明。外部入力なし。 I.8.40 の局所楕円型正則性と II.3.65 の分解を再利用。"
+    },
+    "III.2.115": {
+      "snapshot_status": "proved",
+      "source": "pp.468–469。式 (93)、I.6.2、41、45、I.8.16、III.2.107 を使用。新規外部入力なし。"
+    },
+    "III.2.116": {
+      "snapshot_status": "proved",
+      "source": "p.469。III.2.114 と II.3.65・73 の比較を適用。新規外部入力なし。"
+    },
+    "III.2.117": {
+      "snapshot_status": "proved",
+      "source": "pp.469–470。III.2.116、II.3.66 と固定 Oka 版の定理 B を使用。原文の選んだ重みでの最小 L² ノルム解の正則性までは主張しない。"
+    },
+    "III.2.118": {
+      "snapshot_status": "proved",
+      "source": "pp.470–471。[De4, I (5.8)] の使用箇所を畳み込みと極限から導出。外部入力なし。"
+    },
+    "III.2.119": {
+      "snapshot_status": "proved",
+      "source": "p.471。III.2.107、116、Oka.Grauert.FiniteComparison.cohomology と II.3.66 を使用。追加の外部入力なし。"
+    },
+    "III.2.120": {
+      "snapshot_status": "proved",
+      "source": "pp.471–472。I.8.31 の分布正則性、I.6.48 の転置、III.2.105–106 と 116 に加え、独立に検証した Oka の Cartan–Serre 有限性を使用。Kähler 条件・外部入力なし。"
+    },
+    "III.2.121": {
+      "snapshot_status": "proved",
+      "source": "p.473。III.2.120、II.3.103・108、III.2.16・116、Cartan–Serre、Oka の有限写像の比較、mathlib の右導来関手・IsPerfPair・lsum を使用。Kähler 条件や追加の公理は不要。"
+    },
+    "III.2.123": {
+      "snapshot_status": "proved",
+      "source": "ANNS v1.2 III.2.123 と III.2.58、定義直後の説明。"
+    },
+    "III.2.124": {
+      "snapshot_status": "proved",
+      "source": "ANNS v1.2 III.2.124。III.2.106 の Kähler・Nakano 恒等式、III.2.120 の有限次元性、III.2.121 の反線形な計量同一視を再利用。"
+    },
+    "III.2.125": {
+      "snapshot_status": "proved",
+      "source": "ANNS v1.2 III.2.125, pp.475–476。III.2.120・124、III.2.118 の虚部の計算。"
+    },
+    "III.2.126": {
+      "snapshot_status": "proved",
+      "source": "ANNS v1.2 III.2.126 と直後の帰結。III.2.120・124–125、II.3.65 の局所分解、II.3.82–83 の平坦切断と I.8.54 の特異比較。Kähler 形式のべきには Lefschetz 交換関係を使う。"
+    },
+    "III.2.157": {
+      "snapshot_status": "proved",
+      "source": "p.498。III.2.30、45。Oka 0.64.0。"
+    },
+    "III.2.162": {
+      "snapshot_status": "proved",
+      "source": "pp.504–505。III.1.36、41、II.3.58、61、66。Oka 0.64.0。"
+    },
     "III.2.163": {
       "snapshot_status": "proved",
       "source": "pp.421・507、III.1.37・41、III.2.27・36、[GrR] Chapter 4 §2、[No1] §§6.4–6.5、Oka.Grauert.Atlas.ideal_finite"
@@ -1620,9 +1759,17 @@
       "snapshot_status": "proved",
       "source": "p.507、III.2.163 の証明概略、II.3.58・79、III.1.39、III.2.28・36"
     },
+    "III.2.165": {
+      "snapshot_status": "proved",
+      "source": "p.508。定義 III.2.157、III.1.36、II.3.61、66。Oka 0.64.0。"
+    },
     "III.2.169": {
       "snapshot_status": "proved",
       "source": "p.509、II.3.58・99、III.2.38・52 の被約化と Oka.Grauert.grauert・zeroth (Oka v0.64.0)"
+    },
+    "III.2.174": {
+      "snapshot_status": "proved",
+      "source": "pp.513–514。II.3.66、III.2.169、I.6.55、Oka.SerreSupport。"
     }
   },
   "supplemental_ids": [
@@ -1681,6 +1828,21 @@
     "III.2.(169)",
     "III.2.(170)",
     "III.2.(171)",
+    "III.2.(172)",
+    "III.2.(173)",
+    "III.2.(174)",
+    "III.2.(175)",
+    "III.2.(176)",
+    "III.2.(177)",
+    "III.2.(178)",
+    "III.2.(179)",
+    "III.2.(180)",
+    "III.2.(181)",
+    "III.2.(182)",
+    "III.2.(183)",
+    "III.2.(184)",
+    "III.2.(185)",
+    "III.2.(186)",
     "III.2.(395)"
   ],
   "retained_from_053": [

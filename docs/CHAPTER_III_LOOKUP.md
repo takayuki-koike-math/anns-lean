@@ -8,9 +8,9 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-III.1.1–45 と III.2.1–95、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
-「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.88 の逆向きは、被約化の特異点での[正則円板による判定](ASSUMPTIONS.md#singular-disk-criterion)を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。
-[式 (120)–(135)、(138)–(171)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
+III.1.1–45 と III.2.1–121、123–126、157、162–165、169、174 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。
+「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.88 の逆向きは、被約化の特異点での[正則円板による判定](ASSUMPTIONS.md#singular-disk-criterion)を仮定します。III.2.96・98・99・103 では一般の積分カレントの存在に III.2.72 を使います。III.2.103 は[有理数しきい値での解析性](ASSUMPTIONS.md#siu-rational-levels)、III.2.113 は[大域正則化](ASSUMPTIONS.md#global-regularization)を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。
+[式 (120)–(135)、(138)–(186)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
 ## §1
 
@@ -161,6 +161,40 @@ III.1.1–45 と III.2.1–95、163、164、169 を収録しています。III.1
 | [III.2.93](THEOREM_INDEX.md#iii-2-93) | 定義　多重極集合、完全多重極集合と局所完全多重極集合 | 451 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_93`](../ANNS/ChapterIII/AnalyticPluripolar.lean#L61) |
 | [III.2.94](THEOREM_INDEX.md#iii-2-94) | 閉多重極集合上の除去可能性と交差での反例 | 452 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.lemma_2_94`](../ANNS/ChapterIII/RemovePluripolar.lean#L43) |
 | [III.2.95](THEOREM_INDEX.md#iii-2-95) | 連結複素多様体から閉多重極集合を除いた補集合の連結性 | 453 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.remark_2_95`](../ANNS/ChapterIII/PolarConnected.lean#L59) |
+| [III.2.96](THEOREM_INDEX.md#iii-2-96) | 仮定付き　純次元の閉解析的部分集合の積分カレント | 453 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96`](../ANNS/ChapterIII/AnalyticIntegration.lean#L64) |
+| [III.2.97](THEOREM_INDEX.md#iii-2-97) | 台と解析的部分集合との交わりだけがコンパクトな場合の積分 | 454 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.remark_2_97`](../ANNS/ChapterIII/TraceComparison.lean#L63) |
+| [III.2.98](THEOREM_INDEX.md#iii-2-98) | 仮定付き　因子の積分カレント、局所有限性と半正値性 | 454 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98`](../ANNS/ChapterIII/WeilIntegration.lean#L86) |
+| [III.2.99](THEOREM_INDEX.md#iii-2-99) | 仮定付き　Lelong–Poincaré の公式、特異な零因子を含む大域版 | 454 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99`](../ANNS/ChapterIII/LelongPoincareManifold.lean#L97) |
+| [III.2.100](THEOREM_INDEX.md#iii-2-100) | 局所ポテンシャルによる正閉カレントの引き戻しと制限 | 455 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.remark_2_100`](../ANNS/ChapterIII/GlobalPotentialPullback.lean#L55) |
+| [III.2.101](THEOREM_INDEX.md#iii-2-101) | 二つの座標軸の横断的な積と原点の質量 1 | 456 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Restriction.Axes.example_2_101`](../ANNS/ChapterIII/TransverseIntersection.lean#L64) |
+| [III.2.102](THEOREM_INDEX.md#iii-2-102) | 定義　Lelong 数と座標不変性、ddᶜ と主因子の消滅位数 | 456 | — | [`ANNS.ChapterIII.ComplexGeometry.Atlas.definition_2_102`](../ANNS/ChapterIII/LelongManifold.lean#L48) |
+| [III.2.103](THEOREM_INDEX.md#iii-2-103) | 仮定付き　Siu 分解、上位集合の解析性、係数の特徴づけと残余項 | 457 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103_of_analyticity`](../ANNS/ChapterIII/SiuViaLocalPotentials.lean#L86) |
+| [III.2.104](THEOREM_INDEX.md#iii-2-104) | 正則関数の有限系の Lelong 数、生成系の変更、滑らかでない残余カレント | 457 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.remark_2_104`](../ANNS/ChapterIII/SystemLelongNumber.lean#L87) |
+| [III.2.105](THEOREM_INDEX.md#iii-2-105) | 複素線形 Hodge 星と ∂̄・∂ₕ・L の随伴 | 459 | 902 | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.mini_2_105`](../ANNS/ChapterIII/HodgeAdjointExercise.lean#L83) |
+| [III.2.106](THEOREM_INDEX.md#iii-2-106) | 中野の恒等式とコンパクト台での二次形式評価 | 459 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_106`](../ANNS/ChapterIII/TypedNakano.lean#L89) |
+| [III.2.107](THEOREM_INDEX.md#iii-2-107) | 完備 Kähler 多様体の L² 存在定理 | 461 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_107`](../ANNS/ChapterIII/CompleteKahlerExistence.lean#L69) |
+| [III.2.108](THEOREM_INDEX.md#iii-2-108) | 可変下界・逆曲率の評価と最小ノルム解 | 461 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.remark_2_108`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L90) |
+| [III.2.109](THEOREM_INDEX.md#iii-2-109) | 曲率と Λ の交換子の単項式への作用 | 462 | 903 | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.mini_2_109`](../ANNS/ChapterIII/CurvatureEigenExercise.lean#L76) |
+| [III.2.110](THEOREM_INDEX.md#iii-2-110) | 正則最高次数での L² 密度の比較 | 462 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lemma_2_110`](../ANNS/ChapterIII/TopDegreeDensities.lean#L72) |
+| [III.2.111](THEOREM_INDEX.md#iii-2-111) | 完備とは限らない底計量での最高次数の L² 評価 | 463 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_111`](../ANNS/ChapterIII/TopDegreeEstimate.lean#L61) |
+| [III.2.112](THEOREM_INDEX.md#iii-2-112) | 定義　特異 Hermite 計量と曲率カレント、枠内での正則化と積分 | 464 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.SingularMetric.definition_2_112`](../ANNS/ChapterIII/SingularMetricEquality.lean#L60) |
+| [III.2.113](THEOREM_INDEX.md#iii-2-113) | 仮定付き　特異 Hermite 計量での Hörmander 評価 (187) | 464 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_113`](../ANNS/ChapterIII/SingularHormanderTheorem.lean#L77) |
+| [III.2.114](THEOREM_INDEX.md#iii-2-114) | Dolbeault–Grothendieck の補題 | 468 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.lemma_2_114`](../ANNS/ChapterIII/DolbeaultGrothendieckCurrents.lean#L110) |
+| [III.2.115](THEOREM_INDEX.md#iii-2-115) | 定義　Dolbeault コホモロジーとコンパクト台、商位相 | 468 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.Dol`](../ANNS/ChapterIII/DolbeaultCohomology.lean#L59) |
+| [III.2.116](THEOREM_INDEX.md#iii-2-116) | Dolbeault 同型 | 469 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.theorem_2_116`](../ANNS/ChapterIII/DolbeaultIsomorphism.lean#L80) |
+| [III.2.117](THEOREM_INDEX.md#iii-2-117) | 球全体での Dolbeault コホモロジーの消滅 | 469 | — | [`ANNS.ChapterIII.ComplexGeometry.Domains.example_2_117`](../ANNS/ChapterIII/DolbeaultBall.lean#L39) |
+| [III.2.118](THEOREM_INDEX.md#iii-2-118) | (1,1) 次の ∂∂̄ 補題 | 470 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.lemma_2_118_general`](../ANNS/ChapterIII/GeneralOneOnePotentials.lean#L74) |
+| [III.2.119](THEOREM_INDEX.md#iii-2-119) | 小平消滅定理 | 471 | — | [`ANNS.ChapterIII.ComplexGeometry.Kodaira.theorem_2_119`](../ANNS/ChapterIII/KodairaVanishing.lean#L53) |
+| [III.2.120](THEOREM_INDEX.md#iii-2-120) | Dolbeault 複体の Hodge 分解と調和代表 | 471 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_120`](../ANNS/ChapterIII/CompactDolbeaultHodge.lean#L93) |
+| [III.2.121](THEOREM_INDEX.md#iii-2-121) | コンパクトな場合の有限次元性と Serre 双対 | 473 | — | [`ANNS.ChapterIII.ComplexGeometry.Serre.duality`](../ANNS/ChapterIII/SerreGlobalDuality.lean#L48) |
+| [III.2.123](THEOREM_INDEX.md#iii-2-123) | 定義　ユニタリ平坦構造と平坦計量 | 474 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SpaceBundle.Flat.definition_2_123`](../ANNS/ChapterIII/UnitaryFlatFrames.lean#L66) |
+| [III.2.124](THEOREM_INDEX.md#iii-2-124) | ユニタリ平坦係数の Kähler 恒等式と調和空間の型分解 | 475 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.proposition_2_124`](../ANNS/ChapterIII/UnitaryHodgeSymmetry.lean#L79) |
+| [III.2.125](THEOREM_INDEX.md#iii-2-125) | コンパクト Kähler 多様体の ∂∂̄ 補題 | 475 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lemma_2_125`](../ANNS/ChapterIII/FlatDoubleLemma.lean#L59) |
+| [III.2.126](THEOREM_INDEX.md#iii-2-126) | コホモロジーの標準 Hodge 分解、Betti 数と Kähler 類 | 476 | — | [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.corollary_2_126`](../ANNS/ChapterIII/DolbeaultHodgeSymmetry.lean#L77) |
+| [III.2.157](THEOREM_INDEX.md#iii-2-157) | 定義　正則凸包、正則凸性、Stein 空間と Stein 多様体 | 498 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.definition_2_157`](../ANNS/ChapterIII/SteinSpaceNumbers.lean#L31) |
+| [III.2.162](THEOREM_INDEX.md#iii-2-162) | 正則凸性で表した擬凸領域上の岡–Cartan の基本定理 A・B | 504 | — | [`ANNS.ChapterIII.Cartan.theorem_2_162`](../ANNS/ChapterIII/CartanDomainNumber.lean#L27) |
 | [III.2.163](THEOREM_INDEX.md#iii-2-163) | 岡の第二連接定理を一般の複素空間に移す | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_163`](../ANNS/ChapterIII/ComplexSecondCoherence.lean#L54) |
 | [III.2.164](THEOREM_INDEX.md#iii-2-164) | 周囲のイデアルの商と逆像層の比較 | 507 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.IdealComparison.remark_2_164`](../ANNS/ChapterIII/IdealInverseImage.lean#L53) |
+| [III.2.165](THEOREM_INDEX.md#iii-2-165) | 非被約を許す Stein 空間上の岡–Cartan の基本定理 A・B | 508 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165`](../ANNS/ChapterIII/SteinSpaceNumbers.lean#L45) |
 | [III.2.169](THEOREM_INDEX.md#iii-2-169) | Grauert の固有直像定理 | 509 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169`](../ANNS/ChapterIII/ProperDirectImage.lean#L43) |
+| [III.2.174](THEOREM_INDEX.md#iii-2-174) | コンパクト複素空間上の Cartan–Serre 有限性 | 513 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.theorem_2_174`](../ANNS/ChapterIII/CartanSerreNumber.lean#L27) |

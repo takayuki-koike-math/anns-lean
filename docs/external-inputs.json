@@ -102,11 +102,19 @@
         "statement": "Theorem 1.6, as cited in III.2.72"
       },
       "anns_locations": [
-        "III.2.72, p. 442"
+        "III.2.72, p. 442",
+        "III.2.96, pp. 453–454",
+        "III.2.98, p. 454",
+        "III.2.99, pp. 454–455",
+        "III.2.103, p. 457"
       ],
       "formal_scope": "For each reduced complex space, assume a complex manifold mapping to it with a locally finite tower of blowups over the singular locus, as specified by Tower.",
       "used_by": [
-        "III.2.72"
+        "III.2.72",
+        "III.2.96",
+        "III.2.98",
+        "III.2.99",
+        "III.2.103"
       ],
       "additional_applications": [
         "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
@@ -114,7 +122,7 @@
         "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
         "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
       ],
-      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing."
+      "note": "The simple normal crossings refinement also needs PrincipalizationInput for compact spaces. For compact singular locus in a noncompact space it uses PrincipalizationWithGluing. III.2.96, 98, 99 and 103 use resolution to obtain currents of integration in general. With the relevant currents given, the Lelong–Poincaré identity and the Siu decomposition argument need no resolution input. The latter still uses analyticity at positive rational levels."
     },
     {
       "id": "singular-disk-criterion",
@@ -141,9 +149,59 @@
         "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_iff"
       ],
       "note": "The forward implication is unconditional. For smooth reduction the converse also needs no such input. The maximum principle in III.2.90 and the counterexample in III.2.92 use independent proofs."
+    },
+    {
+      "id": "siu-rational-levels",
+      "name": "Analyticity of Lelong upper level sets at positive rational thresholds",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.AnalyticInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "De3",
+        "author": "J.-P. Demailly",
+        "title": "Analytic Methods in Algebraic Geometry",
+        "year": 2012,
+        "statement": "Theorem (2.10), the (1,1) case at positive rational thresholds"
+      },
+      "anns_locations": [
+        "III.2.103, p. 457"
+      ],
+      "formal_scope": "For a positive closed (1,1)-current and any representing family of local potentials, assume that the set of points where the Lelong number is at least q is analytic for every positive rational q.",
+      "used_by": [
+        "III.2.103"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.AnalyticInput.levels",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.with_given_terms",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.smooth_primes"
+      ],
+      "note": "Siu.theorem_2_103_of_analyticity also uses desingularization for the integration currents. III.2.118 supplies the local potentials. The extension to positive real thresholds is proved. Siu.theorem_2_103_curve proves the decomposition on curves without either external input."
+    },
+    {
+      "id": "global-regularization",
+      "name": "Global regularization of singular line bundle metrics with controlled curvature loss",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.RegularizationInput",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "De1",
+        "author": "J.-P. Demailly",
+        "title": "Estimations L2 pour l’opérateur ∂ d’un fibré vectoriel holomorphe semi-positif au-dessus d’une variété kählérienne complète",
+        "year": 1982,
+        "statement": "Theorem 9.1, pp. 504–505, the regularization used in III.2.113"
+      },
+      "anns_locations": [
+        "III.2.113, formula (187), pp. 464–468"
+      ],
+      "formal_scope": "On a Kähler manifold with a smooth plurisubharmonic exhaustion, let a singular line bundle metric have curvature bounded below by εω for a positive continuous function ε. Assume smooth metrics increasing to it almost everywhere with curvature bounded below by (ε − δᵢ)ω. The nonnegative continuous errors δᵢ have a common continuous majorant and tend to zero almost everywhere.",
+      "used_by": [
+        "III.2.113"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.equation_187"
+      ],
+      "note": "The proof derives the solution and the estimate in (187). It uses no solvability theorem from [De1, Theorem 5.1]. Use solve_measured with an explicit regularization, or theorem_2_113_smooth for a metric agreeing almost everywhere with a smooth one."
     }
   ],
-  "note": "The five primary conditional entries in Chapter III take explicit Lean arguments. The used_by lists track those primary statements. Variants, secondary applications and formula references have separate descriptions. In particular, III.2.57 can also use III.2.71, and the simple normal crossings refinement of III.2.72 needs additional principalization. No global axiom is added. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
+  "note": "The ten primary conditional entries in Chapter III use seven external mathematical inputs, each passed as an explicit Lean argument. The used_by lists track those primary statements. Variants, secondary applications and formula references have separate descriptions. In particular, III.2.57 can also use III.2.71, and the simple normal crossings refinement of III.2.72 needs additional principalization. No global axiom is added. The pending smooth triangulation input for Chapter I is separate. The required form of Lee D.5 is proved. The Siegel project remains external.",
   "discharged_inputs": [
     {
       "id": "lee-jo2-d5-flow-regularity",

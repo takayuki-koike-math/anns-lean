@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.61.0"
+rev = "v0.62.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -138,10 +138,10 @@ Build the last example with `lake build Oka.RingedAnalyticTheorem`. For a projec
 
 ## Using the ANNS definitions
 
-The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second coherence theorem, III.2.163](../ANNS/ChapterIII/ComplexSecondCoherence.lean) and [Grauert’s direct image theorem, III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) on ANNS complex spaces. Both allow nonreduced spaces. The ANNS definition includes the Hausdorff and second-countability conditions, and III.2.169 uses the direct image functor of II.3.99. Cartan A and B are available through the Oka imports above. Comparison with III.2.165 is pending.
+The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second coherence theorem, III.2.163](../ANNS/ChapterIII/ComplexSecondCoherence.lean) and [Grauert’s direct image theorem, III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) on ANNS complex spaces. Both allow nonreduced spaces. The ANNS definition includes the Hausdorff and second-countability conditions, and III.2.169 uses the direct image functor of II.3.99. Cartan A and B are available through the Oka imports above. For the corresponding statements in ANNS, see [III.2.162 for domains](OKA_CARTAN_DOMAINS.ja.md) and [III.2.165 for Stein spaces](../Examples/OkaCartanSpaces.lean).
 
 ## Scope and verification
 
-ANNS Lean v0.61.0 includes III.2.73–95 in [Chapter III](CHAPTER_III.md) and [all 4,276 modules of Oka 0.1135.0](OKA_SOURCES.json). It retains the 3,774 modules from v0.60.0 and adds 502. The [root module](../Oka.lean) imports 1,211 modules directly. See the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+ANNS Lean v0.62.0 retains [all 4,276 Oka 0.1135.0 modules](OKA_SOURCES.json) from v0.61.0. [Chapter III](CHAPTER_III.md) uses 66 direct imports and 985 modules including their dependencies. The [root module](../Oka.lean) imports 1,211 modules directly. See the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
 See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

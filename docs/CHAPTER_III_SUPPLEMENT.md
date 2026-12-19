@@ -3,9 +3,9 @@
 [Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)
 
 Parentheses refer to printed formulas. P denotes the first printed page of a passage.
-These 56 references supplement the 143 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
+These 71 references supplement the 177 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.
 
-丸括弧は式番号、P は本文の開始ページです。第III章の番号付き143項目を補う56か所の該当ページと宣言を示します。
+丸括弧は式番号、P は本文の開始ページです。第III章の番号付き177項目を補う71か所の該当ページと宣言を示します。
 
 ```sh
 python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2
@@ -1028,16 +1028,21 @@ Dₕ² の大域的な係数 Θₕ = ∂̄Γₕ、∂ₕ² = 0、随伴恒等式
 
 [直線束の局所重み、接続行列と曲率の規格化 · p. 413](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=431)
 
-For a holomorphic frame eⱼ write aⱼ = |eⱼ|² and φⱼ = −log aⱼ. Then Γₕ = −∂φⱼ, Θₕ = ∂∂̄φⱼ and (i/2π)Θₕ = ddᶜφⱼ. The form iΘₕ is real, closed and globally defined. On each overlap log |gⱼₖ|² is pluriharmonic.
+For a holomorphic frame eⱼ write aⱼ = |eⱼ|² and φⱼ = −log aⱼ. Then Γₕ = −∂φⱼ, Θₕ = ∂∂̄φⱼ and (i/2π)Θₕ = ddᶜφⱼ. The form iΘₕ is real, closed and globally defined. On each overlap log |gⱼₖ|² is pluriharmonic. Plurisubharmonic weights characterize semipositive curvature, and strictly plurisubharmonic weights characterize positive curvature. Both criteria hold in any local frame and can be checked on a cover by local frames.
 
-aⱼ = |eⱼ|²、φⱼ = −log aⱼ とし、任意の正則局所枠に対して Γₕ = −∂φⱼ、Θₕ = ∂∂̄φⱼ、(i/2π)Θₕ = ddᶜφⱼ を導いた。iΘₕ は大域的な実閉 (1,1) 形式であり、重なりの log |gⱼₖ|² は多重調和。
+aⱼ = |eⱼ|²、φⱼ = −log aⱼ とし、任意の正則局所枠に対して Γₕ = −∂φⱼ、Θₕ = ∂∂̄φⱼ、(i/2π)Θₕ = ddᶜφⱼ を導いた。iΘₕ は大域的な実閉 (1,1) 形式であり、重なりの log |gⱼₖ|² は多重調和。 p.458 の多重劣調和・狭義多重劣調和と半正・正曲率の各同値を任意の局所枠、また枠の被覆について証明。
 
 <details>
-<summary>37 Lean declarations / 宣言</summary>
+<summary>52 Lean declarations / 宣言</summary>
 
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149`](../ANNS/ChapterIII/LineCurvature.lean#L83)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149_gamma`](../ANNS/ChapterIII/LineCurvature.lean#L60)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149_I`](../ANNS/ChapterIII/LineCurvature.lean#L78)
-- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.formula_149`](../ANNS/ChapterIII/LineCurvature.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_harmonic`](../ANNS/ChapterIII/WeightOverlap.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psh_iff_curvature`](../ANNS/ChapterIII/WeightCurvature.lean#L86)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.strict_iff_curvature`](../ANNS/ChapterIII/WeightCurvature.lean#L95)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.semipositive_iff_cover`](../ANNS/ChapterIII/WeightCover.lean#L91)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.positive_iff_cover`](../ANNS/ChapterIII/WeightCover.lean#L104)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.localWeight`](../ANNS/ChapterIII/LineCurvature.lean#L53)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta`](../ANNS/ChapterIII/LineCurvature.lean#L55)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_eq`](../ANNS/ChapterIII/LineCurvature.lean#L57)
@@ -1057,7 +1062,6 @@ aⱼ = |eⱼ|²、φⱼ = −log aⱼ とし、任意の正則局所枠に対し
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_real`](../ANNS/ChapterIII/LinePatching.lean#L75)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lineTheta_bar`](../ANNS/ChapterIII/LinePatching.lean#L71)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.curvatureForm`](../ANNS/ChapterIII/LinePatching.lean#L80)
-- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_harmonic`](../ANNS/ChapterIII/WeightOverlap.lean#L70)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition`](../ANNS/ChapterIII/WeightOverlap.lean#L51)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_apply`](../ANNS/ChapterIII/WeightOverlap.lean#L54)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_independent`](../ANNS/ChapterIII/WeightOverlap.lean#L65)
@@ -1072,6 +1076,17 @@ aⱼ = |eⱼ|²、φⱼ = −log aⱼ とし、任意の正則局所枠に対し
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.lengthSq_pos`](../ANNS/ChapterIII/LineNorm.lean#L70)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.pair_line`](../ANNS/ChapterIII/LineNorm.lean#L74)
 - [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.coeff_ne`](../ANNS/ChapterIII/LineNorm.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.weight_shift`](../ANNS/ChapterIII/WeightTransition.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.shifts_psh`](../ANNS/ChapterIII/WeightTransition.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psh_coordinates`](../ANNS/ChapterIII/WeightCurvature.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.strict_coordinates`](../ANNS/ChapterIII/WeightCurvature.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.SemipositiveCurvature`](../ANNS/ChapterIII/WeightCurvature.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.PositiveCurvature`](../ANNS/ChapterIII/WeightCurvature.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.matrix_test`](../ANNS/ChapterIII/WeightCurvature.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.logTransition_pluri`](../ANNS/ChapterIII/WeightCover.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.add_shift`](../ANNS/ChapterIII/WeightCover.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.psh_transfer`](../ANNS/ChapterIII/WeightCover.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Metric.strict_transfer`](../ANNS/ChapterIII/WeightCover.lean#L83)
 
 </details>
 
@@ -1793,6 +1808,525 @@ The infimum of the averages of lower truncations allows −∞. A finite value a
 - [`ANNS.ChapterIII.Plurisubharmonic.disk_extended_iff`](../ANNS/ChapterIII/AffineExtendedMean.lean#L32)
 - [`ANNS.ChapterIII.Plurisubharmonic.boundary`](../ANNS/ChapterIII/AffineExtendedMean.lean#L25)
 - [`ANNS.ChapterIII.Plurisubharmonic.extendedMean`](../ANNS/ChapterIII/AffineExtendedMean.lean#L28)
+
+</details>
+
+## III.2.(172) · Integration over the regular locus and absolute convergence
+
+[正則部分での積分と絶対収束 · p. 453](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=471)
+
+Given a proper modification from a complex manifold that is an isomorphism over the regular locus, integration in real charts with a finite partition characterizes the current. Each term is absolutely integrable. The argument does not require a general resolution theorem.
+
+正則部分の実チャートと有限分割で積分を表示。全ての項の絶対可積分性と、その公式による特徴付け。
+
+<details>
+<summary>10 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.formula_172`](../ANNS/ChapterIII/CompareIntegration.lean#L52)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.formula_172_iff`](../ANNS/ChapterIII/AnalyticIntegration.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.regular_integrable`](../ANNS/ChapterIII/RegularIntegrationFormula.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.regular_sum`](../ANNS/ChapterIII/RegularIntegrationFormula.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.absolute`](../ANNS/ChapterIII/RegularIntegrationFormula.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.computes_iff`](../ANNS/ChapterIII/IntegrationCharacterization.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.param_conull`](../ANNS/ChapterIII/RegularIntegrationChart.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Computes`](../ANNS/ChapterIII/IntegrationCharacterization.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.param`](../ANNS/ChapterIII/RegularIntegrationChart.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.param_image`](../ANNS/ChapterIII/RegularIntegrationChart.lean#L78)
+
+</details>
+
+## III.2.(173) · The Lelong–Poincaré identity for ddᶜ log |f|²
+
+[ddᶜ log |f|²、i∂∂̄/(2π) と T_div(f) の一致 · p. 454](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=472)
+
+For a holomorphic f whose germ is nonzero at every point, assume the divisor current of III.2.98 is given. Its local coefficients are uniquely determined by testing, and both ddᶜ log |f|² and (i/2π)∂∂̄ log |f|² give these coefficients. This comparison requires no resolution theorem.
+
+III.2.98 の積分カレントが与えられれば、その局所係数は一意。テスト作用の一致と ddᶜ の二通りの表示に解消の存在仮定は不要。
+
+<details>
+<summary>7 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.formula_173`](../ANNS/ChapterIII/LelongPoincareIdentity.lean#L90)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.ddc_identity`](../ANNS/ChapterIII/LelongPoincareIdentity.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.ddc_matches`](../ANNS/ChapterIII/LelongPoincareIdentity.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.unique_coefficients`](../ANNS/ChapterIII/LelongPoincareIdentity.lean#L100)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.Matches`](../ANNS/ChapterIII/ChartCurrentMatching.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.Matches.unique`](../ANNS/ChapterIII/ChartCurrentMatching.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.logDistribution`](../ANNS/ChapterIII/ProjectionLogFormula.lean#L62)
+
+</details>
+
+## III.2.(174) · The Lelong number as the optimal logarithmic coefficient
+
+[対数極との比較による上限と最適係数 · p. 456](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=474)
+
+Take the supremum of c ≥ 0 such that u(y) ≤ c log ‖y − x‖² + M uniformly on a punctured neighborhood. In positive dimension, if u is plurisubharmonic near x and finite on a dense set there, the admissible coefficients form the closed interval from zero to the Lelong number.
+
+穿孔近傍での一様な上界を用いる。正の次元で係数全体が閉区間であることも証明。
+
+<details>
+<summary>25 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.formula_174`](../ANNS/ChapterIII/LelongRates.lean#L32)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.number`](../ANNS/ChapterIII/LelongRates.lean#L30)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Rate`](../ANNS/ChapterIII/LelongRates.lean#L25)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L25)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.interval`](../ANNS/ChapterIII/OptimalLogRate.lean#L59)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.greatest`](../ANNS/ChapterIII/OptimalLogRate.lean#L50)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.finite`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L55)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.invariant`](../ANNS/ChapterIII/RateInvariance.lean#L50)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.logSqDist`](../ANNS/ChapterIII/LelongRates.lean#L22)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.rates`](../ANNS/ChapterIII/LelongRates.lean#L28)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.log_lt`](../ANNS/ChapterIII/LelongRates.lean#L36)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.eventually_log_lt`](../ANNS/ChapterIII/LelongRates.lean#L40)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Rate.mono`](../ANNS/ChapterIII/LelongRates.lean#L46)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Rate.of_le`](../ANNS/ChapterIII/LelongRates.lean#L53)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.zero_rate`](../ANNS/ChapterIII/LelongRates.lean#L61)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Window.sharp`](../ANNS/ChapterIII/OptimalLogRate.lean#L24)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.attained`](../ANNS/ChapterIII/OptimalLogRate.lean#L39)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.iff`](../ANNS/ChapterIII/OptimalLogRate.lean#L53)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.zero`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L28)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.near`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L34)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Window.ceiling`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L45)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Rate.le`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L61)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Valid.nonneg`](../ANNS/ChapterIII/FiniteLelongNumber.lean#L64)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.coordinate_change`](../ANNS/ChapterIII/RateInvariance.lean#L34)
+- [`ANNS.ChapterIII.Plurisubharmonic.LelongNumber.Rate.precomp`](../ANNS/ChapterIII/RateInvariance.lean#L24)
+
+</details>
+
+## III.2.(175) · The weak sum of hypersurface currents and the residual current
+
+[超曲面成分の弱和と残余、任意の番号付けと絶対収束 · p. 457](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=475)
+
+Given the decomposition conditions and the integration currents, the hypersurface series sums to the original current minus its residual part on each test form. Any bijection indexing the nonzero terms gives the same sum. Absolute convergence holds in positive dimension. See III.2.103 for existence.
+
+分解の条件および積分カレントから、実際の試験形式上で弱和を証明。零でない係数のみを集め、任意の全単射で番号を付け替えられる。
+
+<details>
+<summary>10 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.formula_175`](../ANNS/ChapterIII/SiuExpansion.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.IsDecomposition`](../ANNS/ChapterIII/SiuExpansion.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.IsDecomposition.weak`](../ANNS/ChapterIII/SiuExpansion.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.IsDecomposition.absolute`](../ANNS/ChapterIII/SiuConstruction.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.IsDecomposition.reindex`](../ANNS/ChapterIII/SiuIdentification.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.IsDecomposition.active`](../ANNS/ChapterIII/SiuExpansion.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.WeakSum`](../ANNS/ChapterIII/DivisorialSeries.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.formula_on_support`](../ANNS/ChapterIII/ActiveSiuTerms.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.Decomposition`](../ANNS/ChapterIII/SiuExpansion.lean#L54)
+- [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.OnSupport`](../ANNS/ChapterIII/ActiveSiuTerms.lean#L58)
+
+</details>
+
+## III.2.(176) · Two formal Laplacians and the curvature operator
+
+[二種類の形式 Laplacian と曲率作用素 · p. 459](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=477)
+
+The formulas express the two Laplacians in terms of ∂̄, ∂ₕ and their formal adjoints. The action of the curvature in (148) equals the anticommutator of the two degree-one operators ∂ₕ and ∂̄.
+
+微分式を定義し、(148) で構成した曲率の作用が次数 1 の二作用素の反交換子に等しいことを示す。
+
+<details>
+<summary>7 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_176`](../ANNS/ChapterIII/FormalLaplacians.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.curvature_bracket`](../ANNS/ChapterIII/FormalLaplacians.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.box`](../ANNS/ChapterIII/FormalLaplacians.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.boxPrime`](../ANNS/ChapterIII/FormalLaplacians.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano`](../ANNS/ChapterIII/FormalLaplacians.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.hol_square`](../ANNS/ChapterIII/FormalLaplacians.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.anti_square`](../ANNS/ChapterIII/FormalLaplacians.lean#L81)
+
+</details>
+
+## III.2.(177) · The Bochner–Kodaira–Nakano identity
+
+[Bochner–Kodaira–Nakano 恒等式 · p. 459](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=477)
+
+For a Kähler metric the two Laplacians differ by the Nakano curvature operator on smooth bundle-valued forms of mixed degree on any open set. The identity requires no support condition.
+
+滑らかな混合形式の空間上の作用素等式を任意の開集合で証明した。
+
+<details>
+<summary>4 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_177`](../ANNS/ChapterIII/NakanoIdentity.lean#L63)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano_action`](../ANNS/ChapterIII/NakanoIdentity.lean#L69)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.graded_jacobi`](../ANNS/ChapterIII/NakanoAlgebra.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.nakano_algebra`](../ANNS/ChapterIII/NakanoAlgebra.lean#L41)
+
+</details>
+
+## III.2.(178) · A curvature lower bound for the ∂̄ energy of compactly supported forms
+
+[コンパクト台の ∂̄ エネルギーと曲率の下界 · p. 459](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=477)
+
+On a Kähler manifold the integrated curvature quadratic form bounds the ∂̄ energy from below for compactly supported forms. The full identity retains the squared norms of ∂ₕ and its formal adjoint applied to the form.
+
+コンパクト台では ∂ₕ 側の二項を残した等式も示す。曲率項は積分した二次形式として比較する。
+
+<details>
+<summary>9 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_178`](../ANNS/ChapterIII/NakanoEstimate.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.energy_identity`](../ANNS/ChapterIII/NakanoEstimate.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.estimate_real`](../ANNS/ChapterIII/NakanoEstimate.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.l2Norm`](../ANNS/ChapterIII/FormalEnergy.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formal_energy`](../ANNS/ChapterIII/FormalEnergy.lean#L84)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.box_energy`](../ANNS/ChapterIII/FormalEnergy.lean#L93)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.boxPrime_energy`](../ANNS/ChapterIII/FormalEnergy.lean#L98)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.l2_nonneg`](../ANNS/ChapterIII/FormalEnergy.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.l2_self`](../ANNS/ChapterIII/FormalEnergy.lean#L72)
+
+</details>
+
+## III.2.(179) · The four Kähler identities
+
+[四つの Kähler 恒等式 · p. 460](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=478)
+
+The proof computes first derivatives in normal coordinates for the base metric and applies the commutator formula for a (1,0)-form to each entry of the connection matrix.
+
+基底計量の正規座標で一階微分を計算し、接続行列の各成分に (1,0) 形式の交換公式を適用する。
+
+<details>
+<summary>42 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_179`](../ANNS/ChapterIII/FourKahlerIdentities.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.raise_hol`](../ANNS/ChapterIII/FourKahlerIdentities.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lower_hol`](../ANNS/ChapterIII/GlobalKahlerBrackets.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.raise_anti`](../ANNS/ChapterIII/FourKahlerIdentities.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lower_anti`](../ANNS/ChapterIII/GlobalKahlerBrackets.lean#L77)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.bracket_one_form`](../ANNS/ChapterIII/LefschetzLetters.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.normal_dolbeault`](../ANNS/ChapterIII/NormalKahlerBrackets.lean#L39)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.normal_connection_term`](../ANNS/ChapterIII/NormalKahlerBrackets.lean#L55)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.normal_hol`](../ANNS/ChapterIII/NormalConnectionBrackets.lean#L35)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.normal_anti`](../ANNS/ChapterIII/NormalConnectionBrackets.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.grade_letter`](../ANNS/ChapterIII/HodgeLetterSign.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.move_grade`](../ANNS/ChapterIII/HodgeLetterSign.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.hodge_eh`](../ANNS/ChapterIII/HodgeLetterSign.lean#L60)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.hodge_ea`](../ANNS/ChapterIII/HodgeLetterSign.lean#L70)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.delta`](../ANNS/ChapterIII/FormCoefficientJet.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.delta_pure`](../ANNS/ChapterIII/FormCoefficientJet.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.delta_component`](../ANNS/ChapterIII/FormCoefficientJet.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.delta_sum`](../ANNS/ChapterIII/FormCoefficientJet.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.scalar_stationary`](../ANNS/ChapterIII/FormCoefficientJet.lean#L56)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.delta_operator`](../ANNS/ChapterIII/NormalSymbolAction.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.lower_one`](../ANNS/ChapterIII/NormalSymbolAction.lean#L52)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eval_hodge`](../ANNS/ChapterIII/NormalSymbolAction.lean#L57)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eval_lower`](../ANNS/ChapterIII/NormalSymbolAction.lean#L63)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.bracket_hol`](../ANNS/ChapterIII/LefschetzLetters.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.bracket_anti`](../ANNS/ChapterIII/LefschetzLetters.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.phaseK`](../ANNS/ChapterIII/NormalKahlerBrackets.lean#L35)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.local_zero`](../ANNS/ChapterIII/NormalDisplayTest.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.normal_test`](../ANNS/ChapterIII/NormalDisplayTest.lean#L83)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.hodge_up`](../ANNS/ChapterIII/StarLefschetzExchange.lean#L30)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.metric_star_up`](../ANNS/ChapterIII/StarLefschetzExchange.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.metric_star_down`](../ANNS/ChapterIII/StarLefschetzExchange.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.sign_twice`](../ANNS/ChapterIII/KahlerDuality.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_bracket`](../ANNS/ChapterIII/KahlerDuality.lean#L39)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.star_up`](../ANNS/ChapterIII/GlobalStarExchange.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.star_down`](../ANNS/ChapterIII/GlobalStarExchange.lean#L78)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.hol_odd`](../ANNS/ChapterIII/GlobalStarExchange.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.anti_odd`](../ANNS/ChapterIII/GlobalStarExchange.lean#L91)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.omega_type`](../ANNS/ChapterIII/LefschetzBidegrees.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.wedge_type`](../ANNS/ChapterIII/LefschetzBidegrees.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.unstar_type`](../ANNS/ChapterIII/LefschetzBidegrees.lean#L85)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lower_type`](../ANNS/ChapterIII/LefschetzBidegrees.lean#L92)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.lower_zero`](../ANNS/ChapterIII/LefschetzBidegrees.lean#L102)
+
+</details>
+
+## III.2.(180) · The weak ∂̄ equation and a uniform squared-norm estimate
+
+[弱い ∂̄ 方程式と一様な二乗ノルム評価 · p. 461](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=479)
+
+On a complete Kähler manifold with a uniform curvature bound c > 0, weakly closed L² data u of type (p,q+1) admit a solution f with ‖f‖² ≤ ‖u‖²/c. The weak equation is expressed by pairings with all smooth compactly supported test sections.
+
+正次数を q+1 と書く。弱方程式を任意のコンパクト台の滑らかなテスト切断との内積に展開した。
+
+<details>
+<summary>12 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_180`](../ANNS/ChapterIII/CompleteKahlerExistence.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_107`](../ANNS/ChapterIII/CompleteKahlerExistence.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.weak_iff`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L82)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.compact_existence`](../ANNS/ChapterIII/CompleteKahlerExistence.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.dolbeault`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L79)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.dolbeault_closed`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L92)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.uniform_on_kernel`](../ANNS/ChapterIII/SolveDolbeaultUniform.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.uniform_of_core`](../ANNS/ChapterIII/SolveDolbeaultUniform.lean#L75)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.dolbeaultPair`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L67)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.dolbeault_dense`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L88)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.smooth_in_domain`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L95)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.dolbeault_complex`](../ANNS/ChapterIII/DistributionalDolbeault.lean#L99)
+
+</details>
+
+## III.2.(181) · A weighted inner product estimate on the kernel of ∂̄
+
+[閉核上の重み付き内積評価 · p. 461](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=479)
+
+On a complete Kähler manifold with positive curvature bound c(x), assume |u|²/c is integrable. For v in the kernel of ∂̄ and the domain of its Hilbert adjoint, |⟨v,u⟩| is bounded by ‖∂̄*v‖ times the square root of the integral of |u|²/c.
+
+Hilbert 随伴の定義域と閉核の共通部分で、右辺の積分の平方根を用いる。
+
+<details>
+<summary>13 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_181`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.cost_181`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.remark_2_108`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L90)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.minimal_solution`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L96)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_solution`](../ANNS/ChapterIII/CompleteKahlerWeight.lean#L101)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.ingredient_181`](../ANNS/ChapterIII/SolveDolbeaultWeighted.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.Cost`](../ANNS/ChapterIII/CurvatureCost.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.cost_estimate`](../ANNS/ChapterIII/CurvatureCost.lean#L87)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.weighted_of_core`](../ANNS/ChapterIII/SolveDolbeaultWeighted.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.minimal_of_core`](../ANNS/ChapterIII/SolveDolbeaultWeighted.lean#L83)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.charge`](../ANNS/ChapterIII/CurvatureCost.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.charge_integrable`](../ANNS/ChapterIII/CurvatureCost.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.charge_energy`](../ANNS/ChapterIII/CurvatureCost.lean#L72)
+
+</details>
+
+## III.2.(182) · Independence of the base metric for the density of (n,0)-forms
+
+[標準束値の密度が底計量によらないこと · p. 462](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=480)
+
+The density identity holds for bundles of any rank. Currents with locally L² coefficients have locally integrable density. For a line bundle the coordinate expression is |f|² exp(−φ) in a frame of weight φ.
+
+一般階数の (n,0) 型での密度の恒等式。局所 L² 係数のカレントでも局所可積分、直線束では重みによる表示を得る。
+
+<details>
+<summary>36 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_182`](../ANNS/ChapterIII/CanonicalBundlePairing.lean#L80)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.top_metric_independent`](../ANNS/ChapterIII/CanonicalBundlePairing.lean#L91)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_182_current`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_182_line`](../ANNS/ChapterIII/CanonicalWeightFormula.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_182_line_form`](../ANNS/ChapterIII/CanonicalWeightFormula.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.density_182`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L84)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.LocalSquare`](../ANNS/ChapterIII/LocalQuadraticDensity.lean#L32)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.local_density`](../ANNS/ChapterIII/LocalQuadraticDensity.lean#L55)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.top_values`](../ANNS/ChapterIII/CanonicalBundlePairing.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.scalar_pair_values`](../ANNS/ChapterIII/CanonicalBundlePairing.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.metric_weight_entry`](../ANNS/ChapterIII/CanonicalWeightFormula.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gramOn`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L59)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gramOn_eq`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L62)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gramOn_continuous`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gramOn_pos`](../ANNS/ChapterIII/CanonicalCurrentDensity.lean#L68)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.topVector`](../ANNS/ChapterIII/TopDegreeDensity.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.topVector_type`](../ANNS/ChapterIII/TopDegreeDensity.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.top_vector_exists`](../ANNS/ChapterIII/TopDegreeDensity.lean#L35)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.top_det_cancel`](../ANNS/ChapterIII/TopDegreeDensity.lean#L40)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_matrix`](../ANNS/ChapterIII/TopDegreeDensity.lean#L47)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_line`](../ANNS/ChapterIII/TopDegreeDensity.lean#L55)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.full_unique`](../ANNS/ChapterIII/CanonicalBlade.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dzStar`](../ANNS/ChapterIII/CanonicalBlade.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_blade`](../ANNS/ChapterIII/CanonicalBlade.lean#L38)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_type`](../ANNS/ChapterIII/CanonicalBlade.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_norm`](../ANNS/ChapterIII/CanonicalBlade.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_pair`](../ANNS/ChapterIII/CanonicalBlade.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.top_scalar`](../ANNS/ChapterIII/CanonicalBlade.lean#L58)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_pull`](../ANNS/ChapterIII/CanonicalCancellation.lean#L29)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.top_pull`](../ANNS/ChapterIII/CanonicalCancellation.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_cancel`](../ANNS/ChapterIII/CanonicalCancellation.lean#L42)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_volume`](../ANNS/ChapterIII/CanonicalCancellation.lean#L47)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_star`](../ANNS/ChapterIII/CanonicalCancellation.lean#L54)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.canonical_metric_star`](../ANNS/ChapterIII/CanonicalCancellation.lean#L65)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.mixed_density`](../ANNS/ChapterIII/LocalQuadraticDensity.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.coordinateDensity`](../ANNS/ChapterIII/LocalQuadraticDensity.lean#L52)
+
+</details>
+
+## III.2.(183) · Eigenvalues of the curvature operator in a diagonalizing coframe
+
+[対角化した余標構での曲率作用素の固有値 · p. 462](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=480)
+
+For a line bundle, the eigenvalue on a monomial is the sum over its holomorphic indices plus the sum over its antiholomorphic indices minus the sum of all curvature eigenvalues. Projections detect the presence of each index.
+
+各添字を含むかを射影で数え、正則・反正則の二つの和から全固有値の和を引く。
+
+<details>
+<summary>21 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_183`](../ANNS/ChapterIII/CurvatureEigenExercise.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.mini_2_109`](../ANNS/ChapterIII/CurvatureEigenExercise.lean#L76)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.nakano_monomial`](../ANNS/ChapterIII/CurvatureEigenExercise.lean#L93)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_eigenvector`](../ANNS/ChapterIII/DiagonalNakano.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.chargeOf`](../ANNS/ChapterIII/DiagonalNakano.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.sum_selected`](../ANNS/ChapterIII/DiagonalNakano.lean#L45)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.chargeOf_top`](../ANNS/ChapterIII/DiagonalNakano.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.occupation`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L70)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.rank_one_action`](../ANNS/ChapterIII/ChernLineOperator.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.line_apply`](../ANNS/ChapterIII/ChernLineOperator.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.monomial_action`](../ANNS/ChapterIII/ChernLineOperator.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.fiber_scale`](../ANNS/ChapterIII/ChernLineOperator.lean#L90)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.selected`](../ANNS/ChapterIII/DiagonalNakano.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.chargeOf_code`](../ANNS/ChapterIII/DiagonalNakano.lean#L51)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_monomial`](../ANNS/ChapterIII/DiagonalNakano.lean#L55)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.lineOperator`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.lineOperator_apply`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag_row`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.omega_diag`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.lineOperator_diag`](../ANNS/ChapterIII/NakanoCountingSlots.lean#L60)
+
+</details>
+
+## III.2.(184) · The sum of the smallest curvature eigenvalues and the inverse bound
+
+[正則最高次数における最小固有値和と逆作用素の評価 · p. 462](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=480)
+
+On line-bundle-valued (n,q)-forms the sum of the q smallest eigenvalues gives a lower bound for the curvature operator. For positive curvature and 1 ≤ q ≤ n, its reciprocal bounds the inverse quadratic form from above on unit vectors.
+
+(n,q) 型で q 個の最小固有値和を下界とする。正曲率かつ 1 ≤ q ≤ n のとき逆作用素の二次形式も評価。
+
+<details>
+<summary>21 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_184`](../ANNS/ChapterIII/SharpLineInverse.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.top_lower`](../ANNS/ChapterIII/SharpLineLower.lean#L69)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.top_bounds`](../ANNS/ChapterIII/SharpLineLower.lean#L81)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.top_positive`](../ANNS/ChapterIII/SharpLineLower.lean#L86)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gammaSum`](../ANNS/ChapterIII/CurvatureSum.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.continuous_gammaSum`](../ANNS/ChapterIII/CurvatureSum.lean#L60)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.firstSum_le`](../ANNS/ChapterIII/SmallestEigenSum.lean#L48)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.bounds_inverse`](../ANNS/ChapterIII/CurvatureInverseBound.lean#L71)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.positive_iff_displays`](../ANNS/ChapterIII/SharpLineLower.lean#L60)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gammaSum_positive`](../ANNS/ChapterIII/CurvatureSum.lean#L64)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.gammaSum_chart`](../ANNS/ChapterIII/CurvatureSum.lean#L68)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.displayed_lower`](../ANNS/ChapterIII/CurvatureSum.lean#L76)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.firstSum`](../ANNS/ChapterIII/SmallestEigenSum.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.headIndex`](../ANNS/ChapterIII/SmallestEigenSum.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.head_selected`](../ANNS/ChapterIII/SmallestEigenSum.lean#L35)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.index_le`](../ANNS/ChapterIII/SmallestEigenSum.lean#L38)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.firstSum_pos`](../ANNS/ChapterIII/SmallestEigenSum.lean#L52)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_read`](../ANNS/ChapterIII/DiagonalGramEstimate.lean#L31)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_lower`](../ANNS/ChapterIII/DiagonalGramEstimate.lean#L39)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.top_diagonal_lower`](../ANNS/ChapterIII/DiagonalGramEstimate.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.bounds_fibre`](../ANNS/ChapterIII/CurvatureInverseBound.lean#L65)
+
+</details>
+
+## III.2.(185) · The squared-norm density of (n,q)-forms with values in a bundle of arbitrary rank
+
+[一般階数の (n,q) 形式のノルム密度 · p. 462](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=480)
+
+Increasing the base metric can only decrease the density, with equality for q = 0. The expansion keeps the bundle frame fixed and divides each term by a product of q relative eigenvalues.
+
+底計量に関する単調減少と q = 0 の等号。束の枠を固定したまま q 個の固有値の積で展開。
+
+<details>
+<summary>50 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_185`](../ANNS/ChapterIII/TopDegreeNormDensity.lean#L74)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_185_eq`](../ANNS/ChapterIII/TopDegreeNormDensity.lean#L80)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.formula_185_expansion`](../ANNS/ChapterIII/TopNormComparison.lean#L51)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_185_point`](../ANNS/ChapterIII/PointDensityComparison.lean#L88)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.formula_185_array`](../ANNS/ChapterIII/TopNormComparison.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.formula_185_zero`](../ANNS/ChapterIII/TopNormComparison.lean#L46)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_density`](../ANNS/ChapterIII/DiagonalBundleDensity.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_decrease`](../ANNS/ChapterIII/DiagonalBundleDensity.lean#L56)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.center_point`](../ANNS/ChapterIII/TopDegreeNormDensity.lean#L65)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.ratio_real_le`](../ANNS/ChapterIII/PointDensityComparison.lean#L66)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.atCenter`](../ANNS/ChapterIII/PointDensityComparison.lean#L73)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.center_base`](../ANNS/ChapterIII/PointDensityComparison.lean#L77)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.degree_center`](../ANNS/ChapterIII/PointDensityComparison.lean#L83)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.scale_word`](../ANNS/ChapterIII/DiagonalPullWords.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag_basis`](../ANNS/ChapterIII/DiagonalPullWords.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag_conj_basis`](../ANNS/ChapterIII/DiagonalPullWords.lean#L42)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.factors`](../ANNS/ChapterIII/DiagonalPullWords.lean#L51)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_word`](../ANNS/ChapterIII/DiagonalPullWords.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diagonal_blade`](../ANNS/ChapterIII/DiagonalPullWords.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.densityMap`](../ANNS/ChapterIII/DensityRieszMaps.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dualMap`](../ANNS/ChapterIII/DensityRieszMaps.lean#L38)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.densityMap_apply`](../ANNS/ChapterIII/DensityRieszMaps.lean#L41)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.densityMap_type`](../ANNS/ChapterIII/DensityRieszMaps.lean#L44)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.densityMap_one`](../ANNS/ChapterIII/DensityRieszMaps.lean#L47)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dualMap_apply`](../ANNS/ChapterIII/DensityRieszMaps.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dualMap_type`](../ANNS/ChapterIII/DensityRieszMaps.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dualMap_one`](../ANNS/ChapterIII/DensityRieszMaps.lean#L56)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.density_dual`](../ANNS/ChapterIII/DensityRieszMaps.lean#L59)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_density`](../ANNS/ChapterIII/DensityRieszMaps.lean#L65)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.density_gram`](../ANNS/ChapterIII/DensityRieszMaps.lean#L71)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_gram`](../ANNS/ChapterIII/DensityRieszMaps.lean#L76)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_top`](../ANNS/ChapterIII/DensityRieszMaps.lean#L80)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.antiFactor`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.antiFactor_code`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.antiFactor_ge`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag_posDef`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L47)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.diag_transpose`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_diagonal_blade`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_diagonal_read`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.antiFactor_pos`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L80)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.density_diagonal_read`](../ANNS/ChapterIII/DiagonalDualBasis.lean#L83)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.ge_one`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.ratio`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L44)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.backCoeff`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.fiber_pull`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.normal_fiber`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L55)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.diagonal_fiber`](../ANNS/ChapterIII/MetricComparisonFrame.lean#L60)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.pull_unit`](../ANNS/ChapterIII/DiagonalBundleDensity.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.slotNorm`](../ANNS/ChapterIII/DiagonalBundleDensity.lean#L35)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.density_expand`](../ANNS/ChapterIII/DiagonalBundleDensity.lean#L38)
+
+</details>
+
+## III.2.(186) · Inverse curvature density for a positive line bundle
+
+[正曲率の直線束での逆曲率密度 · p. 462](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=480)
+
+For (n,q)-forms with q ≥ 1, increasing the base metric can only decrease the inverse curvature density. The curvature and the two base metrics need not admit simultaneous diagonalization. For q = 1 any two base metrics give equal densities, even without an ordering.
+
+曲率と二つの底計量が同時対角化できない場合も含む。q = 1 の等号では計量の大小関係も不要。
+
+<details>
+<summary>42 Lean declarations / 宣言</summary>
+
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_186`](../ANNS/ChapterIII/PointInverseDensity.lean#L91)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.formula_186_eq`](../ANNS/ChapterIII/PointInverseDensity.lean#L101)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverseEnergy`](../ANNS/ChapterIII/PointInverseDensity.lean#L79)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.inverse_comparison`](../ANNS/ChapterIII/InverseDensityComparison.lean#L45)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.inverse_equality`](../ANNS/ChapterIII/InverseDensityComparison.lean#L57)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_pair_decreases`](../ANNS/ChapterIII/PointInverseEnergy.lean#L72)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_pair_equal`](../ANNS/ChapterIII/PointInverseEnergy.lean#L83)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.variational_bound`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.positive_top_succ`](../ANNS/ChapterIII/PointInverseDensity.lean#L61)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.inverse_test`](../ANNS/ChapterIII/PointInverseDensity.lean#L82)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.old_equation`](../ANNS/ChapterIII/InverseDensityComparison.lean#L35)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.Coframe.new_equation`](../ANNS/ChapterIII/InverseDensityComparison.lean#L40)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.line_dual`](../ANNS/ChapterIII/DensityDualNakano.lean#L44)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eh_lower_top`](../ANNS/ChapterIII/DensityDualNakano.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.line_unit_top`](../ANNS/ChapterIII/DensityDualNakano.lean#L52)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.line_one_unchanged`](../ANNS/ChapterIII/DensityDualNakano.lean#L58)
+- [`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.central_equation`](../ANNS/ChapterIII/PointInverseEnergy.lean#L61)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.ca_type`](../ANNS/ChapterIII/HighestDegreeSlots.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eh_top`](../ANNS/ChapterIII/HighestDegreeSlots.lean#L55)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eh_ea`](../ANNS/ChapterIII/HighestDegreeSlots.lean#L70)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.referenceLower`](../ANNS/ChapterIII/DensityDualLefschetz.lean#L34)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.reference_adjoint`](../ANNS/ChapterIII/DensityDualLefschetz.lean#L37)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.lower_dual`](../ANNS/ChapterIII/DensityDualLefschetz.lean#L45)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.eh_reference_top`](../ANNS/ChapterIII/DensityDualLefschetz.lean#L53)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.curvature_row`](../ANNS/ChapterIII/HighestDegreeWedge.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.curvature_wedge`](../ANNS/ChapterIII/HighestDegreeWedge.lean#L42)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.wedge_top`](../ANNS/ChapterIII/HighestDegreeWedge.lean#L47)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_eh`](../ANNS/ChapterIII/HighestDegreeWedge.lean#L50)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.contracted`](../ANNS/ChapterIII/ContractedEnergy.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.slotEnergy`](../ANNS/ChapterIII/ContractedEnergy.lean#L36)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.slotEnergy_nonneg`](../ANNS/ChapterIII/ContractedEnergy.lean#L39)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.dual_energy`](../ANNS/ChapterIII/ContractedEnergy.lean#L43)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.unit_energy`](../ANNS/ChapterIII/ContractedEnergy.lean#L58)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.energy_nonneg`](../ANNS/ChapterIII/ContractedEnergy.lean#L65)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.energy_increases`](../ANNS/ChapterIII/ContractedEnergy.lean#L70)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.line_pair`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.line_pair_symm`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L39)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.gram_sub`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L48)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.gram_sub'`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L51)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.typed_sub`](../ANNS/ChapterIII/LineEnergyPolarization.lean#L54)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.inverse_diagonal`](../ANNS/ChapterIII/InverseDensityDiagonal.lean#L33)
+- [`ANNS.ChapterIII.Bidegree.FiberHodge.inverse_diagonal_eq`](../ANNS/ChapterIII/InverseDensityDiagonal.lean#L49)
 
 </details>
 

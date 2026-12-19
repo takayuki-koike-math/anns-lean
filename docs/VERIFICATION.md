@@ -1,32 +1,29 @@
-# Verification for v0.61.0
+# Verification of ANNS Lean v0.62.0
 
-[Machine-readable record](../Verification/v0.61.0.json) · [Chapter III sources](CHAPTER_III_SOURCES.json) · [Oka sources](OKA_SOURCES.json) · [Previous checks](VERIFICATION_060.md)
+Verified on 2026-12-19 against [v0.61.0](VERIFICATION_061.md) at commit `6a26968c859ee6f04a1d9d6ac94eab628eafc8aa`. The [machine-readable record](../Verification/v0.62.0.json) lists the compiler, dependency revisions, audit results and log digests. The release checks archive contains the logs, source hashes and chapter verification records.
 
-## Saved builds
+## What Lean checked
 
-The Chapter III snapshot `polar-1` covers the lecture notes through III.2.95. It includes a full build, examples, dependency audits and replay of 1933 modules. We verified 2212 file hashes and checked 68 audit logs. The chapter's 56 direct Oka imports depend on 984 Oka modules in total. Their sources match byte for byte in the original Oka 0.64.0 input and the bundled Oka 0.1135.0 library.
+The [combined audit](../Verification/AxiomAudit.lean) traversed 88,516 declarations under `ANNS` and 32,708 under `Oka`, including generated declarations. The only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. A proof can take an additional mathematical theorem as an explicit argument. Ten numbered entries have such arguments, listed under [assumptions](ASSUMPTIONS.md). Formula (164) shares the input to III.2.57.
 
-The Oka 0.1135.0 archive contains 4,276 implementation modules. We verified 5,416 source and configuration hashes, the independent Lake build record and the offline check covering 5,413 modules and 1,141 README examples. The compiler and dependency revisions match the ANNS build.
+For [III.2.103](SIU_POTENTIAL_COMPARISON.ja.md), III.2.118 now supplies the local potentials. The main result still takes resolution and analyticity at positive rational thresholds. [III.2.113](SINGULAR_HORMANDER.ja.md) assumes global regularization. Lean verification applies to the formal statements. Their correspondence with ANNS requires separate mathematical review.
 
-## Incremental integration checks
+## Chapter III and Oka
 
-We compared all 10,773 Lean files with the previously checked candidate for the same chapter using Oka 0.900.0. All 6,080 ANNS sources, including the two ANNS roots, were identical. The ANNS modules import individual Oka modules and have no dependency on the changed `Oka` root. We reused the ANNS build products and the 3,774 unchanged Oka implementation modules. For the 502 additional Oka modules, we matched the sources used for the build products against the saved Oka 0.1135.0 archive before reusing them.
+The Chapter III archive `hodge-1` has SHA-256 `625e7d910f1cd5427644cd933e3edfcca1a95ab2788d4be3875b0517f33e62bb`. Its build reached the chapter root. The chapter checks covered 3,120 modules including the standalone wrapper and `Oka.FirstCoherence`. The incremental kernel check replayed 445 modules. It reused 2,675 results from `currents-1` after comparing sources, compiled objects and dependencies. Of 200 example and verification files, 28 were checked again and 172 retained their previous results. We checked all 100 audit logs. The chapter closure check records one difference for `PointBlowup.Points.outside`. The graph traversal reports the three permitted axioms, while the standard traversal reports none.
 
-Of 46 previous integration checks, 43 had unchanged sources and dependencies. We retained their results and logs, including the README example, both ANNS roots, 15 Chapter III examples and their dependency audits, and the catalog checks.
+The bundled Oka library is unchanged from v0.61.0. Its 4,276 implementation modules and the root match Oka 0.1135.0. The chapter imports 66 modules directly and uses 985 with transitive dependencies. Each of those 985 files matches the Oka 0.64.0 input used in the separate chapter build. See [chapter sources](CHAPTER_III_SOURCES.json) and [Oka sources](OKA_SOURCES.json).
 
-We ran four checks for this integration. We rebuilt the `Oka` root, checked the [23 selected Oka declarations](../Verification/OkaSelected.lean), compiled the new [hypercohomology example](../Examples/OkaHyper.lean) and repeated the full [combined axiom audit](../Verification/AxiomAudit.lean). This incremental verification did not repeat the full build or kernel replay of the combined library.
+## Combined package
 
-## Hypotheses
+We matched all 3,117 Chapter III implementation modules to the chapter build and reused the previously checked base libraries. We recompiled the public roots `ANNS.ChapterIII` and `ANNS`. We checked [integration examples](../Verification/Integration.lean), [Chapter III citations](../Verification/ChapterIIICheck.lean), [the catalog](../Verification/CatalogCheck.lean) and the combined axiom audit. The Oka root and eight checks with unchanged sources and dependencies retain their previous results. This release used incremental verification. We did not repeat a full clean build or kernel replay of the entire combined package.
 
-The [combined audit](../Verification/AxiomAudit.lean) covered 79,734 ANNS declarations and 32,708 Oka declarations. Only `propext`, `Classical.choice` and `Quot.sound` occurred. In the separate Chapter III dependency audit the sole difference, for `PointBlowup.Points.outside`, arises from traversing the sibling constructor. Both axiom sets are within the allowlist.
+## Search and references
 
-The [five conditional entries](ASSUMPTIONS.md) take additional hypotheses as arguments. In III.2.88 the reverse implication for a general complex space uses local extension at singular points of the reduction. The forward implication and the equivalence for smooth reductions require no such input. The Lean checks concern the formal statements. Their correspondence to the lecture notes calls for separate mathematical review.
-
-## Finder
-
-We checked 537 entries, 31,908 declaration locations and 4,926 preferred citation targets. The standalone finder passed 104 browser checks and the lecture page bundle passed 194. The independent modules for III.2.88 and III.2.94 contain the same lemma `Atlas.PshOn.congr` with different binder names. The index checks the two texts and links to the [first occurrence](../ANNS/ChapterIII/PshOpenAtlas.lean#L41). Parentheses distinguish the formula [III.2.(169)](../ANNS/ChapterIII/CuspTotalTransform.lean#L61) from the [numbered Grauert result III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean#L43).
+The index covers 547 ANNS entries, the compact Riemann surface supplement and 23 selected Oka entries. We checked 36,715 declaration locations and 5,189 preferred citations. Browser tests passed in English and Japanese for the offline finder (214 cases) and the lecture update (290 cases). Parentheses distinguish the Lelong number in formula (174) from Cartan–Serre finiteness in III.2.174.
 
 ```sh
 python3 scripts/verify.py --metadata-only
 python3 scripts/search_index.py --check
 ```
+

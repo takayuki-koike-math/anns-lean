@@ -25,3 +25,16 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72
 
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.theorem_2_88
+
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103_of_analyticity
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.theorem_2_113
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.theorem_2_116
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.lemma_2_118_general
+#check ANNS.ChapterIII.ComplexGeometry.Kodaira.theorem_2_119
+#check ANNS.ChapterIII.ComplexGeometry.Serre.duality
+#check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.DeRham.corollary_2_126
+#check ANNS.ChapterIII.Cartan.theorem_2_162
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CartanSerre.theorem_2_174

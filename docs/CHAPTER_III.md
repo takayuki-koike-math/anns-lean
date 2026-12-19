@@ -2,7 +2,50 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **143 entries** in ANNS v1.2. [Section 1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) has 45 entries. [Section 2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) has 98 here, covering III.2.1–95, 163, 164 and 169. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(171) and (395), and five passages by page.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) covers **177 entries** in ANNS v1.2. It includes all 45 entries in [§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) and 132 in [§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414), namely III.2.1–121, 123–126, 157, 162–165, 169 and 174. The [supplement](CHAPTER_III_SUPPLEMENT.md) lists formulas (120)–(135), (138)–(186) and (395), plus five passages by page.
+
+## Serre duality on compact complex manifolds
+
+[III.2.121, p. 473](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=491) has two parts. For a finite locally free sheaf $E$ on a compact Hausdorff complex manifold $X$, the cohomology groups of II.3.61 are finite-dimensional and Hausdorff in all degrees. Both the dimension of the manifold and the rank of the sheaf may vary between components.
+
+For duality, assume $X$ has pure dimension $n$ and $0 \le q \le n$. The rank of $E$ may still vary. `Serre.duality` identifies $H^q(X,E)$ with the strong dual of $H^{n-q}(X,\Omega^n \otimes E^*)$ by a continuous complex-linear isomorphism. The pairing is the sum of integrals of closed representatives over the clopen sets of constant rank. No Kähler metric is required.
+
+```lean
+import ANNS.ChapterIII.CompactSerreDuality
+
+open ANNS.ChapterIII.ComplexGeometry
+
+#check Serre.lemma_2_121_i
+#check Serre.duality
+#check Serre.duality_class
+#check Serre.representatives
+```
+
+To check the [examples](../Examples/CompactSerreDuality.lean), run these commands in the repository root.
+
+```sh
+lake build ANNS.ChapterIII.CompactSerreDuality
+lake env lean Examples/CompactSerreDuality.lean
+```
+
+## Currents, L² estimates and cohomology
+
+| ANNS | Result and scope | Lean examples |
+| --- | --- | --- |
+| III.2.96–99 | Integration on the regular locus, currents of Weil divisors and the Lelong–Poincaré formula | [Integration](../Examples/AnalyticIntegrationCurrents.lean) · [Divisors](../Examples/WeilDivisorCurrents.lean) · [Formula](../Examples/LelongPoincareCurrents.lean) |
+| III.2.100–104 | Pullback by local potentials, Lelong numbers and decomposition of positive closed (1,1)-currents | [Pullback](../Examples/PullbackByPotentials.lean) · [Lelong numbers](../Examples/LelongNumbers.lean) · [Siu decomposition](../Examples/SiuPotentialComparison.lean) |
+| III.2.105–113 | The Bochner–Kodaira–Nakano identity, L² solutions of the ∂̄ equation and estimates for singular metrics | [Identity](../Examples/BochnerKodairaNakano.lean) · [Complete Kähler case](../Examples/CompleteKahlerL2.lean) · [Estimate (187)](../Examples/SingularHormander.lean) |
+| III.2.114–118 | Dolbeault resolutions for forms and currents, comparison with sheaf cohomology with and without compact supports, and local potentials | [Local exactness](../Examples/DolbeaultGrothendieck.lean) · [Comparison](../Examples/DolbeaultComparison.lean) · [Potentials](../Examples/OneOnePotentials.lean) |
+| III.2.119–121 | Kodaira vanishing, harmonic representatives on a compact Hermitian manifold and Serre duality | [Kodaira](../Examples/Kodaira.lean) · [Hodge theory](../Examples/DolbeaultHodge.lean) · [Duality](../Examples/CompactSerreDuality.lean) |
+| III.2.123–126 | Unitary flat structures, Kähler identities, the ∂∂̄ lemma and canonical Hodge decomposition | [Flat bundles](../Examples/UnitaryFlatBundles.lean) · [Identities](../Examples/UnitaryHodgeTheory.lean) · [∂∂̄ lemma](../Examples/CompactKahlerDoubleLemma.lean) · [Decomposition](../Examples/FlatHodgeDecomposition.lean) |
+
+**III.2.122** on shrinking covers in Čech cohomology is outside the current coverage. In **III.2.126**, for a fixed unitary flat structure on a compact Kähler manifold of pure dimension, the decomposition is independent of the Kähler metric. With scalar coefficients, the results include evenness of odd Betti numbers and nonvanishing of the powers of the Kähler class through the top degree on a nonempty manifold.
+
+### When are external results needed?
+
+- **III.2.96, 98, 99 and 103** use [III.2.72](ASSUMPTIONS.md#desingularization-tower) for the general existence of integration currents. Given a divisor current, the Lelong–Poincaré identity itself needs no such input.
+- **III.2.103** obtains local potentials from III.2.118. The general Siu decomposition also assumes [analyticity at positive rational thresholds](ASSUMPTIONS.md#siu-rational-levels). On curves, `Siu.theorem_2_103_curve` gives the decomposition and uniqueness without either external input.
+- **III.2.113** assumes [global regularization with controlled curvature loss](ASSUMPTIONS.md#global-regularization) for a singular Hermitian line bundle metric. The estimate and weak equation follow in every positive degree. Use `theorem_2_113_smooth` when the metric equals a smooth one almost everywhere.
 
 ## Pluriharmonic and plurisubharmonic functions
 
@@ -55,7 +98,7 @@ python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
 - **III.2.71** assumes [local principalization](ASSUMPTIONS.md#local-principalization) for a coherent ideal on a complex manifold, nonzero on each connected component. Near a compact set the input supplies a finite sequence of blowups along smooth closed centres, invertibility of the extended ideal and simple normal crossings of its zero set. [Formula (168)](../Examples/LogResolutions.lean) gives the unique effective Cartier divisor for a given log resolution.
 - **III.2.72** assumes a [desingularization tower](ASSUMPTIONS.md#desingularization-tower) over a reduced complex space. The [proper modification](../Examples/Desingularization.lean) is an isomorphism over the regular locus, and the sequence stabilizes over relatively compact opens. Compactness of the singular locus suffices for a finite sequence. Simple normal crossings of its inverse image require further principalization. For compact spaces the input of III.2.71 suffices for this step. When only the singular locus is compact, the input includes gluing to the identity.
 
-In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` are formulas for the gradient estimate, local frames, exceptional multiplicity, pushforward and the resolved ideal. Without parentheses, `III.2.164` through `III.2.168` refer to vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Of those five numbered entries, only III.2.164 is included here.
+In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` are formulas for the gradient estimate, local frames, exceptional multiplicity, pushforward and the resolved ideal. Without parentheses, `III.2.164` through `III.2.168` refer to vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. The numbered index covers III.2.164 and III.2.165 in this group.
 
 ## Complex spaces, divisors and coherent sheaves
 
@@ -92,10 +135,16 @@ To try another example, replace `LocalGeometry` in both commands with its name i
 - [III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) uses the direct image functor of II.3.99. For a proper holomorphic map between ANNS complex spaces and a coherent module, `theorem_2_169` gives coherence of all higher direct images, including degree zero. Use `coherent_direct` for the ordinary direct image. Both spaces may be nonreduced. III.2.54 uses the degree-zero case to compare local dimensions for finite maps.
 - Both theorems use the [ANNS definition of a complex space](../Examples/ComplexSpaces.lean), which includes the Hausdorff and second-countability conditions. For the formulation of Grauert’s theorem by local equations without second countability, see the [Oka guide](OKA.md).
 
+### Cartan A and B, and finiteness
+
+- [III.2.157 and 165](../Examples/OkaCartanSpaces.lean) use holomorphic convexity and point separation. The comparison with Oka’s Stein condition on the reduction allows nilpotents. The equivalence with strong 1-completeness lies outside this entry. On a Stein space, global sections generate the stalks of a coherent module over the original structure sheaf, and its cohomology vanishes in positive degrees. One finite family works on a neighborhood of a given compact set.
+- [III.2.162](../Examples/OkaCartanDomains.lean) uses the holomorphic hull condition of §2.10 for domains. If your hypothesis is a different pseudoconvexity condition, the implication to this hull condition is a separate step.
+- [III.2.174](../Examples/CartanSerreFiniteness.lean) gives finite-dimensional Hausdorff cohomology in every degree for coherent sheaves on compact complex spaces, including nonreduced spaces. In `scripts/lookup.py`, use `III.2.(174)` for the [Lelong number formula](../Examples/LelongNumbers.lean).
+
 ### Which hypotheses do the examples use?
 
 - [III.2.55](ASSUMPTIONS.md#real-analytic-triangulation) assumes the existence of a compatible real analytic triangulation. In III.2.56, `remark_2_56` starts with a given triangulation. Applying this result to analytic subsets via `analytic_pair` or `compact_homology` uses the assumption of III.2.55.
-- [III.2.57 and formula (164)](ASSUMPTIONS.md#local-principal-resolution) use local principalization for a single holomorphic germ. The proof of the gradient inequality also has versions for noncritical points and for real dimension at most one that require no such input. The [new derivation](../Examples/GradientFromResolution.lean) supplies the single-germ hypothesis from the same local principalization input as III.2.71.
+- [III.2.57 and formula (164)](ASSUMPTIONS.md#local-principal-resolution) use local principalization for a single holomorphic germ. The proof of the gradient inequality also has versions for noncritical points and for real dimension at most one that require no such input. The [derivation](../Examples/GradientFromResolution.lean) supplies the single-germ hypothesis from the same local principalization input as III.2.71.
 - [III.2.67](../Examples/PrincipalDivisors.lean) identifies Cartier and Weil divisors on a complex **manifold**. The construction of local fractions also works on singular and nonreduced spaces. The comparison of divisor groups here is limited to manifolds.
 
 ## §§2.1–2.3 · Complex manifolds, holomorphic vector bundles and Chern curvature
@@ -237,4 +286,4 @@ For III.1.44–45 the [stabilization proof](../ANNS/ChapterIII/StrongNoetherian.
 
 ## Sources and checks
 
-This release includes [all 4,276 modules of Oka 0.1135.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 56 modules directly and uses 984 including dependencies. All 984 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).
+This release includes [all 4,276 modules of Oka 0.1135.0](OKA.md) in a separate Lean namespace with no dependency on ANNS. Chapter III imports 66 modules directly and uses 985 including dependencies. All 985 source files match Oka 0.64.0. The [source record](CHAPTER_III_SOURCES.json) lists direct imports, source hashes and the basis for each entry. In III.2.8, the computation of the vanishing ideal uses results on [coordinate subspaces](../Oka/CoordinateKernel.lean) and [local linear combinations](../Oka/NullDivision.lean). See [attribution](THIRD_PARTY_NOTICES.md), [assumptions](ASSUMPTIONS.md) and [verification](VERIFICATION.md).

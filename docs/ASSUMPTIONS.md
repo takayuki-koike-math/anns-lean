@@ -1,6 +1,18 @@
 # Assumptions and trust boundaries
 
-**v0.61.0 (2026-12-19) adds III.2.73–95.** Only one of these 23 entries is conditional. The general converse of the [disk criterion in III.2.88](#singular-disk-criterion) assumes local plurisubharmonic extension at singular points of the reduction. The forward implication on any complex space and the converse for upper semicontinuous functions on spaces with smooth reduction are proved without that input. The five conditional entries are III.2.55, 57, 71, 72 and 88. The [input registry](external-inputs.json) lists their parameters. A proof that takes a theorem as an argument can still pass the axiom audit.
+**v0.62.0 has ten conditional numbered entries in Chapter III.** The [input registry](external-inputs.json) records seven mathematical inputs passed as explicit Lean arguments. The axiom audit checks the proof under those hypotheses. Formula (164) is indexed separately and shares its input with III.2.57.
+
+| Numbered entries in §III.2 | External input |
+|---|---|
+| 55 | [Triangulation adapted to real analytic zero sets](#real-analytic-triangulation) |
+| 57 | [Local resolution of a principal ideal](#local-principal-resolution) |
+| 71 | [Local principalization of coherent ideals](#local-principalization) |
+| 72, 96, 98, 99, 103 | [Desingularization of reduced complex spaces](#desingularization-tower) |
+| 88 | [The disk criterion at singular points](#singular-disk-criterion) |
+| 103 | [Analyticity of Lelong upper level sets at positive rational thresholds](#siu-rational-levels) |
+| 113 | [Global regularization of singular line bundle metrics](#global-regularization) |
+
+**v0.61.0 (2026-12-19) added III.2.73–95.** The only conditional entry among those 23 was the general converse of the [disk criterion in III.2.88](#singular-disk-criterion). The forward implication on any complex space and the converse for upper semicontinuous functions on spaces with smooth reduction are proved without that input.
 
 **Oka 0.1135.0 adds [five results on hypercohomology](OKA.md#hypercohomology-of-complexes).** The guide lists the properness, coherence and flatness assumptions separately for each result.
 
@@ -44,6 +56,10 @@ The proof [`GradientBridge.principal_resolution`](../ANNS/ChapterIII/Principaliz
 
 Making the inverse image of the singular locus a simple normal crossings set is a further step. For a compact space the [examples](../Examples/Desingularization.lean) use the local principalization input. When only the singular locus is compact, this step uses `PrincipalizationWithGluing`, which includes gluing to the identity away from the support.
 
+### III.2.96, 98, 99 and 103 on currents of integration
+
+[III.2.96](../ANNS/ChapterIII/AnalyticIntegration.lean) uses desingularization for the general existence of the current of integration over a pure-dimensional analytic subset. The smooth and zero-dimensional cases are unconditional. [III.2.98](../ANNS/ChapterIII/WeilIntegration.lean) sums the currents of prime components of a Weil divisor. For smooth components or in ambient dimension at most one, existence is proved directly. Given the divisor current, the [Lelong–Poincaré formula in III.2.99](../ANNS/ChapterIII/LelongPoincareManifold.lean) needs no resolution. The same distinction applies to the integration currents in [III.2.103](#siu-rational-levels).
+
 <a id="singular-disk-criterion"></a>
 
 ### III.2.88 and the maximum principle
@@ -54,11 +70,27 @@ For the general converse, [SingularDiskInput](../ANNS/ChapterIII/DiskCriterionSi
 
 The [maximum principle and constancy](../Examples/ComplexMaximumPrinciple.lean) in III.2.90–91 use finite projections and decreasing approximation. Neither requires desingularization or the singular disk hypothesis. Starting only with a disk test on a compact connected space adds the hypothesis in the general case, as the [two examples](../Examples/Potentials.lean) show. The [triple point counterexample](../Examples/TriplePointCounterexample.lean) in III.2.92 constructs both extensions directly.
 
+<a id="siu-rational-levels"></a>
+
+### III.2.103 and Siu decomposition
+
+[`Siu.theorem_2_103_of_analyticity`](../ANNS/ChapterIII/SiuViaLocalPotentials.lean) uses [desingularization](#desingularization-tower) and [`Siu.AnalyticInput`](../ANNS/ChapterIII/SiuAnalyticInputs.lean). The latter assumes the part of [De3, Theorem (2.10)] asserting that the locus where the Lelong number of a positive closed (1,1)-current is at least q is analytic for every positive rational q. Lean derives the result for all positive real thresholds. III.2.118 supplies the local potentials.
+
+Use `with_given_terms` for specified integration currents or `smooth_primes` for smooth prime components. Both require only the analyticity input. On curves, [`theorem_2_103_curve`](../Examples/SiuPotentialComparison.lean) proves the decomposition and uniqueness without either input.
+
+<a id="global-regularization"></a>
+
+### III.2.113 and the Hörmander estimate (187)
+
+[`RegularizationInput`](../ANNS/ChapterIII/GlobalRegularizationInput.lean) specifies the case of [De1, Theorem 9.1, pp. 504–505] used here. On a Kähler manifold with a smooth plurisubharmonic exhaustion, assume that a singular line bundle metric with curvature at least εω admits smooth metrics increasing to it almost everywhere. Their curvatures must be at least (ε − δᵢ)ω, where ε is positive and continuous and the nonnegative continuous errors δᵢ share a continuous majorant and tend to zero almost everywhere.
+
+[`theorem_2_113`](../ANNS/ChapterIII/SingularHormanderTheorem.lean) derives solvability and the estimate. Use `solve_measured` with a given regularization or [`theorem_2_113_smooth`](../Examples/SingularHormander.lean) when the metric agrees almost everywhere with a smooth one. Both avoid the external input.
+
 ### Formulas and numbered entries
 
 Use parentheses for the exceptional multiplicities in the cusp example, III.2.(169). The separate numbered result III.2.169 gives Grauert’s direct image theorem.
 
-In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` refer to the gradient estimate, local frames, the exceptional multiplicity, pushforward and the resolved ideal. The numbered items `III.2.164` through `III.2.168` concern, respectively, vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Only III.2.164 of these five numbered items is included here.
+In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(168)` refer to the gradient estimate, local frames, the exceptional multiplicity, pushforward and the resolved ideal. The numbered items `III.2.164` through `III.2.168` concern, respectively, vanishing ideals, Oka–Cartan, the topology of sections, Oka’s third coherence theorem and normalization of a cusp. Of these five numbered items, III.2.164 and [III.2.165](../Examples/OkaCartanSpaces.lean) are included. Formula (174) concerns Lelong numbers, while [III.2.174](../ANNS/ChapterIII/CartanSerreNumber.lean) concerns Cartan–Serre finiteness.
 
 ## Earlier releases
 
@@ -86,7 +118,7 @@ In the [supplement](CHAPTER_III_SUPPLEMENT.md), `III.2.(164)` through `III.2.(16
 
 The latest I.8 trust boundary is recorded in [v0.45.0 scope and remaining hypotheses](I8_ELLIPTIC_HODGE.md). Versioned sections below preserve the scope at the corresponding historical increment.
 
-The two active mathematical inputs concern [triangulation of zero sets](#real-analytic-triangulation) and [local principalization](#local-principal-resolution). The separate [smooth triangulability result](#smooth-triangulation-status) remains pending. The former Lee D.5 premise is proved in the positive finite-order autonomous form required by ANNS, and I.4.17–I.4.19 no longer take it as a parameter. The machine-readable registry [external-inputs.json](external-inputs.json) retains its source provenance and former uses under `discharged_inputs`. Standard assumptions such as completeness, graph connectivity and Noetherianity remain ordinary explicit theorem hypotheses.
+The [registry](external-inputs.json) lists all active inputs for Chapter III. The separate [general smooth triangulability result](#smooth-triangulation-status) remains pending. The former Lee D.5 premise is proved in the positive finite-order autonomous form required by ANNS, and I.4.17–I.4.19 no longer take it as a parameter. The registry retains its source provenance and former uses under `discharged_inputs`. Standard assumptions such as completeness, graph connectivity and Noetherianity remain ordinary explicit theorem hypotheses.
 
 `Verification/AxiomAudit.lean` checks every exported declaration in the `ANNS` and `Oka` namespaces, including definitions and generated auxiliaries, with Lean's `collectAxioms`. Its allowlist is exactly:
 
@@ -281,7 +313,7 @@ Compact support gives an enclosing box for the full-space and half-space Stokes 
 
 The active external-input ledger is still empty. The actual face-chain boundary now squares to zero by proved barycentric face identities and signed double-sum cancellation. Periods descend to actual homology and de Rham quotients, including degree zero. Comparison with ordinary singular homology is not assumed or claimed.
 
-The elliptic modules prove general implications from ordinary hypotheses on actual spaces and maps: a compact inclusion, the explicitly written a priori estimate, dense domain, and equality with the actual adjoint. `RegularOperatorSubspace` additionally exposes its regularity premise. These are not evidence for the geometric Sobolev estimates or elliptic regularity, which remain unimplemented; I.8.31–35 remain partial. The [premise/provenance table](I8_ANALYTIC_PROGRESS.md#ordinary-premises-versus-unproved-geometric-inputs) identifies each use and the corresponding ANNS/[Kod]/[Dy] source.
+The elliptic modules prove general implications from ordinary hypotheses on actual spaces and maps: a compact inclusion, the explicitly written a priori estimate, dense domain, and equality with the actual adjoint. `RegularOperatorSubspace` additionally exposes its regularity premise. These are not evidence for the geometric Sobolev estimates or elliptic regularity, which remain unimplemented; I.8.31–35 remain partial. The [historical review of the hypotheses](I8_ANALYTIC_PROGRESS.md#explicit-hypotheses-and-sources-still-requiring-work) lists the relevant ANNS, [Kod] and [Dy] references.
 
 The angular-form and L2 counterexamples require no accepted input. The Hilbert energy identity checks every composition-domain condition, but its geometric Hodge adapter remains. The full exterior formal adjoint and global boundary-atlas Stokes are still unfinished. None of these gaps is hidden behind a structure containing the desired conclusion. The I.8.48 basis claim and other dependent exercises remain explicitly partial or unstarted.
 

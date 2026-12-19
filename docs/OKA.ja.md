@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.61.0"
+rev = "v0.62.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -138,10 +138,10 @@ import Oka.RingedAnalyticTheorem
 
 ## ANNS の定義を使う場合
 
-[第III章の案内](CHAPTER_III.ja.md)に、ANNS の複素空間に対する [III.2.163 岡の第二連接定理](../ANNS/ChapterIII/ComplexSecondCoherence.lean)と [III.2.169 Grauert の固有直像定理](../ANNS/ChapterIII/ProperDirectImage.lean)の使い方をまとめています。どちらも非被約空間を扱えます。ANNS の複素空間は Hausdorff 性と第二可算性を仮定し、III.2.169 は II.3.99 の直像関手を使います。岡–Cartan の定理 A・B は上記の Oka モジュールで利用できます。ANNS の III.2.165 との照合は今後の課題です。
+[第III章の案内](CHAPTER_III.ja.md)に、ANNS の複素空間に対する [III.2.163 岡の第二連接定理](../ANNS/ChapterIII/ComplexSecondCoherence.lean)と [III.2.169 Grauert の固有直像定理](../ANNS/ChapterIII/ProperDirectImage.lean)の使い方をまとめています。どちらも非被約空間を扱えます。ANNS の複素空間は Hausdorff 性と第二可算性を仮定し、III.2.169 は II.3.99 の直像関手を使います。岡–Cartan の定理 A・B は上記の Oka モジュールで利用できます。ANNS の記法での利用例は[領域版 III.2.162](../Examples/OkaCartanDomains.lean)と[Stein 空間版 III.2.165](../Examples/OkaCartanSpaces.lean)を参照してください。
 
 ## 収録範囲と検証
 
-ANNS Lean v0.61.0 は [第III章](CHAPTER_III.ja.md)の III.2.73–95 と [Oka 0.1135.0 の全4,276モジュール](OKA_SOURCES.json)を収録しています。v0.60.0 に含まれた3,774本をすべて残し、502本を追加しました。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
+ANNS Lean v0.62.0 では v0.61.0 の [Oka 0.1135.0 全4,276モジュール](OKA_SOURCES.json)をそのまま利用できます。[第III章](CHAPTER_III.ja.md)は66本を直接 import し、依存先を含む985本を使います。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
 
 ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。

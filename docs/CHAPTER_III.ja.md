@@ -2,7 +2,50 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **143項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–95、163、164、169 の98項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(171)、(395) と本文5か所に対応する宣言があります。
+[番号別早見表](CHAPTER_III_LOOKUP.md)には ANNS v1.2 の **177項目** を収録しています。[§1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=351) の全45項目と、[§2](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=414) のうち III.2.1–121、123–126、157、162–165、169、174 の132項目です。[補足表](CHAPTER_III_SUPPLEMENT.md)には、式 (120)–(135)、(138)–(186)、(395) と本文5か所に対応する宣言があります。
+
+## コンパクト複素多様体上の Serre 双対
+
+[III.2.121（本文 p.473）](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=491) の (i) では、コンパクト Hausdorff 複素多様体 $X$ 上の有限局所自由層 $E$ に対し、II.3.61 の層コホモロジーが全次数で有限次元かつ Hausdorff となります。多様体の次元も層の階数も成分ごとに異なって構いません。
+
+(ii) では $X$ が純次元 $n$ で、$0 \le q \le n$ とします。$E$ の階数は引き続き成分ごとに変わって構いません。`Serre.duality` は $H^q(X,E)$ から $H^{n-q}(X,\Omega^n \otimes E^*)$ の強双対への連続複素線形同型です。階数ごとの開閉部分で閉形式の代表を積分し、その和で双対性を表します。Kähler 計量は仮定しません。
+
+```lean
+import ANNS.ChapterIII.CompactSerreDuality
+
+open ANNS.ChapterIII.ComplexGeometry
+
+#check Serre.lemma_2_121_i
+#check Serre.duality
+#check Serre.duality_class
+#check Serre.representatives
+```
+
+[双対写像と積分表示の解説](COMPACT_SERRE_DUALITY.ja.md)に対応する[利用例](../Examples/CompactSerreDuality.lean)を確認するには、プロジェクト直下で次を実行します。
+
+```sh
+lake build ANNS.ChapterIII.CompactSerreDuality
+lake env lean Examples/CompactSerreDuality.lean
+```
+
+## カレント、L² 評価とコホモロジー
+
+| ANNS | 内容 | Lean の利用例 |
+| --- | --- | --- |
+| III.2.96–99 | 正則部分上の積分、Weil 因子のカレントと Lelong–Poincaré 公式 | [積分](../Examples/AnalyticIntegrationCurrents.lean) · [因子](../Examples/WeilDivisorCurrents.lean) · [公式](../Examples/LelongPoincareCurrents.lean) |
+| III.2.100–104 | 局所ポテンシャルによる引き戻し、Lelong 数と閉かつ半正の (1,1) カレントの分解 | [引き戻し](../Examples/PullbackByPotentials.lean) · [Lelong 数](../Examples/LelongNumbers.lean) · [Siu 分解](../Examples/SiuPotentialComparison.lean) |
+| III.2.105–113 | Bochner–Kodaira–Nakano 恒等式、∂̄ 方程式の L² 解と特異計量での評価 | [恒等式](../Examples/BochnerKodairaNakano.lean) · [完備 Kähler の場合](../Examples/CompleteKahlerL2.lean) · [評価 (187)](../Examples/SingularHormander.lean) |
+| III.2.114–118 | 形式とカレントによる Dolbeault の細層分解、通常とコンパクト台付きの層コホモロジーとの比較、局所ポテンシャル | [局所完全性](../Examples/DolbeaultGrothendieck.lean) · [比較同型](../Examples/DolbeaultComparison.lean) · [ポテンシャル](../Examples/OneOnePotentials.lean) |
+| III.2.119–121 | 小平消滅定理、コンパクト Hermite 多様体上の調和代表と Serre 双対 | [小平消滅](../Examples/Kodaira.lean) · [Hodge 理論](../Examples/DolbeaultHodge.lean) · [双対性](../Examples/CompactSerreDuality.lean) |
+| III.2.123–126 | ユニタリ平坦構造、Kähler 恒等式、∂∂̄ 補題と標準 Hodge 分解 | [平坦束](../Examples/UnitaryFlatBundles.lean) · [恒等式](../Examples/UnitaryHodgeTheory.lean) · [∂∂̄ 補題](../Examples/CompactKahlerDoubleLemma.lean) · [分解](../Examples/FlatHodgeDecomposition.lean) |
+
+**III.2.122** の Čech コホモロジーに関する被覆の縮小判定は未収録です。[III.2.126](FLAT_HODGE_DECOMPOSITION.ja.md) では、純次元のコンパクト Kähler 多様体上でユニタリ平坦構造を固定すると、分解が Kähler 計量の選び方によらないことを示します。スカラー係数では奇数次 Betti 数の偶数性と、空でない場合に Kähler 類の最高次までのべきが消えないことも扱います。
+
+### 外部入力が必要になる箇所
+
+- **III.2.96・98・99・103** では一般の場合の積分カレントの存在に [III.2.72](ASSUMPTIONS.md#desingularization-tower) を使います。因子カレントを与えたときの Lelong–Poincaré 公式自体にはこの仮定は不要です。
+- **III.2.103** の[局所ポテンシャル](SIU_POTENTIAL_COMPARISON.ja.md)は III.2.118 から導けます。一般の Siu 分解にはさらに[正の有理数をしきい値とする上位集合の解析性](ASSUMPTIONS.md#siu-rational-levels)を仮定します。曲線上の `Siu.theorem_2_103_curve` はどちらの外部入力も使わずに分解の存在と一意性を与えます。
+- **III.2.113** の[特異 Hermite 計量での評価](SINGULAR_HORMANDER.ja.md)は、直線束上で[曲率の誤差を制御した大域正則化](ASSUMPTIONS.md#global-regularization)を仮定し、全正次数で評価と弱方程式を導きます。滑らかな計量とほとんど至る所で一致する場合は、正則化の仮定が不要な `theorem_2_113_smooth` が使えます。
 
 ## 多重調和関数と多重劣調和関数
 
@@ -55,7 +98,7 @@ python3 scripts/lookup.py 'III.2.(168)' --lean --match formula_168
 - **III.2.71** は[局所主化](ASSUMPTIONS.md#local-principalization)を仮定します。複素多様体の各連結成分で恒等的には零でない連接イデアルに対し、コンパクト集合の近傍で滑らかな閉中心に沿う有限列、拡大イデアルの可逆性と零集合の単純正規交叉性を受け取ります。[式 (168)](../Examples/LogResolutions.lean) は対数解消が与えられたときの有効 Cartier 因子の一意性を含む結論です。
 - **III.2.72** は被約複素空間に対する[特異点解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。[固有改変](../Examples/Desingularization.lean)が正則部分の上で同型となり、相対コンパクトな開集合上で列が安定します。特異集合がコンパクトなら有限列で足ります。その逆像を単純正規交叉にする段階では別途主化が必要です。空間自体がコンパクトなら III.2.71 の仮定で足り、特異集合のみがコンパクトな場合には恒等写像との貼り合わせも仮定します。
 
-[補足表](CHAPTER_III_SUPPLEMENT.md)で `III.2.(164)` から `III.2.(168)` は順に勾配不等式、局所枠、例外因子の重複度、押し出し、解消後のイデアルの式です。括弧のない `III.2.164` から `III.2.168` は順に消滅イデアル、岡–Cartan の定理、切断空間の位相、岡の第三連接定理、尖点の正規化を扱います。この五つの番号付き項目のうち今回までの収録は III.2.164 のみです。
+[補足表](CHAPTER_III_SUPPLEMENT.md)で `III.2.(164)` から `III.2.(168)` は順に勾配不等式、局所枠、例外因子の重複度、押し出し、解消後のイデアルの式です。括弧のない `III.2.164` から `III.2.168` は順に消滅イデアル、岡–Cartan の定理、切断空間の位相、岡の第三連接定理、尖点の正規化を扱います。このうち番号付き項目として収録しているのは III.2.164・165 です。
 
 ## 複素空間、因子と連接層
 
@@ -91,6 +134,12 @@ lake env lean Examples/LocalGeometry.lean
 - [III.2.163](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=525) は、非被約空間を含む複素空間上で、解析的部分集合の全消滅イデアル層の連接性を与えます。`common_generators` では一つの近傍と有限個の切断を選び、その近傍内の全点で茎を生成できます。III.2.164 では、閉部分空間のイデアルを短完全列で周囲のイデアルと比較します。
 - [III.2.169](../ANNS/ChapterIII/ProperDirectImage.lean) は II.3.99 の直像関手を使います。固有正則写像と連接層が与えられると、`theorem_2_169` は次数零を含む全次数の高次直像の連接性を与えます。通常の直像には `coherent_direct` を使います。始域と終域は非被約でも構いません。III.2.54 は次数零の場合を使い、有限写像のもとで局所次元を比較します。
 - どちらも [III.2.29 の複素空間](COMPLEX_SPACES.ja.md)を用い、Hausdorff 性と第二可算性を仮定します。局所方程式を用いて第二可算性を外した Grauert の定理は [Oka の案内](OKA.ja.md)にあります。
+
+### Cartan の定理 A・B と有限性
+
+- [III.2.157・165](../Examples/OkaCartanSpaces.lean) では正則凸性と点の分離を使い、被約化に対する Oka の Stein 条件と比較します。強1完備性との同値はこの項目の範囲外です。非被約の場合も含めて Stein 空間の元の構造層上の連接加群について、大域切断が各茎を生成し、正次数のコホモロジーは消滅します。与えたコンパクト集合の近傍で共通の有限個の生成切断を選べます。
+- [III.2.162](../Examples/OkaCartanDomains.lean) では領域に対し §2.10 の正則凸包条件を使います。別の擬凸性条件からこの条件を導く段階は含めていません。
+- [III.2.174](../Examples/CartanSerreFiniteness.lean) は非被約を含むコンパクト複素空間上で、連接層のコホモロジーが全次数で有限次元かつ Hausdorff になることを示します。[Lelong 数の式](../Examples/LelongNumbers.lean)を探すときは `scripts/lookup.py` に `III.2.(174)` と括弧を付けて指定します。
 
 ### 利用時に確かめる仮定
 
@@ -194,4 +243,4 @@ python3 scripts/lookup.py III.1.28 --lean --match division_on_cylinder
 
 ## 収録したソース
 
-[Oka 0.1135.0 の全4,276モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち56本を直接 import します。依存先を含む984本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。
+[Oka 0.1135.0 の全4,276モジュール](OKA.ja.md)を独立した名前空間で収めています。第III章はこのうち66本を直接 import します。依存先を含む985本のソースは Oka 0.64.0 と一致します。[出典記録](CHAPTER_III_SOURCES.json)で直接の import と各ファイルのハッシュを確認できます。III.2.8 の消滅イデアルの計算には、[座標部分空間](../Oka/CoordinateKernel.lean)と[局所的な一次結合](../Oka/NullDivision.lean)に関する補題を使います。[上田理論からの移植記録](OKA_PORTING.ja.md)と[検証記録](VERIFICATION.md)も参照してください。

@@ -4,25 +4,25 @@
   "chapter_end_exercises": 13,
   "exercise_items": 121,
   "exercise_status_counts": {
-    "proved": 111,
-    "not-started": 10
+    "proved": 113,
+    "not-started": 8
   },
   "status_counts": {
-    "proved": 436,
-    "definition": 71,
+    "proved": 460,
+    "definition": 76,
     "external-project": 7,
     "mathematics": 1,
-    "conditional": 5,
-    "not-started": 143,
+    "conditional": 10,
+    "not-started": 109,
     "partial": 1
   },
   "mathematical_statements": 258,
   "mathematical_status_counts": {
-    "proved": 159,
+    "proved": 175,
     "external-project": 5,
-    "conditional": 4,
-    "not-started": 89,
+    "conditional": 8,
+    "not-started": 69,
     "partial": 1
   },
-  "explicit_declarations": 35729
+  "explicit_declarations": 40746
 }

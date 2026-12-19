@@ -4,17 +4,16 @@
 
 [English](README.md) · [第I章の早見表](docs/CHAPTER_I_LOOKUP.md) · [第II章の早見表](docs/CHAPTER_II_LOOKUP.md) · [第III章の早見表](docs/CHAPTER_III_LOOKUP.md) · [検索用 HTML](docs/search.html) · [検証記録](docs/VERIFICATION.md)
 
-## 尖点のブローアップから多重劣調和関数まで
+## 正カレントから Serre 双対・Hodge 分解まで
 
-**v0.61.0（2026-12-19）** では、第III章に **III.2.73–95 の23項目** を追加しました。内訳は Lean検証済み17項目、仮定付き1項目、定義・記法5項目です。[第III章の案内](docs/CHAPTER_III.ja.md)から各項目の仮定と利用例を参照できます。
+**v0.62.0** では[第III章](docs/CHAPTER_III.ja.md)に **34項目** を追加しています。III.2.121 までに加え、III.2.123–126 とそれ以降の一部を収録しています。III.2.122 の被覆の縮小による Čech コホモロジーの判定は未収録です。
 
-- **III.2.73–74**　[尖点の解消](Examples/CuspBlowups.lean)では、3回のブローアップで現れる例外因子の重複度 2、3、6 を計算します。[イデアルとその根基の比較](Examples/FatPointBlowups.lean)では、重複度を残すと必要なブローアップの回数が変わります。
-- **III.2.75–86**　[多重調和関数の分解](Examples/PluriharmonicObstruction.lean)や、[多重劣調和性と正カレントの関係](Examples/PlurisubharmonicCurrents.lean)を扱います。
-- **III.2.87–95**　[正則円板による判定](Examples/Potentials.lean)、[最大値原理](Examples/ComplexMaximumPrinciple.lean)、[複素多様体上の閉多重極集合を越える延長](Examples/PluripolarRemoval.lean)を扱います。
+- **III.2.96–113**　[Siu 分解](Examples/SiuPotentialComparison.lean)や[特異計量での Hörmander 評価](Examples/SingularHormander.lean)を扱います。曲線上の Siu 分解には外部定理の入力は不要です。一般の場合に必要な[追加の仮定](docs/ASSUMPTIONS.md)は定理ごとに確認できます。
+- **III.2.114–121**　[Dolbeault コホモロジー](Examples/DolbeaultComparison.lean)、[小平消滅定理](Examples/Kodaira.lean)、[Serre 双対](Examples/CompactSerreDuality.lean)を扱います。純次元のコンパクト複素多様体上の双対写像には、成分ごとに階数が異なる有限局所自由層を使えます。
+- **III.2.123–126**　純次元のコンパクト Kähler 多様体でユニタリ平坦構造を固定すると、[Hodge 分解](Examples/FlatHodgeDecomposition.lean)は Kähler 計量の選び方によりません。
+- **III.2.157・162・165・174**　ANNS の定義で Stein 空間、[領域上の定理 A・B](Examples/OkaCartanDomains.lean)、[Stein 空間上の定理 A・B](Examples/OkaCartanSpaces.lean)、[Cartan–Serre 有限性](Examples/CartanSerreFiniteness.lean)を扱います。
 
-**III.2.88 の仮定**　任意の複素空間で多重劣調和関数を正則円板に引き戻すと劣調和関数になります。上半連続関数について、被約化が滑らかなら逆向きも証明しています。一般の逆向きでは、被約化の特異点で[局所的な多重劣調和延長の芽が存在すること](docs/DISK_CRITERION.ja.md)を仮定します。多重劣調和性を出発点とする III.2.90–91 の最大値原理と定数性には、この仮定は不要です。
-
-[この版の検索用 HTML](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.61.0/docs/search.html) · [講義ページの検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [因子と特異点解消の利用例](Examples/DivisorResolution.lean)
+[この版の検索用 HTML](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.62.0/docs/search.html) · [講義ページの検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [仮定一覧](docs/ASSUMPTIONS.md)
 
 ### Lean で宣言を確認する
 
@@ -32,7 +31,7 @@ import Oka.GenericCohomologyTheorem
 
 ## 複体の超コホモロジー
 
-**Oka 0.1135.0** · [新しい5件の利用例](Examples/OkaHyper.lean) · [仮定と導入方法](docs/OKA.ja.md#複体の超コホモロジー) · [Oka の主な23件](docs/OKA_INDEX.md)
+**Oka 0.1135.0** · [5件の利用例](Examples/OkaHyper.lean) · [仮定と導入方法](docs/OKA.ja.md#複体の超コホモロジー) · [Oka の主な23件](docs/OKA_INDEX.md)
 
 始域が Hausdorff な複素空間の間の固有正則写像に対し、下に有界な導来圏の対象のコホモロジー層が連接なら、導来順像のコホモロジー層も全次数で連接です。`import Oka.HyperGrauert` でこの定理を使えます。
 
@@ -64,13 +63,13 @@ import ANNS.Riemann.Triangulation
 #check ANNS.Riemann.compact_riemann_triangulable
 ```
 
-[仮定と証明の概略](docs/RIEMANN.ja.md)と[有限三角形分割・有限良被覆の利用例](Examples/RiemannFinite.lean)をご覧ください。[検索用 HTML](docs/search.html) で `compact_riemann_triangulable` を検索すると、番号付き513項目とは別の補足として表示されます。
+[仮定と証明の概略](docs/RIEMANN.ja.md)と[有限三角形分割・有限良被覆の利用例](Examples/RiemannFinite.lean)をご覧ください。[検索用 HTML](docs/search.html) で `compact_riemann_triangulable` を検索すると、ANNS の547項目とは別の補足として表示されます。
 
 ## 岡–Cartan の定理と連接性定理
 
 **[Oka 0.1135.0 を別のプロジェクトで使う](docs/OKA.ja.md)** · [English](docs/OKA.md) · [定理 A・B の使用例](Examples/OkaCartan.lean) · [Grauert の使用例](Examples/OkaGrauert.lean)
 
-v0.60.0 の3,774モジュールをすべて残し、502本を追加して [Oka の全4,276モジュール](docs/OKA.ja.md)を収録しました。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
+[Oka の全4,276モジュール](docs/OKA.ja.md)と import は v0.61.0 と同じです。岡–Cartan A・B、岡の三つの連接性定理、アトラスを使った Grauert の定理は `import Oka.GrauertLocalNormalization` から利用できます。局所方程式で与えた複素空間には `import Oka.RingedAnalyticTheorem` が使えます。
 
 **ANNS の複素空間と直像関手**を使う場合は、`lake build ANNS.ChapterIII.ComplexSecondCoherence ANNS.ChapterIII.ProperDirectImage` で次の2本をビルドします。[岡の第二連接定理](Examples/LocalGeometry.lean)と [Grauert の固有直像定理](Examples/SingularAndFinite.lean)はいずれも非被約空間に適用できます。
 
@@ -82,19 +81,24 @@ import ANNS.ChapterIII.ProperDirectImage
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_169
 ```
 
-## v0.61.0 の収録範囲
+## v0.62.0 の収録範囲
 
 | ANNS v1.2 | Lean検証済み | 仮定付き | 定義・記法 | 合計 |
 | --- | ---: | ---: | ---: | ---: |
 | [第I章](docs/CHAPTER_I.md) | 230 | 0 | 13 | 243 |
 | [第II章 §2・§3 と章末問題](docs/CHAPTER_II_052.md) | 100 | 0 | 27 | 127 |
 | [第III章 §1](docs/CHAPTER_III.ja.md) | 41 | 0 | 4 | 45 |
-| [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 66 | 5 | 27 | 98 |
-| **合計** | **437** | **5** | **71** | **513** |
+| [第III章 §2 の収録分](docs/CHAPTER_III.ja.md) | 90 | 10 | 32 | 132 |
+| **合計** | **461** | **10** | **76** | **547** |
 
-[検索用 HTML](docs/search.html) には、上の513項目、コンパクト Riemann 面の補足1件、Oka の23件を合わせた537件を収録しています。[第III章の補足表](docs/CHAPTER_III_SUPPLEMENT.md)には別途、式51個と本文5か所を載せています。式 `III.2.(164)` から `III.2.(171)` までを探すときは、同じ数字の番号付き項目と区別するために括弧を付けてください。
+[検索用 HTML](docs/search.html) には、ANNS の547項目、コンパクト Riemann 面の補足1件、Oka の23件を合わせた571件を収録しています。別の[第III章の補足表](docs/CHAPTER_III_SUPPLEMENT.md)には式66個と本文5か所を載せています。コマンドラインで `III.2.174` を指定すると Cartan–Serre 有限性、`III.2.(174)` を指定すると Lelong 数の式が見つかります。
 
-**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の5件は外部入力を明示しています。III.2.88 の[特異点での局所延長](docs/ASSUMPTIONS.md#singular-disk-criterion)と [III.2.71・72 の局所主化・特異点解消](docs/ASSUMPTIONS.md)に加え、III.2.55 は[実解析的三角形分割](docs/ASSUMPTIONS.md#real-analytic-triangulation)を、III.2.57 と式 (164) は[正則関数の芽に対する解消](docs/ASSUMPTIONS.md#local-principal-resolution)を仮定します。後者は [III.2.71 の主化の仮定から導けます](ANNS/ChapterIII/PrincipalizationGradient.lean)。III.2.56 は分割が与えられた場合を扱います。[実解析的な定理の適用範囲](docs/REAL_ANALYTIC_TOOLS.ja.md)もご覧ください。
+**Lean検証済み**は、形式化した命題がその仮定のもとで Lean の証明検査を通ったことを示します。**仮定付き**の10項目には追加の入力があります。
+
+- III.2.55 は[実解析的三角形分割](docs/ASSUMPTIONS.md#real-analytic-triangulation)を仮定します。III.2.56 は分割が与えられた場合を扱います。
+- III.2.57 と式 (164) は[正則関数の芽に対する解消](docs/ASSUMPTIONS.md#local-principal-resolution)を使います。これは [III.2.71 の局所主化](docs/ASSUMPTIONS.md#local-principalization)から[導けます](ANNS/ChapterIII/PrincipalizationGradient.lean)。
+- III.2.72 は[特異点解消](docs/ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.96・98・99・103 では、一般の場合の積分カレントの存在にこの仮定を使います。III.2.103 はさらに[正の有理数をしきい値とする上位集合の解析性](docs/ASSUMPTIONS.md#siu-rational-levels)を使います。
+- III.2.88 の一般の逆向きは[特異点での局所延長](docs/ASSUMPTIONS.md#singular-disk-criterion)を、III.2.113 の特異計量での評価は[大域正則化](docs/ASSUMPTIONS.md#global-regularization)を仮定します。[滑らかな計量の場合](Examples/SingularHormander.lean)に正則化の仮定は不要です。
 
 「定義・記法」には比較命題を伴う項目もあります。III.1.37 は式 (135) 周辺の数学的内容に限ります。第II章 §1 の Siegel 関係7項目は別プロジェクトで扱います。残りの項目については[今後の予定](docs/ROADMAP.md)を参照してください。原文との対応には別途吟味が必要です。相違にお気づきの際は番号と宣言名をお知らせください。
 
@@ -204,6 +208,10 @@ import ANNS.ChapterII.LocalDRIntegrationClass
 Python 3.11 以降では、ビルド前でもプロジェクト直下で次のコマンドを実行できます。
 
 ```sh
+python3 scripts/lookup.py III.2.121 --lean --match Serre.duality
+python3 scripts/lookup.py III.2.165 --lean --match theorem_2_165_B
+python3 scripts/lookup.py III.2.174 --lean --match theorem_2_174
+python3 scripts/lookup.py 'III.2.(174)' --lean --match formula_174
 python3 scripts/lookup.py III.2.68 --lean --match index_two
 python3 scripts/lookup.py 'III.2.(171)' --lean --match formula_171_finite
 python3 scripts/lookup.py III.2.163 --lean --match theorem_2_163
@@ -239,6 +247,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, v0.61.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, v0.62.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

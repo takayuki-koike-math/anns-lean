@@ -160,11 +160,11 @@ def chapter_products(rows, number):
         en += ['This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.',
                   'In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.', '']
     if number == 'III':
-        body.extend(['III.1.1–45 と III.2.1–95、163、164、169 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
-                     '「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.88 の逆向きは、被約化の特異点での[正則円板による判定](ASSUMPTIONS.md#singular-disk-criterion)を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。',
-                     '[式 (120)–(135)、(138)–(171)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
-        en.extend(['The table covers III.1.1–45 and III.2.1–95, 163, 164 and 169. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
-                   'III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). The converse in III.2.88 uses the [disk criterion at singular points](ASSUMPTIONS.md#singular-disk-criterion) of the reduction. III.2.56 starts with a given triangulation.',
+        body.extend(['III.1.1–45 と III.2.1–121、123–126、157、162–165、169、174 を収録しています。III.1.37 は式 (135) など数学的内容に限ります。',
+                     '「仮定付き」の III.2.55 は[実解析的三角形分割](ASSUMPTIONS.md#real-analytic-triangulation)、III.2.57 は[局所主化](ASSUMPTIONS.md#local-principal-resolution)の存在を仮定します。III.2.71 は[局所主化の構成](ASSUMPTIONS.md#local-principalization)、III.2.72 は[局所有限な解消の塔](ASSUMPTIONS.md#desingularization-tower)を仮定します。III.2.71 の仮定から III.2.57 に必要な分解も得られます。III.2.88 の逆向きは、被約化の特異点での[正則円板による判定](ASSUMPTIONS.md#singular-disk-criterion)を仮定します。III.2.96・98・99・103 では一般の積分カレントの存在に III.2.72 を使います。III.2.103 は[有理数しきい値での解析性](ASSUMPTIONS.md#siu-rational-levels)、III.2.113 は[大域正則化](ASSUMPTIONS.md#global-regularization)を仮定します。III.2.56 は三角形分割が与えられた場合を扱います。',
+                     '[式 (120)–(135)、(138)–(186)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。', ''])
+        en.extend(['The table covers III.1.1–45 and III.2.1–121, 123–126, 157, 162–165, 169 and 174. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.',
+                   'III.2.55 assumes [real analytic triangulation](ASSUMPTIONS.md#real-analytic-triangulation). III.2.57 assumes [local principalization](ASSUMPTIONS.md#local-principal-resolution). III.2.71 assumes [local principalization by blowups](ASSUMPTIONS.md#local-principalization). This gives the input to III.2.57. III.2.72 assumes a [locally finite resolution tower](ASSUMPTIONS.md#desingularization-tower). The converse in III.2.88 uses the [disk criterion at singular points](ASSUMPTIONS.md#singular-disk-criterion) of the reduction. III.2.96, 98, 99 and 103 use III.2.72 for general existence of integration currents. III.2.103 assumes [analyticity at rational levels](ASSUMPTIONS.md#siu-rational-levels). III.2.113 assumes [global regularization](ASSUMPTIONS.md#global-regularization). III.2.56 starts with a given triangulation.',
                    'See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.', ''])
     imports, checks, section = {}, [], None
     for row in chapter:
@@ -215,8 +215,8 @@ def supplement_products(api):
     guide = ['# Chapter III · Formulas and text passages', '',
              '[Chapter III](CHAPTER_III.md) · [第III章](CHAPTER_III.ja.md) · [Numbered entries](CHAPTER_III_LOOKUP.en.md)', '',
              'Parentheses refer to printed formulas. P denotes the first printed page of a passage.',
-             'These 56 references supplement the 143 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.', '',
-             '丸括弧は式番号、P は本文の開始ページです。第III章の番号付き143項目を補う56か所の該当ページと宣言を示します。', '',
+             'These 71 references supplement the 177 numbered entries in Chapter III. Choose a page to read the notes or expand a list to open a declaration.', '',
+             '丸括弧は式番号、P は本文の開始ページです。第III章の番号付き177項目を補う71か所の該当ページと宣言を示します。', '',
              '```sh', "python3 scripts/lookup.py 'III.1.(120)' --lean --limit 2",
              'python3 scripts/lookup.py III.1.P369 --lean --all',
              "python3 scripts/lookup.py 'III.2.(145)' --lean --limit 2", '```', '']
