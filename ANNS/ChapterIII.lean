@@ -271,5 +271,7 @@ public import ANNS.ChapterIII.WeierstrassRootPersistence
 public import ANNSUedaBridge.AbelBasin
 public import ANNSUedaBridge.QuadraticCriterion
 public import ANNSUedaBridge.QuadraticTerms
+public import ANNS.ChapterIII.PerezAreaTheorem
+public import ANNSUedaBridge.CylinderKernel
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/
