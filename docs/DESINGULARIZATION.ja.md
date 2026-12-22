@@ -2,6 +2,10 @@
 
 ANNS v1.2 p.442。[利用できる定理と旧版からの移行](RESOLUTION.ja.md) · [追加仮定](ASSUMPTIONS.ja.md#desingularization-tower)
 
+[`Marked.CompactPart.finite_near`](../Examples/CompactPartResolution.lean) は、被約複素空間の任意のコンパクト集合を一つの開近傍に収め、その上で有限対数的解消を構成します。空間もその特異集合もコンパクトとは限りません。[局所有限分解](../Examples/LocalResolutionFactors.lean)では、**同じ固有改変**を固定し、各相対コンパクト開集合への制限の有限分解を考えます。
+
+[`LocalBlowups.Compatible.log_singular`](../Examples/LocalResolutionSNC.lean) による貼り合わせには **有向な開被覆と、そこで両立する最終射** が必要です。各開集合での有限解消の存在だけでは両立性は得られません。一般にこれらのデータを構成する問題は未解決です。
+
 **特異集合がコンパクトな被約複素空間では有限解消が得られます。** 空間全体は非コンパクトでも構いません。正則部分の上で同型になり、特異集合の逆像が単純正規交差となる解消を構成します。
 
 ```lean

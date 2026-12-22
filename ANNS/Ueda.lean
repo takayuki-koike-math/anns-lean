@@ -11,3 +11,8 @@ public import ANNSUedaBridge.FormalTrichotomy
 public import ANNSUedaBridge.MetricCriterion
 public import ANNSUedaBridge.BanachPrimitive
 public import ANNSUedaBridge.AdicFrameIndependence
+public import ANNSUedaBridge.AdicCoordinate
+public import ANNSUedaBridge.AdicHolCompletion
+public import ANNSUedaBridge.AdicStalkPoint
+public import ANNSUedaBridge.UedaReducedDivisor
+public import ANNSUedaBridge.UedaUnitaryCriterion

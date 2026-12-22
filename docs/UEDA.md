@@ -21,6 +21,10 @@ import ANNS.Ueda
 #check ANNS.ChapterV.theorem_4_6_little_o
 ```
 
+## IV.6.4–5 · Formal units and Ueda’s invertible sheaf
+
+[IV.6.4 and IV.2.22](ADIC_GERMS.md) exhibit a formal unit with holomorphic lifts at every finite order that no single germ realizes. [IV.6.5](../Examples/UedaComparison.lean) starts with a line bundle whose restriction to a compact center is unitary flat. Tensoring with the dual of a flat extension gives Ueda’s invertible sheaf. Its class vanishes exactly when the original bundle becomes unitary flat on a smaller neighborhood.
+
 ## IV.6.15 · Exceptional sets of strongly 1-convex manifolds
 
 [IV.6.15](FORMAL_PRINCIPLE.md) gives a holomorphic trivialization after shrinking for line bundles formally trivial along the exceptional set, in any dimension. The guide also covers comparison of completions in IV.2.23, the definitions and comparisons in IV.6.1–4, and the coefficient descriptions in degrees zero and one in IV.3.2–3 and IV.3.7.

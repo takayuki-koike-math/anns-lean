@@ -214,5 +214,8 @@ public import ANNS.ChapterIII.SamuelConstantGain
 public import ANNS.ChapterIII.SamuelCompactResolution
 public import ANNS.ChapterIII.NaturalTrialObstruction
 public import ANNS.ChapterIII.NaturalTowerCounterexample
+public import ANNS.ChapterIII.CompactPartResolution
+public import ANNS.ChapterIII.LocalResolutionFactors
+public import ANNS.ChapterIII.LocalResolutionSNC
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

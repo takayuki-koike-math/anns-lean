@@ -26,11 +26,13 @@ The [invertible sheaf examples](../Examples/FormalLine.lean) work in arbitrary d
 - [`Transition.theorem_6_15`](../ANNSUedaBridge/FormalPrincipleLine.lean) starts with transition functions. A formal frame consists of local units modulo $J^{n+1}$ at every order $n$, with local holomorphic representatives and compatibility under restriction, change of frame and passage to lower orders.
 - For a [complex surface with reduced curve as exceptional set](../Examples/RossiPrinciple.lean), `RossiTest.surface_6_15` uses the surface atlas. The curve may be singular or reducible. The examples also show how the Rossi map in (308) detects cohomology at a finite order for a fixed cover.
 
-## IV.2.23 and IV.6.1–4 · Which choices matter?
+## IV.2.23 and IV.6.1–5 · Which choices matter?
 
 [IV.2.23](../ANNSUedaBridge/AdicSheafCanonical.lean) gives a canonical isomorphism between the completed structure sheaves for two coherent defining ideals with the same support, compatible with restriction from the ambient structure sheaf. The complex space may be singular or nonreduced. Local inclusions between powers in both directions suffice. Compactness of the center allows uniform exponents.
 
-The [comparison examples](../Examples/AdicInvariance.lean) use the definitions in IV.6.1 on complex manifolds. For IV.6.2 they compare two invertible sheaves on the same neighborhood. Under FPLB a formal isomorphism implies the existence of a holomorphic isomorphism after shrinking. IV.6.3 covers changing the coherent defining ideal while keeping its support fixed. For IV.6.4, `Bundle.example_6_4` gives triviality near a point of a manifold. The divergent series in the lecture example is outside this result.
+The [comparison examples](../Examples/AdicInvariance.lean) use the definitions in IV.6.1 on complex manifolds. For IV.6.2 they compare two invertible sheaves on the same neighborhood. Under FPLB a formal isomorphism implies the existence of a holomorphic isomorphism after shrinking. IV.6.3 covers changing the coherent defining ideal while keeping its support fixed. For IV.6.4, `Bundle.example_6_4` gives triviality near a point of a manifold. The [factorial series at a point](ADIC_GERMS.md) shows why a prescribed formal frame need not come from a holomorphic frame.
+
+[IV.6.5 and (301)](../Examples/UedaComparison.lean) construct Ueda’s invertible sheaf using the unitary flat restriction to the center. See the [hypotheses and examples](ADIC_GERMS.md).
 
 ## IV.3.2–3 and IV.3.7 · Restricting to finite orders
 

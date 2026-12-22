@@ -1,8 +1,47 @@
-# III.2.72　特異集合がコンパクトな場合の有限解消と旧入力への反例
+# III.2.72　コンパクト集合の近傍での有限解消と貼り合わせ
 
 [English](RESOLUTION.md) · [第III章](CHAPTER_III.ja.md) · [仮定一覧](ASSUMPTIONS.ja.md) · [ANNS v1.2 本文442頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
-**v0.73.0 以前の利用者へ**　証明の引数に `Resolution.DesingularizationInput` が入っていないか確認してください。今回、この命題の否定を証明しました。この引数を取る補題は含意としては正しくても、前提を満たせないため、そこから目的の結論を得ることはできません。定理の引数は `#print axioms` に出ないので、`#check` で型を確認してください。
+**v0.73.0 以前の利用者へ**　証明の引数に `Resolution.DesingularizationInput` が入っていないか確認してください。この命題の否定は v0.74.0 で証明済みです。この引数を取る補題は含意としては正しくても、前提を満たせないため、そこから目的の結論を得ることはできません。定理の引数は `#print axioms` に出ないので、`#check` で型を確認してください。
+
+## 任意のコンパクト集合の近傍での有限解消
+
+`u : IsComplexSpace R`、`v : Reduced R`、`k : IsCompact K` を用意します。R もその特異集合も非コンパクトで構いません。[`Marked.CompactPart.finite_near u v k`](../ANNS/ChapterIII/SamuelNearFinite.lean) は $K$ 全体を含む一つの開近傍での有限解消を与えます。さらに特異集合のイデアルを主化する対数的解消も得られます。特異集合の全逆像は単純正規交差となります。
+
+```lean
+import ANNS.ChapterIII.CompactPartResolution
+import ANNS.ChapterIII.LocalResolutionFactors
+import ANNS.ChapterIII.LocalResolutionSNC
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check Marked.CompactPart.finite_near
+#check Marked.CompactPart.finite_window
+#check Marked.CompactPart.uniform_log
+#check LocalBlowups.factored_any_iff
+#check LocalBlowups.Compatible.finite_smoothing
+#check LocalBlowups.Compatible.log_singular
+#check LocalBlowups.LogModification.formula
+```
+
+- 閉包がコンパクトな開集合を指定する場合は `finite_window` が使えます。[`log_open`](../ANNS/ChapterIII/SamuelNearEnlarge.lean) では、その開部分空間の特異集合の像が R 内でコンパクトな閉包をもつことだけで十分です。
+- [`uniform_log`](../ANNS/ChapterIII/SamuelNearUniform.lean) は $K$ と正則部分全体を含む開集合上で一つの対数的解消を選びます。R への開埋め込みで特異集合の像がこの $K$ に含まれるものには、選んだ解消を引き戻して使えます。ブローアップの段数の上界も共通に取れます。[用例](../Examples/CompactPartResolution.lean)も参照してください。
+
+## 局所的な解消をいつ貼り合わせられるか
+
+一つの固有改変 $π$ に対し、[`LocalBlowups.OnOpens`](../ANNS/ChapterIII/LocalBlowOpens.lean) は、各相対コンパクト開集合の上で $π$ の制限が有限回のブローアップの合成となることを要求します。ブローアップの段数と順序は開集合に応じて選べます。[`factored_any_iff`](../ANNS/ChapterIII/LocalBlowAny.lean) はこの条件と、各コンパクト集合上で段数を抑える定式化との同値を与えます。
+
+[`Compatible.log_singular`](../ANNS/ChapterIII/LocalBlowGlobal.lean) には、被約複素空間の局所的な改変の空でない族で、次の三条件を満たすものを与えます。
+
+1. 各改変の底空間となる開集合が R 全体を覆う。
+2. 任意の二つの開集合をともに含む第三の開集合がこの族にあり、その上の最終射を制限すると、元の二つの最終射が得られる。[`Chart.Included`](../ANNS/ChapterIII/LocalBlowIncluded.lean) は、R 上の開埋め込みによって小さい側の始域をその領域の全逆像と同一視します。
+3. 各射がその開部分空間の特異集合のイデアルに対する対数的解消を与える。
+
+このとき各射を制限にもつ一つの大域的な固有改変が得られ、始域は非特異で、特異集合の全逆像は単純正規交差になります。[`LogModification.formula`](../ANNS/ChapterIII/LocalBlowLog.lean) は式 (168) の有効 Cartier 因子の一意存在を与えます。条件3を有限段への分解と始域の非特異性に緩めると、[`Compatible.finite_smoothing`](../Examples/LocalResolutionFactors.lean) によって非特異化が得られます。[単純正規交差まで得る場合の用例](../Examples/LocalResolutionSNC.lean)もあります。
+
+**残る問題**　コンパクト集合ごとに独立に解消を選ぶだけでは、条件2の両立性は保証されません。一つの $K$ についての段数の一様性からも、$K$ を変えたときの両立性は従いません。このような族を一般に構成する部分は本ライブラリでは未収録です。ここまでの結果は反例のある旧入力 `DesingularizationInput` を使いません。
+
+## 特異集合がコンパクトな場合
 
 ```lean
 import ANNS.ChapterIII.SamuelCompactResolution
@@ -17,8 +56,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 #check NaturalTower.Sheets.counterexample
 #check NaturalTower.Sheets.not_desingularizationInput
 ```
-
-## 特異集合がコンパクトな場合
 
 被約複素空間 R に対し、`u : IsComplexSpace R`、`v : Reduced R`、`c : IsCompact (singular R)` を用意します。R 自身は非コンパクトでもよく、特異点が孤立している必要もありません。大域的な埋め込みや埋め込み次元の一様上界、特異点の型の指定は不要です。
 

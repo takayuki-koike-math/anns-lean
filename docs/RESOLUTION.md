@@ -1,8 +1,47 @@
-# III.2.72 · Finite resolution and the scope of the counterexample
+# III.2.72 · Finite resolution near compact sets and gluing
 
 [日本語](RESOLUTION.ja.md) · [Chapter III](CHAPTER_III.md) · [Assumptions](ASSUMPTIONS.md) · [ANNS v1.2, p. 442](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
-**If you used v0.73.0 or earlier**, check whether your proof takes `Resolution.DesingularizationInput` as an argument. The library now proves its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
+**If you used v0.73.0 or earlier**, check whether your proof takes `Resolution.DesingularizationInput` as an argument. Version 0.74.0 proved its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
+
+## Finite resolution near any compact set
+
+Let `u : IsComplexSpace R`, `v : Reduced R` and `k : IsCompact K`. The space and its singular locus may both be noncompact. [`Marked.CompactPart.finite_near u v k`](../ANNS/ChapterIII/SamuelNearFinite.lean) gives a single open neighborhood of the whole of $K$ with a finite resolution. It also gives a log resolution that principalizes the ideal of the singular locus. The inverse image of the singular locus has simple normal crossings.
+
+```lean
+import ANNS.ChapterIII.CompactPartResolution
+import ANNS.ChapterIII.LocalResolutionFactors
+import ANNS.ChapterIII.LocalResolutionSNC
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check Marked.CompactPart.finite_near
+#check Marked.CompactPart.finite_window
+#check Marked.CompactPart.uniform_log
+#check LocalBlowups.factored_any_iff
+#check LocalBlowups.Compatible.finite_smoothing
+#check LocalBlowups.Compatible.log_singular
+#check LocalBlowups.LogModification.formula
+```
+
+- Use `finite_window` for a specified open subset with compact closure. [`log_open`](../ANNS/ChapterIII/SamuelNearEnlarge.lean) requires only that the image of its singular locus have compact closure in $R$.
+- [`uniform_log`](../ANNS/ChapterIII/SamuelNearUniform.lean) chooses one log resolution on an open set containing $K$ and the entire regular locus. For open immersions into $R$ whose singular locus maps into this fixed $K$, pullbacks of the chosen resolution have a common bound on the number of blowups. See the [examples](../Examples/CompactPartResolution.lean).
+
+## When can the local maps be glued?
+
+For one proper modification $π$, [`LocalBlowups.OnOpens`](../ANNS/ChapterIII/LocalBlowOpens.lean) asks for a finite factorization of its restriction over every relatively compact open subset. The number and order of the blowups may depend on the subset. [`factored_any_iff`](../ANNS/ChapterIII/LocalBlowAny.lean) identifies this condition with the formulation using bounds on compact subsets.
+
+For [`Compatible.log_singular`](../ANNS/ChapterIII/LocalBlowGlobal.lean) give a nonempty family of local modifications of a reduced complex space satisfying all three conditions.
+
+1. Their open regions cover $R$.
+2. For each pair there is a third region containing both. The final map over that region restricts to the two given final maps. [`Chart.Included`](../ANNS/ChapterIII/LocalBlowIncluded.lean) identifies each smaller source with the full inverse image of its region by an open immersion over $R$.
+3. Each local map is a log resolution of the ideal of the singular locus on its region.
+
+The result is one global proper modification with these restrictions, smooth source and simple normal crossings inverse image of the singular locus. [`LogModification.formula`](../ANNS/ChapterIII/LocalBlowLog.lean) gives the unique effective Cartier divisor in (168). With only finite factorizations and smooth sources, [`Compatible.finite_smoothing`](../Examples/LocalResolutionFactors.lean) gives a smoothing. See the [examples with simple normal crossings](../Examples/LocalResolutionSNC.lean).
+
+**What remains open here?** Choosing resolutions independently near different compact sets need not produce compatible maps. The uniform bound for one $K$ does not supply this compatibility as $K$ varies. Constructing such a family in general remains open in this library. None of these results requires the refuted `DesingularizationInput`.
+
+## When the singular locus is compact
 
 ```lean
 import ANNS.ChapterIII.SamuelCompactResolution
@@ -17,8 +56,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 #check NaturalTower.Sheets.counterexample
 #check NaturalTower.Sheets.not_desingularizationInput
 ```
-
-## When the singular locus is compact
 
 Let `u : IsComplexSpace R`, `v : Reduced R` and `c : IsCompact (singular R)`. The space may be noncompact and the singularities need not be isolated. No global embedding, bound on embedding dimension or special local model is required.
 
