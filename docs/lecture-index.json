@@ -1,19 +1,6 @@
 {
   "references": [
     {
-      "id": "III.3.5",
-      "chapter": "III",
-      "kind": "Theorem",
-      "pdf": 579,
-      "page": 561,
-      "title": "Herman’s circle linearization theorem, a special case",
-      "en": "Herman’s analytic circle linearization for real quadratic irrationals",
-      "ja": "実二次無理数の場合の Herman の円周線形化定理",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "III.3.24",
       "chapter": "III",
       "kind": "Proposition",
@@ -3977,7 +3964,48 @@
     "III.2.178": [
       "コンパクトリーマン面",
       "標準因子の次数",
-      "degree of the canonical bundle"
+      "degree of the canonical bundle",
+      "canonical_index_formula",
+      "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.canonical_index_formula",
+      "指数和",
+      "指数の和",
+      "ベクトル場の指数和",
+      "正則1形式の指数和",
+      "正則一形式の指数和",
+      "計量双対と指数和",
+      "index sum",
+      "sum of indices",
+      "index sum of a vector field",
+      "2−2g",
+      "2 - 2g",
+      "Poincaré–Hopf",
+      "Poincare-Hopf",
+      "ポアンカレ・ホップ",
+      "高種数の曲線のベクトル場",
+      "higher genus vector field",
+      "局所指数",
+      "計量双対の指数",
+      "metric dual index",
+      "local index of the metric dual",
+      "零点の重複度",
+      "零点の重複度の総和",
+      "零点の位数と次数",
+      "零点の総和",
+      "sum of orders of zeros",
+      "sum of multiplicities",
+      "zero divisor degree",
+      "楕円曲線の正準束",
+      "楕円曲線の正則1形式",
+      "dz の降下",
+      "elliptic differential",
+      "canonical degree of an elliptic curve",
+      "射影直線の接束",
+      "射影直線の正準束",
+      "射影直線の種数",
+      "球面上のベクトル場",
+      "tangent bundle of the projective line",
+      "canonical degree of the projective line",
+      "vector field on the Riemann sphere"
     ],
     "III.2.179": [
       "ルンゲ近似定理",
@@ -4135,7 +4163,19 @@
       "Hermanの定理",
       "エルマンの定理",
       "二次無理数",
-      "円周微分同相"
+      "円周微分同相",
+      "Herman",
+      "Herman’s theorem",
+      "Herman の定理",
+      "エルマン",
+      "実二次無理数",
+      "real quadratic irrational",
+      "quadratic irrational",
+      "Herman circle theorem",
+      "Herman の円周線形化定理",
+      "Herman circle linearization",
+      "Herman’s circle linearization theorem",
+      "Herman の円周微分同相定理"
     ],
     "III.3.6": [
       "Denjoy",
@@ -4147,7 +4187,15 @@
       "invariant Jordan curve",
       "不変曲線",
       "実解析的共役",
-      "式 (248)"
+      "式 (248)",
+      "Diophantine 角の円周共役",
+      "Diophantine circle conjugacy",
+      "ディオファント回転数",
+      "Diophantine rotation number",
+      "Diophantine 回転数",
+      "実解析的円周共役",
+      "real analytic circle conjugacy",
+      "円周上の実解析的共役"
     ],
     "III.3.7": [
       "attracting",
@@ -4269,7 +4317,19 @@
       "Herman 数と Brjuno 数",
       "Herman and Brjuno numbers",
       "Brjuno 条件による局所共役",
-      "local Brjuno linearization on a strip"
+      "local Brjuno linearization on a strip",
+      "連分数の尾部",
+      "連分数の尾部と大域的線形化",
+      "continued fraction tails",
+      "continued fraction tail",
+      "解析的半共役",
+      "analytic semiconjugacy",
+      "局所共役への帰着",
+      "local converse with InverseStep",
+      "Herman 条件の必要性への帰着",
+      "Herman necessity with InverseStep",
+      "逆向きの幾何学的一段",
+      "Herman chart step"
     ],
     "III.3.12": [
       "Bruno condition",
@@ -4616,7 +4676,38 @@
       "外部写像の正規族",
       "Montel for exterior maps",
       "逆写像の共通定義域",
-      "common neighborhood for inverse maps"
+      "common neighborhood for inverse maps",
+      "lemma_3_23_i",
+      "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i",
+      "III.3.23(i)",
+      "III.3.23 (i)",
+      "正規化外部写像",
+      "正規化した外部写像",
+      "外部写像の全列収束",
+      "外部写像の全列",
+      "ハウスドルフ収束と外部写像",
+      "normalized exterior maps",
+      "full sequence of exterior maps",
+      "full sequence convergence",
+      "外部写像の一意性",
+      "正規化外部写像の一意性",
+      "uniqueness of normalized exterior maps",
+      "無限遠での逆写像",
+      "無限遠における逆写像",
+      "無限遠での逆写像の収束",
+      "無限遠の逆数座標",
+      "inverse convergence at infinity",
+      "inverse maps at infinity",
+      "III.3.23(ii)",
+      "III.3.23 (ii)",
+      "共通外側円環",
+      "共通の外側円環",
+      "外側円環",
+      "共通円環",
+      "外側の共通円環",
+      "common outer annulus",
+      "common exterior annulus",
+      "convergence on a common outer annulus"
     ],
     "III.3.24": [
       "Siegel disk",
@@ -161168,15 +161259,10 @@
       "declaration": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_subsequence_onto",
       "import_module": "ANNS.ChapterIII.PerezExteriorOnto",
       "queries": [
-        "外部写像の収束",
         "外部写像の部分列",
         "外部写像の部分列極限",
         "部分列極限の全射性",
-        "外部写像の極限",
-        "外部写像のハウスドルフ収束",
-        "convergence of exterior maps",
         "subsequential limit of exterior maps",
-        "exterior map convergence",
         "surjectivity of the limit"
       ]
     },
@@ -161439,6 +161525,239 @@
       "queries": [
         "円板被覆と曲率",
         "disk covering curvature"
+      ]
+    },
+    {
+      "id": "III.3.5",
+      "declaration": "ANNS.ChapterIII.Dynamics.theorem_3_5",
+      "import_module": "ANNSUedaBridge.HermanCircleCases",
+      "queries": [
+        "Herman",
+        "Herman theorem",
+        "Herman's theorem",
+        "Herman’s theorem",
+        "Herman の定理",
+        "Hermanの定理",
+        "エルマンの定理",
+        "エルマン",
+        "実二次無理数",
+        "二次無理数",
+        "real quadratic irrational",
+        "quadratic irrational",
+        "Herman circle theorem",
+        "Herman の円周線形化定理",
+        "Herman circle linearization",
+        "Herman’s circle linearization theorem",
+        "Herman の円周微分同相定理"
+      ]
+    },
+    {
+      "id": "III.3.6",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_6_analytic",
+      "import_module": "ANNSUedaBridge.HermanCircleCases",
+      "queries": [
+        "Diophantine 角の円周共役",
+        "Diophantine circle conjugacy",
+        "ディオファント回転数",
+        "Diophantine rotation number",
+        "Diophantine 回転数",
+        "実解析的円周共役",
+        "real analytic circle conjugacy",
+        "円周上の実解析的共役"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.global_tail_iff",
+      "import_module": "ANNSUedaBridge.HermanTraceTails",
+      "queries": [
+        "連分数の尾部",
+        "連分数の尾部と大域的線形化",
+        "continued fraction tails",
+        "continued fraction tail"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.global_trace_iff",
+      "import_module": "ANNSUedaBridge.HermanTraceCriterion",
+      "queries": [
+        "解析的半共役",
+        "analytic semiconjugacy"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.InverseStep.local_iff",
+      "import_module": "ANNSUedaBridge.HermanTraceSharp",
+      "queries": [
+        "局所共役への帰着",
+        "local converse with InverseStep"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.InverseStep.global_iff",
+      "import_module": "ANNSUedaBridge.HermanGermCircle",
+      "queries": [
+        "Herman 条件の必要性への帰着",
+        "Herman necessity with InverseStep"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.ChartStep.inverse",
+      "import_module": "ANNSUedaBridge.HermanLegGeometry",
+      "queries": [
+        "逆向きの幾何学的一段",
+        "Herman chart step"
+      ]
+    },
+    {
+      "id": "III.3.23",
+      "declaration": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i",
+      "import_module": "ANNS.ChapterIII.PerezNormalizedExterior",
+      "queries": [
+        "外部写像の収束",
+        "外部写像の極限",
+        "外部写像のハウスドルフ収束",
+        "convergence of exterior maps",
+        "exterior map convergence",
+        "lemma_3_23_i",
+        "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i",
+        "III.3.23(i)",
+        "III.3.23 (i)",
+        "正規化外部写像",
+        "正規化した外部写像",
+        "外部写像の全列収束",
+        "外部写像の全列",
+        "ハウスドルフ収束と外部写像",
+        "normalized exterior maps",
+        "full sequence of exterior maps",
+        "full sequence convergence"
+      ]
+    },
+    {
+      "id": "III.3.23",
+      "declaration": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_unique",
+      "import_module": "ANNS.ChapterIII.PerezExteriorUniqueness",
+      "queries": [
+        "外部写像の一意性",
+        "正規化外部写像の一意性",
+        "uniqueness of normalized exterior maps"
+      ]
+    },
+    {
+      "id": "III.3.23",
+      "declaration": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_chart_convergence",
+      "import_module": "ANNS.ChapterIII.PerezInfinityConvergence",
+      "queries": [
+        "無限遠での逆写像",
+        "無限遠における逆写像",
+        "無限遠での逆写像の収束",
+        "無限遠の逆数座標",
+        "inverse convergence at infinity",
+        "inverse maps at infinity"
+      ]
+    },
+    {
+      "id": "III.3.23",
+      "declaration": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition",
+      "import_module": "ANNS.ChapterIII.PerezCommonComposition",
+      "queries": [
+        "III.3.23(ii)",
+        "III.3.23 (ii)",
+        "共通外側円環",
+        "共通の外側円環",
+        "外側円環",
+        "共通円環",
+        "外側の共通円環",
+        "common outer annulus",
+        "common exterior annulus",
+        "convergence on a common outer annulus"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.canonical_index_formula",
+      "import_module": "ANNS.ChapterIII.CanonicalIndexFormula",
+      "queries": [
+        "canonical_index_formula",
+        "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.canonical_index_formula",
+        "指数和",
+        "指数の和",
+        "ベクトル場の指数和",
+        "正則1形式の指数和",
+        "正則一形式の指数和",
+        "計量双対と指数和",
+        "index sum",
+        "sum of indices",
+        "index sum of a vector field",
+        "2−2g",
+        "2 - 2g",
+        "Poincaré–Hopf",
+        "Poincare-Hopf",
+        "ポアンカレ・ホップ"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.higher_genus",
+      "import_module": "ANNS.ChapterIII.CanonicalIndexFormula",
+      "queries": [
+        "高種数の曲線のベクトル場",
+        "higher genus vector field"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.TangentIndex.metric_dual_index",
+      "import_module": "ANNS.ChapterIII.TangentMetricOrder",
+      "queries": [
+        "局所指数",
+        "計量双対の指数",
+        "metric dual index",
+        "local index of the metric dual"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveLocalOrder.analytic_sum",
+      "import_module": "ANNS.ChapterIII.CurveCoordinateSum",
+      "queries": [
+        "零点の重複度",
+        "零点の重複度の総和",
+        "零点の位数と次数",
+        "零点の総和",
+        "sum of orders of zeros",
+        "sum of multiplicities",
+        "zero divisor degree"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.EllipticDifferential.elliptic_case",
+      "import_module": "ANNS.ChapterIII.EllipticTypeDegree",
+      "queries": [
+        "楕円曲線の正準束",
+        "楕円曲線の正則1形式",
+        "dz の降下",
+        "elliptic differential",
+        "canonical degree of an elliptic curve"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.SphereDifferential.sphere_case",
+      "import_module": "ANNS.ChapterIII.SphereCanonicalDegree",
+      "queries": [
+        "射影直線の接束",
+        "射影直線の正準束",
+        "射影直線の種数",
+        "球面上のベクトル場",
+        "tangent bundle of the projective line",
+        "canonical degree of the projective line",
+        "vector field on the Riemann sphere"
       ]
     }
   ]

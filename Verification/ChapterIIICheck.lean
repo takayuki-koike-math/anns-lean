@@ -912,6 +912,12 @@ import ANNS.ChapterIII.CurveKodairaSystems
 import ANNS.ChapterIII.PlaneCoverCriterion
 import ANNS.ChapterIII.CurveSphereCover
 import ANNS.ChapterIII.CurveEllipticCover
+import ANNS.ChapterIII.CanonicalIndexFormula
+import ANNS.ChapterIII.TangentRealIndex
+import ANNS.ChapterIII.TangentMetricOrder
+import ANNS.ChapterIII.CurveCoordinateSum
+import ANNS.ChapterIII.EllipticTypeDegree
+import ANNS.ChapterIII.SphereCanonicalDegree
 import ANNS.ChapterIII.RungePuncturedCurve
 import ANNS.ChapterIII.OpenMittagLeffler
 import ANNS.ChapterIII.OpenWeierstrass
@@ -979,6 +985,7 @@ import ANNS.ChapterIII.CircleRotationHomeomorph
 import ANNS.ChapterIII.CircleOrientation
 import ANNS.ChapterIII.CircleDenjoy
 import ANNS.ChapterIII.CircleErgodic
+import ANNSUedaBridge.HermanCircleCases
 import ANNS.ChapterIII.CircleInvariantCurve
 import ANNS.ChapterIII.CircleUnivalent
 import ANNSUedaBridge.DynamicsMultiplier
@@ -1009,6 +1016,14 @@ import ANNSUedaBridge.HermanRowsUniform
 import ANNSUedaBridge.HermanRowsCriterion
 import ANNSUedaBridge.HermanHierarchy
 import ANNSUedaBridge.HermanStrict
+import ANNSUedaBridge.HermanVisitCharacterization
+import ANNSUedaBridge.HermanWallExistence
+import ANNSUedaBridge.HermanTraceTails
+import ANNSUedaBridge.HermanTraceCriterion
+import ANNSUedaBridge.HermanTraceGlobal
+import ANNSUedaBridge.HermanLegGeometry
+import ANNSUedaBridge.HermanTraceSharp
+import ANNSUedaBridge.HermanGermCircle
 import ANNSUedaBridge.BrjunoYoccoz
 import ANNSUedaBridge.BrjunoSufficiency
 import ANNSUedaBridge.BrjunoDiophantine
@@ -1063,6 +1078,12 @@ import ANNS.ChapterIII.PerezBessel
 import ANNS.ChapterIII.PerezPolar
 import ANNS.ChapterIII.PerezOddBounds
 import ANNS.ChapterIII.PerezOddBase
+import ANNS.ChapterIII.PerezNormalizedExterior
+import ANNS.ChapterIII.PerezCommonComposition
+import ANNS.ChapterIII.PerezExteriorUniqueness
+import ANNS.ChapterIII.PerezFullSequence
+import ANNS.ChapterIII.PerezInfinityConvergence
+import ANNS.ChapterIII.PerezCommonOuter
 import ANNS.ChapterIII.PerezExteriorOnto
 import ANNS.ChapterIII.PerezInverseUniform
 import ANNS.ChapterIII.PerezOddMontel
@@ -3222,6 +3243,15 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.entire_iff
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_zero
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_one
+#check ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.canonical_index_formula
+#check ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.higher_genus
+#check ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.real_index
+#check ANNS.ChapterIII.ComplexGeometry.TangentIndex.metric_dual_index
+#check ANNS.ChapterIII.ComplexGeometry.CurveLocalOrder.analytic_sum
+#check ANNS.ChapterIII.ComplexGeometry.CurveLocalOrder.nowhere_iff
+#check ANNS.ChapterIII.ComplexGeometry.EllipticDifferential.elliptic_case
+#check ANNS.ChapterIII.ComplexGeometry.SphereDifferential.sphere_case
+#check ANNS.ChapterIII.ComplexGeometry.SphereDifferential.model_twists
 
 -- ANNS III.2.179
 #check ANNS.ChapterIII.CurveRunge.proposition_2_179
@@ -3447,7 +3477,11 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.normalizedLength_probability
 #check ANNS.ChapterIII.Dynamics.Denjoy.quasi_ergodic
 
+-- ANNS III.3.5
+#check ANNS.ChapterIII.Dynamics.theorem_3_5
+
 -- ANNS III.3.6
+#check ANNS.ChapterIII.Dynamics.remark_3_6_analytic
 #check ANNS.ChapterIII.Dynamics.denjoy_conjugate
 #check ANNS.ChapterIII.Dynamics.Collar.formula_248
 #check ANNS.ChapterIII.Dynamics.Collar.RealAnalytic.univalent_extension
@@ -3498,6 +3532,14 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic
 #check ANNS.ChapterIII.Dynamics.remark_3_11_brjuno_not_herman
 #check ANNS.ChapterIII.Dynamics.remark_3_11_herman_not_diophantine
+#check ANNS.ChapterIII.Dynamics.Herman.visits_iff
+#check ANNS.ChapterIII.Dynamics.Herman.universal_welding
+#check ANNS.ChapterIII.Dynamics.Herman.global_tail_iff
+#check ANNS.ChapterIII.Dynamics.Herman.global_trace_iff
+#check ANNS.ChapterIII.Dynamics.Herman.analytic_trace_iff
+#check ANNS.ChapterIII.Dynamics.Herman.ChartStep.inverse
+#check ANNS.ChapterIII.Dynamics.Herman.InverseStep.local_iff
+#check ANNS.ChapterIII.Dynamics.Herman.InverseStep.global_iff
 
 -- ANNS III.3.12
 #check ANNS.ChapterIII.Dynamics.remark_3_12_unconditional
@@ -3627,6 +3669,13 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.odd_coefficient
 
 -- ANNS III.3.23
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_unique
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_convergence
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_inverse_convergence
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_chart_convergence
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.uniform_outer_collar
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_subsequence_onto
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_inverse_locally_uniform
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_montel

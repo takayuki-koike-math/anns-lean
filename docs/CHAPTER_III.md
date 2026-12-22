@@ -2,7 +2,7 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **281 entries**. These cover the 45 items of §1, 207 items of §2, [26 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **282 entries**. These cover the 45 items of §1, 207 items of §2, [27 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
 
 ## Inspect the hypotheses
 
@@ -154,7 +154,7 @@ If each component of S is compact and `Marked.LocallyHypersurface R` holds, use 
 | III.2.132 | [Serre duality and the strong topology](../Examples/SerreDualTopology.lean) | [Guide](SERRE_DUAL_TOPOLOGY.ja.md) |
 | III.2.161 / (218) | [Čech and Dolbeault quotient topologies](../Examples/CountableLerayTopology.lean) | [Guide](COUNTABLE_LERAY_TOPOLOGY.ja.md) |
 | III.2.176–178 | [Compact uniformization, positivity and projective embeddings](../Examples/CurvePositivity.lean) | [Guide](CURVE_POSITIVITY.ja.md) |
-| III.2.178 | [Genus one and elliptic curves](../Examples/CurveElliptic.lean) | [Guide](CURVE_ELLIPTIC.ja.md) |
+| III.2.178 | [Genus one and elliptic curves](../Examples/CurveElliptic.lean) | [Index formula](#curve-index) · [Guide](CURVE_ELLIPTIC.ja.md) |
 | III.2.179 | [Runge approximation with prescribed pole sets](../Examples/RungeCurves.lean) | [Guide](RUNGE_CURVES.ja.md) |
 | III.2.196 | [Exhaustions and the Lefschetz map on divisor complements](../Examples/OhsawaLefschetz.lean) | [Guide](OHSAWA_LEFSCHETZ.ja.md) |
 | III.Ex.1 | [An obstruction to gluing holomorphic lifts](../Examples/EhresmannObstruction.lean) | [Guide](EHRESMANN_OBSTRUCTION.ja.md) |
@@ -184,17 +184,42 @@ import ANNS.ChapterIII.PoincareCurveDegree
 #check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference
 ```
 
+<a id="curve-index"></a>
+## III.2.178 · Zeros of a holomorphic one-form and the index sum
+
+Let $X$ be a compact connected Riemann surface of genus $g$. Given a nonzero holomorphic one-form $\eta$ and a smooth Hermitian metric on the tangent bundle, [`canonical_index_formula`](../ANNS/ChapterIII/CanonicalIndexFormula.lean) constructs the real vector field $V$ from the metric dual of $\eta$. Its zeros are exactly those of $\eta$. A zero of order $m$ has [local index $-m$](../Examples/TangentMetricOrder.lean). Thus
+
+$$
+\sum_{x \in Z(\eta)} \operatorname{ind}_x(V)
+= -\sum_{x \in Z(\eta)} \operatorname{ord}_x(\eta)
+= -\deg K_X = 2-2g.
+$$
+
+The [zero divisor calculation](../Examples/CurveCoordinateSum.lean) gives the degree equality. The last step uses formula (219) for the canonical degree. This proof does not use the general Poincaré–Hopf theorem. If $g>1$, [`higher_genus`](../Examples/CanonicalIndexFormula.lean) also supplies the form and metric and proves that $V$ has a zero.
+
+```lean
+import ANNS.ChapterIII.CanonicalIndexFormula
+
+open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
+
+#check canonical_index_formula
+#check higher_genus
+```
+
+For explicit models, see [the descent of $dz$ on a complex torus](../Examples/EllipticTypeDegree.lean) and [the vector field $\partial/\partial z$ on the projective line](../Examples/SphereCanonicalDegree.lean). The first gives $\deg K_X=0$. In the second, the vector field has a double zero at infinity, so the tangent bundle has degree $2$ and $\deg K_X=-2$.
+
 <a id="local-dynamics"></a>
 
 ## Selected results in §3 · Local dynamics
 
-Of 30 entries, 18 have Lean-checked proofs, three record definitions and five cover part of the statement. The finder lists III.3.5, 24, 25 and 27 as lecture references. In particular, Herman’s circle theorem in III.3.5 and the Schwarzian argument in III.3.13 are separate results.
+Of 30 entries, 19 have Lean-checked proofs, three record definitions and five cover part of the statement. III.3.24, 25 and 27 link only to the notes.
 
 | ANNS | Scope |
 |---|---|
 | [III.3.1](../ANNS/ChapterIII/CircleConvergents.lean)–[2](../ANNS/ChapterIII/CircleRotationHomeomorph.lean) | Continued fractions, best approximations, lifts of circle homeomorphisms and rotation numbers. |
 | [III.3.3](../ANNS/ChapterIII/CircleDenjoy.lean)–[4](../ANNS/ChapterIII/CircleErgodic.lean) | For an orientation-preserving C² circle diffeomorphism of irrational rotation number, Denjoy conjugacy, uniform return along the convergent denominators and ergodicity for the Lebesgue measure class. |
-| III.3.6 · Partial | A real analytic conjugacy gives invariant curves as in (248). Smooth and analytic linearization for Diophantine circle rotations remain open here. |
+| [III.3.5](#circle-conjugacy) | An orientation-preserving real analytic circle diffeomorphism with a quadratic irrational rotation number is analytically conjugate to a rotation. |
+| [III.3.6](#circle-conjugacy) · Partial | The same conclusion holds for Diophantine rotation numbers. An analytic conjugacy gives the invariant curves in (248). The smooth case remains to be formalized. |
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | Fixed point types and the Böttcher coordinate of a superattracting germ, unique for each allowed choice of derivative. |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | The sine function conjugates multiplication by 3 to $3w-4w^3$ near zero. The functional equation holds on the whole plane. |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26) and [(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | Kœnigs linearization for a nonzero multiplier off the unit circle and Siegel linearization for a Diophantine rotation. Part (ii) uses [Siegel’s majorant theorem II.1.1](../Examples/Siegel.lean). |
@@ -207,7 +232,7 @@ Of 30 entries, 18 have Lean-checked proofs, three record definitions and five co
 | [III.3.18](../ANNS/ChapterIII/PerezApproximation.lean) · Partial | Existence reduces to boundary contact for real quadratic irrational angles in III.3.24. That step is an input. |
 | [III.3.19](../ANNS/ChapterIII/PerezHausdorff.lean)–[21](../ANNS/ChapterIII/PerezExteriorEstimates.lean) | Hausdorff limits and invariant fillings. Given the exterior uniformization, the [external circle map](../ANNS/ChapterIII/PerezRotationDynamics.lean) extends holomorphically across the circle. Three estimates hold in the exterior annulus. |
 | [III.3.22](../ANNS/ChapterIII/PerezAreaTheorem.lean) | All estimates in (264) for the exterior map in (263). The proof includes Grönwall’s area theorem and the [odd univalent map construction](../ANNS/ChapterIII/PerezOddBounds.lean). See also the [upper bound on the exterior map](../ANNS/ChapterIII/PerezLaurentUpper.lean) and the [normalized disk maps](../ANNS/ChapterIII/PerezOmitted.lean). |
-| [III.3.23](#exterior-convergence) · Partial | Image of a subsequential limit of exterior maps and locally uniform convergence of the inverses at finite points. |
+| [III.3.23](#exterior-convergence) · Partial | Part (i) gives convergence for the entire normalized sequence and for the inverses, including at infinity. Part (ii) covers a common annulus outside the unit circle. |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | Given a Siegel compactum and an irrational rotation angle, linearizability is equivalent to the origin being in its interior. |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | Angular limits almost everywhere. The exterior harmonic measure defined by these boundary values has full support. |
 | [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean) · Partial | Given the compactum, exterior map and rotation comparison (266), points with dense two-sided orbit form a dense Gδ of full harmonic measure. Constructing the approximations and proving convergence in general remain open here. |
@@ -229,10 +254,29 @@ open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
 For $|z|>1$, `laurent_remainder` gives $|h(z)-az-b_0|\le M\sqrt{-\log(1-|z|^{-2})}$. This is the opening estimate in the proof of III.3.23(i).
 
+<a id="circle-conjugacy"></a>
+### III.3.5–6 · Choosing a circle conjugacy theorem
+
+Let $f$ be an orientation-preserving real analytic circle diffeomorphism with rotation number $\theta$ modulo $\mathbb{Z}$. Both [theorems](../ANNSUedaBridge/HermanCircleCases.lean) give an orientation-preserving real analytic $k$ satisfying $f(k(z))=k(e^{2\pi i\theta}z)$, together with holomorphic extensions of $k$ and $k^{-1}$.
+
+- For [III.3.5](../Examples/HermanCircleCases.lean), supply an irrational $\theta$ and an integer polynomial of degree two that vanishes at $\theta$. The proof derives the Diophantine bound from Chapter I.
+- For the analytic case of III.3.6, supply the Diophantine bound directly. It implies Herman’s condition, so [III.3.11](#herman-global) applies.
+
+```lean
+import ANNSUedaBridge.HermanCircleCases
+
+open ANNS.ChapterIII.Dynamics
+
+#check theorem_3_5
+#check remark_3_6_analytic
+```
+
 <a id="herman-global"></a>
 ### III.3.11 · From Herman’s condition to analytic conjugacy
 
 Let an orientation-preserving real analytic diffeomorphism of the unit circle have rotation number satisfying Herman’s condition. [`remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean) gives an analytic conjugacy to the specified rotation, with holomorphic extensions of the conjugacy and its inverse. It requires neither a small perturbation nor a prescribed strip width. See the [circle examples](../Examples/HermanQuotient.lean). Necessity of the arithmetic condition in the global theorem remains outside this release. The separate [local converse](../ANNSUedaBridge/ExteriorOptimality.lean) for non-Brjuno angles assumes `QuadraticCompacta`.
+
+For irrational $\theta$, [`global_tail_iff`](../Examples/HermanTrace.lean) shows that passing to any continued fraction tail preserves global linearizability in both directions. The [periodic orbit argument](../Examples/HermanCycle.lean) still takes `InverseStep` as an input. [`ChartStep.inverse`](../Examples/HermanLeg.lean) reduces this input to `ChartStep` with $D\ge 3$.
 
 The [example without an absolutely continuous conjugacy](../ANNSUedaBridge/SingularObstruction.lean) and the [example with a smooth conjugacy](../ANNSUedaBridge/SmoothCounterexample.lean) are separate constructions.
 
@@ -251,20 +295,22 @@ import ANNSUedaBridge.NewtonSiegel
 
 <a id="exterior-convergence"></a>
 
-### III.3.23(i) · Convergence of exterior maps (partial)
+### III.3.23 · Convergence of exterior maps
 
-Suppose the compact sets $K_n$ converge to $L$ in the Hausdorff metric, contain zero, lie in a fixed closed disk and have diameters bounded below by a positive constant. Given exterior maps for these sets, [`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) extracts a subsequence converging locally uniformly on the exterior of the unit disk to a univalent map. Its image is the complement of the set obtained by filling the bounded holes of $L$. Along the same subsequence, [`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) yields locally uniform convergence of the inverses at every finite point of this image.
+**Part (i).** Suppose $K_n$ converge to $L$ in the Hausdorff metric. Each $K_n$ contains zero, lies in the closed disk of radius $M$ about zero and has diameter bounded below by a common $d>0$. Supply normalized exterior maps for $K_n$ and for the set obtained by filling the bounded holes of $L$. The normalization fixes the leading coefficient at infinity to be positive real.
+
+[`lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean) gives locally uniform convergence of the entire sequence on $\lvert z\rvert>1$. The inverses converge locally uniformly on the complement of the filled limit. At infinity the [reciprocal coordinates](../Examples/PerezNormalizedExterior.lean) give a common disk of radius $1/(M+1)$, with convergence at the center as well. Without the normalization, [`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) and [`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) give the corresponding subsequence results at finite points.
+
+**Part (ii) · Partial.** Given the convergence of the exterior maps $h_n$ and their inverses, suppose the dynamics $f_n$ preserve the corresponding compact sets and converge locally uniformly on the specified neighborhood, with the limit preserving the filled limit set. Under the [holomorphicity and domain hypotheses](../ANNS/ChapterIII/PerezCommonComposition.lean), the compositions $h_n^{-1}\circ f_n\circ h_n$ are holomorphic and converge locally uniformly on one annulus $1<\lvert z\rvert<r$ for all sufficiently large $n$. Extension and convergence across the unit circle and continuity of the rotation number remain to be formalized.
 
 ```lean
-import ANNS.ChapterIII.PerezInverseUniform
+import ANNS.ChapterIII.PerezCommonComposition
 
 open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
-#check exterior_subsequence_onto
-#check exterior_inverse_locally_uniform
+#check lemma_3_23_i
+#check common_outer_composition
 ```
-
-Convergence of the whole normalized sequence, convergence of the inverses at infinity, the common annulus in (ii) and continuity of the rotation number remain open here.
 
 <a id="brjuno-yoccoz"></a>
 

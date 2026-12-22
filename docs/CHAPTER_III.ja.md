@@ -2,7 +2,7 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の26項目](#local-dynamics)、章末問題 III.1–3 の計281項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
+[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の27項目](#local-dynamics)、章末演習 III.1–3 の計282項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
 
 ## 宣言と用例の探し方
 
@@ -154,7 +154,7 @@ S の全連結成分が各々コンパクトで `Marked.LocallyHypersurface R` �
 | III.2.132 | [Serre 双対性と強位相](../Examples/SerreDualTopology.lean) | [解説](SERRE_DUAL_TOPOLOGY.ja.md) |
 | III.2.161 / (218) | [Čech と Dolbeault の商位相](../Examples/CountableLerayTopology.lean) | [解説](COUNTABLE_LERAY_TOPOLOGY.ja.md) |
 | III.2.176–178 | [コンパクトな場合の一意化、正値性と射影埋め込み](../Examples/CurvePositivity.lean) | [解説](CURVE_POSITIVITY.ja.md) |
-| III.2.178 | [種数 1 と楕円曲線](../Examples/CurveElliptic.lean) | [解説](CURVE_ELLIPTIC.ja.md) |
+| III.2.178 | [種数 1 と楕円曲線](../Examples/CurveElliptic.lean) | [指数公式](#curve-index) · [解説](CURVE_ELLIPTIC.ja.md) |
 | III.2.179 | [極を許す集合を指定した Runge 近似](../Examples/RungeCurves.lean) | [解説](RUNGE_CURVES.ja.md) |
 | III.2.196 | [因子補集合の排出関数と Lefschetz 写像](../Examples/OhsawaLefschetz.lean) | [解説](OHSAWA_LEFSCHETZ.ja.md) |
 | III.Ex.1 | [正則な持ち上げを貼り合わせられない例](../Examples/EhresmannObstruction.lean) | [解説](EHRESMANN_OBSTRUCTION.ja.md) |
@@ -184,17 +184,42 @@ import ANNS.ChapterIII.PoincareCurveDegree
 #check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference
 ```
 
+<a id="curve-index"></a>
+## III.2.178　正則1形式の零点と指数和
+
+種数 $g$ のコンパクト連結 Riemann 面 $X$ 上で、非零の正則1形式 $\eta$ と接束の滑らかな Hermitian 計量を与えます。[`canonical_index_formula`](../ANNS/ChapterIII/CanonicalIndexFormula.lean) は $\eta$ の計量双対から実ベクトル場 $V$ を作ります。$V$ の零点は $\eta$ の零点と一致し、位数 $m$ の零点では[局所指数が $-m$](../Examples/TangentMetricOrder.lean) になります。これを足し合わせると
+
+$$
+\sum_{x \in Z(\eta)} \operatorname{ind}_x(V)
+= -\sum_{x \in Z(\eta)} \operatorname{ord}_x(\eta)
+= -\deg K_X = 2-2g.
+$$
+
+となります。$-\deg K_X$ までは[零因子の次数](../Examples/CurveCoordinateSum.lean)から導き、最後の等号には正準束の次数の公式 (219) を使います。一般の Poincaré–Hopf 定理は使いません。$g>1$ なら [`higher_genus`](../Examples/CanonicalIndexFormula.lean) が1形式と計量の存在に加え、$V$ が零点を持つことも示します。
+
+```lean
+import ANNS.ChapterIII.CanonicalIndexFormula
+
+open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
+
+#check canonical_index_formula
+#check higher_genus
+```
+
+具体的な計算には、[複素トーラスへの $dz$ の降下](../Examples/EllipticTypeDegree.lean)と[射影直線上のベクトル場 $\partial/\partial z$](../Examples/SphereCanonicalDegree.lean)の用例があります。前者では $\deg K_X=0$ を得ます。後者では無限遠点に位数2の零点があることから、接束の次数が $2$、正準束の次数が $-2$ と分かります。
+
 <a id="local-dynamics"></a>
 
 ## §3 の抜粋　正則写像の局所力学系
 
-30項目のうち、Lean 検証済み18件、定義3件、部分形式化5件です。検索画面では III.3.5、24、25、27 の4件を原典参照としています。特に III.3.5 の Herman の円周線形化定理と III.3.13 の Schwarz 微分を使う議論は別です。
+30項目のうち、Lean 検証済み19件、定義3件、部分形式化5件です。III.3.24、25、27 は原典参照のみです。
 
 | 番号 | 形式化の範囲 |
 |---|---|
 | [III.3.1](../ANNS/ChapterIII/CircleConvergents.lean)–[2](../ANNS/ChapterIII/CircleRotationHomeomorph.lean) | 連分数と最良近似、円周同相写像の持ち上げ、回転数を扱います。 |
 | [III.3.3](../ANNS/ChapterIII/CircleDenjoy.lean)–[4](../ANNS/ChapterIII/CircleErgodic.lean) | 回転数が無理数で向きを保つ C² 級円周微分同相写像について、Denjoy の共役、収束分数の分母に沿った一様回帰、Lebesgue 測度類に関するエルゴード性が得られます。 |
-| III.3.6（部分） | 実解析的な共役があれば (248) の不変曲線が得られます。回転数が Diophantine 条件を満たす場合の滑らかな線形化と実解析的線形化は未収録です。 |
+| [III.3.5](#circle-conjugacy) | 向きを保つ実解析的な円周微分同相写像の回転数が実二次無理数なら、回転に実解析的に共役です。 |
+| [III.3.6](#circle-conjugacy)（部分） | 回転数が Diophantine 条件を満たす場合にも実解析的な共役が得られ、共役から (248) の不変曲線が得られます。滑らかな場合の共役の存在は未収録です。 |
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | 固定点の分類と超吸引固定点の Böttcher 座標を扱います。許される微分係数を一つ指定するごとに座標の芽が一意に決まります。 |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | $h(w)=\sin w$ により $3w-4w^3$ と3倍写像は原点の近くで共役です。関数等式は複素平面全体で成り立ちます。 |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26)・[(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | 乗数が零でなく単位円周上にない場合の Kœnigs の線形化と、Diophantine 条件を満たす回転の場合の Siegel の線形化です。(ii) には [II.1.1 の優収束定理](../Examples/Siegel.lean)を使います。 |
@@ -207,7 +232,7 @@ import ANNS.ChapterIII.PoincareCurveDegree
 | [III.3.18](../ANNS/ChapterIII/PerezApproximation.lean)（部分） | 存在を、実二次無理数の回転角に対する III.3.24 の境界接触に帰着します。この境界接触を仮定します。 |
 | [III.3.19](../ANNS/ChapterIII/PerezHausdorff.lean)–[21](../ANNS/ChapterIII/PerezExteriorEstimates.lean) | Hausdorff 極限と穴を埋める操作での不変性を扱います。外部一様化を与えると、[外部円周写像](../ANNS/ChapterIII/PerezRotationDynamics.lean)は円周を越えて正則に延長でき、外側の円環で三つの評価が得られます。 |
 | [III.3.22](../ANNS/ChapterIII/PerezAreaTheorem.lean) | (263) の外部写像について (264) の評価をすべて得ます。Grönwall の面積定理の証明と[奇単葉関数の構成](../ANNS/ChapterIII/PerezOddBounds.lean)を含みます。[外部写像の上界](../ANNS/ChapterIII/PerezLaurentUpper.lean)と[正規化した円板上の単射正則写像](../ANNS/ChapterIII/PerezOmitted.lean)も参照できます。 |
-| [III.3.23](#exterior-convergence)（部分） | 外部写像の部分列極限の像と、逆写像の有限点での局所一様収束を扱います。 |
+| [III.3.23](#exterior-convergence)（部分） | (i) で正規化した外部写像の全列の収束と、無限遠を含む逆写像の収束を示します。(ii) は単位円の外側の共通円環までです。 |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | 無理回転の芽と Siegel コンパクト集合を与えると、線形化可能性と原点がその内点であることが同値です。 |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | ほとんどすべての角度で角極限が存在します。境界値で定めた外部調和測度の台が境界全体に一致します。 |
 | [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean)（部分） | Siegel コンパクト集合、外部写像と回転数の比較式 (266) を与えると、両側軌道が稠密な点は稠密 Gδ 集合をなし、その補集合の調和測度は零です。一般の場合の近似列の構成と収束証明が残ります。 |
@@ -229,10 +254,29 @@ open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
 $|z|>1$ のとき、`laurent_remainder` は $|h(z)-az-b_0|\le M\sqrt{-\log(1-|z|^{-2})}$ を与えます。この評価を III.3.23(i) の証明に使います。
 
+<a id="circle-conjugacy"></a>
+### III.3.5–6　回転数の条件から共役定理を選ぶ
+
+向きを保つ実解析的な円周微分同相写像 $f$ の回転数を $\theta$ とします。回転数は整数を法として指定します。[両方の定理](../ANNSUedaBridge/HermanCircleCases.lean)で、$f(k(z))=k(e^{2\pi i\theta}z)$ を満たす向きを保つ実解析的な共役写像 $k$ と、$k$ および $k^{-1}$ の正則延長を得られます。
+
+- [III.3.5 の用例](../Examples/HermanCircleCases.lean)では、$\theta$ が無理数であることと、$\theta$ を根に持つ整数係数の二次多項式を与えます。第I章の結果から Diophantine 条件が従います。
+- III.3.6 の実解析的な場合には、Diophantine 条件を直接与えます。これから Herman 条件が従い、[III.3.11](#herman-global) を適用できます。
+
+```lean
+import ANNSUedaBridge.HermanCircleCases
+
+open ANNS.ChapterIII.Dynamics
+
+#check theorem_3_5
+#check remark_3_6_analytic
+```
+
 <a id="herman-global"></a>
 ### III.3.11　Herman 条件から円周上の解析的共役へ
 
 単位円上の向きを保つ実解析的微分同相の回転数が Herman 条件を満たすとき、[`remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean) は指定した回転との実解析的共役を与えます。共役写像とその逆の両方に正則延長があり、写像の摂動の小ささや、あらかじめ指定した帯の幅は仮定しません。[円周上の用例](../Examples/HermanQuotient.lean)で結論を確認できます。大域定理の算術条件の必要性は未収録です。別の[局所的な逆向きの結果](../ANNSUedaBridge/ExteriorOptimality.lean)は非 Brjuno 角に対して `QuadraticCompacta` を仮定します。
+
+無理数 $\theta$ について、[`global_tail_iff`](../Examples/HermanTrace.lean) は $\theta$ とその連分数の任意の尾部で大域的な線形化可能性が同値であることを示します。[周期軌道を使う議論](../Examples/HermanCycle.lean)は `InverseStep` を仮定します。[`ChartStep.inverse`](../Examples/HermanLeg.lean) により、$D\ge 3$ のときこの仮定を `ChartStep` に帰着できます。
 
 [絶対連続な共役を持たない例](../ANNSUedaBridge/SingularObstruction.lean)と[滑らかな共役を持つ例](../ANNSUedaBridge/SmoothCounterexample.lean)は異なる構成です。
 
@@ -251,20 +295,22 @@ import ANNSUedaBridge.NewtonSiegel
 
 <a id="exterior-convergence"></a>
 
-### III.3.23(i)　外部写像の収束（部分）
+### III.3.23　外部写像の収束
 
-コンパクト集合列 $K_n$ が $L$ に Hausdorff 収束し、各 $K_n$ は原点を含み、共通の閉円板内にあり、直径に正の一様下界があるとします。[`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) は、与えられた外部写像列から、単位円の外部で単葉写像に局所一様収束する部分列を選びます。極限の像は $L$ の有界な穴を埋めた集合の補集合です。[`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) により、その像の各有限点の近傍では同じ部分列の逆写像も局所一様収束します。
+**(i)**　コンパクト集合列 $K_n$ が $L$ に Hausdorff 収束するとします。各 $K_n$ は原点を含み、原点中心、半径 $M$ の閉円板内にあり、直径に共通の正の下界 $d$ があるとします。各 $K_n$ と、$L$ の有界な穴を埋めた集合について、無限遠での Laurent 展開の一次係数を正の実数に正規化した外部写像を与えます。
+
+[`lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean) は $\lvert z\rvert>1$ での全列の局所一様収束を示します。逆写像も、$L$ の穴を埋めた集合の補集合で局所一様収束します。無限遠では[逆数座標](../Examples/PerezNormalizedExterior.lean)で半径 $1/(M+1)$ の円板を共通に取れ、中心を含めて収束します。正規化を仮定しないときは、[`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) と [`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) を使って部分列を選び、その極限の像と有限点での逆写像の収束を確認できます。
+
+**(ii)（部分）**　外部写像 $h_n$ とその逆写像の収束に加え、力学系 $f_n$ が各 $K_n$ を保ち、指定した近傍で局所一様収束し、極限写像が穴を埋めた極限集合を保つとします。[正則性と定義域の仮定](../ANNS/ChapterIII/PerezCommonComposition.lean)のもとで、十分大きな $n$ に共通の円環 $1<\lvert z\rvert<r$ 上で合成写像 $h_n^{-1}\circ f_n\circ h_n$ の正則性と局所一様収束が得られます。単位円をまたぐ正則延長と収束、回転数の連続性は未収録です。
 
 ```lean
-import ANNS.ChapterIII.PerezInverseUniform
+import ANNS.ChapterIII.PerezCommonComposition
 
 open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
-#check exterior_subsequence_onto
-#check exterior_inverse_locally_uniform
+#check lemma_3_23_i
+#check common_outer_composition
 ```
-
-正規化した写像の全列での収束、無限遠での逆写像の収束、(ii) の共通円環と回転数の連続性が残ります。
 
 <a id="brjuno-yoccoz"></a>
 

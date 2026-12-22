@@ -285,5 +285,11 @@ public import ANNSUedaBridge.ExteriorOptimality
 public import ANNSUedaBridge.HermanGlobal
 public import ANNSUedaBridge.NewtonSiegel
 public import ANNSUedaBridge.RationalTurns
+public import ANNS.ChapterIII.CanonicalIndexFormula
+public import ANNS.ChapterIII.EllipticTypeDegree
+public import ANNS.ChapterIII.SphereCanonicalDegree
+public import ANNSUedaBridge.HermanLegGeometry
+public import ANNS.ChapterIII.PerezCommonComposition
+public import ANNSUedaBridge.HermanCircleCases
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/

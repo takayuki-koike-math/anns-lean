@@ -72,7 +72,8 @@
 - [式 (202)・(203)](INTEGRAL_INTERSECTION_NUMBERS.ja.md) で交点数とカップ積を比較する際に使う滑らかな向き付き分割は、純次元のコンパクト Hausdorff 複素多様体について構成済みです。`b : A.Pure n` から [`triangulable_of_pure b`](../ANNS/ChapterIII/CupTriangulable.lean) を作り、従来の `pairing` などに渡せます。III.2.55 の実解析的な零点集合への適合条件や、一般の滑らかな多様体の三角形分割とは適用範囲が異なります。[補足の式番号](CHAPTER_III_SUPPLEMENT.md)は番号付きの項目と別に集計します。 [分割に必要な条件と旧入力の記録](ASSUMPTIONS.md#smooth-oriented-triangulation)も参照してください。 同じ開被覆のもとですべての直線束の組に使える分割を得るには [`pairing_ordinary_cells`](../ANNS/ChapterIII/CupTriangulatedComparison.lean) を使えます。
 - [第III章 §3](CHAPTER_III.ja.md#local-dynamics) の部分形式化は 6、11、18、23、30 の5件です。III.3.18 は実二次無理数の場合の境界接触、III.3.30 は一般の場合の回転数の比較式 (266) が残ります。
 - [III.3.11](CHAPTER_III.ja.md#herman-global) は Herman 条件の大域的な十分性を示します。大域的な必要性は未収録です。非 Brjuno 角での局所的な逆向きの議論には `QuadraticCompacta` を仮定します。
-- [III.3.23](CHAPTER_III.ja.md#exterior-convergence) は外部写像の列を与えて、部分列を選び、極限の像と有限点での逆写像の収束を示すところまでです。全列の収束や共通円環は未収録です。
+- [III.3.6](CHAPTER_III.ja.md#circle-conjugacy) は、回転数が Diophantine 条件を満たし、向きを保つ実解析的な円周微分同相写像について、実解析的な共役の存在を示します。滑らかな場合は未収録です。
+- [III.3.23(i)](CHAPTER_III.ja.md#exterior-convergence) では各コンパクト集合と、極限集合の穴を埋めた集合について、正規化した外部写像を与えます。全列の収束と無限遠を含む逆写像の収束が得られます。(ii) は単位円の外側の共通円環までです。単位円をまたぐ正則延長と収束、回転数の連続性は未収録です。
 - [III.3.12](CHAPTER_III.ja.md#brjuno-yoccoz) は、無理数 θ に対して [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) が Brjuno 条件の必要十分性を与えます。従来の [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) が仮定する `Quadratic.FiniteEstimate θ` は、新しい宣言の仮定にも証明にも使いません。
 - [有限ジェットと茎](JET_LIMIT.ja.md)の IV.2.1 と IV.2.21 では周囲の空間とイデアルを固定します。IV.2.4 は有限次の肥厚の間の閉埋め込みを与えます。IV.2.20 では ℂ² 内の直線 `w = 0` から二つの環を計算し、原点で完備化層の茎から局所環の完備化への自然写像が単射で全射でないことを示します。中心の孤立点では同型です。
 - IV.2.22 は部分形式化です。構造層の逆極限、茎をとる操作との非可換性、[発散する形式単元](ADIC_GERMS.ja.md)を扱い、異なる表示でのジェットの一般的な比較は残ります。IV.2.24 では複素直線上の二つの指定イデアルを比較します。IV.6.4 は複素多様体の一点での局所自明性と発散する形式単元、IV.6.5 は上田の可逆層の定義を収録しています。中心への制限は自明で、その枠は別途選びます。

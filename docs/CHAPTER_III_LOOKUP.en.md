@@ -5,10 +5,10 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-230 entries have Lean-checked proofs, 0 require additional inputs, 5 entries cover part of the statement and 46 record definitions or notation.
+231 entries have Lean-checked proofs, 0 require additional inputs, 5 entries cover part of the statement and 46 record definitions or notation.
 Check the match with the original statement separately.
 
-This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–4, III.3.6–23, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–23, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
 III.2.55 includes the construction of a compatible real analytic triangulation. III.2.72 gives one global resolution with a finite factorization on each relatively compact open subset. The ordered centers restrict to each open set. A [counterexample](RESOLUTION.md) refutes the old global sequence requirement. III.2.71 proves principalization in any dimension near a compact set. Reduced curves and reduced spaces with normal crossing hypersurface models at their singular points admit resolutions directly. For restriction in III.2.100, local integrability with respect to the induced volume on the regular locus suffices. In the supplement, (202) and (203) now use integral fundamental cycles. The [assumption registry](ASSUMPTIONS.md) lists these hypotheses.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
@@ -243,7 +243,7 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.175](THEOREM_INDEX.md#iii-2-175) | Finiteness at strongly pseudoconvex boundaries with coherent coefficients | 514 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.StronglyPseudoconvex.finite`](../ANNS/ChapterIII/BumpTheorem.lean#L58) |
 | [III.2.176](THEOREM_INDEX.md#iii-2-176) | Koebe uniformization and classification by the universal cover | 515 | — | [`ANNS.ChapterIII.Uniformization.theorem_2_176`](../ANNS/ChapterIII/UniformKoebe.lean#L55) |
 | [III.2.177](THEOREM_INDEX.md#iii-2-177) | Projectivity of compact Riemann surfaces and positivity of line bundles | 516 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177`](../ANNS/ChapterIII/CompactCurveProjectivity.lean#L51) |
-| [III.2.178](THEOREM_INDEX.md#iii-2-178) | Genus and the universal cover of a compact Riemann surface | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
+| [III.2.178](THEOREM_INDEX.md#iii-2-178) | Universal covers, canonical degree and the index sum for a holomorphic differential | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
 | [III.2.179](THEOREM_INDEX.md#iii-2-179) | Runge approximation with prescribed poles, Mittag-Leffler and Weierstrass | 518 | — | [`ANNS.ChapterIII.CurveRunge.proposition_2_179`](../ANNS/ChapterIII/RungePuncturedCurve.lean#L78) |
 | [III.2.181](THEOREM_INDEX.md#iii-2-181) | Holomorphic convexity of strongly 1-convex manifolds | 519 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.one_convex`](../ANNS/ChapterIII/GrauertConvexity.lean#L43) |
 | [III.2.182](THEOREM_INDEX.md#iii-2-182) | Points not separated by global holomorphic functions | 520 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.equal_values`](../ANNS/ChapterIII/GrauertContraction.lean#L42) |
@@ -283,7 +283,8 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.3.2](THEOREM_INDEX.md#iii-3-2) | Rotation number of an orientation-preserving circle homeomorphism | 559 | — | [`ANNS.ChapterIII.Dynamics.lemma_3_2_exists_lift`](../ANNS/ChapterIII/CircleRotationHomeomorph.lean#L26) |
 | [III.3.3](THEOREM_INDEX.md#iii-3-3) | Denjoy’s theorem and uniform return | 560 | — | [`ANNS.ChapterIII.Dynamics.lemma_3_3`](../ANNS/ChapterIII/CircleDenjoy.lean#L103) |
 | [III.3.4](THEOREM_INDEX.md#iii-3-4) | Non-singular ergodicity for circle diffeomorphisms | 560 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_4`](../ANNS/ChapterIII/CircleErgodic.lean#L101) |
-| [III.3.6](THEOREM_INDEX.md#iii-3-6) | Partially formalized · Circle conjugacy and invariant curves (248) | 561 | — | [`ANNS.ChapterIII.Dynamics.denjoy_conjugate`](../ANNS/ChapterIII/CircleDenjoy.lean#L39) |
+| [III.3.5](THEOREM_INDEX.md#iii-3-5) | Herman’s analytic circle linearization for real quadratic irrationals | 561 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_5`](../ANNSUedaBridge/HermanCircleCases.lean#L31) |
+| [III.3.6](THEOREM_INDEX.md#iii-3-6) | Partially formalized · Diophantine rotation numbers, analytic circle conjugacy and invariant curves (248) | 561 | — | [`ANNS.ChapterIII.Dynamics.remark_3_6_analytic`](../ANNSUedaBridge/HermanCircleCases.lean#L21) |
 | [III.3.7](THEOREM_INDEX.md#iii-3-7) | Definition · Multipliers and types of fixed points | 562 | — | [`ANNS.ChapterIII.Dynamics.types`](../ANNSUedaBridge/DynamicsMultiplier.lean#L39) |
 | [III.3.8](THEOREM_INDEX.md#iii-3-8) | Böttcher coordinates at a superattracting fixed point | 563 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_8`](../ANNSUedaBridge/DynamicsBoettcher.lean#L27) |
 | [III.3.9](THEOREM_INDEX.md#iii-3-9) | Linearization of the cubic 3w − 4w³ | 564 | 905 | [`ANNS.ChapterIV.Suspension.Koenigs.mini_3_9`](../ANNSUeda/Suspension/Koenigs.lean#L36) |
@@ -300,7 +301,7 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.3.20](THEOREM_INDEX.md#iii-3-20) | Analytic continuation of the external circle map | 573 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_20`](../ANNS/ChapterIII/PerezRotationDynamics.lean#L51) |
 | [III.3.21](THEOREM_INDEX.md#iii-3-21) | Three uniform estimates in an exterior collar | 574 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_21`](../ANNS/ChapterIII/PerezExteriorEstimates.lean#L37) |
 | [III.3.22](THEOREM_INDEX.md#iii-3-22) | The area theorem and Laurent coefficient estimates for the exterior map | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22`](../ANNS/ChapterIII/PerezAreaTheorem.lean#L84) |
-| [III.3.23](THEOREM_INDEX.md#iii-3-23) | Partially formalized · Exterior maps and inverses under Hausdorff convergence (subsequence results) | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean#L88) |
+| [III.3.23](THEOREM_INDEX.md#iii-3-23) | Partially formalized · Convergence of normalized exterior maps and their inverses, and a common outer annulus | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
 | [III.3.26](THEOREM_INDEX.md#iii-3-26) | Linearization and the interior of a Siegel compactum | 581 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_26`](../ANNS/ChapterIII/PerezLinearization.lean#L56) |
 | [III.3.28](THEOREM_INDEX.md#iii-3-28) | Almost everywhere angular limits of the exterior map | 583 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles`](../ANNS/ChapterIII/PerezAngleLimits.lean#L18) |
 | [III.3.29](THEOREM_INDEX.md#iii-3-29) | Definition · Exterior harmonic measure and its support | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full`](../ANNS/ChapterIII/PerezRotationLimits.lean#L25) |

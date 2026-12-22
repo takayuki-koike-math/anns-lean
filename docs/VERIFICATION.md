@@ -4,7 +4,7 @@
 
 ## Reproduce the checks
 
-Use the `v0.81.0` tag (Lake package `0.81.0`) and record the commit ID. The `main` branch can move.
+Use the `v0.82.0` tag (Lake package `0.82.0`) and record the commit ID. The `main` branch can move.
 
 Install Git, Elan and Python 3.11 or newer. From the repository root, run the following commands.
 
@@ -27,22 +27,20 @@ The [toolchain](../lean-toolchain) and [dependency revisions](../lake-manifest.j
 
 ## What the catalog covers
 
-The library lists 698 ANNS entries with Lean declarations, including 581 marked Lean-checked, 26 partial entries and 91 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 179 references to the notes alone.
+The library lists 699 ANNS entries with Lean declarations, including 582 marked Lean-checked, 26 partial entries and 91 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 178 references to the notes alone.
 
 [Chapter III §2](CHAPTER_III.md) has 168 Lean-checked results, 39 definitions or notation and two references to the notes. Its included main results require no external theorem from the [registry](external-inputs.json). [III.2.72](RESOLUTION.md) uses an ordered, locally finite resolution. A counterexample rules out a single sequence indexed by the natural numbers in full generality.
 
-[Chapter III §3](CHAPTER_III.md#local-dynamics) has 18 Lean-checked results, three definitions, five partial entries and four references to the notes alone. [III.3.12](CHAPTER_III.md#brjuno-yoccoz) gives the Brjuno–Yoccoz criterion for irrational rotation numbers. [III.3.23](CHAPTER_III.md#exterior-convergence) covers subsequential convergence of exterior maps and locally uniform convergence of their inverses at finite points.
+[Chapter III §3](CHAPTER_III.md#local-dynamics) has 19 Lean-checked results, three definitions, five partial entries and three references to the notes alone. [III.3.12](CHAPTER_III.md#brjuno-yoccoz) gives the Brjuno–Yoccoz criterion for irrational rotation numbers. [III.3.23](CHAPTER_III.md#exterior-convergence) covers the full sequence of normalized exterior maps, the inverse maps including the chart at infinity, and the common outer annulus in part (ii). Extension across the circle and continuity of the rotation number in (ii) remain outside this release.
 
-Items labelled *Question* or *Problem* are references to the notes only. They are excluded from the Lean counts. The project claims no research priority on them and does not seek to restrict independent research or publication.
+Items labelled *Question*, *Problem* or *Conjecture* are references to the notes only. They are excluded from the Lean counts. The project claims no research priority on them and does not seek to restrict independent research or publication.
 
-## Release check for v0.81.0
+## Release check for v0.82.0
 
-Starting from [the revised main branch](https://github.com/takayuki-koike-math/anns-lean/commit/d8cacb35c3b4b3baa07f65975d23bbd40ec992d6), we reused compiled objects for unchanged dependencies. This was an incremental check. We recompiled all 467 new proof modules against the integrated imports and replayed them in the Lean kernel. We also compiled `ANNS.ChapterIII` and `ANNS`, checked 367 examples in 40 new files and checked the generated declaration lists.
+This incremental check starts from [v0.81.0](https://github.com/takayuki-koike-math/anns-lean/commit/a27131afa7bb90175496f54f8b06c51264ce9ff2). We verified source hashes before reusing compiled objects. We replayed the 159 new proof modules in the Lean kernel, compiled both `ANNS.ChapterIII` and `ANNS`, and checked the generated catalogs and 116 examples in 14 files. The search index includes 588 additional declarations. See the [verification report](../Verification/v0.82.0.json).
 
-[`Release81BatchAudit`](../Verification/Release81BatchAudit.lean) followed dependencies of 3,058 declarations through 157,339 reachable constants. It found only the three allowed axioms and no dependence on the three excluded inputs. The audit includes generated declarations. The search index exposes 1,947 new declarations for use in other projects. See the [machine-readable report](../Verification/v0.81.0.json).
+[Release82BatchAudit](../Verification/Release82BatchAudit.lean) followed 888 declarations through 138,155 reachable constants. It found only the three allowed axioms and no dependence on the three excluded inputs. Of the 891 constants in the new modules, three theorems were already present with identical types and proofs in the integrated environment. Kernel replay checks 889 logical constants. The other two are compiler-generated implementations of recursive definitions.
 
-The 467 module files contain 3,060 constants. Lean assigns two generated `congr_simp` theorems to existing modules in the integrated environment. This accounts for the 3,058 starting declarations above. The separate kernel replay checks 3,056 logical constants and identifies four compiler-generated implementations of recursive definitions.
+[ClosureAudit](../Verification/ClosureAudit.lean) follows proof terms and inductive constructors. The same 14 differences from Lean’s standard axiom collector remain as in [v0.81.0](../Verification/v0.81.0.json). Both methods find only the allowed axioms. The verification script checks the exact names and both lists in each case.
 
-[ClosureAudit](../Verification/ClosureAudit.lean) also traces dependencies through proof terms and inductive constructors. Its results differ from Lean’s standard axiom collector in 14 cases. The one new case is `ANNS.ChapterIII.ComplexGeometry.CurveReference.branch._proof_1`. The standard collector reports no axioms for this Hausdorff condition. Following the constructor `T2Space.mk` also reaches the three allowed axioms through `Set.instCompleteAtomicBooleanAlgebra`. The verification script checks the exact names and both lists in every case.
-
-[III.3.11](CHAPTER_III.md#herman-global) covers global sufficiency. The local converse still assumes `QuadraticCompacta`. The [disk calculation in III.2.177](CHAPTER_III.md#curve-metrics) assumes a specified covering and a disk identification.
+[III.3.5 and III.3.6](CHAPTER_III.md#circle-conjugacy) use the global sufficiency result for Herman’s condition. The smooth case of III.3.6 and global necessity in III.3.11 remain outside the current scope. The [index sum in III.2.178](CHAPTER_III.md#curve-index) uses the existing degree formula (219) to identify the sum with $2-2g$.

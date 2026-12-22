@@ -220,7 +220,7 @@
   "III.2.175": "Finiteness at strongly pseudoconvex boundaries with coherent coefficients",
   "III.2.176": "Koebe uniformization and classification by the universal cover",
   "III.2.177": "Projectivity of compact Riemann surfaces and positivity of line bundles",
-  "III.2.178": "Genus and the universal cover of a compact Riemann surface",
+  "III.2.178": "Universal covers, canonical degree and the index sum for a holomorphic differential",
   "III.2.179": "Runge approximation with prescribed poles, Mittag-Leffler and Weierstrass",
   "III.2.181": "Holomorphic convexity of strongly 1-convex manifolds",
   "III.2.182": "Points not separated by global holomorphic functions",
@@ -268,7 +268,7 @@
   "III.3.26": "Linearization and the interior of a Siegel compactum",
   "III.3.4": "Non-singular ergodicity for circle diffeomorphisms",
   "III.3.19": "Hausdorff limits and invariant fillings",
-  "III.3.6": "Circle conjugacy and invariant curves (248)",
+  "III.3.6": "Diophantine rotation numbers, analytic circle conjugacy and invariant curves (248)",
   "III.3.18": "Pérez-Marco’s existence theorem for Siegel compacta",
   "III.3.20": "Analytic continuation of the external circle map",
   "III.3.21": "Three uniform estimates in an exterior collar",
@@ -279,5 +279,6 @@
   "III.3.22": "The area theorem and Laurent coefficient estimates for the exterior map",
   "III.3.11": "Analytic circle conjugacy under Herman’s condition and examples of irregular conjugacy",
   "III.3.12": "The Brjuno–Yoccoz criterion for linearization",
-  "III.3.23": "Exterior maps and inverses under Hausdorff convergence (subsequence results)"
+  "III.3.23": "Convergence of normalized exterior maps and their inverses, and a common outer annulus",
+  "III.3.5": "Herman’s analytic circle linearization for real quadratic irrationals"
 }

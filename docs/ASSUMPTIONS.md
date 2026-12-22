@@ -23,7 +23,8 @@ This count concerns the main statements. A partial entry may still offer a stron
 The finder marks 26 ANNS entries as partial. Five are in Chapter III, namely [III.3.6, 11, 18, 23 and 30](CHAPTER_III.md#local-dynamics).
 
 - For irrational θ, [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) proves both directions of the Brjuno–Yoccoz criterion in [III.3.12](CHAPTER_III.md#brjuno-yoccoz). The earlier [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) takes `Quadratic.FiniteEstimate θ` as a hypothesis. The new proof is independent of this estimate.
-- [III.3.23](CHAPTER_III.md#exterior-convergence) takes a sequence of exterior maps and extracts a subsequence. It identifies the image of the limit and proves convergence of the inverses at finite points. Convergence of the whole sequence and the common annulus are still outside this result.
+- [III.3.6](CHAPTER_III.md#circle-conjugacy) proves analytic conjugacy for orientation-preserving real analytic circle diffeomorphisms with a Diophantine rotation number. The smooth case remains to be formalized.
+- [III.3.23(i)](CHAPTER_III.md#exterior-convergence) takes the normalized exterior maps of the compact sets and of the filled limit as inputs. It gives convergence of the whole sequence and convergence of the inverses, including at infinity. Part (ii) gives a common annulus outside the unit circle. Extension and convergence across the circle and continuity of the rotation number remain to be formalized.
 - [III.3.11](CHAPTER_III.md#herman-global) proves global sufficiency under Herman’s arithmetic condition. Global necessity is not included. The separate local converse for non-Brjuno angles takes `QuadraticCompacta` as an input.
 - III.3.18 takes the boundary contact result for real quadratic irrational angles as input. III.3.30 still needs the rotation number comparison (266) in general.
 

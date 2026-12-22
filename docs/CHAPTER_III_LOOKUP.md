@@ -8,7 +8,7 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-III.1.1–45、III.2.1–209（Question 2件を除く）、III.3.1–4・6–23・26・28–30、章末問題 III.1–3 の全番号に対応します。部分形式化の範囲と仮定は各項目で確認できます。III.1.37 は式 (135) など数学的内容に限ります。
+III.1.1–45、III.2.1–209（Question 2件を除く）、III.3.1–23・26・28–30、章末問題 III.1–3 の全番号に対応します。部分形式化の範囲と仮定は各項目で確認できます。III.1.37 は式 (135) など数学的内容に限ります。
 III.2.55 の適合三角形分割は実解析的三角形分割の構成を含みます。III.2.72 では全体を一つの射で解消し、相対コンパクトな各開集合への制限が有限段に分解します。大域的な中心の順序も開集合への制限と両立します。[反例](RESOLUTION.ja.md)は全空間で一つの自然数列を要求した旧入力に対するものです。III.2.71 の主化は任意次元でコンパクト集合の近傍について証明しています。被約曲線や特異点ごとに正規交差超曲面となる被約空間では特異点解消も得られます。III.2.100 の特異解析集合への制限には、正則部分の誘導体積に関する局所可積分性を使います。滑らかな固有モデルは不要です。補足表の式 (202) と (203) では、整数基本サイクルを構成して証明します。[追加仮定と使用箇所の一覧](ASSUMPTIONS.md)で個々の前提を確認できます。
 [式 (120)–(135)、(138)–(186)、(196)–(204)、(218)–(220)、(229)–(230)、(246)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
@@ -242,7 +242,7 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.2.175](THEOREM_INDEX.md#iii-2-175) | 強擬凸境界と連接係数の有限性 | 514 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.StronglyPseudoconvex.finite`](../ANNS/ChapterIII/BumpTheorem.lean#L58) |
 | [III.2.176](THEOREM_INDEX.md#iii-2-176) | Koebe の一意化定理 | 515 | — | [`ANNS.ChapterIII.Uniformization.theorem_2_176`](../ANNS/ChapterIII/UniformKoebe.lean#L55) |
 | [III.2.177](THEOREM_INDEX.md#iii-2-177) | コンパクト Riemann 面の射影性と直線束の正値性 | 516 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177`](../ANNS/ChapterIII/CompactCurveProjectivity.lean#L51) |
-| [III.2.178](THEOREM_INDEX.md#iii-2-178) | 標準束の次数と種数による普遍被覆の分類 | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
+| [III.2.178](THEOREM_INDEX.md#iii-2-178) | 普遍被覆の分類、正準束の次数と正則1形式から作るベクトル場の指数和 | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
 | [III.2.179](THEOREM_INDEX.md#iii-2-179) | 極を指定した有理型関数による劣準位集合上の Runge 近似 | 518 | — | [`ANNS.ChapterIII.CurveRunge.proposition_2_179`](../ANNS/ChapterIII/RungePuncturedCurve.lean#L78) |
 | [III.2.181](THEOREM_INDEX.md#iii-2-181) | 強 1 凸多様体の正則凸性 | 519 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.one_convex`](../ANNS/ChapterIII/GrauertConvexity.lean#L43) |
 | [III.2.182](THEOREM_INDEX.md#iii-2-182) | 大域正則関数で分離できない点の集合 | 520 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.equal_values`](../ANNS/ChapterIII/GrauertContraction.lean#L42) |
@@ -282,7 +282,8 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.3.2](THEOREM_INDEX.md#iii-3-2) | 向きを保つ円周同相写像の回転数 | 559 | — | [`ANNS.ChapterIII.Dynamics.lemma_3_2_exists_lift`](../ANNS/ChapterIII/CircleRotationHomeomorph.lean#L26) |
 | [III.3.3](THEOREM_INDEX.md#iii-3-3) | Denjoy の定理と一様回帰 | 560 | — | [`ANNS.ChapterIII.Dynamics.lemma_3_3`](../ANNS/ChapterIII/CircleDenjoy.lean#L103) |
 | [III.3.4](THEOREM_INDEX.md#iii-3-4) | 円周微分同相の非特異エルゴード性 | 560 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_4`](../ANNS/ChapterIII/CircleErgodic.lean#L101) |
-| [III.3.6](THEOREM_INDEX.md#iii-3-6) | 部分形式化　円周の共役と不変曲線 (248) | 561 | — | [`ANNS.ChapterIII.Dynamics.denjoy_conjugate`](../ANNS/ChapterIII/CircleDenjoy.lean#L39) |
+| [III.3.5](THEOREM_INDEX.md#iii-3-5) | 実二次無理数の場合の Herman の円周線形化定理 | 561 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_5`](../ANNSUedaBridge/HermanCircleCases.lean#L31) |
+| [III.3.6](THEOREM_INDEX.md#iii-3-6) | 部分形式化　Diophantine 回転数と円周上の実解析的共役、不変曲線 (248) | 561 | — | [`ANNS.ChapterIII.Dynamics.remark_3_6_analytic`](../ANNSUedaBridge/HermanCircleCases.lean#L21) |
 | [III.3.7](THEOREM_INDEX.md#iii-3-7) | 定義　不動点の乗数と分類 | 562 | — | [`ANNS.ChapterIII.Dynamics.types`](../ANNSUedaBridge/DynamicsMultiplier.lean#L39) |
 | [III.3.8](THEOREM_INDEX.md#iii-3-8) | 超吸引不動点の Böttcher 座標 | 563 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_8`](../ANNSUedaBridge/DynamicsBoettcher.lean#L27) |
 | [III.3.9](THEOREM_INDEX.md#iii-3-9) | 三次多項式 3w − 4w³ の線形化 | 564 | 905 | [`ANNS.ChapterIV.Suspension.Koenigs.mini_3_9`](../ANNSUeda/Suspension/Koenigs.lean#L36) |
@@ -299,7 +300,7 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.3.20](THEOREM_INDEX.md#iii-3-20) | 外部円周写像の正則延長と向き | 573 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_20`](../ANNS/ChapterIII/PerezRotationDynamics.lean#L51) |
 | [III.3.21](THEOREM_INDEX.md#iii-3-21) | 外部写像と境界近くでの三つの一様評価 | 574 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_21`](../ANNS/ChapterIII/PerezExteriorEstimates.lean#L37) |
 | [III.3.22](THEOREM_INDEX.md#iii-3-22) | 面積定理と外部写像の Laurent 係数の評価 | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22`](../ANNS/ChapterIII/PerezAreaTheorem.lean#L84) |
-| [III.3.23](THEOREM_INDEX.md#iii-3-23) | 部分形式化　ハウスドルフ収束と外部写像・逆写像の局所一様収束（部分列） | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean#L88) |
+| [III.3.23](THEOREM_INDEX.md#iii-3-23) | 部分形式化　正規化外部写像と逆写像の全列収束、共通の外側円環 | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
 | [III.3.26](THEOREM_INDEX.md#iii-3-26) | 線形化可能性と Siegel コンパクト集合の内点 | 581 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_26`](../ANNS/ChapterIII/PerezLinearization.lean#L56) |
 | [III.3.28](THEOREM_INDEX.md#iii-3-28) | 外部写像のほとんど至る所での非接線極限 | 583 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles`](../ANNS/ChapterIII/PerezAngleLimits.lean#L18) |
 | [III.3.29](THEOREM_INDEX.md#iii-3-29) | 定義　外部調和測度とその台 | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full`](../ANNS/ChapterIII/PerezRotationLimits.lean#L25) |

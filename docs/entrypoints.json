@@ -6807,7 +6807,16 @@
     "ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.disk_iff",
     "ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.entire_iff",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_zero",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_one"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_one",
+    "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.canonical_index_formula",
+    "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.higher_genus",
+    "ANNS.ChapterIII.ComplexGeometry.CurveMetricDual.real_index",
+    "ANNS.ChapterIII.ComplexGeometry.TangentIndex.metric_dual_index",
+    "ANNS.ChapterIII.ComplexGeometry.CurveLocalOrder.analytic_sum",
+    "ANNS.ChapterIII.ComplexGeometry.CurveLocalOrder.nowhere_iff",
+    "ANNS.ChapterIII.ComplexGeometry.EllipticDifferential.elliptic_case",
+    "ANNS.ChapterIII.ComplexGeometry.SphereDifferential.sphere_case",
+    "ANNS.ChapterIII.ComplexGeometry.SphereDifferential.model_twists"
   ],
   "III.2.179": [
     "ANNS.ChapterIII.CurveRunge.proposition_2_179",
@@ -7397,6 +7406,7 @@
     "ANNS.ChapterIII.Dynamics.Perez.lemma_3_19_fill"
   ],
   "III.3.6": [
+    "ANNS.ChapterIII.Dynamics.remark_3_6_analytic",
     "ANNS.ChapterIII.Dynamics.denjoy_conjugate",
     "ANNS.ChapterIII.Dynamics.Collar.formula_248",
     "ANNS.ChapterIII.Dynamics.Collar.RealAnalytic.univalent_extension"
@@ -7509,7 +7519,15 @@
     "ANNS.ChapterIII.Dynamics.remark_3_11_threshold",
     "ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic",
     "ANNS.ChapterIII.Dynamics.remark_3_11_brjuno_not_herman",
-    "ANNS.ChapterIII.Dynamics.remark_3_11_herman_not_diophantine"
+    "ANNS.ChapterIII.Dynamics.remark_3_11_herman_not_diophantine",
+    "ANNS.ChapterIII.Dynamics.Herman.visits_iff",
+    "ANNS.ChapterIII.Dynamics.Herman.universal_welding",
+    "ANNS.ChapterIII.Dynamics.Herman.global_tail_iff",
+    "ANNS.ChapterIII.Dynamics.Herman.global_trace_iff",
+    "ANNS.ChapterIII.Dynamics.Herman.analytic_trace_iff",
+    "ANNS.ChapterIII.Dynamics.Herman.ChartStep.inverse",
+    "ANNS.ChapterIII.Dynamics.Herman.InverseStep.local_iff",
+    "ANNS.ChapterIII.Dynamics.Herman.InverseStep.global_iff"
   ],
   "III.3.12": [
     "ANNS.ChapterIII.Dynamics.remark_3_12_unconditional",
@@ -7542,6 +7560,13 @@
     "ANNS.ChapterIII.Dynamics.Renormalization.Window.summable"
   ],
   "III.3.23": [
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_unique",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_convergence",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_inverse_convergence",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_chart_convergence",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.uniform_outer_collar",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_subsequence_onto",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_inverse_locally_uniform",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_montel",
@@ -7555,5 +7580,8 @@
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_nonconstant",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_disk_montel",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.recover_preimage"
+  ],
+  "III.3.5": [
+    "ANNS.ChapterIII.Dynamics.theorem_3_5"
   ]
 }
