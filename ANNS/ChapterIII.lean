@@ -273,5 +273,7 @@ public import ANNSUedaBridge.QuadraticCriterion
 public import ANNSUedaBridge.QuadraticTerms
 public import ANNS.ChapterIII.PerezAreaTheorem
 public import ANNSUedaBridge.CylinderKernel
+public import ANNS.ChapterIII.PerezInverseUniform
+public import ANNSUedaBridge.BrjunoYoccoz
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/
