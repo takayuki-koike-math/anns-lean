@@ -187,3 +187,37 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.CurveMass.formula_204_geometric
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.formula_219
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.formula_220
+
+-- Chapter III in v0.65.0
+#check ANNS.ChapterIII.SupportDuality.six_of_currents
+#check ANNS.ChapterIII.SupportDuality.iota_open
+#check ANNS.ChapterIII.SupportDuality.continuous_iota
+#check ANNS.ChapterIII.ComplexGeometry.DolbeaultTopology.remark_2_161
+#check ANNS.ChapterIII.ComplexGeometry.DolbeaultTopology.toDolbeault
+#check ANNS.ChapterIII.ComplexGeometry.DolbeaultTopology.toDolbeault_class
+#check ANNS.ChapterIII.ComplexGeometry.DolbeaultTopology.functions
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_176_compact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.genus_zero_of_simply_connected
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.projective_line_of_genus_zero
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.OpenUniformization
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.positive_iff_degree
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.positive_iff_integral
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.very_ample_high
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_zero
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.lemma_2_178_one
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.genus_one_iff_elliptic
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.plane_of_genus_one
+#check ANNS.ChapterIII.CurveRunge.proposition_2_179
+#check ANNS.ChapterIII.CurveRunge.sublevel_sections
+#check ANNS.ChapterIII.CurveRunge.meromorphic_sequence
+#check ANNS.ChapterIII.CurveRunge.dense_limit
+#check ANNS.ChapterIII.Ohsawa.remark_2_196
+#check ANNS.ChapterIII.Ohsawa.divisor_exhaustion
+#check ANNS.ChapterIII.Ohsawa.outside_compact_holomorphic
+#check ANNS.ChapterIII.Ohsawa.outside_top_zero
+#check ANNS.ChapterIII.EllipticVariation.exercise_3_1
+#check ANNS.ChapterIII.EllipticVariation.local_lift
+#check ANNS.ChapterIII.EllipticVariation.glued_lift
+#check ANNS.ChapterIII.EllipticVariation.no_full_preimage
+#check ANNS.ChapterIII.SectionTopology.Cech.quotient_218

@@ -143,5 +143,12 @@ public import ANNS.ChapterIII.HartogsExtension
 public import ANNS.ChapterIII.CurveGeometricIntersection
 public import ANNS.ChapterIII.OhsawaHartogsEstimates
 public import ANNS.ChapterIII.OhsawaHartogsTheorem
+public import ANNS.ChapterIII.CountableLerayTopology
+public import ANNS.ChapterIII.CurvePositivity
+public import ANNS.ChapterIII.CurveElliptic
+public import ANNS.ChapterIII.OhsawaLefschetz
+public import ANNS.ChapterIII.RungeCurves
+public import ANNS.ChapterIII.EhresmannObstruction
+public import ANNS.ChapterIII.SerreDualTopology
 
 /-! # ANNS v1.2, Chapter III. Section 1 and selected results from Section 2. See docs/CHAPTER_III.md. -/
