@@ -9,7 +9,7 @@ ANNS v1.2 pp.482–483。入口は `import ANNS.ChapterIII.NadelCoherence`。
 
 * `g` は解を作り、カレントと比較するための完備 Kähler 計量。滑らかな多重劣調和消耗関数を与える。
 * `G` は積分に使う基準計量。`BallData g G` は各点を原点とする有界な座標表示、G の行列式の上界、各次数での `PoleData` をまとめる。
-* `PoleData` は自明直線束上の特異計量、曲率の連続な正下界、III.2.113 の `RegularizationInput`（[De1, Thm. 9.1, pp.504–505] に対応）、およびその局所重みと φ + (N + d) log |z|² + |z|² の概至る所での一致を要求する。N は Lean の n+1 である。ここでの log は実数値の代表で、原点での値は積分に影響しない。
+* `PoleData` は自明直線束上の特異計量、曲率の連続な正下界、III.2.113 の `RegularizationInput`（[De1, Thm. 9.1, pp.504–505] に対応し、[大域正則化](METRIC_SMOOTH_APPROXIMATION.ja.md) で証明済み）、およびその局所重みと φ + (N + d) log |z|² + |z|² の概至る所での一致を要求する。N は Lean の n+1 である。ここでの log は実数値の代表で、原点での値は積分に影響しない。
 * [一般版](NADEL_MANIFOLD.ja.md) の `ball_data` で上のデータを構成する。点を含む小球から多様体全体へ移り、特異 Hermitian 計量も扱う。
 
 ## 証明を追うには

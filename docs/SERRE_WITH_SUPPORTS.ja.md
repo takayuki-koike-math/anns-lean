@@ -17,8 +17,4 @@ ANNS v1.2 pp.479–481。入口は `import ANNS.ChapterIII.SerreWithSupports`。
 
 `ANNS.ChapterIII.DolbeaultQuotient` で `duality_surjective` は Hahn–Banach による全射、`duality_bijective_iff` は Fréchet 複体の次次数の Hausdorff 性との同値。次数 0 の分母も処理する。`ExactTranspose` は (v) をコンパクト台付き形式の連続双対で表し、`ExactPrimal` は (vi) を表す。後者で試す形式の閉性は仮定せず、完全カレントで試して導く。符号のついた二つの転置は `asSupported_signed` と `asOrdinary_signed` で比較している。
 
-非コンパクトな X の `theorem_2_132_of_comparison` は条件付きである。台付き次数を l+1 として六条件を `List.TFAE` にまとめた。最上次数は `above_top` と `iota_top` を参照。
-この定理の引数と v0.65.0 での対応は以下のとおり。
-
-1. III.2.116 の分布係数によるコホモロジーと、連続双対複体の比較。微分形式からの写像を構成し、III.2.116 を使って具体的な `supportedCurrent` と `ordinaryCurrent` を定義した。二つの次数で必要な全射性または全単射性を仮定している。III.2.116 自体の再仮定はない。
-2. `iota` の強連続性と両側全射時の開写像性を証明しました。これらを引数に取らない `six_of_currents` と残る比較条件は[強双対の位相](SERRE_DUAL_TOPOLOGY.ja.md)を参照してください。q=n は別扱いです。
+非コンパクトな X では、`theorem_2_132_of_comparison` が用いる比較と位相の条件を後続のモジュールで証明しました。[強双対と開写像性](SERRE_DUAL_TOPOLOGY.ja.md) は商位相と強位相の条件を、[一般の Serre 双対](SERRE_DUALITY_NONCOMPACT.ja.md) はカレントとの比較と最上次数を扱います。一般の正則ベクトル束への入口は `ANNS.ChapterIII.SupportDuality.theorem_2_132_bundle` です。

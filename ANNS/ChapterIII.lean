@@ -150,5 +150,10 @@ public import ANNS.ChapterIII.OhsawaLefschetz
 public import ANNS.ChapterIII.RungeCurves
 public import ANNS.ChapterIII.EhresmannObstruction
 public import ANNS.ChapterIII.SerreDualTopology
+public import ANNS.ChapterIII.SmoothPlaneCurves
+public import ANNS.ChapterIII.SerreDualityNoncompact
+public import ANNS.ChapterIII.ToroidalGroups
+public import ANNS.ChapterIII.MetricSmoothApproximation
+public import ANNS.ChapterIII.SiuAnalyticity
 
-/-! # ANNS v1.2, Chapter III. Section 1 and selected results from Section 2. See docs/CHAPTER_III.md. -/
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

@@ -221,3 +221,31 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.EllipticVariation.glued_lift
 #check ANNS.ChapterIII.EllipticVariation.no_full_preimage
 #check ANNS.ChapterIII.SectionTopology.Cech.quotient_218
+
+-- Chapter III in v0.66.0
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Diagonal.fermat_genus
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Diagonal.fermat_elliptic
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Diagonal.fermat_connected
+#check ANNS.ChapterIII.ComplexGeometry.Fermat.example_2_53
+#check ANNS.ChapterIII.SupportDuality.theorem_2_132_manifold
+#check ANNS.ChapterIII.SupportDuality.theorem_2_132_bundle
+#check ANNS.ChapterIII.SupportDuality.theorem_2_132
+#check ANNS.ChapterIII.SupportDuality.six_top
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Equation.exercise_3_iii
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Equation.exercise_3_ii
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.PlaneCurve.Equation.genus_simple
+#check ANNS.ChapterIII.SiuLevels.surface
+#check ANNS.ChapterIII.SiuLevels.theorem_2_103_loci
+#check ANNS.ChapterIII.SiuLevels.theorem_2_103_general
+#check ANNS.ChapterIII.SiuLevels.surface_decomposition
+#check ANNS.ChapterIII.MetricRegularization.estimate_187
+#check ANNS.ChapterIII.MetricRegularization.theorem_2_113
+#check ANNS.ChapterIII.MetricRegularization.regularization_input
+#check ANNS.ChapterIII.MetricRegularization.global_approximation
+#check ANNS.ChapterIII.MetricRegularization.nadel
+#check ANNS.ChapterIII.MetricRegularization.theorem_2_135
+#check ANNS.ChapterIII.MetricRegularization.sigma_of_exhaustion
+#check ANNS.ChapterIII.Kazama.Toroidal.remark_2_202_of_norm
+#check ANNS.ChapterIII.Kazama.Toroidal.remark_2_202
+#check ANNS.ChapterIII.Kazama.Toroidal.theta_H1
+#check ANNS.ChapterIII.Kazama.Toroidal.theta_iff_TT

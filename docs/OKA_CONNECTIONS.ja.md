@@ -2,7 +2,7 @@
 
 ## 公開版での利用
 
-`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが含まれます。分冊や追加の ZIP は不要です。第III章はこのうち 146 本を直接 import し、依存先を含めて 2,760 本を使います。
+`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが含まれます。分冊や追加の ZIP は不要です。第III章はこのうち 147 本を直接 import し、依存先を含めて 2,760 本を使います。
 
 第III章の検証時には、第I・II章の ANNS v0.52.0、Oka 0.64.0 と Oka 0.1135.0 を使いました。旧版の `Oka/` 以下の全1,660本は両版で一致します。新しい版のみに含まれる [追加の 1,381 本](oka-extension.json) と合わせ、[利用したファイルと出典](CHAPTER_III_SOURCES.json)を確認できます。公開版では [Oka の集約ファイル](../Oka.lean) も 0.1135.0 のものです。
 
@@ -31,10 +31,14 @@
 | 192 | [大沢の Hartogs 型延長定理](OHSAWA_HARTOGS_THEOREM.ja.md) | 第131・137・138分冊。第137分冊は旧第132–136分冊の併合版。最小作用素で解き、零延長と恒等定理で台を回収することで消滅、一意延長、境界連結性を証明。 |
 | 196 | [大沢の因子補集合と Lefschetz 同型](OHSAWA_LEFSCHETZ.ja.md) | 第139–144分冊。排出関数、台付きの正則形式、位相と有限性、最高次数の消滅と外積写像。 |
 | 132 | [強双対と開写像性](SERRE_DUAL_TOPOLOGY.ja.md) | 第145–150分冊。通常側の Schwartz 性、両方向の連続性と全射時の開写像性。残る比較と端点は別扱い。 |
+| 132 | [Serre 双対性の一般形](SERRE_DUALITY_NONCOMPACT.ja.md) | 第151–159分冊。通常・台付きカレントとの比較、積分による二つの連続全射と六条件の同値、最上次数を含む。 |
+| 132 | [選択独立性と第二可算な場合](SERRE_DUALITY_NONCOMPACT.ja.md) | 第160分冊。計量、被覆、コンパクト排出によらないことと第二可算な多様体での入口。 |
+| 113・135 | [特異計量の正則化](METRIC_SMOOTH_APPROXIMATION.ja.md) | 第161–165分冊。大域増大近似と曲率誤差の構成、式 (187)、Nadel 消滅。 |
+| 103 | [Siu の解析性と分解](SIU_ANALYTICITY.ja.md) | 第166–170分冊。全正次元で上位集合の解析性・一般係数、次元 2 以下で式 (175) を追加仮定なしに証明。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第150分冊までの受け渡しのうち統合した 829 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+[対応表](oka-connections.json) に第170分冊までの受け渡しのうち統合した 927 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。

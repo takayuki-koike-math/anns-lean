@@ -14,3 +14,5 @@ ANNS v1.2 pp.489–490、例 III.2.145 と p.585 の章末問題 III.3(i)。[用
 `inclusionMap` は多様体の複素微分です。`exact_fibers` と `kernel` で像を同定し、商 `normalFiber` に `quotientIso` を通して正則構造を入れました。`inclusion_holomorphic`、`project_holomorphic`、`normalIso` は束の射を与えます。`real_normal_iso` は I.8.4 の `NormalTube.tangentImage` による商との各点の実線形同型で、`real_normal_project` が商写像の両立性を与えます。
 
 Appendix pp.906–907 の横断方向 w を各点の近傍で選び、接ベクトル v と定義関数 f に対する det[v,w] / df(w) を計算しました。`correction_change` で横断方向の選択と座標の変更を比較し、Čech の余境界による枠の変更として貼り合わせています。正則分裂は仮定していません。
+
+射影平面の標準束と因子束、次数、連結性、零点集合上での種数公式と Fermat 曲線への適用は [章末問題 III.3(ii)–(iii)](SMOOTH_PLANE_CURVES.ja.md) にあります。

@@ -9,7 +9,9 @@ ANNS v1.2 p.457、pp.470–471。入口は `import ANNS.ChapterIII.SiuPotentialC
 [III.2.103 の分解の証明](SIU_DECOMPOSITION.ja.md) における `LocalPotentials` を
 III.2.118 から導いた。従来の定理もそのまま呼び出せる。
 
-| 宣言 | 結論 | 数学的な外部入力 |
+下表の解析性は [SiuLevels.analytic_input](SIU_ANALYTICITY.ja.md) で証明済みです。同じページに曲面の最終定理と高次元での仮定を示します。
+
+| 宣言 | 結論 | 中間定理の入力 |
 |---|---|---|
 | `unique_potential` | 閉半正値 (1,1) カレントの多重劣調和ポテンシャルの同値類の存在と一意性 | なし |
 | `maximal_coefficient` | 素因子を引いて正値性を保つ係数と Lelong 数の下限の比較の両向き | 該当する積分カレントを指定 |

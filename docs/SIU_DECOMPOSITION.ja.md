@@ -3,7 +3,9 @@
 `import ANNS.ChapterIII.SiuDecomposition` で使える。ANNS v1.2 p.457。
 主な名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu`。
 
-## 入口と入力の範囲
+[解析性と曲面の最終定理](SIU_ANALYTICITY.ja.md) は `ANNS.ChapterIII.SiuAnalyticity` から使えます。以下の `LocalPotentials` は III.2.118、`AnalyticInput` は III.2.134 を使って証明済みです。一般の高次元で残るのは素因子の積分カレントの存在です。
+
+## 中間定理の入口と入力の範囲
 
 - `theorem_2_103` は正の純次元で、閉かつ半正の (1,1)-カレントから `Result` を与える。
   `Result.decomposition` で存在と一意性、`Result.for_potential` で指定した局所ポテンシャルの同値類に対する `Conclusion` が得られる。

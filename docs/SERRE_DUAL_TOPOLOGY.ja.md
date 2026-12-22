@@ -5,7 +5,7 @@
 * `stageClass_cover` はコンパクト台付き Dolbeault 群を、各固定台での閉形式の Fréchet 空間からの連続線形写像の像で覆います。`ordinary_schwartz` は通常側の商で、像が閉でない場合にも成立します。
 * `iota_lifts B g C D L p q k l` は ι が全射のときの有界な代表元の存在、`iota_open B g C D L p q k l` は両側全射のとき両方向の開写像性です。第147分冊の強連続性、第148・149分冊の単位極集合の持ち上げと転置を使います。
 * `six_of_currents B g C D L p q k l hs ho hs' ho'` は `SerreSixConditions` の六条件と同じ結論です。位相は原文の商位相と強双対で、Hausdorff 性を仮定しません。コンパクト性・有限次元性・連続性・開写像性の条件はありません。
-* 原文の p+k=n, q+l+1=n の組合せに使うには、(p,q;k,l+1) で `B.supportedCurrent` の全単射と `B.ordinaryCurrent` の全射、(p,q+1;k,l) で前者の全射と後者の全単射を要します。これらは `SerreCurrentBridge` の具体的な写像です。座標で定義されたカレントと試験形式の連続双対の比較が残っており、本分冊は非コンパクトな III.2.132 全体の証明ではありません。q=n の端点は別扱いです。
+* 原文の p+k=n, q+l+1=n の組合せに使うには、(p,q;k,l+1) で `B.supportedCurrent` の全単射と `B.ordinaryCurrent` の全射、(p,q+1;k,l) で前者の全射と後者の全単射を要します。これらは `SerreCurrentBridge` の具体的な写像です。これらの比較は [一般の Serre 双対](SERRE_DUALITY_NONCOMPACT.ja.md) で証明し、q=n も含む `theorem_2_132_bundle` に統合しています。
 
 ## 検査と出典
 

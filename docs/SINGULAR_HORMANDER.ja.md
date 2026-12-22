@@ -1,6 +1,8 @@
 # III.2.113　特異計量での Hörmander 評価
 
-ANNS v1.2 pp.464–468、式 (187)。入口は `import ANNS.ChapterIII.SingularHormander`。
+ANNS v1.2 pp.464–468、式 (187)。[正則化込みの定理](METRIC_SMOOTH_APPROXIMATION.ja.md) は `import ANNS.ChapterIII.MetricSmoothApproximation` にある。`ANNS.ChapterIII.MetricRegularization.estimate_187` が原文のデータから解と評価を返す。
+
+以下は正則化を分けた中間定理 `import ANNS.ChapterIII.SingularHormander` の説明である。
 [利用例](../Examples/SingularHormander.lean) と [依存検査](../Verification/SingularHormanderAudit.lean)。
 主な名前空間は `ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge`。
 
@@ -10,7 +12,7 @@ ANNS v1.2 pp.464–468、式 (187)。入口は `import ANNS.ChapterIII.SingularH
 
 `∫ |f|² dV ≤ ∫ |w|² / ((q + 1) ε) dV`
 
-外部入力は [De1, Theorem 9.1, pp.504–505] のここで必要な場合を明記した `RegularizationInput` である。これを使う箇所は `theorem_2_113` と `equation_187` の冒頭。滑らかな計量 aᵢ が s に単調増加し、iΘ(aᵢ) ≥ (ε − δᵢ)ω、0 ≤ δᵢ ≤ M、δᵢ → 0 a.e. となることを使う。δᵢ と M は連続。一様収束は仮定しない。正則化列を与える場合は `solve_measured`、s が滑らかな計量と a.e. 一致する場合は `theorem_2_113_smooth` でこの入力は不要。[De1, Theorem 5.1] の可解性や評価自体は前提にしていない。
+[De1, Theorem 9.1, pp.504–505] の必要な場合を `RegularizationInput` として分離し、`MetricRegularization.regularization_input` で証明した。これを使う箇所は `theorem_2_113` と `equation_187` の冒頭。滑らかな計量 aᵢ が s に単調増加し、iΘ(aᵢ) ≥ (ε − δᵢ)ω、0 ≤ δᵢ ≤ M、δᵢ → 0 a.e. となることを使う。δᵢ と M は連続。一様収束は仮定しない。正則化列を与える場合は `solve_measured`、s が滑らかな計量と a.e. 一致する場合は `theorem_2_113_smooth` でこの入力は不要。[De1, Theorem 5.1] の可解性や評価自体は前提にしていない。
 
 ## カレントとの対応
 

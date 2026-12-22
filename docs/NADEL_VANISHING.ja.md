@@ -1,6 +1,8 @@
 # III.2.135　Nadel の消滅定理
 
-ANNS v1.2 p.483 の定理です。 `ANNS.ChapterIII.NadelTheorem` を import し、`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge` を開きます。[利用例](../Examples/NadelTheorem.lean) では三つの入口を検査しています。
+ANNS v1.2 p.483 の定理です。特異計量にそのまま適用するには [正則化込みの定理](METRIC_SMOOTH_APPROXIMATION.ja.md) の `ANNS.ChapterIII.MetricRegularization.nadel` を使います。
+
+以下は中間定理の使い方です。`ANNS.ChapterIII.NadelTheorem` を import し、`ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge` を開きます。[利用例](../Examples/NadelTheorem.lean) では三つの入口を検査しています。
 
 | 手元の仮定 | 宣言 | 正則化の扱い |
 | --- | --- | --- |
@@ -10,9 +12,9 @@ ANNS v1.2 p.483 の定理です。 `ANNS.ChapterIII.NadelTheorem` を import し
 
 `Cartan.PositiveVanishing` は II.3.61 の導来切断が全正次数で零対象となることを表します。定理の対象は `(Modules.tensor (s.multiplier g).asModule).obj (Tangent.omegaWith b n L)` です。`Tangent.omegaTensor` が正則最高次形式の層と直線束の切断のテンソル積を `omegaWith` に同定します。複素次元は 0 も許します。
 
-## 外部入力を使う箇所
+## 正則化を使う箇所
 
-一般の特異 Hermitian 計量の正則化 [De1, Thm. 9.1] は、III.2.113 で用いた命題を定理の引数に置きます。適用先は元の計量一つです。大域では `Nadel.damp_regularizes` が同じ誤差を保って増加近似を移し、局所では `Nadel.small_solvable` が正則化を作るため、補正した計量や各座標球で別途の入力を要求しません。`#print axioms` は定理の引数を数えないので、この区別は型でも確認してください。
+[De1, Thm. 9.1] の必要部分を III.2.113 と共通の引数に置き、`MetricRegularization.regularization_input` でこの引数を構成します。適用先は元の計量一つです。大域では `Nadel.damp_regularizes` が同じ誤差を保って増加近似を移し、局所では `Nadel.small_solvable` が正則化を作るため、補正した計量や各座標球で別途の入力を要求しません。`#print axioms` は定理の引数を数えないので、この区別は型でも確認してください。
 
 ## 証明の対応
 
