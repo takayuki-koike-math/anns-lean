@@ -38,7 +38,7 @@ open AnalyticGeometry AnalyticGeometry.Intersection
 
 * (200) と (201) の内在的なカレントは [CompactDivisorPairing](COMPACT_DIVISOR_PAIRING.ja.md) を参照してください。`Integration.Lelong.LocalFormula.ReadsCurrent.full` は正負の局所化カレントと水平試験の一意性から全試験形式での公式を導きます。正負の局所方程式に同時に適合する分割を作り、幾何学的なカレントへの作用と照合します。`formula_201_geometric` は閉実形式を許します。
 * 曲面では (201) の値が III.2.144 で定めた整数の交点数であることを示しました。両方の台がコンパクトなら接触・共通成分・任意の重複度を許して対称です。交点を個別に数える場合には III.2.143 の横断性を使います。
-* (202) は一方の第一 Chern 類が因子の類である場合に `formula_202_cycle` を使えます。必要なのは類の等式です。任意の直線束と任意次元の (203) は [Picard 群の交点数](INTEGRAL_INTERSECTION_NUMBERS.ja.md) に進んでください。十分細かい滑らかな向き付き三角形分割の存在だけを条件とし、整数係数の通常の特異カップ積の評価と照合します。
+* (202) は一方の第一 Chern 類が因子の類である場合に `formula_202_cycle` を使えます。必要なのは類の等式です。任意の直線束と任意次元の (203) は [Picard 群の交点数](INTEGRAL_INTERSECTION_NUMBERS.ja.md) に進んでください。純次元のコンパクト Hausdorff 複素多様体上で `IntersectionCup.triangulable_of_pure` により滑らかな向き付き分割を構成し、整数係数の通常の特異カップ積の評価と照合します。
 * (204) は [ChernProduct.divisorNumber](../ANNS/ChapterIII/ChernIntersectionProduct.lean) を、幾何学的カレントが与えられた場合の積分と同一視します。直後の純 p 次元コンパクト解析集合 Z 上の交点数は、[正則部分での積分](DIRECT_CURRENT_COMPARISON.ja.md)を用いる `CurveMass.OnSubset.unique_intersection` により第一 Chern 類だけで決まります。`tensor_direct` は各因子についての加法性を与えます。ここでの値は複素数で、整数性はこの定理の結論に含まれません。
 
 ## 入力の範囲

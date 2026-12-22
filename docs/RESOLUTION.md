@@ -2,6 +2,42 @@
 
 [日本語](RESOLUTION.ja.md) · [Chapter III](CHAPTER_III.md) · [Assumptions](ASSUMPTIONS.md) · [ANNS v1.2, p. 442](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
+**For any reduced complex space**, use [`theorem_2_72_ordered`](../ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean). The only hypotheses are `IsComplexSpace R` and `Reduced R`. It constructs a proper modification $π:T\to R$ from a complex manifold, isomorphic over the regular locus. The reduced inverse image of the singular locus has simple normal crossings and may be empty. No global embedding is required.
+
+## One resolution on the whole space
+
+```lean
+import ANNS.ChapterIII.SyncOrderedResolutionTheorem
+import ANNS.ChapterIII.SyncExactChanges
+import ANNS.ChapterIII.SyncChangedSingular
+
+open CategoryTheory ANNS.ChapterII ANNS.ChapterII.Ringed
+open ANNS.ChapterIII.ComplexGeometry ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Synchronization
+
+example {R : LocRingSpC} (h : IsComplexSpace R) (hr : Reduced R) :
+    ∃ (T : LocRingSpC) (π : T ⟶ R), Nonempty (ResolvedFamily π) :=
+  ResolvedFamily.exists_family h hr
+
+#check theorem_2_72_ordered
+#check finite_ordered_of_compact_singular
+#check OrderedBlowups.exact_changes
+#check ResolvedFamily.change_loci
+#print axioms theorem_2_72_ordered
+```
+
+The blowups have smooth closed centers over the singular locus. Rational labels put them in one order on the whole space. For any relatively compact open subset $U$ of $R$, restrict **the same map** to the full inverse image of $U$. Only finitely many stages act nontrivially there. The finite factorization uses the restricted global blowups in their original order. This is the local finiteness specified on p. 442.
+
+| What you need | Declaration |
+| --- | --- |
+| The map and its ordered blowups packaged together | [`ResolvedFamily.exists_family`](../ANNS/ChapterIII/SyncResolvedFamily.lean) |
+| The list of all stages whose centers meet the inverse image of $U$ | `theorem_2_72_ordered` |
+| A factorization retaining only stages that are non-isomorphisms over $U$ | [`OrderedBlowups.exact_changes`](../ANNS/ChapterIII/SyncExactChanges.lean) |
+| The closed loci of change form a locally finite family with union equal to the singular locus | [`ResolvedFamily.change_loci`](../ANNS/ChapterIII/SyncChangedSingular.lean) |
+| A finite factorization of the entire map when the singular locus is compact | `finite_ordered_of_compact_singular` |
+
+The two lists of stages can differ. For example, blowing up a Cartier divisor can be an isomorphism even though the center is nonempty.
+
 **If you used v0.73.0 or earlier**, check whether your proof takes `Resolution.DesingularizationInput` as an argument. Version 0.74.0 proved its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
 
 ## When each connected component of the singular locus is compact
@@ -31,7 +67,7 @@ Fix a proper modification $\pi$ satisfying `Over π W`, which includes being an 
 
 The [counterexample to the old input](../Examples/NaturalTowerCounterexample.lean) has a connected noncompact singular locus. [`strict_difference`](../ANNS/ChapterIII/LocalBlowDifference.lean) gives a proper modification with smooth source and local finite factorizations, although no single tower of the required type can have smooth source. [`two_not_one` and `essential_limit`](../ANNS/ChapterIII/LocalBlowLimit.lean) show how to obtain such a modification using two towers in succession. The second starts at the limit of the first. In this example the first cannot be replaced by a finite sequence.
 
-More generally, let $W$ be an analytic subset of $S$ with compact connected components. Suppose each point of $S$ outside $W$ has a normal crossings presentation and local dimension at most $n$. Then [`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) gives a smooth source using $n+1$ successive towers. The [examples](../Examples/LocalResolutionSeries.lean) include local finiteness and the isomorphism over the regular locus. The successive-tower results make no claim of simple normal crossings for the full inverse image. The general case of III.2.72 remains open here.
+More generally, let $W$ be an analytic subset of $S$ with compact connected components. Suppose each point of $S$ outside $W$ has a normal crossings presentation and local dimension at most $n$. Then [`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) gives a smooth source using $n+1$ successive towers. The [examples](../Examples/LocalResolutionSeries.lean) include local finiteness and the isomorphism over the regular locus. The successive-tower results make no claim of simple normal crossings for the full inverse image.
 
 ## Finite resolution near any compact set
 
@@ -68,7 +104,7 @@ For [`Compatible.log_singular`](../ANNS/ChapterIII/LocalBlowGlobal.lean) give a 
 
 The result is one global proper modification with these restrictions, smooth source and simple normal crossings inverse image of the singular locus. [`LogModification.formula`](../ANNS/ChapterIII/LocalBlowLog.lean) gives the unique effective Cartier divisor in (168). With only finite factorizations and smooth sources, [`Compatible.finite_smoothing`](../Examples/LocalResolutionFactors.lean) gives a smoothing. See the [examples with simple normal crossings](../Examples/LocalResolutionSNC.lean).
 
-**What remains open here?** Choosing resolutions independently near different compact sets need not produce compatible maps. The uniform bound for one $K$ does not supply this compatibility as $K$ varies. Constructing such a family in general remains open in this library. None of these results requires the refuted `DesingularizationInput`.
+**How this relates to the general theorem.** Choosing resolutions independently near different compact sets need not produce compatible maps. The uniform bound for one $K$ does not supply this compatibility as $K$ varies. `theorem_2_72_ordered` constructs a common order and compatible restrictions without asking the caller for a family of maps.
 
 ## When the singular locus is compact
 
@@ -111,11 +147,11 @@ $$
 z=0, \qquad z=y^2-x\varphi(x)^2 .
 $$
 
-The entire function $\varphi$ has order $n$ at each nonnegative integer $n$. The growing orders of contact give an obstruction to resolving this space by a tower of the specified form. [`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) rules out such a tower with smooth source. The [two-tower construction](../Examples/LocalResolutionSeries.lean) supplies a smooth source for this same surface. The counterexample alone does not settle the general statement of III.2.72.
+The entire function $\varphi$ has order $n$ at each nonnegative integer $n$. The growing orders of contact give an obstruction to resolving this space by a tower of the specified form. [`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) rules out such a tower with smooth source. The [two-tower construction](../Examples/LocalResolutionSeries.lean) supplies a smooth source for this same surface. The same surface also satisfies `theorem_2_72_ordered`, which allows the order of the labels to differ from the order of the natural numbers.
 
 ## Migrating earlier applications
 
-For III.2.72, replace calls to `remark_2_72` or `finite_desingularization` that require the old input with a theorem whose hypotheses apply to your space. For other applications, the [direct proofs via integration on the regular locus](CHAPTER_III.md#integration-current) avoid this input. The following names are useful starting points in the finder.
+For III.2.72, replace `remark_2_72` with `theorem_2_72_ordered`. For `finite_desingularization` with compact singular locus, use `finite_ordered_of_compact_singular`. The return types differ, so extract the relevant conclusion instead of trying to instantiate `DesingularizationInput`. The [direct proofs via integration on the regular locus](CHAPTER_III.md#integration-current) also avoid this input. The following names are useful starting points in the finder.
 
 | ANNS | Declaration |
 | --- | --- |

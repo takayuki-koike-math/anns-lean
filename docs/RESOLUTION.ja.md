@@ -2,6 +2,42 @@
 
 [English](RESOLUTION.md) · [第III章](CHAPTER_III.ja.md) · [仮定一覧](ASSUMPTIONS.ja.md) · [ANNS v1.2 本文442頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
+**任意の被約複素空間**に [`theorem_2_72_ordered`](../ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) を使えます。仮定は `IsComplexSpace R` と `Reduced R` の二つです。複素多様体からの固有改変 $π:T\to R$ が得られ、正則部分上では同型になります。特異集合の逆像に被約構造を入れると、空集合も許して単純正規交差の超曲面になります。大域的な埋め込みを指定する必要はありません。
+
+## 空間全体に共通する一つの解消
+
+```lean
+import ANNS.ChapterIII.SyncOrderedResolutionTheorem
+import ANNS.ChapterIII.SyncExactChanges
+import ANNS.ChapterIII.SyncChangedSingular
+
+open CategoryTheory ANNS.ChapterII ANNS.ChapterII.Ringed
+open ANNS.ChapterIII.ComplexGeometry ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Synchronization
+
+example {R : LocRingSpC} (h : IsComplexSpace R) (hr : Reduced R) :
+    ∃ (T : LocRingSpC) (π : T ⟶ R), Nonempty (ResolvedFamily π) :=
+  ResolvedFamily.exists_family h hr
+
+#check theorem_2_72_ordered
+#check finite_ordered_of_compact_singular
+#check OrderedBlowups.exact_changes
+#check ResolvedFamily.change_loci
+#print axioms theorem_2_72_ordered
+```
+
+各ブローアップの中心は特異集合の上にある滑らかな閉部分空間です。有理数を各段のラベルに使い、空間全体で一つの順序を定めます。任意の相対コンパクト開集合 $U$ について、**同じ射**を $U$ の全逆像に制限します。そこで非自明に作用する段は有限個で、大域的な各段の制限をもとの順に使った有限分解が得られます。これが原文442頁の局所有限性です。
+
+| 必要な結果 | 宣言 |
+| --- | --- |
+| 射と順序付きのブローアップをまとめて得る | [`ResolvedFamily.exists_family`](../ANNS/ChapterIII/SyncResolvedFamily.lean) |
+| 中心が $U$ の逆像と交わる段をすべて順に並べる | `theorem_2_72_ordered` |
+| $U$ 上で非同型になる段だけを残して分解する | [`OrderedBlowups.exact_changes`](../ANNS/ChapterIII/SyncExactChanges.lean) |
+| 各段が非同型になる場所は閉集合の局所有限族をなし、その和集合が特異集合に一致する | [`ResolvedFamily.change_loci`](../ANNS/ChapterIII/SyncChangedSingular.lean) |
+| 特異集合がコンパクトな場合に射全体の有限分解を得る | `finite_ordered_of_compact_singular` |
+
+例えば Cartier 因子のブローアップは中心が空でなくても同型になり得ます。したがって、中心が現れる段の数と非同型の段の数は区別します。
+
 **v0.73.0 以前の利用者へ**　証明の引数に `Resolution.DesingularizationInput` が入っていないか確認してください。この命題の否定は v0.74.0 で証明済みです。この引数を取る補題は含意としては正しくても、前提を満たせないため、そこから目的の結論を得ることはできません。定理の引数は `#print axioms` に出ないので、`#check` で型を確認してください。
 
 ## 特異集合の各連結成分がコンパクトな場合
@@ -31,7 +67,7 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 [旧入力への反例の曲面](NATURAL_TOWER_COUNTEREXAMPLE.ja.md)の特異集合は連結かつ非コンパクトです。[`strict_difference`](../ANNS/ChapterIII/LocalBlowDifference.lean) は、自然数順の一つの塔では非特異化できないこの曲面にも、局所的に有限列に分解できる非特異空間からの固有改変を与えます。[`two_not_one` と `essential_limit`](../ANNS/ChapterIII/LocalBlowLimit.lean) は、第一の塔の極限から第二の塔を始めれば非特異化できることを示します。この例では第一の塔を有限列に置き換えることはできません。
 
-さらに $S$ に含まれる解析的部分集合 $W$ の各連結成分がコンパクトで、$S$ のうち $W$ の外の各点で正規交差表示があり、局所次元が $n$ 以下とします。[`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) により、$n+1$ 個の塔で非特異化できます。[複数の塔の用例](../Examples/LocalResolutionSeries.lean)では正則部分上の同型と局所有限性も扱います。複数の塔による結果では全逆像の単純正規交差性は主張していません。一般の被約複素空間に対する III.2.72 は引き続き部分形式化です。
+さらに $S$ に含まれる解析的部分集合 $W$ の各連結成分がコンパクトで、$S$ のうち $W$ の外の各点で正規交差表示があり、局所次元が $n$ 以下とします。[`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) により、$n+1$ 個の塔で非特異化できます。[複数の塔の用例](../Examples/LocalResolutionSeries.lean)では正則部分上の同型と局所有限性も扱います。複数の塔による結果では全逆像の単純正規交差性は主張していません。
 
 ## 任意のコンパクト集合の近傍での有限解消
 
@@ -68,7 +104,7 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 このとき各射を制限にもつ一つの大域的な固有改変が得られ、始域は非特異で、特異集合の全逆像は単純正規交差になります。[`LogModification.formula`](../ANNS/ChapterIII/LocalBlowLog.lean) は式 (168) の有効 Cartier 因子の一意存在を与えます。条件3を有限段への分解と始域の非特異性に緩めると、[`Compatible.finite_smoothing`](../Examples/LocalResolutionFactors.lean) によって非特異化が得られます。[単純正規交差まで得る場合の用例](../Examples/LocalResolutionSNC.lean)もあります。
 
-**残る問題**　コンパクト集合ごとに独立に解消を選ぶだけでは、条件2の両立性は保証されません。一つの $K$ についての段数の一様性からも、$K$ を変えたときの両立性は従いません。このような族を一般に構成する部分は本ライブラリでは未収録です。ここまでの結果は反例のある旧入力 `DesingularizationInput` を使いません。
+**一般の定理との関係**　コンパクト集合ごとに独立に解消を選ぶだけでは、条件2の両立性は保証されません。一つの $K$ についての段数の一様性からも、$K$ を変えたときの両立性は従いません。`theorem_2_72_ordered` は、共通の順序と両立する制限を構成するので、利用者が局所的な射の族を指定する必要はありません。
 
 ## 特異集合がコンパクトな場合
 
@@ -111,11 +147,11 @@ $$
 z=0, \qquad z=y^2-x\varphi(x)^2
 $$
 
-の和に被約構造を入れた空間です。各非負整数 $n$ で位数が $n$ となる整関数 $\varphi$ を選ぶと、接触次数が増大します。[`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) は、この空間には旧入力の形の塔で非特異な空間から来るものが存在しないことを示します。この曲面を[二つの塔で非特異化する構成](LOCAL_RESOLUTION_SERIES.ja.md)も収録しています。この反例だけで原文の III.2.72 の一般形の成否は判断できません。
+の和に被約構造を入れた空間です。各非負整数 $n$ で位数が $n$ となる整関数 $\varphi$ を選ぶと、接触次数が増大します。[`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) は、この空間には旧入力の形の塔で非特異な空間から来るものが存在しないことを示します。この曲面を[二つの塔で非特異化する構成](LOCAL_RESOLUTION_SERIES.ja.md)も収録しています。`theorem_2_72_ordered` は全段を自然数順に並べる必要がないので、この曲面にも適用できます。
 
 ## 以前の利用箇所の移行
 
-III.2.72 で `remark_2_72` や `finite_desingularization` を旧入力とともに使っていた場合には、対象空間に即した上の定理を選んでください。次の7項目では、[正則部分の積分からの直接証明](CHAPTER_III.ja.md#integration-current)などにより旧入力なしで利用できます。検索用 HTML では次の宣言名で探せます。
+`remark_2_72` の代わりに `theorem_2_72_ordered` を使ってください。特異集合がコンパクトなときの `finite_desingularization` からは `finite_ordered_of_compact_singular` に移行できます。結論の型が異なるので、新しい定理から必要な性質を取り出します。旧入力 `DesingularizationInput` の証明は得られません。次の7項目では、[正則部分の積分からの直接証明](CHAPTER_III.ja.md#integration-current)などにより旧入力なしで利用できます。検索用 HTML では次の宣言名で探せます。
 
 | ANNS | 宣言名 |
 | --- | --- |

@@ -13,7 +13,7 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 ## 原文と形式化の範囲
 
-ANNS v1.2 p.442 の注意 III.2.72 は、一般の被約複素空間に対して、正則部分の上で同型となる非特異空間からの固有改変を述べます。各相対コンパクト開集合の上で非自明な段が有限個となる局所有限な構成を求めています。全空間で全段を一つの自然数列に並べる条件は原文には明記されていません。
+ANNS v1.2 p.442 の注意 III.2.72 は、一般の被約複素空間に対して、正則部分の上で同型となる非特異空間からの固有改変を述べます。各相対コンパクト開集合の上で非自明な段が有限個となる局所有限な構成を求めています。全空間で全段を一つの自然数列に並べる条件は原文には明記されていません。 この局所有限性を満たす[順序付きの解消](RESOLUTION.ja.md)は任意の被約複素空間で得られます。
 
 旧入力 `Resolution.DesingularizationInput` は、すべての被約複素空間に対して全空間で自然数順の `Tower` を要求します。[反例](../ANNS/ChapterIII/NaturalCounterexample.lean)はこの入力の否定を証明します。同じ曲面でも、[第一の塔の極限から第二の塔を始める](LOCAL_RESOLUTION_SERIES.ja.md)と、非特異空間からの局所有限な固有改変が得られます。[特異集合コンパクトの場合](SAMUEL_COMPACT_RESOLUTION.ja.md)は有限解消が証明されています。
 
@@ -23,10 +23,11 @@ ANNS v1.2 p.442 の注意 III.2.72 は、一般の被約複素空間に対して
 
 ## 利用する定理の選び方
 
-`DesingularizationInput` を前提とする古い含意は、前提を与えることができません。実際の解消や積分を得る用途には下表の入口が使えます。式 (203) では滑らかな向き付き三角形分割に関する条件が別にあります。各定理の他の仮定は定理型を参照してください。
+`DesingularizationInput` を前提とする古い含意は、前提を与えることができません。実際の解消や積分を得る用途には下表の入口が使えます。式 (203) の分割条件には、純次元のコンパクト Hausdorff 複素多様体について [`IntersectionCup.triangulable_of_pure`](INTEGRAL_INTERSECTION_NUMBERS.ja.md) を使えます。各定理の他の仮定は定理型を参照してください。
 
 | 番号 | `ANNS.ChapterIII.` に続く定理名 |
 |---|---|
+| III.2.72 | `ComplexGeometry.AnalyticGeometry.Resolution.Marked.Synchronization.theorem_2_72_ordered` |
 | III.2.72 | `ComplexGeometry.AnalyticGeometry.Resolution.Marked.Samuel.compact_singular_resolution` |
 | III.2.72 | `ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.counterexample` |
 | III.2.96 | `ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_direct` |

@@ -220,4 +220,38 @@ public import ANNS.ChapterIII.LocalResolutionSNC
 public import ANNS.ChapterIII.LocalResolutionDifference
 public import ANNS.ChapterIII.LocalResolutionSeries
 
-/-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/
+public import ANNS.ChapterIII.CircleErgodic
+public import ANNS.ChapterIII.ClosedPolynomialSpaces
+public import ANNS.ChapterIII.CupCoveringCycle
+public import ANNS.ChapterIII.CupFundamentalUniqueness
+public import ANNS.ChapterIII.CupSubdivisionWitness
+public import ANNS.ChapterIII.CupWeightedComparison
+public import ANNS.ChapterIII.LocalBlowCenterSequence
+public import ANNS.ChapterIII.LocalResolutionLimit
+public import ANNS.ChapterIII.LocalSamuelQuotient
+public import ANNS.ChapterIII.MobiusInvolution
+public import ANNS.ChapterIII.PerezFilledImage
+public import ANNS.ChapterIII.PerezRadialMeasure
+public import ANNS.ChapterIII.RealZeroFiniteMaps
+public import ANNS.ChapterIII.SiegelInterior
+public import ANNSUedaBridge.SchroederComparison
+public import ANNS.ChapterIII.CircleInvariantCurve
+public import ANNS.ChapterIII.LocalSyncDimension
+public import ANNS.ChapterIII.PerezApproximation
+public import ANNS.ChapterIII.PerezBoundaryDynamics
+public import ANNS.ChapterIII.SyncFullResolution
+public import ANNS.ChapterIII.CupTriangulatedComparison
+public import ANNS.ChapterIII.LocallyFiniteResolution
+public import ANNS.ChapterIII.PerezLaurentUpper
+public import ANNS.ChapterIII.PerezRotationLimits
+public import ANNS.ChapterIII.SyncAnalyticBad
+public import ANNS.ChapterIII.SyncCompactChanges
+public import ANNS.ChapterIII.SyncResolvedComponents
+public import ANNS.ChapterIII.WeierstrassGerm
+public import ANNS.ChapterIII.WeierstrassGraphGlue
+public import ANNS.ChapterIII.WeierstrassMixedPieces
+public import ANNS.ChapterIII.WeierstrassMixedSystem
+public import ANNSUedaBridge.HermanIdentification
+public import ANNSUedaBridge.WeldingFlatReduction
+
+/-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/
