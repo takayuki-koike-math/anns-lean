@@ -225,14 +225,14 @@ open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
 
 ## §3 の抜粋　正則写像の局所力学系
 
-30項目のうち、25件は Lean 検証済み、3件は定義です。残る2件はともに Remark です。[III.3.6](#circle-conjugacy) は実解析的な場合を収録し、滑らかな場合は未収録です。[III.3.25](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=598) は原典参照のみです。
+全30項目のうち、25件は Lean 検証済み、3件は定義、1件は部分形式化、1件は原典参照です。
 
 | 番号 | 形式化の範囲 |
 |---|---|
 | [III.3.1](../ANNS/ChapterIII/CircleConvergents.lean)–[2](../ANNS/ChapterIII/CircleRotationHomeomorph.lean) | 連分数と最良近似、円周同相写像の持ち上げ、回転数を扱います。 |
 | [III.3.3](../ANNS/ChapterIII/CircleDenjoy.lean)–[4](../ANNS/ChapterIII/CircleErgodic.lean) | 回転数が無理数で向きを保つ C² 級円周微分同相写像について、Denjoy の共役、収束分数の分母に沿った一様回帰、Lebesgue 測度類に関するエルゴード性が得られます。 |
 | [III.3.5](#circle-conjugacy) | 向きを保つ実解析的な円周微分同相写像の回転数が実二次無理数なら、回転に実解析的に共役です。 |
-| [III.3.6](#circle-conjugacy)（部分） | 回転数が Diophantine 条件を満たす場合にも実解析的な共役が得られ、共役から (248) の不変曲線が得られます。滑らかな場合の共役の存在は未収録です。 |
+| [III.3.6](#circle-conjugacy)（部分） | 回転数が Diophantine 条件を満たす場合にも実解析的な共役が得られ、共役から (248) の不変曲線が得られます。 |
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | 固定点の分類と超吸引固定点の Böttcher 座標を扱います。許される微分係数を一つ指定するごとに座標の芽が一意に決まります。 |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | $h(w)=\sin w$ により $3w-4w^3$ と3倍写像は原点の近くで共役です。関数等式は複素平面全体で成り立ちます。 |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26)・[(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | 乗数が零でなく単位円周上にない場合の Kœnigs の線形化と、Diophantine 条件を満たす回転の場合の Siegel の線形化です。(ii) には [II.1.1 の優収束定理](../Examples/Siegel.lean)を使います。 |
@@ -345,7 +345,7 @@ open ANNS.ChapterIII.Dynamics
 #check remark_3_11_smooth_rotation
 ```
 
-**一つの回転数で局所と大域の違いを見る例**　[`remark_3_11_smooth_rotation`](../ANNSUedaBridge/WeldingLiftConclusion.lean) は Brjuno 条件を満たし Herman 条件を満たさない $\theta$ を与えます。任意の正の半幅で局所線形化が成り立つ一方、同じ回転数で、$R_\theta$ と滑らかに共役でも解析的には共役でない実解析的な円周微分同相写像が存在します。共役写像の逆も滑らかです。[この用例](../Examples/WeldingRotationClass.lean)と[絶対連続な共役をもたない別の例](../ANNSUedaBridge/SingularObstruction.lean)があります。[III.3.6](#circle-conjugacy) の滑らかな場合の一般定理は未収録です。
+**一つの回転数で局所と大域の違いを見る例**　[`remark_3_11_smooth_rotation`](../ANNSUedaBridge/WeldingLiftConclusion.lean) は Brjuno 条件を満たし Herman 条件を満たさない $\theta$ を与えます。任意の正の半幅で局所線形化が成り立つ一方、同じ回転数で、$R_\theta$ と滑らかに共役でも解析的には共役でない実解析的な円周微分同相写像が存在します。共役写像の逆も滑らかです。[この用例](../Examples/WeldingRotationClass.lean)と[絶対連続な共役をもたない別の例](../ANNSUedaBridge/SingularObstruction.lean)があります。
 
 証明の途中で使える結果として、連分数の尾部に移る [`global_tail_iff`](../Examples/HermanTrace.lean)、[周期軌道による議論](../Examples/HermanCycle.lean)、[`ChartStep.inverse`](../Examples/HermanLeg.lean)があります。
 

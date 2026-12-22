@@ -17,3 +17,6 @@ public import ANNSUedaBridge.AdicStalkPoint
 public import ANNSUedaBridge.UedaReducedDivisor
 public import ANNSUedaBridge.UedaUnitaryCriterion
 public import ANNSUedaBridge.FiniteJetPlaneExample
+public import ANNSUedaBridge.FormalSpaceCofinal
+public import ANNS.ChapterIII.FlatLinePrimitive
+public import ANNS.ChapterIII.JetPrimitive

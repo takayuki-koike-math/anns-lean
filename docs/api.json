@@ -477589,6 +477589,846 @@
     "line": 58
   },
   {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.formalSpaces",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.FCS",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.forgetful",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.definition_2_11",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.embed",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.fullyFaithful",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.preserve",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.thicken",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.transition",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.immersion",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCategory",
+    "file": "ANNSUedaBridge/FormalSpaceCategory.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_onto",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceClosedJets",
+    "file": "ANNSUedaBridge/FormalSpaceClosedJets.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_closed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceClosedJets",
+    "file": "ANNSUedaBridge/FormalSpaceClosedJets.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_ker",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceClosedJets",
+    "file": "ANNSUedaBridge/FormalSpaceClosedJets.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_compatible",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCocone",
+    "file": "ANNSUedaBridge/FormalSpaceCocone.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.cocone",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCocone",
+    "file": "ANNSUedaBridge/FormalSpaceCocone.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_inducing",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCocone",
+    "file": "ANNSUedaBridge/FormalSpaceCocone.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_cover",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCocone",
+    "file": "ANNSUedaBridge/FormalSpaceCocone.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_of_radical",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCofinal",
+    "file": "ANNSUedaBridge/FormalSpaceCofinal.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_eq_ker",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCofinal",
+    "file": "ANNSUedaBridge/FormalSpaceCofinal.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_near",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCofinal",
+    "file": "ANNSUedaBridge/FormalSpaceCofinal.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.same_projection",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCompatible",
+    "file": "ANNSUedaBridge/FormalSpaceCompatible.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.fullCenter",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceCriterion",
+    "file": "ANNSUedaBridge/FormalSpaceCriterion.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.isIso_criterion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceCriterion",
+    "file": "ANNSUedaBridge/FormalSpaceCriterion.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.ideal",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.sections",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.radical",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.support",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.stage",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.support_stage",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.reduced",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.IsFormal",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.criterion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.coherent",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.example_2_9",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceDefinition",
+    "file": "ANNSUedaBridge/FormalSpaceDefinition.lean",
+    "line": 75
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.pull_heq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceEquality",
+    "file": "ANNSUedaBridge/FormalSpaceEquality.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.maps_equal",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceEquality",
+    "file": "ANNSUedaBridge/FormalSpaceEquality.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.finite_germ",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteGerm",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteGerm.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.project_germ",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.project_stalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.project_local",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectLRS",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_stalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteMap",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteMap.lean",
+    "line": 70
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_over",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteOver",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteOver.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.lower_reduction",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFiniteOver",
+    "file": "ANNSUedaBridge/FormalSpaceFiniteOver.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.entry_surjective",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFull",
+    "file": "ANNSUedaBridge/FormalSpaceFull.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.nilpotent_near",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFull",
+    "file": "ANNSUedaBridge/FormalSpaceFull.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.full_iso",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceFull",
+    "file": "ANNSUedaBridge/FormalSpaceFull.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.space",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.direct",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.ambientHom",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.ambient",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.ambient_stalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.map",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.stalkMap",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.scalar",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceInclusion",
+    "file": "ANNSUedaBridge/FormalSpaceInclusion.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.vanishingIdeal",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceIntrinsic",
+    "file": "ANNSUedaBridge/FormalSpaceIntrinsic.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.entry_vanishing",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceIntrinsic",
+    "file": "ANNSUedaBridge/FormalSpaceIntrinsic.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.image_intrinsic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceIntrinsicImage",
+    "file": "ANNSUedaBridge/FormalSpaceIntrinsicImage.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.map_eq_bot_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceIntrinsicImage",
+    "file": "ANNSUedaBridge/FormalSpaceIntrinsicImage.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_power",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceIntrinsicImage",
+    "file": "ANNSUedaBridge/FormalSpaceIntrinsicImage.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.unit_sections",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceInverse",
+    "file": "ANNSUedaBridge/FormalSpaceInverse.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.unit_truncation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceInverse",
+    "file": "ANNSUedaBridge/FormalSpaceInverse.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inverse_truncations",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceInverse",
+    "file": "ANNSUedaBridge/FormalSpaceInverse.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.pulls_power",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.pulls_id",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.pulls_comp",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap_over",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap_id",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap_comp",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap_natural",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJetMap",
+    "file": "ANNSUedaBridge/FormalSpaceJetMap.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proper",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.separated",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.entry_injective",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.jet_nontrivial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.jet_local",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.take_local",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.unit_up",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceJets",
+    "file": "ANNSUedaBridge/FormalSpaceJets.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.comparison",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.comparison_criterion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.naturalComparison",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.comparison_projection",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.comparison_iso_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.sheaf_criterion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLimit",
+    "file": "ANNSUedaBridge/FormalSpaceLimit.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Stalk",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduction",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduction_formula",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduction_entry",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduction_onto",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.local_reduction",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.local_stalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.entry_local",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceLocalRing",
+    "file": "ANNSUedaBridge/FormalSpaceLocalRing.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.nil_level",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceNilpotent",
+    "file": "ANNSUedaBridge/FormalSpaceNilpotent.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.detects_germs",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceNilpotent",
+    "file": "ANNSUedaBridge/FormalSpaceNilpotent.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.center",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.centerPre",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.cut",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.project",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.project_analytic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduceMorphism",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.reduceMap",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceProjection",
+    "file": "ANNSUedaBridge/FormalSpaceProjection.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_projection",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceRadical",
+    "file": "ANNSUedaBridge/FormalSpaceRadical.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_radical",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceRadical",
+    "file": "ANNSUedaBridge/FormalSpaceRadical.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.at_intrinsic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceRadical",
+    "file": "ANNSUedaBridge/FormalSpaceRadical.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.residue_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.residue_analytic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.residue_surj",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.object",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusionMap",
+    "kind": "def",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_base",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_stalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 70
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceResidue",
+    "file": "ANNSUedaBridge/FormalSpaceResidue.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.square",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceStalkSquare",
+    "file": "ANNSUedaBridge/FormalSpaceStalkSquare.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.vanish_homeo",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceStalkSquare",
+    "file": "ANNSUedaBridge/FormalSpaceStalkSquare.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.intrinsic_ker",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceStalkSquare",
+    "file": "ANNSUedaBridge/FormalSpaceStalkSquare.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.isUnit_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceUnits",
+    "file": "ANNSUedaBridge/FormalSpaceUnits.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.atStalk_unit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceUnits",
+    "file": "ANNSUedaBridge/FormalSpaceUnits.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.local_atStalk",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceUnits",
+    "file": "ANNSUedaBridge/FormalSpaceUnits.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.vanish_range",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.FormalSpaceValues",
+    "file": "ANNSUedaBridge/FormalSpaceValues.lean",
+    "line": 33
+  },
+  {
     "name": "ANNS.ChapterIV.JetTopology.FormalPrinciple.off_support",
     "kind": "theorem",
     "module": "ANNSUedaBridge.FormalSupport",

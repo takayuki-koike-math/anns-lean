@@ -7644,5 +7644,59 @@
   ],
   "III.3.27": [
     "ANNS.ChapterIII.Dynamics.Perez.proposition_3_27"
+  ],
+  "IV.2.7": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.IsFormal",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.sheaf_criterion",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.criterion",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.ideal",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.sections",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.radical",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.naturalComparison"
+  ],
+  "IV.2.8": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.stage",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.reduced",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.support_stage"
+  ],
+  "IV.2.9": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.example_2_9",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.nilpotent_near",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.full_iso",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.coherent"
+  ],
+  "IV.2.11": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.definition_2_11",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.FCS",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.embed",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.fullyFaithful",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.thicken",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.transition",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.immersion",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap"
+  ],
+  "IV.2.18": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusionMap",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.object",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_stalk",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_closed",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_compatible",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_over",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_radical",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_near",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_eq_ker"
+  ],
+  "V.4.7": [
+    "ANNS.ChapterIII.FlatPrimitive.lemma_4_7",
+    "ANNS.ChapterIII.FlatPrimitive.Primitive",
+    "ANNS.ChapterIII.FlatPrimitive.Primitive.smooth",
+    "ANNS.ChapterIII.FlatPrimitive.Primitive.split_near"
+  ],
+  "V.4.8": [
+    "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8",
+    "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8_prescribed",
+    "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8_estimate",
+    "ANNS.ChapterIII.NormalJet.Patches.Conclusion"
   ]
 }

@@ -4,7 +4,7 @@
 
 ## Reproduce the checks
 
-Use the `v0.85.0` tag (Lake package `0.85.0`) and record the commit ID. The `main` branch can move.
+Use the `v0.86.0` tag (Lake package `0.86.0`) and record the commit ID. The `main` branch can move.
 
 Install Git, Elan and Python 3.11 or newer. From the repository root, run the following commands.
 
@@ -27,26 +27,26 @@ The [toolchain](../lean-toolchain) and [dependency revisions](../lake-manifest.j
 
 ## What the catalog covers
 
-The library lists 701 ANNS entries with Lean declarations, including 588 marked Lean-checked, 22 partial entries and 91 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 176 references to the notes alone.
+The library lists 708 ANNS entries with Lean declarations, including 591 marked Lean-checked, 23 partial entries and 94 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 169 references to the notes alone.
 
 [Chapter III §2](CHAPTER_III.md) has 168 Lean-checked results, 39 definitions or notation and two references to the notes. Its included main results require no external theorem from the [registry](external-inputs.json). [III.2.72](RESOLUTION.md) uses an ordered, locally finite resolution. A counterexample rules out a single sequence indexed by the natural numbers in full generality.
 
-[Chapter III §3](CHAPTER_III.md#local-dynamics) has 25 Lean-checked results, three definitions, one partial entry and one reference to the notes alone. The two outstanding items are remarks. III.3.6 covers the real analytic case with the smooth case outstanding, and III.3.25 links only to the notes.
+[Chapter III §3](CHAPTER_III.md#local-dynamics) has 25 Lean-checked results, three definitions, one partial entry and one reference to the notes alone.
 
-Items labelled *Question*, *Problem* or *Conjecture* are references to the notes only. They are excluded from the Lean counts. The project claims no research priority on them and does not seek to restrict independent research or publication.
+All 12 items labelled *Question*, *Problem* or *Conjecture* are references to the notes only. They are excluded from the Lean counts. The project claims no research priority on them and does not seek to restrict independent research or publication.
 
-## Release check for v0.85.0
+## Release check for v0.86.0
 
-We started from [v0.84.0](https://github.com/takayuki-koike-math/anns-lean/commit/75a341bfa2f583ed55e10b301a73277cf9b9b8fc) and reused compiled dependencies with matching sources. We compiled the new proof modules, replayed them in the Lean kernel and built both `ANNS.ChapterIII` and `ANNS`. The [verification report](../Verification/v0.85.0.json) also records the checks of the examples and generated catalogs.
+We started from [v0.85.0](https://github.com/takayuki-koike-math/anns-lean/commit/99a9f30b731952b0de0af02a4192d194ebcec195) and reused compiled dependencies with matching sources. We compiled the new modules, replayed them in the Lean kernel and built both `ANNS.Ueda` and `ANNS`. The [verification report](../Verification/v0.86.0.json) also records the checks of the examples and generated catalogs.
 
-| New proof modules | New declarations | Example files | Examples |
+| New modules | New declarations | New example files | New examples |
 | ---: | ---: | ---: | ---: |
-| 33 | 101 | 1 | 3 |
+| 27 | 120 | 2 | 13 |
 
-[Release85BatchAudit](../Verification/Release85BatchAudit.lean) traced 120 declarations through 79,657 reachable constants. It found only the three permitted axioms and no dependence on the three excluded inputs. Kernel replay checked 120 logical constants.
+[Release86BatchAudit](../Verification/Release86BatchAudit.lean) traced 180 declarations through 69,508 reachable constants. It found only the three permitted axioms and no dependence on the three excluded inputs. Kernel replay checked 180 logical constants.
 
-[ClosureAudit](../Verification/ClosureAudit.lean) also follows inductive constructors. Its 14 differences from Lean’s standard axiom collector are the same as in [v0.84.0](../Verification/v0.84.0.json). Both methods find only the allowed axioms. The verification script checks the names and both lists in each case.
+[ClosureAudit](../Verification/ClosureAudit.lean) also follows inductive constructors. Its 14 differences from Lean’s standard axiom collector are the same as in [v0.85.0](../Verification/v0.85.0.json). Both methods find only the allowed axioms. The verification script checks the names and both lists in each case.
 
-[III.3.27 and III.3.30](CHAPTER_III.md#siegel-compacta) apply to each compactum obtained in the proof of III.3.18 for an irrational rotation angle. The proof uses the approximations recorded by `DiscLimit` to derive [equation (266)](../ANNSUedaBridge/PerezComparison266.lean).
+The [formal space examples](../Examples/FormalSpaces.lean) use the intrinsic thickenings and the embedding of complex spaces into formal complex spaces. For [IV.2.18](FORMAL_SPACES.md#completion) they check injectivity on stalks, the closed embeddings of finite thickenings and comparisons of ideals. The entry remains partial.
 
-The [examples](../Examples/PerezBoundaryDynamics.lean) check each theorem separately, then obtain the two conclusions for the same compactum starting with an admissible domain and a multiplier with irrational rotation angle. III.3.30 works for every exterior conformal map and every representative of its almost everywhere boundary values.
+The [two examples for V.4.7–8](../Examples/UedaPrimitives.lean) use existing Chapter III declarations, now indexed under their [Chapter V numbers](FORMAL_SPACES.md#primitives). They extract smoothness, the Čech equation and the error estimate for a normal jet with prescribed constant term.

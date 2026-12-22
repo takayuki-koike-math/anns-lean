@@ -677,45 +677,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.2.7",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 628,
-      "page": 610,
-      "title": "[Bi, §1, p. 256]",
-      "en": "Formal complex spaces",
-      "ja": "形式複素空間",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.8",
-      "chapter": "IV",
-      "kind": "Notation",
-      "pdf": 628,
-      "page": 610,
-      "title": "",
-      "en": "Finite truncations of formal spaces and modules",
-      "ja": "形式空間と加群の有限次打ち切り",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.9",
-      "chapter": "IV",
-      "kind": "Example",
-      "pdf": 628,
-      "page": 610,
-      "title": "",
-      "en": "Complex spaces as formal complex spaces",
-      "ja": "形式複素空間としての複素空間",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.2.10",
       "chapter": "IV",
       "kind": "Example",
@@ -724,19 +685,6 @@
       "title": "",
       "en": "A formal power series ring over one point",
       "ja": "一点上の形式冪級数環",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.11",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 629,
-      "page": 611,
-      "title": "",
-      "en": "Morphisms of formal complex spaces",
-      "ja": "形式複素空間の射",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -815,19 +763,6 @@
       "title": "",
       "en": "Closed formal subspaces defined by coherent ideals",
       "ja": "連接イデアルで定まる閉形式部分空間",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.18",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 632,
-      "page": 614,
-      "title": "",
-      "en": "Formal completion along a coherent ideal",
-      "ja": "連接イデアルに沿った形式完備化",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -1907,32 +1842,6 @@
       "title": "",
       "en": "Logarithmic divergence on the punctured disc",
       "ja": "穴あき円板での対数的発散",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "V.4.7",
-      "chapter": "V",
-      "kind": "Lemma",
-      "pdf": 746,
-      "page": 728,
-      "title": "",
-      "en": "Pluriharmonic primitives for flat line bundles",
-      "ja": "平坦直線束のコサイクルの多重調和な原始コチェイン",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "V.4.8",
-      "chapter": "V",
-      "kind": "Lemma",
-      "pdf": 747,
-      "page": 729,
-      "title": "",
-      "en": "Pluriharmonic coefficients of approximate primitives along a hypersurface",
-      "ja": "超曲面に沿った近似原始コチェインの多重調和係数",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -5376,17 +5285,65 @@
     "IV.2.7": [
       "Bingener",
       "ビンゲナー",
-      "形式的複素空間"
+      "形式的複素空間",
+      "形式複素空間",
+      "形式空間",
+      "形式複素空間の定義",
+      "形式的複素空間の定義",
+      "形式空間の定義",
+      "formal complex space",
+      "formal complex spaces",
+      "formal space",
+      "formal spaces",
+      "definition of a formal complex space",
+      "IsFormal",
+      "形式複素空間の完備性",
+      "構造層の完備性",
+      "層の逆極限による判定",
+      "sheaf criterion",
+      "completeness of the structure sheaf",
+      "内在的消滅イデアル",
+      "各点で消えるイデアル",
+      "intrinsic vanishing ideal"
     ],
     "IV.2.8": [
       "jets",
-      "ジェット"
+      "ジェット",
+      "内在的厚化",
+      "内在的な厚化",
+      "内在的肥厚",
+      "内在的な肥厚",
+      "形式空間の厚化",
+      "形式複素空間の厚化",
+      "形式複素空間の肥厚",
+      "形式空間の有限次打ち切り",
+      "形式空間の有限次近傍",
+      "intrinsic thickening",
+      "intrinsic thickenings",
+      "thickening of a formal space",
+      "finite truncations of formal spaces",
+      "第0次の厚化",
+      "第 0 次の厚化",
+      "0次の厚化",
+      "第零厚化",
+      "zeroth thickening"
     ],
     "IV.2.9": [
       "Rückert",
       "Ruckert",
       "零点定理",
-      "冪零根基"
+      "冪零根基",
+      "複素空間は形式複素空間",
+      "複素空間は形式複素空間である",
+      "形式複素空間としての複素空間",
+      "every complex space is formal",
+      "every complex space is a formal complex space",
+      "complex spaces as formal complex spaces",
+      "冪零根基の局所冪零性",
+      "局所冪零性",
+      "局所冪零",
+      "locally nilpotent nilradical",
+      "local nilpotence"
     ],
     "IV.2.10": [
       "formal space",
@@ -5394,7 +5351,22 @@
     ],
     "IV.2.11": [
       "locally ringed spaces",
-      "局所環付き空間"
+      "局所環付き空間",
+      "形式複素空間の射",
+      "形式的複素空間の射",
+      "形式空間の射",
+      "形式複素空間の圏",
+      "形式空間の圏",
+      "FCS",
+      "morphisms of formal complex spaces",
+      "morphisms of formal spaces",
+      "category of formal complex spaces",
+      "複素空間の圏の充満忠実な埋め込み",
+      "fully faithful embedding of complex spaces",
+      "厚化関手",
+      "肥厚関手",
+      "厚化の関手性",
+      "thickening functor"
     ],
     "IV.2.12": [
       "Stein compactum",
@@ -5429,7 +5401,30 @@
     ],
     "IV.2.18": [
       "formal neighborhood",
-      "形式近傍"
+      "形式近傍",
+      "連接イデアルに沿う完備化",
+      "連接イデアルに沿った形式完備化",
+      "連接イデアルによる形式完備化",
+      "形式完備化",
+      "形式的完備化",
+      "形式完備化の茎",
+      "完備化の茎への単射",
+      "茎での単射性",
+      "完備化層の茎への単射",
+      "formal completion",
+      "formal completion along a coherent ideal",
+      "completion along a coherent ideal",
+      "formal neighbourhood",
+      "injectivity on stalks",
+      "injective map on stalks",
+      "完備化の自然射",
+      "完備化からの自然射",
+      "completion morphism",
+      "canonical morphism from the completion",
+      "完備化への閉埋め込み",
+      "closed embeddings into the completion",
+      "射影核の根基",
+      "radical of the reduction kernel"
     ],
     "IV.2.19": [
       "tensor product",
@@ -7006,7 +7001,25 @@
       "Cech",
       "チェック",
       "Kähler",
-      "ケーラー"
+      "ケーラー",
+      "多重調和",
+      "多重調和な原始コチェイン",
+      "多重調和原始コチェイン",
+      "多重調和な原始関数",
+      "多重調和な0コチェイン",
+      "多重調和な 0 コチェイン",
+      "平坦直線束のコサイクル",
+      "平坦直線束の多重調和な原始コチェイン",
+      "多重調和な原始コチェインの存在",
+      "ユニタリ平坦直線束のコサイクル",
+      "pluriharmonic",
+      "pluriharmonic primitive",
+      "pluriharmonic primitives",
+      "pluriharmonic cochain",
+      "pluriharmonic 0-cochain",
+      "pluriharmonic primitives for flat line bundles",
+      "unitary flat cocycle",
+      "lemma_4_7"
     ],
     "V.4.8": [
       "Ueda theory",
@@ -7015,7 +7028,38 @@
       "normal order",
       "法方向の位数",
       "定義関数系",
-      "ユニタリ平坦"
+      "ユニタリ平坦",
+      "近似原始コチェイン",
+      "近似原始コチェインの多重調和係数",
+      "多重調和係数",
+      "多重調和な係数",
+      "超曲面に沿った近似原始コチェイン",
+      "超曲面に沿う近似原始コチェイン",
+      "法方向のジェット",
+      "法方向ジェット",
+      "式 (366)",
+      "式(366)",
+      "式366",
+      "(366)",
+      "equation (366)",
+      "formula (366)",
+      "equation 366",
+      "formula 366",
+      "normal jet",
+      "normal jets",
+      "finite normal jet",
+      "pluriharmonic coefficients",
+      "approximate primitive",
+      "approximate primitives",
+      "approximate primitives along a hypersurface",
+      "lemma_4_8",
+      "定数項の指定",
+      "指定した原始コチェイン",
+      "prescribed primitive",
+      "prescribed pluriharmonic primitive",
+      "prescribed constant term",
+      "近似原始コチェインの誤差評価",
+      "error bound for approximate primitives"
     ],
     "V.4.9": [
       "Ueda theory",
@@ -162688,6 +162732,272 @@
       "queries": [
         "近似列つきの Siegel コンパクト集合",
         "Siegel compactum with its approximating disks"
+      ]
+    },
+    {
+      "id": "IV.2.7",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.IsFormal",
+      "import_module": "ANNSUedaBridge.FormalSpaceDefinition",
+      "queries": [
+        "形式複素空間",
+        "形式的複素空間",
+        "形式空間",
+        "形式複素空間の定義",
+        "形式的複素空間の定義",
+        "形式空間の定義",
+        "Bingener",
+        "ビンゲナー",
+        "formal complex space",
+        "formal complex spaces",
+        "formal space",
+        "formal spaces",
+        "definition of a formal complex space",
+        "IsFormal"
+      ]
+    },
+    {
+      "id": "IV.2.7",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.sheaf_criterion",
+      "import_module": "ANNSUedaBridge.FormalSpaceLimit",
+      "queries": [
+        "形式複素空間の完備性",
+        "構造層の完備性",
+        "層の逆極限による判定",
+        "sheaf criterion",
+        "completeness of the structure sheaf"
+      ]
+    },
+    {
+      "id": "IV.2.7",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.ideal",
+      "import_module": "ANNSUedaBridge.FormalSpaceDefinition",
+      "queries": [
+        "内在的消滅イデアル",
+        "各点で消えるイデアル",
+        "intrinsic vanishing ideal"
+      ]
+    },
+    {
+      "id": "IV.2.8",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.stage",
+      "import_module": "ANNSUedaBridge.FormalSpaceDefinition",
+      "queries": [
+        "内在的厚化",
+        "内在的な厚化",
+        "内在的肥厚",
+        "内在的な肥厚",
+        "形式空間の厚化",
+        "形式複素空間の厚化",
+        "形式複素空間の肥厚",
+        "形式空間の有限次打ち切り",
+        "形式空間の有限次近傍",
+        "intrinsic thickening",
+        "intrinsic thickenings",
+        "thickening of a formal space",
+        "finite truncations of formal spaces"
+      ]
+    },
+    {
+      "id": "IV.2.8",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.reduced",
+      "import_module": "ANNSUedaBridge.FormalSpaceDefinition",
+      "queries": [
+        "第0次の厚化",
+        "第 0 次の厚化",
+        "0次の厚化",
+        "第零厚化",
+        "zeroth thickening"
+      ]
+    },
+    {
+      "id": "IV.2.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.example_2_9",
+      "import_module": "ANNSUedaBridge.FormalSpaceDefinition",
+      "queries": [
+        "複素空間は形式複素空間",
+        "複素空間は形式複素空間である",
+        "形式複素空間としての複素空間",
+        "every complex space is formal",
+        "every complex space is a formal complex space",
+        "complex spaces as formal complex spaces"
+      ]
+    },
+    {
+      "id": "IV.2.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.nilpotent_near",
+      "import_module": "ANNSUedaBridge.FormalSpaceFull",
+      "queries": [
+        "冪零根基の局所冪零性",
+        "局所冪零性",
+        "局所冪零",
+        "locally nilpotent nilradical",
+        "local nilpotence"
+      ]
+    },
+    {
+      "id": "IV.2.11",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.definition_2_11",
+      "import_module": "ANNSUedaBridge.FormalSpaceCategory",
+      "queries": [
+        "形式複素空間の射",
+        "形式的複素空間の射",
+        "形式空間の射",
+        "形式複素空間の圏",
+        "形式空間の圏",
+        "FCS",
+        "morphisms of formal complex spaces",
+        "morphisms of formal spaces",
+        "category of formal complex spaces"
+      ]
+    },
+    {
+      "id": "IV.2.11",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.fullyFaithful",
+      "import_module": "ANNSUedaBridge.FormalSpaceCategory",
+      "queries": [
+        "複素空間の圏の充満忠実な埋め込み",
+        "fully faithful embedding of complex spaces"
+      ]
+    },
+    {
+      "id": "IV.2.11",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.thicken",
+      "import_module": "ANNSUedaBridge.FormalSpaceCategory",
+      "queries": [
+        "厚化関手",
+        "肥厚関手",
+        "厚化の関手性",
+        "thickening functor"
+      ]
+    },
+    {
+      "id": "IV.2.18",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective",
+      "import_module": "ANNSUedaBridge.FormalSpaceResidue",
+      "queries": [
+        "連接イデアルに沿う完備化",
+        "連接イデアルに沿った形式完備化",
+        "連接イデアルによる形式完備化",
+        "形式完備化",
+        "形式的完備化",
+        "形式近傍",
+        "形式完備化の茎",
+        "完備化の茎への単射",
+        "茎での単射性",
+        "完備化層の茎への単射",
+        "formal completion",
+        "formal completion along a coherent ideal",
+        "completion along a coherent ideal",
+        "formal neighbourhood",
+        "formal neighborhood",
+        "injectivity on stalks",
+        "injective map on stalks"
+      ]
+    },
+    {
+      "id": "IV.2.18",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusionMap",
+      "import_module": "ANNSUedaBridge.FormalSpaceResidue",
+      "queries": [
+        "完備化の自然射",
+        "完備化からの自然射",
+        "completion morphism",
+        "canonical morphism from the completion"
+      ]
+    },
+    {
+      "id": "IV.2.18",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.projectMap_closed",
+      "import_module": "ANNSUedaBridge.FormalSpaceClosedJets",
+      "queries": [
+        "完備化への閉埋め込み",
+        "closed embeddings into the completion"
+      ]
+    },
+    {
+      "id": "IV.2.18",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.intrinsic_radical",
+      "import_module": "ANNSUedaBridge.FormalSpaceRadical",
+      "queries": [
+        "射影核の根基",
+        "radical of the reduction kernel"
+      ]
+    },
+    {
+      "id": "V.4.7",
+      "declaration": "ANNS.ChapterIII.FlatPrimitive.lemma_4_7",
+      "import_module": "ANNS.ChapterIII.FlatLinePrimitive",
+      "queries": [
+        "多重調和",
+        "多重調和な原始コチェイン",
+        "多重調和原始コチェイン",
+        "多重調和な原始関数",
+        "多重調和な0コチェイン",
+        "多重調和な 0 コチェイン",
+        "平坦直線束のコサイクル",
+        "平坦直線束の多重調和な原始コチェイン",
+        "多重調和な原始コチェインの存在",
+        "ユニタリ平坦直線束のコサイクル",
+        "pluriharmonic",
+        "pluriharmonic primitive",
+        "pluriharmonic primitives",
+        "pluriharmonic cochain",
+        "pluriharmonic 0-cochain",
+        "pluriharmonic primitives for flat line bundles",
+        "unitary flat cocycle",
+        "lemma_4_7"
+      ]
+    },
+    {
+      "id": "V.4.8",
+      "declaration": "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8",
+      "import_module": "ANNS.ChapterIII.JetPrimitive",
+      "queries": [
+        "近似原始コチェイン",
+        "近似原始コチェインの多重調和係数",
+        "多重調和係数",
+        "多重調和な係数",
+        "超曲面に沿った近似原始コチェイン",
+        "超曲面に沿う近似原始コチェイン",
+        "法方向のジェット",
+        "法方向ジェット",
+        "式 (366)",
+        "式(366)",
+        "式366",
+        "(366)",
+        "equation (366)",
+        "formula (366)",
+        "equation 366",
+        "formula 366",
+        "normal jet",
+        "normal jets",
+        "finite normal jet",
+        "pluriharmonic coefficients",
+        "approximate primitive",
+        "approximate primitives",
+        "approximate primitives along a hypersurface",
+        "lemma_4_8"
+      ]
+    },
+    {
+      "id": "V.4.8",
+      "declaration": "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8_prescribed",
+      "import_module": "ANNS.ChapterIII.JetPrimitive",
+      "queries": [
+        "定数項の指定",
+        "指定した原始コチェイン",
+        "prescribed primitive",
+        "prescribed pluriharmonic primitive",
+        "prescribed constant term"
+      ]
+    },
+    {
+      "id": "V.4.8",
+      "declaration": "ANNS.ChapterIII.NormalJet.Patches.lemma_4_8_estimate",
+      "import_module": "ANNS.ChapterIII.JetPrimitive",
+      "queries": [
+        "近似原始コチェインの誤差評価",
+        "error bound for approximate primitives"
       ]
     }
   ]

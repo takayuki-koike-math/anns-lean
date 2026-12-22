@@ -225,14 +225,14 @@ For explicit models, see [the descent of $dz$ on a complex torus](../Examples/El
 
 ## Selected results in §3 · Local dynamics
 
-Of 30 entries, 25 have Lean-checked proofs and three record definitions. The two remaining items are remarks. [III.3.6](#circle-conjugacy) covers the real analytic case, with the smooth case still outstanding. [III.3.25](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=598) links only to the notes.
+Of 30 entries, 25 have Lean-checked proofs, three record definitions, one is partially formalized and one links to the notes only.
 
 | ANNS | Scope |
 |---|---|
 | [III.3.1](../ANNS/ChapterIII/CircleConvergents.lean)–[2](../ANNS/ChapterIII/CircleRotationHomeomorph.lean) | Continued fractions, best approximations, lifts of circle homeomorphisms and rotation numbers. |
 | [III.3.3](../ANNS/ChapterIII/CircleDenjoy.lean)–[4](../ANNS/ChapterIII/CircleErgodic.lean) | For an orientation-preserving C² circle diffeomorphism of irrational rotation number, Denjoy conjugacy, uniform return along the convergent denominators and ergodicity for the Lebesgue measure class. |
 | [III.3.5](#circle-conjugacy) | An orientation-preserving real analytic circle diffeomorphism with a quadratic irrational rotation number is analytically conjugate to a rotation. |
-| [III.3.6](#circle-conjugacy) · Partial | The same conclusion holds for Diophantine rotation numbers. An analytic conjugacy gives the invariant curves in (248). The smooth case remains to be formalized. |
+| [III.3.6](#circle-conjugacy) · Partial | The same conclusion holds for Diophantine rotation numbers. An analytic conjugacy gives the invariant curves in (248). |
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | Fixed point types and the Böttcher coordinate of a superattracting germ, unique for each allowed choice of derivative. |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | The sine function conjugates multiplication by 3 to $3w-4w^3$ near zero. The functional equation holds on the whole plane. |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26) and [(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | Kœnigs linearization for a nonzero multiplier off the unit circle and Siegel linearization for a Diophantine rotation. Part (ii) uses [Siegel’s majorant theorem II.1.1](../Examples/Siegel.lean). |
@@ -345,7 +345,7 @@ open ANNS.ChapterIII.Dynamics
 #check remark_3_11_smooth_rotation
 ```
 
-**One rotation number, two different conclusions.** [`remark_3_11_smooth_rotation`](../ANNSUedaBridge/WeldingLiftConclusion.lean) gives a Brjuno angle $\theta$ outside the Herman class. Local linearization holds for every positive strip half-width. At the same angle there is a real analytic circle diffeomorphism smoothly conjugate to $R_\theta$ with smooth inverse, yet admitting no analytic conjugacy. See [the example](../Examples/WeldingRotationClass.lean) and the [separate example with no absolutely continuous conjugacy](../ANNSUedaBridge/SingularObstruction.lean). The general smooth case of [III.3.6](#circle-conjugacy) remains to be formalized.
+**One rotation number, two different conclusions.** [`remark_3_11_smooth_rotation`](../ANNSUedaBridge/WeldingLiftConclusion.lean) gives a Brjuno angle $\theta$ outside the Herman class. Local linearization holds for every positive strip half-width. At the same angle there is a real analytic circle diffeomorphism smoothly conjugate to $R_\theta$ with smooth inverse, yet admitting no analytic conjugacy. See [the example](../Examples/WeldingRotationClass.lean) and the [separate example with no absolutely continuous conjugacy](../ANNSUedaBridge/SingularObstruction.lean).
 
 For related proof steps, see [`global_tail_iff`](../Examples/HermanTrace.lean) on passing to a continued fraction tail, the [periodic orbit argument](../Examples/HermanCycle.lean) and [`ChartStep.inverse`](../Examples/HermanLeg.lean).
 

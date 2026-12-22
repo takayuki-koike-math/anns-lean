@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release86BatchAudit.lean': ('RELEASE86_INPUT_FREE', 180, 3),
     'Release85BatchAudit.lean': ('RELEASE85_INPUT_FREE', 120, 3),
     'Release84BatchAudit.lean': ('RELEASE84_INPUT_FREE', 337, 3),
     'Release83BatchAudit.lean': ('RELEASE83_INPUT_FREE', 655, 3),
@@ -34,6 +35,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release86BatchAudit.lean': 'e0aefee69020a10e6b8678e3e0249a0e4446ba9a50fedf69fabc2dc906be9df7',
     'Release85BatchAudit.lean': '022ca6ce34d3db4ebf6eeb19ef54d821ffdf0444f5ff602fde0a334e0e4e06df',
     'Release84BatchAudit.lean': '0eb350e3ca10e9e08dcb22296da52cead091e8c6d52e519f7f48d38e33a83830',
     'Release83BatchAudit.lean': '9fb27b809d9e7f7d62d2229a9e13b3d86f8531711ff1ae3c13cb37a69c69f9fb',
@@ -170,6 +172,11 @@ def metadata_checks():
     ueda_results = {
         'IV.2.1': 'definition',
         'IV.2.4': 'proved',
+        'IV.2.7': 'definition',
+        'IV.2.8': 'definition',
+        'IV.2.9': 'proved',
+        'IV.2.11': 'definition',
+        'IV.2.18': 'partial',
         'IV.2.20': 'proved',
         'IV.2.21': 'definition',
         'IV.2.22': 'partial',
@@ -204,6 +211,8 @@ def metadata_checks():
         'V.4.4': 'proved',
         'V.4.5': 'proved',
         'V.4.6': 'proved',
+        'V.4.7': 'proved',
+        'V.4.8': 'proved',
     }
     for item, status in {**ueda_results, **dynamics}.items():
         row = rows[item]
@@ -310,6 +319,13 @@ def metadata_checks():
         (('III.3.27', '周期点', 'periodic points'), 'III.3.27', 'ANNSUedaBridge.PerezOnlyPeriodic', 'ANNS.ChapterIII.Dynamics.Perez.proposition_3_27'),
         (('III.3.30', '稠密軌道', 'dense orbits'), 'III.3.30', 'ANNSUedaBridge.PerezDenseBoundary', 'ANNS.ChapterIII.Dynamics.Perez.theorem_3_30'),
         (('(266)', '式 (266)', 'equation (266)'), 'III.3.30', 'ANNSUedaBridge.PerezComparison266', 'ANNS.ChapterIII.Dynamics.Perez.comparison_266'),
+        (('IV.2.7', '形式複素空間', 'Bingener'), 'IV.2.7', 'ANNSUedaBridge.FormalSpaceDefinition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.IsFormal'),
+        (('IV.2.8', '内在的厚化', 'intrinsic thickening'), 'IV.2.8', 'ANNSUedaBridge.FormalSpaceDefinition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.stage'),
+        (('IV.2.9', '複素空間は形式複素空間', 'every complex space is formal'), 'IV.2.9', 'ANNSUedaBridge.FormalSpaceDefinition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.example_2_9'),
+        (('IV.2.11', '形式複素空間の射', 'FCS'), 'IV.2.11', 'ANNSUedaBridge.FormalSpaceCategory', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.definition_2_11'),
+        (('IV.2.18', '連接イデアルに沿う完備化', 'formal completion'), 'IV.2.18', 'ANNSUedaBridge.FormalSpaceResidue', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective'),
+        (('V.4.7', '多重調和', 'pluriharmonic'), 'V.4.7', 'ANNS.ChapterIII.FlatLinePrimitive', 'ANNS.ChapterIII.FlatPrimitive.lemma_4_7'),
+        (('V.4.8', '近似原始コチェイン', '(366)'), 'V.4.8', 'ANNS.ChapterIII.JetPrimitive', 'ANNS.ChapterIII.NormalJet.Patches.lemma_4_8'),
         (('III.3.23(ii)', '回転数の連続性', 'common annulus'), 'III.3.23',
          'ANNSUedaBridge.PerezCommonContinuity',
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii'),
@@ -683,12 +699,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 2885:
+    if len(ueda['release_hashes']) != 2912:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 4278 or digest != 'e32355104bbfbe84482a3593e3c16d9a54b19c7704a6fc411c44a5ec7b53547c':
+    if len(pinned) != 4305 or digest != '1601e5fef6de07579ac88241f295d0f5265d52c4730f281897bab31abee865f9':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:

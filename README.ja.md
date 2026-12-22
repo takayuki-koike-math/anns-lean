@@ -42,6 +42,8 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | 無理数 $\theta$ に対し、二次式 $z \mapsto e^{2\pi i\theta}z + z^2$ が原点で線形化可能であるための必要十分条件を求める | [Brjuno–Yoccoz の判定 III.3.12](docs/CHAPTER_III.ja.md#brjuno-yoccoz) |
 | 外部単葉写像の Laurent 係数と像の補集合の直径を評価する。 | [面積定理と III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
 | 任意の被約複素空間に順序付きの局所有限な特異点解消が存在する | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [自然数順の一つの塔を要求すると生じる反例](Examples/NaturalTowerCounterexample.lean) |
+| 複素空間を完備化するとき、中心の各点で元の局所環から完備化した構造層の茎への自然な写像が単射であることを示す | [IV.2.18 の茎の写像](docs/FORMAL_SPACES.ja.md#completion) · [用例](Examples/FormalSpaces.lean) |
+| コンパクト Kähler 多様体上のユニタリ平坦直線束に値をとる正則な Čech 1 コサイクルに対し、多重調和な 0 コチェインで余境界方程式を解く | [V.4.7 と V.4.8 の法方向の有限ジェット](docs/FORMAL_SPACES.ja.md#primitives) · [用例](Examples/UedaPrimitives.lean) |
 | 複素曲面内の正の有限型の滑らかなコンパクト連結曲線について、その近傍から曲線を除いた領域に強多重劣調和関数が存在する | [上田の定理 V.4.6](Examples/UedaFiniteType.lean) |
 
 <details>
@@ -73,7 +75,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 
 ## 収録状況
 
-第I・II章では解析・幾何の基礎と層コホモロジーを扱い、第III章では多変数関数論、複素空間、Riemann 面、[局所力学系](docs/CHAPTER_III.ja.md#local-dynamics)に進みます。第IV・V章からは[上田理論](docs/UEDA.ja.md)と[楕円曲線の懸垂](docs/SUSPENSION.ja.md)を中心に収録しています。
+第I・II章では解析・幾何の基礎と層コホモロジーを扱い、第III章では多変数関数論、複素空間、Riemann 面、[局所力学系](docs/CHAPTER_III.ja.md#local-dynamics)に進みます。第IV・V章からは[形式複素空間](docs/FORMAL_SPACES.ja.md#formal-spaces)、[上田理論](docs/UEDA.ja.md)と[楕円曲線の懸垂](docs/SUSPENSION.ja.md)を中心に収録しています。
 
 | ANNS v1.2 | Lean 検証済み | 仮定付き | 部分形式化 | 定義・記法 | 計 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -83,9 +85,9 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | [第III章 §2](docs/CHAPTER_III.ja.md) | 168 | 0 | 0 | 39 | 207 |
 | [第III章 §3 抜粋](docs/CHAPTER_III.ja.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [第III章 章末問題 III.1–3](docs/CHAPTER_III.ja.md) | 3 | 0 | 0 | 0 | 3 |
-| [第IV章 抜粋](docs/UEDA.ja.md) | 9 | 0 | 20 | 5 | 34 |
-| [第V章 抜粋](docs/UEDA.ja.md) | 5 | 0 | 1 | 0 | 6 |
-| **計** | **588** | **0** | **22** | **91** | **701** |
+| [第IV章 抜粋](docs/UEDA.ja.md) | 10 | 0 | 21 | 8 | 39 |
+| [第V章 抜粋](docs/UEDA.ja.md) | 7 | 0 | 1 | 0 | 8 |
+| **計** | **591** | **0** | **23** | **94** | **708** |
 
 **Lean 検証済み** は記載の仮定のもとで Lean が形式証明を検査した項目です。III.1.37 は数学的内容を対象にしています。**仮定付き** は主要な結論に[外部定理](docs/ASSUMPTIONS.ja.md)の入力が必要な項目、**部分形式化** は原文の一部を扱う項目です。より強い形には追加の仮定が必要なことがあります。
 
@@ -93,13 +95,13 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 
 講義ノートで *Question*、*Problem*、*Conjecture* と記された12件は、今後も原典への案内だけを掲載します。これらについて研究上の先取権を主張しません。他の研究者による独立した研究や発表を制約する意図もありません。
 
-第III章 §3 は30項目中29項目を収録しています。第III章で残るのは二つの Remark です。[III.3.6](docs/CHAPTER_III.ja.md#circle-conjugacy) は実解析的な場合を収録し、滑らかな場合は未収録です。III.3.25 は[番号別索引](docs/THEOREM_INDEX.md)から原典を参照できます。
+第III章 §3 は30項目中29項目を収録しています。[番号別索引](docs/THEOREM_INDEX.md)から原典も参照できます。
 
-Lean の検索対象は ANNS の701項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計725件です。講義ノートのみの176件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
+Lean の検索対象は ANNS の708項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計732件です。講義ノートのみの169件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
 
 ## 検索
 
-[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.85.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
+[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.86.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
 
 [第I章](docs/CHAPTER_I_LOOKUP.md) · [第II章](docs/CHAPTER_II_LOOKUP.md) · [第III章](docs/CHAPTER_III_LOOKUP.md)
 
@@ -109,17 +111,17 @@ Lean の検索対象は ANNS の701項目、[Riemann 面に関する補足](docs
 
 [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` または `優収束` で見つかります。講義ノートのみの項目には PDF へのリンクがあります。講義ページは更新時期によって以前の版を表示することがあります。
 
-特異点解消は `III.2.72`、正則関数の芽と形式級数の比較は `IV.2.20`、有限ジェット層の逆極限は `IV.2.21`、上田の可逆層は `IV.6.5`、直線束の形式原理は `IV.6.15` で探せます。懸垂の構成は `式 (309)`、有限型の存在・定数性定理は `V.4.6` です。
+特異点解消は `III.2.72`、複素空間が形式複素空間になる例は `IV.2.9`、正則関数の芽と形式級数の比較は `IV.2.20`、有限ジェット層の逆極限は `IV.2.21`、上田の可逆層は `IV.6.5`、直線束の形式原理は `IV.6.15` で探せます。懸垂の構成は `式 (309)`、有限型の存在・定数性定理は `V.4.6` です。
 
 ## ビルドと利用
 
-以下の用例は [v0.85.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.85.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
+以下の用例は [v0.86.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.86.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.85.0"
+rev = "v0.86.0"
 ```
 
 更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[ホモロジーの例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、例のコードを新しい Lean ファイルに貼り付けてください。
@@ -216,6 +218,8 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 <details>
 <summary>上田理論・形式近傍・懸垂</summary>
 
+[IV.2.7–9・11](docs/FORMAL_SPACES.ja.md#formal-spaces) では複素空間を形式複素空間とみなし、その内在的な肥厚を扱います。[IV.2.18](docs/FORMAL_SPACES.ja.md#completion) は完備化からの自然な射と茎の写像の単射性を収録しました。一般の完備化が形式複素空間になることまでは示していません。
+
 各有限段で正則な単元に持ち上がっても、全段を実現する正則関数の芽があるとは限りません。[IV.2.22 と IV.6.4 の階乗級数](docs/ADIC_GERMS.ja.md)がその例です。[IV.6.5](Examples/UedaComparison.lean) では中心への制限がユニタリ平坦な直線束から上田の可逆層を作ります。
 
 無限型の場合は、法束が所定の条件を満たせば [IV.8.13](Examples/UedaLinearization.lean) で線形化できます。正の有限型 $m$ では [V.4.6](Examples/UedaFiniteType.lean) が、各 $a>m$ に対して増大度 $r^{-a}$ の強多重劣調和関数の存在と、ある $0<b<m$ で増大度が $o(r^{-b})$ となる多重劣調和関数の定数性を与えます。[楕円曲線の懸垂](docs/SUSPENSION.ja.md)では帰還写像から型を調べられます。
@@ -282,7 +286,7 @@ python3 scripts/verify.py
 
 ## 旧版からの移行
 
-公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.85.0 を指定し、利用する宣言と仮定を確認してください。
+公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.86.0 を指定し、利用する宣言と仮定を確認してください。
 
 **[III.2.72 の旧入力をお使いの方へ](docs/RESOLUTION.ja.md#以前の利用箇所の移行)**　すべての被約複素空間で自然数順の塔が一つ取れると仮定した旧入力 `DesingularizationInput` には反例があります。原文442頁の局所有限性に対応する `theorem_2_72_ordered` に移行してください。
 
@@ -290,6 +294,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, 0.85.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, 0.86.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

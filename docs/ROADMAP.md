@@ -20,7 +20,7 @@ The [Chapter III index](CHAPTER_III_LOOKUP.en.md) links to declarations for all 
 - **Local dynamics.** [III §3](CHAPTER_III.md#local-dynamics) includes Denjoy’s theorem, [analytic circle conjugacy in III.3.5–6](CHAPTER_III.md#circle-conjugacy), [the local Brjuno and global Herman criteria in III.3.11](CHAPTER_III.md#herman-global), the [Brjuno–Yoccoz criterion](CHAPTER_III.md#brjuno-yoccoz), [Newton iteration](CHAPTER_III.md#newton-siegel), small cycles and [convergence of normalized exterior maps and their inverses](CHAPTER_III.md#exterior-convergence).
 - **Siegel compacta.** [III.3.18](CHAPTER_III.md#siegel-compacta) constructs a Siegel compactum meeting the boundary of an admissible domain for any rotation angle. [III.3.24](CHAPTER_III.md#siegel-compacta) treats boundary contact for real quadratic irrational angles. In (265), [III.3.23(ii)](CHAPTER_III.md#exterior-convergence) gives convergence on an annulus across the circle and convergence of the rotation numbers.
 - **Periodic points and dense orbits.** [III.3.27 and III.3.30](CHAPTER_III.md#siegel-compacta) concern each $K$ constructed in the proof of III.3.18 at an irrational angle. The approximation in `DiscLimit` gives the rotation comparison (266). Zero is the only periodic point in $K$. On $\partial K$, the points with dense two-sided orbit form a dense $G_\delta$ of full exterior harmonic measure. [Lean examples](../Examples/PerezBoundaryDynamics.lean) show how to obtain both conclusions on one compactum.
-- **Remaining scope in Chapter III.** Two remarks in §3 remain. [III.3.6](CHAPTER_III.md#circle-conjugacy) covers the real analytic case, with the smooth case outstanding. III.3.25, on smooth approximation with prescribed conformal radius, links only to the notes. Chapter III’s two research questions remain outside the formalization.
+- **Chapter III.** See [local dynamics](CHAPTER_III.md#local-dynamics) for the hypotheses and scope of the results in §3. The two research questions link only to the lecture notes.
 
 ### Explicit assumptions
 
@@ -28,11 +28,15 @@ The [assumption registry](ASSUMPTIONS.md) records the proof of the former triang
 
 ## Chapters IV and V
 
+The [guide to formal complex spaces](FORMAL_SPACES.md#formal-spaces) covers the intrinsic thickenings in IV.2.7–8, the inclusion of complex spaces in IV.2.9 and the category in IV.2.11. [IV.2.18](FORMAL_SPACES.md#completion) gives the canonical map from the completion, injectivity on stalks and closed embeddings of finite thickenings. Verifying both conditions of IV.2.7 for all such completions remains a separate step.
+
 [Finite jets and stalks](JET_LIMIT.md) covers IV.2.1, IV.2.4 and IV.2.20–21 for a fixed model, including the comparison derived from the two-variable holomorphic local ring. [Holomorphic germs and Ueda’s invertible sheaf](ADIC_GERMS.md) covers the coefficient calculation in IV.2.20, IV.2.22–24, the divergent formal unit in IV.6.4 and the comparison class in IV.6.5.
 
 For strongly 1-convex manifolds, see the [formal principle for line bundles along the exceptional set](FORMAL_PRINCIPLE.md) (IV.6.15) and [comparison of completions](../Examples/AdicInvariance.lean) (IV.2.23). The coefficient calculations of IV.3.2–3 and IV.3.7 cover cohomological degrees zero and one in the unitary flat line bundle model.
 
 For a smooth compact connected curve in a complex surface, [Ueda theory](UEDA.md) covers linearization at infinite type under normal bundle hypotheses (IV.8.13) and the existence and constancy results at positive finite type (V.4.6). Higher-dimensional centers and higher codimension are outside the current IV.8.13.
+
+The [guide to pluriharmonic primitives](FORMAL_SPACES.md#primitives) connects V.4.7–8 to the existing proofs in Chapter III modules. The [examples](../Examples/UedaPrimitives.lean) extract the coboundary identity and the uniform error bound with a prescribed constant term.
 
 For a unitary flat holomorphic line bundle over a compact connected Riemann surface, see [best constants and the formal principle](FLAT_BOUNDS.md) (IV.3.5–6, IV.3.8–9). Over an elliptic curve the library also describes [restriction from analytic germs to formal cohomology](JET_SERIES.md) (IV.3.4) and the [three cases in IV.6.14](ELLIPTIC_LINE.md). These results use a presentation on a finite good cover by planar charts. The general vector bundle case over a compact reduced complex space remains outside this selection.
 
