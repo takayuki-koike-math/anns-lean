@@ -14,97 +14,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.1.1",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 605,
-      "page": 587,
-      "title": "",
-      "en": "Analytic neighborhood models",
-      "ja": "解析的近傍のモデル",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.2",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 606,
-      "page": 588,
-      "title": "",
-      "en": "Reduced center of a model",
-      "ja": "モデルの被約中心",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.3",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 606,
-      "page": 588,
-      "title": "",
-      "en": "Morphisms of analytic neighborhood models",
-      "ja": "解析的近傍モデルの射",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.4",
-      "chapter": "IV",
-      "kind": "Lemma",
-      "pdf": 606,
-      "page": 588,
-      "title": "",
-      "en": "Induced maps on reduced centers",
-      "ja": "被約中心に誘導される射",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.5",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 606,
-      "page": 588,
-      "title": "",
-      "en": "The category of analytic neighborhood models",
-      "ja": "解析的近傍モデルの圏",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.6",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 607,
-      "page": 589,
-      "title": "",
-      "en": "Composition of morphisms of models",
-      "ja": "モデルの射の合成と圏の公理",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.7",
-      "chapter": "IV",
-      "kind": "Lemma",
-      "pdf": 607,
-      "page": 589,
-      "title": "",
-      "en": "Isomorphisms of models via biholomorphic maps",
-      "ja": "双正則写像によるモデルの同型",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.1.8",
       "chapter": "IV",
       "kind": "Remark",
@@ -113,45 +22,6 @@
       "title": "",
       "en": "Shrinking a neighborhood of the center",
       "ja": "中心の近傍の縮小",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.9",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 608,
-      "page": 590,
-      "title": "",
-      "en": "Analytic neighborhood spaces",
-      "ja": "解析的近傍空間",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.10",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 608,
-      "page": 590,
-      "title": "",
-      "en": "Independence of the reduced center from the model",
-      "ja": "被約中心のモデルによらない性質",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.11",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 608,
-      "page": 590,
-      "title": "",
-      "en": "Reduced center of an analytic neighborhood space",
-      "ja": "解析的近傍空間の被約中心",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -638,19 +508,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.2.3",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 626,
-      "page": 608,
-      "title": "",
-      "en": "The finite jet functor",
-      "ja": "有限ジェット関手",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.2.5",
       "chapter": "IV",
       "kind": "Notation",
@@ -677,19 +534,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.2.10",
-      "chapter": "IV",
-      "kind": "Example",
-      "pdf": 629,
-      "page": 611,
-      "title": "",
-      "en": "A formal power series ring over one point",
-      "ja": "一点上の形式冪級数環",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.2.12",
       "chapter": "IV",
       "kind": "Remark",
@@ -698,110 +542,6 @@
       "title": "",
       "en": "Compact sets with Stein neighborhoods",
       "ja": "Stein 近傍基をもつコンパクト集合",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.13",
-      "chapter": "IV",
-      "kind": "Mini-Exercise",
-      "pdf": 631,
-      "page": 613,
-      "title": "",
-      "en": "A Stein neighborhood basis and a non-Noetherian ring",
-      "ja": "Stein 近傍基をもつ例と非ネーター環",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.14",
-      "chapter": "IV",
-      "kind": "Lemma",
-      "pdf": 631,
-      "page": 613,
-      "title": "",
-      "en": "Formal sections over Stein compacta",
-      "ja": "Stein コンパクト集合上の形式切断",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.15",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 631,
-      "page": 613,
-      "title": "",
-      "en": "Coherence and Noetherian stalks of formal spaces",
-      "ja": "形式空間の構造層の連接性と茎のネーター性",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.16",
-      "chapter": "IV",
-      "kind": "Theorem",
-      "pdf": 632,
-      "page": 614,
-      "title": "",
-      "en": "Coherent modules and inverse systems on formal spaces",
-      "ja": "形式空間上の連接加群と射影系",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.17",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 632,
-      "page": 614,
-      "title": "",
-      "en": "Closed formal subspaces defined by coherent ideals",
-      "ja": "連接イデアルで定まる閉形式部分空間",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.19",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 633,
-      "page": 615,
-      "title": "",
-      "en": "Exactness of completion on coherent modules",
-      "ja": "連接加群の完備化の完全性",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.25",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 635,
-      "page": 617,
-      "title": "",
-      "en": "The formal jet functor",
-      "ja": "形式ジェット関手",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.26",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 636,
-      "page": 618,
-      "title": "",
-      "en": "Independence of jets from the model",
-      "ja": "ジェットのモデルからの独立性",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -5013,30 +4753,48 @@
     "IV.1.1": [
       "ANM",
       "近傍空間",
-      "連接イデアル層"
+      "連接イデアル層",
+      "解析的近傍モデル",
+      "analytic neighborhood model",
+      "analytic neighbourhood model"
     ],
     "IV.1.2": [
       "support",
-      "台"
+      "台",
+      "モデルの被約中心",
+      "reduced center of a model"
     ],
     "IV.1.3": [
       "representatives",
-      "正則写像の芽"
+      "正則写像の芽",
+      "近傍モデルの射",
+      "morphisms of neighborhood models"
     ],
     "IV.1.4": [
       "restriction",
-      "制限"
+      "制限",
+      "被約中心の射",
+      "map on reduced centers",
+      "被約中心をとる関手",
+      "reduced center functor"
     ],
     "IV.1.5": [
-      "ANM"
+      "ANM",
+      "モデルの射の合成",
+      "composition of model morphisms"
     ],
     "IV.1.6": [
       "ANM",
-      "well-definedness"
+      "well-definedness",
+      "近傍モデルの圏",
+      "category of neighborhood models"
     ],
     "IV.1.7": [
       "biholomorphism",
-      "ANM"
+      "ANM",
+      "モデルの同型",
+      "双正則代表",
+      "biholomorphic representative"
     ],
     "IV.1.8": [
       "restriction",
@@ -5044,15 +4802,22 @@
     ],
     "IV.1.9": [
       "ANNS",
-      "モデルの同型類"
+      "モデルの同型類",
+      "解析的近傍空間",
+      "analytic neighborhood space",
+      "analytic neighbourhood space"
     ],
     "IV.1.10": [
       "isomorphism class",
-      "同型類"
+      "同型類",
+      "被約中心のモデル独立性",
+      "independence of the center"
     ],
     "IV.1.11": [
       "reduction",
-      "被約化"
+      "被約化",
+      "解析的近傍空間の被約中心",
+      "reduced center of a neighborhood space"
     ],
     "IV.1.12": [
       "change of model",
@@ -5226,7 +4991,9 @@
       "finite jets",
       "infinitesimal neighbourhood",
       "有限ジェットの構造層",
-      "structure sheaf of a finite jet"
+      "structure sheaf of a finite jet",
+      "近傍モデルの有限ジェット",
+      "finite jet of a model"
     ],
     "IV.2.2": [
       "radical ideal",
@@ -5234,7 +5001,9 @@
     ],
     "IV.2.3": [
       "jet functor",
-      "無限小近傍"
+      "無限小近傍",
+      "有限ジェット関手",
+      "finite jet functor"
     ],
     "IV.2.4": [
       "infinitesimal thickening",
@@ -5321,7 +5090,15 @@
     ],
     "IV.2.10": [
       "formal space",
-      "形式空間"
+      "形式空間",
+      "形式冪級数層",
+      "形式べき級数層",
+      "formal power series sheaf",
+      "formal cylinder",
+      "一点上の形式円板",
+      "formal disc over a point",
+      "形式冪級数層の切断",
+      "sections of the formal power series sheaf"
     ],
     "IV.2.11": [
       "locally ringed spaces",
@@ -5349,29 +5126,76 @@
     "IV.2.13": [
       "Noetherian",
       "ネーター性",
-      "集積点"
+      "集積点",
+      "非ネーター環の例",
+      "非ネーター的な芽の環",
+      "non-Noetherian ring of germs"
     ],
     "IV.2.14": [
       "Bingener",
       "完備性",
       "平坦性",
       "Noetherian",
-      "ネーター"
+      "ネーター",
+      "Stein コンパクト上の形式切断",
+      "formal sections on Stein compacta",
+      "形式切断環の平坦性",
+      "Frisch",
+      "Frisch の定理",
+      "Frischの定理",
+      "フリッシュの定理",
+      "Frisch theorem"
     ],
     "IV.2.15": [
       "Bingener",
       "Noetherian",
-      "局所環"
+      "局所環",
+      "形式複素空間の連接性",
+      "形式複素空間のネーター性",
+      "形式複素空間の構造層",
+      "coherence of formal complex spaces",
+      "Noetherian stalks of formal spaces"
     ],
     "IV.2.16": [
       "inverse limit",
       "逆極限",
       "射影極限",
-      "Bingener"
+      "Bingener",
+      "連接加群の復元",
+      "連接加群の逆極限",
+      "連接加群と整合系",
+      "recovery from finite stages",
+      "coherent modules and compatible systems",
+      "整合系からの連接加群の構成",
+      "整合系の逆極限",
+      "coherent limit of a compatible system",
+      "テンソル積条件の茎での判定",
+      "tensor compatibility on stalks",
+      "形式複素空間の定理 B",
+      "形式複素空間の高次消滅",
+      "形式空間の定理B",
+      "Cartan B for formal spaces",
+      "cohomology vanishing on formal spaces",
+      "形式複素空間の定理 A・B",
+      "formal Cartan theorems",
+      "形式複素空間の定理 A",
+      "形式複素空間の大域生成",
+      "形式空間の定理A",
+      "Cartan A for formal spaces",
+      "global generation on formal spaces",
+      "コンパクト近傍での大域生成",
+      "finite generation near a compact set"
     ],
     "IV.2.17": [
       "formal complex space",
-      "形式複素空間"
+      "形式複素空間",
+      "閉形式部分空間",
+      "closed formal subspace",
+      "closed formal subspaces",
+      "式 (156)",
+      "式(156)",
+      "formula (156)",
+      "(156)"
     ],
     "IV.2.18": [
       "formal neighborhood",
@@ -5398,11 +5222,22 @@
       "完備化への閉埋め込み",
       "closed embeddings into the completion",
       "射影核の根基",
-      "radical of the reduction kernel"
+      "radical of the reduction kernel",
+      "形式複素空間の完備化による構成"
     ],
     "IV.2.19": [
       "tensor product",
-      "テンソル積"
+      "テンソル積",
+      "完備化の完全性",
+      "連接加群の完備化",
+      "完備化の平坦性",
+      "exactness of completion",
+      "flatness of completion",
+      "completion of coherent modules",
+      "完備化関手",
+      "completion functor on coherent modules",
+      "完備化とテンソル積",
+      "completion and tensor product"
     ],
     "IV.2.20": [
       "adic completion",
@@ -5476,7 +5311,9 @@
       "共終性",
       "cofinality of ideals",
       "canonical isomorphism of formal completions",
-      "same zero set"
+      "same zero set",
+      "完備化の同型の一意性",
+      "unique isomorphism of formal completions"
     ],
     "IV.2.24": [
       "nilpotents",
@@ -5491,13 +5328,19 @@
     ],
     "IV.2.25": [
       "formal completion",
-      "形式完備化"
+      "形式完備化",
+      "形式ジェット関手",
+      "formal jet functor",
+      "有限ジェットの余極限",
+      "colimit of finite jets"
     ],
     "IV.2.26": [
       "finite jets",
       "formal jets",
       "有限ジェット",
-      "形式ジェット"
+      "形式ジェット",
+      "ジェットのモデル独立性",
+      "model independence of jets"
     ],
     "IV.2.27": [
       "Hausdorff",
@@ -160453,12 +160296,8 @@
       "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23_over",
       "import_module": "ANNSUedaBridge.AdicSheafCanonical",
       "queries": [
-        "形式完備化の標準同型",
-        "同じ零点集合",
         "共終性",
-        "cofinality of ideals",
-        "canonical isomorphism of formal completions",
-        "same zero set"
+        "cofinality of ideals"
       ]
     },
     {
@@ -161035,12 +160874,8 @@
       "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso",
       "import_module": "ANNSUedaBridge.FiniteJetLimit",
       "queries": [
-        "形式ジェット",
-        "形式ジェットの定義",
         "有限ジェットの逆極限",
         "有限ジェット層の逆極限",
-        "formal jet",
-        "formal jets",
         "inverse limit of finite jets",
         "inverse limit of jet sheaves"
       ]
@@ -162964,21 +162799,10 @@
       "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective",
       "import_module": "ANNSUedaBridge.FormalSpaceResidue",
       "queries": [
-        "連接イデアルに沿う完備化",
-        "連接イデアルに沿った形式完備化",
-        "連接イデアルによる形式完備化",
-        "形式完備化",
-        "形式的完備化",
-        "形式近傍",
         "形式完備化の茎",
         "完備化の茎への単射",
         "茎での単射性",
         "完備化層の茎への単射",
-        "formal completion",
-        "formal completion along a coherent ideal",
-        "completion along a coherent ideal",
-        "formal neighbourhood",
-        "formal neighborhood",
         "injectivity on stalks",
         "injective map on stalks"
       ]
@@ -163327,6 +163151,401 @@
         "formula (380)",
         "equation 380",
         "formula 380"
+      ]
+    },
+    {
+      "id": "IV.2.10",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalCylinder.example_2_10",
+      "import_module": "ANNSUedaBridge.FormalCylinderProposition",
+      "queries": [
+        "形式冪級数層",
+        "形式べき級数層",
+        "formal power series sheaf",
+        "formal cylinder"
+      ]
+    },
+    {
+      "id": "IV.2.10",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalDisc.example_2_10_point",
+      "import_module": "ANNSUedaBridge.FormalDiscProposition",
+      "queries": [
+        "一点上の形式円板",
+        "formal disc over a point"
+      ]
+    },
+    {
+      "id": "IV.2.10",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalCylinder.example_2_10_sections",
+      "import_module": "ANNSUedaBridge.FormalCylinderProposition",
+      "queries": [
+        "形式冪級数層の切断",
+        "sections of the formal power series sheaf"
+      ]
+    },
+    {
+      "id": "IV.2.13",
+      "declaration": "ANNS.ChapterIV.SteinSequence.mini_exercise_2_13",
+      "import_module": "ANNSUedaBridge.SteinSequenceChain",
+      "queries": [
+        "非ネーター環の例",
+        "非ネーター的な芽の環",
+        "non-Noetherian ring of germs"
+      ]
+    },
+    {
+      "id": "IV.2.14",
+      "declaration": "ANNS.ChapterIV.SteinLimit.lemma_2_14",
+      "import_module": "ANNSUedaBridge.FormalIVSectionRings",
+      "queries": [
+        "Stein コンパクト上の形式切断",
+        "formal sections on Stein compacta",
+        "形式切断環の平坦性"
+      ]
+    },
+    {
+      "id": "IV.2.14",
+      "declaration": "ANNS.ChapterIV.SteinLimit.Frisch.frisch",
+      "import_module": "ANNSUedaBridge.FormalIVFrisch",
+      "queries": [
+        "Frisch",
+        "Frisch の定理",
+        "Frischの定理",
+        "フリッシュの定理",
+        "Frisch theorem"
+      ]
+    },
+    {
+      "id": "IV.2.15",
+      "declaration": "ANNS.ChapterIV.SteinLimit.proposition_2_15",
+      "import_module": "ANNSUedaBridge.FormalIVCoherentStalks",
+      "queries": [
+        "形式複素空間の連接性",
+        "形式複素空間のネーター性",
+        "形式複素空間の構造層",
+        "coherence of formal complex spaces",
+        "Noetherian stalks of formal spaces"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16",
+      "import_module": "ANNSUedaBridge.FormalIVTheorem",
+      "queries": [
+        "連接加群の復元",
+        "連接加群の逆極限",
+        "連接加群と整合系",
+        "recovery from finite stages",
+        "coherent modules and compatible systems"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_i_converse",
+      "import_module": "ANNSUedaBridge.FormalIVAdicCorrespondence",
+      "queries": [
+        "整合系からの連接加群の構成",
+        "整合系の逆極限",
+        "coherent limit of a compatible system"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.AnalyticFamily.tensor_stalk_iff",
+      "import_module": "ANNSUedaBridge.FormalIVTensorTest",
+      "queries": [
+        "テンソル積条件の茎での判定",
+        "tensor compatibility on stalks"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii_B",
+      "import_module": "ANNSUedaBridge.FormalIVCartanB",
+      "queries": [
+        "形式複素空間の定理 B",
+        "形式複素空間の高次消滅",
+        "形式空間の定理B",
+        "Cartan B for formal spaces",
+        "cohomology vanishing on formal spaces"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii",
+      "import_module": "ANNSUedaBridge.FormalIVFormalCartan",
+      "queries": [
+        "形式複素空間の定理 A・B",
+        "formal Cartan theorems"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii_A",
+      "import_module": "ANNSUedaBridge.FormalIVCartanA",
+      "queries": [
+        "形式複素空間の定理 A",
+        "形式複素空間の大域生成",
+        "形式空間の定理A",
+        "Cartan A for formal spaces",
+        "global generation on formal spaces"
+      ]
+    },
+    {
+      "id": "IV.2.16",
+      "declaration": "ANNS.ChapterIV.SteinLimit.FormalModules.compact_cartanA",
+      "import_module": "ANNSUedaBridge.FormalIVCartanA",
+      "queries": [
+        "コンパクト近傍での大域生成",
+        "finite generation near a compact set"
+      ]
+    },
+    {
+      "id": "IV.2.17",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.proposition_2_17",
+      "import_module": "ANNSUedaBridge.FormalConsequencesClosed",
+      "queries": [
+        "閉形式部分空間",
+        "closed formal subspace",
+        "closed formal subspaces"
+      ]
+    },
+    {
+      "id": "IV.2.17",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.proposition_2_17_with_formula_156",
+      "import_module": "ANNSUedaBridge.FormalConsequencesClosed",
+      "queries": [
+        "式 (156)",
+        "式(156)",
+        "formula (156)",
+        "(156)"
+      ]
+    },
+    {
+      "id": "IV.2.18",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_18",
+      "import_module": "ANNSUedaBridge.FormalAdicProposition",
+      "queries": [
+        "連接イデアルに沿う完備化",
+        "連接イデアルに沿った形式完備化",
+        "連接イデアルによる形式完備化",
+        "形式完備化",
+        "形式的完備化",
+        "形式近傍",
+        "formal completion",
+        "formal completion along a coherent ideal",
+        "completion along a coherent ideal",
+        "formal neighbourhood",
+        "formal neighborhood",
+        "形式複素空間の完備化による構成"
+      ]
+    },
+    {
+      "id": "IV.2.19",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_19",
+      "import_module": "ANNSUedaBridge.FormalConsequencesCompletion",
+      "queries": [
+        "完備化の完全性",
+        "連接加群の完備化",
+        "完備化の平坦性",
+        "exactness of completion",
+        "flatness of completion",
+        "completion of coherent modules"
+      ]
+    },
+    {
+      "id": "IV.2.19",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.coherentCompletion",
+      "import_module": "ANNSUedaBridge.FormalConsequencesCompletion",
+      "queries": [
+        "完備化関手",
+        "completion functor on coherent modules"
+      ]
+    },
+    {
+      "id": "IV.2.19",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.coherentTensorIso",
+      "import_module": "ANNSUedaBridge.FormalConsequencesCompletion",
+      "queries": [
+        "完備化とテンソル積",
+        "completion and tensor product"
+      ]
+    },
+    {
+      "id": "IV.1.1",
+      "declaration": "ANNS.ChapterIV.ANM",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelDefinition",
+      "queries": [
+        "解析的近傍モデル",
+        "analytic neighborhood model",
+        "analytic neighbourhood model"
+      ]
+    },
+    {
+      "id": "IV.1.2",
+      "declaration": "ANNS.ChapterIV.ANM.center",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelDefinition",
+      "queries": [
+        "モデルの被約中心",
+        "reduced center of a model"
+      ]
+    },
+    {
+      "id": "IV.1.3",
+      "declaration": "ANNS.ChapterIV.ANM.definition_1_3",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelProposition",
+      "queries": [
+        "近傍モデルの射",
+        "morphisms of neighborhood models"
+      ]
+    },
+    {
+      "id": "IV.1.4",
+      "declaration": "ANNS.ChapterIV.ANM.lemma_1_4",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelCenter",
+      "queries": [
+        "被約中心の射",
+        "map on reduced centers"
+      ]
+    },
+    {
+      "id": "IV.1.5",
+      "declaration": "ANNS.ChapterIV.ANM.compose",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelCategory",
+      "queries": [
+        "モデルの射の合成",
+        "composition of model morphisms"
+      ]
+    },
+    {
+      "id": "IV.1.6",
+      "declaration": "ANNS.ChapterIV.ANM.proposition_1_6",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelCategory",
+      "queries": [
+        "近傍モデルの圏",
+        "category of neighborhood models"
+      ]
+    },
+    {
+      "id": "IV.1.7",
+      "declaration": "ANNS.ChapterIV.ANM.lemma_1_7",
+      "import_module": "ANNSUedaBridge.AnalyticNeighborhoodCriterion",
+      "queries": [
+        "モデルの同型",
+        "双正則代表",
+        "biholomorphic representative"
+      ]
+    },
+    {
+      "id": "IV.1.9",
+      "declaration": "ANNS.ChapterIV.AnalyticNeighborhoodSpace",
+      "import_module": "ANNSUedaBridge.AnalyticNeighborhoodProposition",
+      "queries": [
+        "解析的近傍空間",
+        "analytic neighborhood space",
+        "analytic neighbourhood space"
+      ]
+    },
+    {
+      "id": "IV.1.10",
+      "declaration": "ANNS.ChapterIV.ANM.proposition_1_10",
+      "import_module": "ANNSUedaBridge.AnalyticNeighborhoodProposition",
+      "queries": [
+        "被約中心のモデル独立性",
+        "independence of the center"
+      ]
+    },
+    {
+      "id": "IV.1.11",
+      "declaration": "ANNS.ChapterIV.AnalyticNeighborhoodSpace.center",
+      "import_module": "ANNSUedaBridge.AnalyticNeighborhoodProposition",
+      "queries": [
+        "解析的近傍空間の被約中心",
+        "reduced center of a neighborhood space"
+      ]
+    },
+    {
+      "id": "IV.2.1",
+      "declaration": "ANNS.ChapterIV.ANM.jet",
+      "import_module": "ANNSUedaBridge.FiniteModelPowers",
+      "queries": [
+        "近傍モデルの有限ジェット",
+        "finite jet of a model"
+      ]
+    },
+    {
+      "id": "IV.2.3",
+      "declaration": "ANNS.ChapterIV.ANM.proposition_2_3",
+      "import_module": "ANNSUedaBridge.FiniteModelTower",
+      "queries": [
+        "有限ジェット関手",
+        "finite jet functor"
+      ]
+    },
+    {
+      "id": "IV.2.21",
+      "declaration": "ANNS.ChapterIV.ANM.formalJet",
+      "import_module": "ANNSUedaBridge.FormalJetFunctorDefinition",
+      "queries": [
+        "形式ジェット",
+        "形式ジェットの定義",
+        "formal jet",
+        "formal jets"
+      ]
+    },
+    {
+      "id": "IV.2.23",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Support.proposition_2_23",
+      "import_module": "ANNSUedaBridge.FormalSameSupportProposition",
+      "queries": [
+        "形式完備化の標準同型",
+        "同じ零点集合",
+        "canonical isomorphism of formal completions",
+        "same zero set"
+      ]
+    },
+    {
+      "id": "IV.2.25",
+      "declaration": "ANNS.ChapterIV.ANM.proposition_2_25",
+      "import_module": "ANNSUedaBridge.FormalJetFunctorDefinition",
+      "queries": [
+        "形式ジェット関手",
+        "formal jet functor"
+      ]
+    },
+    {
+      "id": "IV.2.26",
+      "declaration": "ANNS.ChapterIV.ANM.proposition_2_26",
+      "import_module": "ANNSUedaBridge.FormalJetFunctorProposition",
+      "queries": [
+        "ジェットのモデル独立性",
+        "model independence of jets"
+      ]
+    },
+    {
+      "id": "IV.1.4",
+      "declaration": "ANNS.ChapterIV.ANM.centerFunctor",
+      "import_module": "ANNSUedaBridge.NeighborhoodModelCenter",
+      "queries": [
+        "被約中心をとる関手",
+        "reduced center functor"
+      ]
+    },
+    {
+      "id": "IV.2.23",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Support.proposition_2_23_unique",
+      "import_module": "ANNSUedaBridge.FormalAmbientMonoProposition",
+      "queries": [
+        "完備化の同型の一意性",
+        "unique isomorphism of formal completions"
+      ]
+    },
+    {
+      "id": "IV.2.25",
+      "declaration": "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Colimit.isColimit",
+      "import_module": "ANNSUedaBridge.FormalColimitUniversal",
+      "queries": [
+        "有限ジェットの余極限",
+        "colimit of finite jets"
       ]
     }
   ]

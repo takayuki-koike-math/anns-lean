@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release88BatchAudit.lean': ('RELEASE88_INPUT_FREE', 3763, 3),
     'Release87BatchAudit.lean': ('RELEASE87_INPUT_FREE', 813, 3),
     'Release86BatchAudit.lean': ('RELEASE86_INPUT_FREE', 180, 3),
     'Release85BatchAudit.lean': ('RELEASE85_INPUT_FREE', 120, 3),
@@ -36,6 +37,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release88BatchAudit.lean': 'bd5fa1d47acf2c0c3b6a45dac22a14fd875b90c4b39ed062fae0384848e61dbd',
     'Release87BatchAudit.lean': 'a219ac832d935b9a98b217ccacd3d9edb9b1c9a8fbb3121509db8d1c18c76d71',
     'Release86BatchAudit.lean': 'e0aefee69020a10e6b8678e3e0249a0e4446ba9a50fedf69fabc2dc906be9df7',
     'Release85BatchAudit.lean': '022ca6ce34d3db4ebf6eeb19ef54d821ffdf0444f5ff602fde0a334e0e4e06df',
@@ -172,13 +174,33 @@ def metadata_checks():
             or conditional_orbits not in rows['III.3.30']['lean_declarations']):
         raise ValueError('Check the complete and conditional forms of III.3.30')
     ueda_results = {
+        'IV.2.26': 'proved',
+        'IV.2.25': 'proved',
+        'IV.2.19': 'proved',
+        'IV.2.17': 'proved',
+        'IV.2.16': 'proved',
+        'IV.2.15': 'proved',
+        'IV.2.14': 'proved',
+        'IV.2.13': 'proved',
+        'IV.2.10': 'proved',
+        'IV.2.3': 'proved',
+        'IV.1.11': 'definition',
+        'IV.1.10': 'proved',
+        'IV.1.9': 'definition',
+        'IV.1.7': 'proved',
+        'IV.1.6': 'proved',
+        'IV.1.5': 'definition',
+        'IV.1.4': 'proved',
+        'IV.1.3': 'definition',
+        'IV.1.2': 'definition',
+        'IV.1.1': 'definition',
         'IV.2.1': 'definition',
         'IV.2.4': 'proved',
         'IV.2.7': 'definition',
         'IV.2.8': 'definition',
         'IV.2.9': 'proved',
         'IV.2.11': 'definition',
-        'IV.2.18': 'partial',
+        'IV.2.18': 'proved',
         'IV.2.20': 'proved',
         'IV.2.21': 'definition',
         'IV.2.22': 'partial',
@@ -273,7 +295,7 @@ def metadata_checks():
     for term, suffix in [('特異集合がコンパクト', '.compact_singular_resolution'),
                          ('DesingularizationInput', '.Sheets.not_desingularizationInput'),
                          ('解消塔の反例', '.Sheets.counterexample'),
-                         ('同じ零点集合', '.proposition_2_23_over'),
+                         ('同じ零点集合', '.FormalSpace.Support.proposition_2_23'),
                          ('形式的一意性', '.Bundle.isomorphic_iff'),
                          ('式 (308)', '.RossiTest.formula_308'),
                          ('Peternell', '.Bundle.theorem_6_15')]:
@@ -300,7 +322,7 @@ def metadata_checks():
                          ('有限ジェット', '.JetStage.jet_complex'),
                          ('successive jets', '.JetStage.closed_inclusion'),
                          ('平面の完備化', '.Cylinder.Plane.strict_comparison'),
-                         ('形式ジェット', '.JetStage.completionIso'),
+                         ('形式ジェット', '.ANM.formalJet'),
                          ('茎と逆極限', '.JetStage.preserves_iff'),
                          ('茎が逆極限を保たない例', '.Plane.not_preserves_jet_limit')]:
         hits = lookup(term, '--limit', '1')
@@ -327,11 +349,17 @@ def metadata_checks():
         (('IV.2.8', '内在的厚化', 'intrinsic thickening'), 'IV.2.8', 'ANNSUedaBridge.FormalSpaceDefinition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.stage'),
         (('IV.2.9', '複素空間は形式複素空間', 'every complex space is formal'), 'IV.2.9', 'ANNSUedaBridge.FormalSpaceDefinition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.example_2_9'),
         (('IV.2.11', '形式複素空間の射', 'FCS'), 'IV.2.11', 'ANNSUedaBridge.FormalSpaceCategory', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Intrinsic.definition_2_11'),
-        (('IV.2.18', '連接イデアルに沿う完備化', 'formal completion'), 'IV.2.18', 'ANNSUedaBridge.FormalSpaceResidue', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective'),
+        (('IV.2.18', '連接イデアルに沿う完備化', 'formal completion'), 'IV.2.18', 'ANNSUedaBridge.FormalAdicProposition', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_18'),
         (('V.4.7', '多重調和', 'pluriharmonic'), 'V.4.7', 'ANNS.ChapterIII.FlatLinePrimitive', 'ANNS.ChapterIII.FlatPrimitive.lemma_4_7'),
         (('V.4.8', '近似原始コチェイン', '(366)'), 'V.4.8', 'ANNS.ChapterIII.JetPrimitive', 'ANNS.ChapterIII.NormalJet.Patches.lemma_4_8'),
         (('IV.8.11', '共役ジェット', 'conjugacy jet'), 'IV.8.11', 'ANNSUedaBridge.SchroederLiftingCriterion', 'ANNS.ChapterIV.Conjugacy.proposition_8_11_germ'),
         (('V.4.10', 'アフィン直線束', 'Koike Ueda'), 'V.4.10', 'ANNSUedaBridge.AffineTheorem', 'ANNS.ChapterV.Affine.theorem_4_10'),
+        (('IV.2.15', '形式複素空間の連接性', '形式複素空間のネーター性'), 'IV.2.15', 'ANNSUedaBridge.FormalIVCoherentStalks', 'ANNS.ChapterIV.SteinLimit.proposition_2_15'),
+        (('IV.2.16', '連接加群の復元', '連接加群の逆極限'), 'IV.2.16', 'ANNSUedaBridge.FormalIVTheorem', 'ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16'),
+        (('IV.2.17', '閉形式部分空間', 'closed formal subspace'), 'IV.2.17', 'ANNSUedaBridge.FormalConsequencesClosed', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.proposition_2_17'),
+        (('IV.2.19', '完備化の完全性', '連接加群の完備化'), 'IV.2.19', 'ANNSUedaBridge.FormalConsequencesCompletion', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_19'),
+        (('IV.2.25', '形式ジェット関手', 'formal jet functor'), 'IV.2.25', 'ANNSUedaBridge.FormalJetFunctorDefinition', 'ANNS.ChapterIV.ANM.proposition_2_25'),
+        (('IV.2.26', 'ジェットのモデル独立性', 'model independence of jets'), 'IV.2.26', 'ANNSUedaBridge.FormalJetFunctorProposition', 'ANNS.ChapterIV.ANM.proposition_2_26'),
         (('III.3.23(ii)', '回転数の連続性', 'common annulus'), 'III.3.23',
          'ANNSUedaBridge.PerezCommonContinuity',
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii'),
@@ -705,12 +733,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 2982:
+    if len(ueda['release_hashes']) != 3430:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 4375 or digest != '906baa846667cc1f7048fdd15221bf3902b51b07768b12ae141c26b0e9f36b5e':
+    if len(pinned) != 4823 or digest != '4fa86dee510f442c0a60700d438ea4727ec73e5960aae54fff120a09e10b8036':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:

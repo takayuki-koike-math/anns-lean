@@ -22,3 +22,10 @@ public import ANNS.ChapterIII.FlatLinePrimitive
 public import ANNS.ChapterIII.JetPrimitive
 public import ANNSUedaBridge.Koike410Divisor
 public import ANNSUedaBridge.SchroederLiftingCriterion
+public import ANNSUedaBridge.FormalAmbientMonoProposition
+public import ANNSUedaBridge.FormalConsequencesProposition
+public import ANNSUedaBridge.FormalCylinderProposition
+public import ANNSUedaBridge.FormalDiscProposition
+public import ANNSUedaBridge.FormalIVTheorem
+public import ANNSUedaBridge.FormalJetFunctorProposition
+public import ANNSUedaBridge.SteinSequenceChain

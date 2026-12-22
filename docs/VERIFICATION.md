@@ -4,7 +4,7 @@
 
 ## Reproduce the checks
 
-Use the `v0.87.0` tag (Lake package `0.87.0`) and record the commit ID. The `main` branch can move.
+Use the `v0.88.0` tag (Lake package `0.88.0`) and record the commit ID. The `main` branch can move.
 
 Install Git, Elan and Python 3.11 or newer. From the repository root, run the following commands.
 
@@ -27,7 +27,7 @@ The [toolchain](../lean-toolchain) and [dependency revisions](../lake-manifest.j
 
 ## What the catalog covers
 
-The library lists 710 ANNS entries with Lean declarations, including 593 marked Lean-checked, 23 partial entries and 94 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 167 references to the notes alone.
+The library lists 730 ANNS entries with Lean declarations, including 608 marked Lean-checked, 22 partial entries and 100 definitions or notation. The first count includes the mathematical statements of III.1.37. The finder also lists the [Riemann surface supplement](RIEMANN.md), [23 Oka entries](OKA_INDEX.md) and 147 references to the notes alone.
 
 [Chapter III §2](CHAPTER_III.md) has 168 Lean-checked results, 39 definitions or notation and two references to the notes. Its included main results require no external theorem from the [registry](external-inputs.json). [III.2.72](RESOLUTION.md) uses an ordered, locally finite resolution. A counterexample rules out a single sequence indexed by the natural numbers in full generality.
 
@@ -35,18 +35,12 @@ The library lists 710 ANNS entries with Lean declarations, including 593 marked 
 
 All 12 items labelled *Question*, *Problem* or *Conjecture* are references to the notes only. They are excluded from the Lean counts. The project claims no research priority on them and does not seek to restrict independent research or publication.
 
-## Release check for v0.87.0
+## Release check for v0.88.0
 
-We started from [v0.86.0](https://github.com/takayuki-koike-math/anns-lean/commit/a61734d66e8c827e5b32b3ac7e35ec818b00703a) and reused compiled dependencies with matching sources. We compiled the new modules, replayed them in the Lean kernel and built both `ANNS.Ueda` and `ANNS`. The [verification report](../Verification/v0.87.0.json) also records the checks of the examples and generated catalogs.
+The [verification record](../Verification/v0.88.0.json) covers the additions to [v0.87.0](https://github.com/takayuki-koike-math/anns-lean/commit/261e275fb5fe127d4ba31caf71fb818cb1623b88). We reused the compiled dependencies of the baseline and checked the new modules in batches. We matched the source and compiled artifact hashes, imported all 448 additions together and rebuilt both aggregate modules `ANNS.Ueda` and `ANNS`. This was an incremental verification.
 
-| New modules | New declarations | New example files | New examples |
-| ---: | ---: | ---: | ---: |
-| 70 | 449 | 3 | 16 |
+- We checked the types and axiom dependencies of all 2,332 added catalog declarations through `import ANNS`.
+- [Release88BatchAudit](../Verification/Release88BatchAudit.lean) traced the types and bodies of 3,763 constants through 105,909 reachable constants. Only the three standard axioms listed above were used. None of the three excluded mathematical inputs was reachable.
+- The [formal spaces guide](FORMAL_SPACES.md) and its [Japanese edition](FORMAL_SPACES.ja.md) link the models, finite and formal jets, Cartan’s theorems and completion to the relevant hypotheses. The command-line tests cover 158 lookups. All 12 entries reserved for reference to the notes retain that status.
 
-[Release87BatchAudit](../Verification/Release87BatchAudit.lean) traced 813 declarations through 122,439 reachable constants. It found only the three permitted axioms and no dependence on the three excluded inputs. Kernel replay checked 814 logical constants. One equation lemma, `ANNS.ChapterIII.UedaLevi.primary.eq_1`, was already present in the imports with exactly the same type and proof. The count of new declarations in the dependency audit excludes it.
-
-[ClosureAudit](../Verification/ClosureAudit.lean) also follows inductive constructors. Its 14 differences from Lean’s standard axiom collector are the same as in [v0.86.0](../Verification/v0.86.0.json). Both methods find only the allowed axioms. The verification script checks the names and both lists in each case.
-
-The [seven examples for IV.8.11](../Examples/SchroederJets.lean) cover the [obstruction for a fixed jet](JETS_AND_AFFINE.md#obstruction), the comparison with an inverse representative, the possible corrections and the formal extension. Three examples compute the possibilities at degree two.
-
-For [V.4.10](JETS_AND_AFFINE.md#affine), [five examples](../Examples/Koike410Applications.lean) use affine coordinates and [four](../Examples/Koike410Scale.lean) use the local expression of the divisor norm at infinity. Both cover the growth bounds, constancy on a smaller punctured neighborhood and the distinction by base dimension.
+The source archive includes the reproducible verification scripts. The checks archive contains the source checksums, the incremental audit and lookup results.

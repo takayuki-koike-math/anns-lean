@@ -1,12 +1,40 @@
 # 形式複素空間と多重調和な原始コチェイン
 
-[English](FORMAL_SPACES.md) · [形式複素空間](#formal-spaces) · [完備化](#completion) · [多重調和な原始コチェイン](#primitives) · [ビルドと利用](../README.ja.md#ビルドと利用)
+[English](FORMAL_SPACES.md) · [モデル](#models) · [形式複素空間](#formal-spaces) · [Stein コンパクト](#stein-compacta) · [閉形式部分空間](#closed-formal) · [完備化](#completion) · [ジェット](#jets) · [多重調和な原始コチェイン](#primitives) · [ビルドと利用](../README.ja.md#ビルドと利用)
 
-複素空間は、非被約であっても形式複素空間です。Lean では `IsComplexSpace R` の証明を `Intrinsic.example_2_9` に渡すと、この結果が使えます。連接イデアルを指定し、その零点集合に沿って完備化する場合は [IV.2.18 の収録範囲](#completion)をご覧ください。
+複素空間は、非被約であっても形式複素空間です。Lean では `IsComplexSpace R` の証明を `Intrinsic.example_2_9` に渡すと、この結果が使えます。連接イデアルを指定し、その零点集合に沿って完備化する場合は [IV.2.18](#completion) と [IV.2.19](#coherent-completion)をご覧ください。
+
+<a id="models"></a>
+
+## IV.1.1–7・9–11　解析的近傍モデル
+
+[モデル](../ANNSUedaBridge/NeighborhoodModelDefinition.lean)は被約複素空間 $X$ と連接イデアル $J$ の組です。被約中心は $\sqrt{J}$ で定まります。中心のコンパクト性も $J$ 自身が根基イデアルであることも仮定しません。
+
+射は中心の開近傍で定義され、相手側のイデアルを引き戻すと $J$ に含まれる正則写像で表します。二つの代表は共通の開近傍で一致すれば同じ射です。[IV.1.4](../ANNSUedaBridge/NeighborhoodModelCenter.lean) は被約中心に誘導される射を与えます。[IV.1.7](../ANNSUedaBridge/AnalyticNeighborhoodCriterion.lean) によると、指定した射が同型であるための必要十分条件は、その射を表す双正則写像が両イデアルを一致させることです。
+
+モデルの同型類が[解析的近傍空間](../ANNSUedaBridge/AnalyticNeighborhoodProposition.lean)です。モデルを替えても、被約中心の同型類は変わりません。
+
+```lean
+import ANNSUedaBridge.NeighborhoodModelProposition
+import ANNSUedaBridge.AnalyticNeighborhoodProposition
+
+open ANNS.ChapterIV
+
+#check ANM
+#check ANM.center
+#check ANM.definition_1_3
+#check ANM.lemma_1_4
+#check ANM.compose
+#check ANM.proposition_1_6
+#check ANM.lemma_1_7
+#check AnalyticNeighborhoodSpace
+#check ANM.proposition_1_10
+#check AnalyticNeighborhoodSpace.center
+```
 
 <a id="formal-spaces"></a>
 
-## IV.2.7–9・11　形式複素空間
+## IV.2.7–11　形式複素空間
 
 [ANNS 本文610–611頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=628) · [Lean の用例](../Examples/FormalSpaces.lean)
 
@@ -28,11 +56,112 @@ open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change
 1. 構造層を $\mathcal O_X/\mathfrak n_X^{m+1}$ とする各次数の内在的厚化（肥厚）$X^{(m)}$ が複素空間である。
 2. 自然な写像 $\mathcal O_X \to \varprojlim_m \mathcal O_X/\mathfrak n_X^{m+1}$ が層の同型である。
 
-**IV.2.8**　`Intrinsic.stage R m` が第 $m$ 次の厚化です。第 0 次の厚化は被約です。この項目では空間と構造層の記法を収録しています。一般の加群の切り詰めと Stein 性に関する記法は含みません。
+**IV.2.8**　`Intrinsic.stage R m` が第 $m$ 次の厚化です。第 0 次の厚化は被約です。各段の加群と Stein 性については [IV.2.16](#formal-modules) をご覧ください。
 
 **IV.2.9**　複素空間では $\mathfrak n_X$ は連接な冪零根基です。各点の近傍で適当な冪が零になるため、逆系は局所的に安定します。[証明](../ANNSUedaBridge/FormalSpaceFull.lean)では、冪の指数を近傍ごとに選べます。
 
+**IV.2.10**　任意の開集合 $U\subset\mathbb C^d$ 上で、$U\times\mathbb C^r$ を零切断に沿って完備化します。[得られる形式複素空間](../ANNSUedaBridge/FormalCylinderProposition.lean)の台は $U$ です。任意の開集合 $V\subset U$ 上の切断環は
+$$
+\mathcal O(V)[[w_1,\ldots,w_r]]
+$$
+です。全ての係数は同じ $V$ 上で正則です。各点での可逆性は定数項がそこで零でないことと同値です。変数のイデアルの第 $n+1$ 冪で割ると第 $n$ 次の有限段が得られ、層はこれらの段の逆極限になります。$U$ に Stein 性は仮定しません。
+
+[一点上の形式円板](../ANNSUedaBridge/FormalDiscProposition.lean)では、$r\ge 1$ に対して構造層の茎と大域切断環がともに $\mathbb C[[w_1,\ldots,w_r]]$ になります。次数 $n$ で切り詰めると、収束冪級数環を $(w_1,\ldots,w_r)^{n+1}$ で割った環に同定できます。$r=1$ のとき、点で値が零になる切断のイデアル $(w)$ は非零ですが、冪零根は零です。
+
+```lean
+import ANNSUedaBridge.FormalCylinderProposition
+import ANNSUedaBridge.FormalDiscProposition
+
+open ANNS.ChapterIV.JetTopology.FormalCylinder
+open ANNS.ChapterIV.JetTopology.FormalDisc
+
+#check example_2_10
+#check example_2_10_sections
+#check example_2_10_local
+#check example_2_10_point
+#check example_2_10_truncation
+```
+
 **IV.2.11**　[`Intrinsic.FCS`](../ANNSUedaBridge/FormalSpaceCategory.lean) は `LocRingSpC` のうち形式複素空間を対象とする充満部分圏です。複素空間の圏からの埋め込み `Intrinsic.embed` は充満忠実です。関手 `Intrinsic.thicken m` は形式複素空間の射に第 $m$ 次の厚化の間の正則写像を対応させます。$i\le m$ のとき `Intrinsic.transition` が第 $i$ 次から第 $m$ 次への自然変換を与えます。
+
+<a id="stein-compacta"></a>
+
+## IV.2.13–15　Stein コンパクトと連接性
+
+[講義ノート611–613頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=629) · [Frisch の定理](../ANNSUedaBridge/FormalIVFrisch.lean) · [切断環](../ANNSUedaBridge/FormalIVSectionRings.lean)
+
+Stein コンパクトの定義に半解析性が必要なのはなぜでしょうか。複素平面内の $K=\{0\}\cup\{1/n:n=1,2,\ldots\}$ にはいくらでも小さな Stein 開近傍があります。ところが、孤立点を一つずつ区別する冪等元から、$K$ に沿う正則関数の芽の環にイデアルの真の昇鎖ができます。[IV.2.13 の例](../ANNSUedaBridge/SteinSequenceChain.lean)は巻末907頁の解答に沿っています。
+
+形式複素空間 $X$ の Stein コンパクト $K$ に対し、$B_K=\varprojlim_n\Gamma(K,\mathcal O_{X^{(n)}})$ とおき、第0段への射影の核を $\mathfrak b_K$ とします。**IV.2.14** によると、$B_K$ はネーター環で、$\mathfrak b_K$ 進位相に関して分離完備です。射影は次の同型を誘導します。
+$$
+B_K/\mathfrak b_K^{n+1}\simeq\Gamma(K,\mathcal O_{X^{(n)}}).
+$$
+より大きい Stein コンパクトからの制限は平坦です。$x$ の周りで $K$ を縮めて直極限を取ると茎 $\mathcal O_{X,x}$ が得られます。$x$ が $K$ の内点なら、$B_K$ からこの茎への射も平坦です。
+
+**IV.2.15** は構造層の連接性と全ての茎のネーター性を与えます。この命題だけ使う場合は `ANNSUedaBridge.FormalIVCoherentStalks` を読み込めば足ります。
+
+```lean
+import ANNSUedaBridge.FormalIVSectionRings
+import ANNSUedaBridge.FormalIVSimultaneous
+import ANNSUedaBridge.SteinSequenceChain
+
+open ANNS.ChapterIV.SteinLimit
+
+#check ANNS.ChapterIV.SteinSequence.mini_exercise_2_13
+#check Frisch.frisch
+#check lemma_2_14
+#check proposition_2_15
+#check Compact.stein_stage
+#check Compact.simultaneous_basis
+```
+
+<a id="formal-modules"></a>
+
+## IV.2.16　連接加群と整合系の対応、定理 A・B
+
+**(i) の順方向**　形式複素空間上の連接加群 $F$ を各有限段に引き戻すと連接加群になります。$F$ からそれらの直像の逆極限への標準射は同型です。任意の開集合上で、[各段の両立する切断の族](../ANNSUedaBridge/FormalIVAnalyticSystem.lean) から元の切断が一意に復元できます。
+
+**(i) の逆方向**　各有限段 $X^{(n)}$ 上の連接加群 $F_n$ と両立する遷移を考えます。$n\le m$ のとき、遷移から誘導される
+$$
+\mathcal O_{X^{(n)}}\otimes_{\mathcal O_{X^{(m)}}} F_m \longrightarrow F_n
+$$
+が同型であることを仮定します。この[テンソル積の条件](../ANNSUedaBridge/FormalIVTensorTransition.lean)は[各茎で判定](../ANNSUedaBridge/FormalIVTensorTest.lean)できます。各 $F_n$ の直像の逆極限は連接で、その各段への制限から $F_n$ への標準射は同型です。[両方向をまとめた定理](../ANNSUedaBridge/FormalIVAdicCorrespondence.lean)は、有限商の同型が全ての射影と両立することも示します。
+
+**(ii) の定理 A**　第0段が Stein なら、全ての有限段が Stein で、$F$ の各茎は大域切断で生成されます。[大域生成の定理](../ANNSUedaBridge/FormalIVCartanA.lean)では、任意のコンパクト集合の近傍で共通に使える有限個の大域切断も取れます。
+
+**(ii) の定理 B**　同じく第0段が Stein なら、形式複素空間 $X$ 上の連接加群 $F$ は全ての正次数で $H^q(X,F)=0$ を満たします。[高次消滅](../ANNSUedaBridge/FormalIVCartanB.lean)は有限段の結果から逆極限に移る議論を含みます。[定理全体](../ANNSUedaBridge/FormalIVTheorem.lean)を使うには、次のファイルを読み込みます。
+
+```lean
+import ANNSUedaBridge.FormalIVTheorem
+
+open ANNS.ChapterIV.SteinLimit.FormalModules
+
+#check theorem_2_16
+#check theorem_2_16_i
+#check theorem_2_16_i_converse
+#check AnalyticFamily.tensor_stalk_iff
+#check analytic_complete
+#check sections_unique
+#check theorem_2_16_ii
+#check theorem_2_16_ii_A
+#check theorem_2_16_ii_B
+#check compact_cartanA
+```
+
+<a id="closed-formal"></a>
+
+## IV.2.17　閉形式部分空間
+
+形式複素空間上の連接イデアルは閉形式部分空間を定めます。[構成](../ANNSUedaBridge/FormalConsequencesClosed.lean)では、式 (156) の台、商層の逆像、各点での商環と剰余体を同定します。全段に共通の Stein 開近傍上で切断を持ち上げ、IV.2.15 の茎のネーター性を用います。
+
+```lean
+import ANNSUedaBridge.FormalConsequencesClosed
+
+open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change
+
+#check proposition_2_17
+#check proposition_2_17_with_formula_156
+```
 
 <a id="completion"></a>
 
@@ -46,13 +175,15 @@ $$
 \widehat{\mathcal O}_{X,J}=\varprojlim_n j^{-1}(\mathcal O_X/J^{n+1}).
 $$
 
-**部分形式化です。** [`FormalSpace.object`](../ANNSUedaBridge/FormalSpaceResidue.lean) はこの層を構造層とする複素局所環付き空間を与えます。$X$ への自然な射 `inclusionMap` は、各点 $p\in Z$ で単射 $\mathcal O_{X,p}\hookrightarrow(\widehat{\mathcal O}_{X,J})_p$ を誘導します。この完備化が一般に [IV.2.7](#formal-spaces) の二条件を満たすことまでは示していません。
+[IV.2.18](../ANNSUedaBridge/FormalAdicProposition.lean) により、この層を構造層とする $Z$ は形式複素空間です。$J$ が根基イデアルであるという仮定は要りません。$X$ への自然な射は各点 $p\in Z$ で単射 $\mathcal O_{X,p}\hookrightarrow(\widehat{\mathcal O}_{X,J})_p$ を誘導します。
 
 ```lean
+import ANNSUedaBridge.FormalAdicProposition
 import ANNSUedaBridge.FormalSpaceCofinal
 
 open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace
 
+#check proposition_2_18
 #check inclusion_injective
 #check projectMap_closed
 #check projectMap_over
@@ -65,6 +196,59 @@ open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace
 - 完備化した構造層の茎から第 $n$ 次近傍の茎への射影の核を $K_{n,p}$ とすると、[内在的消滅イデアル](../ANNSUedaBridge/FormalSpaceRadical.lean)は $\sqrt{K_{n,p}}$ です。$n$ を固定すれば、このイデアルのある冪が射影の核に入り、[冪の指数を点 $p$ の近傍で一様に選べます](../ANNSUedaBridge/FormalSpaceCofinal.lean)。$J_p$ が根基イデアルなら、$p$ での内在的消滅イデアルは $K_{0,p}$ に一致します。
 
 `inclusion_injective` が扱う単射の終域は **完備化した構造層の茎** です。その茎から局所環の完備化への自然な写像もあります。[IV.2.20](JET_LIMIT.ja.md) には、この二つ目の写像が全射にならない例があります。
+
+<a id="coherent-completion"></a>
+
+## IV.2.19　連接加群の完備化
+
+コードのコメントで IV.2.17 と記した完備化の切断や有限段の構成は、本文の IV.2.19 直前の説明に対応します。[IV.2.17](#closed-formal) 本体は閉形式部分空間に関する命題です。
+
+$X$ 上の連接加群 $F$ を完備化すると、IV.2.18 の形式複素空間上の連接加群が得られます。完備化は連接加群の短完全列を保ちます。$j^{-1}J$ の像で生成されるイデアルを $\widehat J$ とすると、次の自然同型があります。
+
+$$
+\widehat F\simeq\widehat{\mathcal O}_{X,J}\otimes_{j^{-1}\mathcal O_X}j^{-1}F,\qquad
+\widehat F/\widehat J^{n+1}\widehat F\simeq j^{-1}(F/J^{n+1}F).
+$$
+
+二つ目の同型は各段への射影および段の間の写像と両立します。$Z$ の各点では $X$ への自然な射が茎に誘導する射は平坦です。[連接加群の圏での完備化関手](../ANNSUedaBridge/FormalConsequencesCompletion.lean)と[自然性まで含む命題](../ANNSUedaBridge/FormalConsequencesProposition.lean)には、次の宣言を使えます。
+
+```lean
+import ANNSUedaBridge.FormalConsequencesProposition
+
+open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace
+
+#check proposition_2_19
+#check coherentCompletion
+#check coherentTensorIso
+#check proposition_2_19_natural
+```
+
+<a id="jets"></a>
+
+## IV.2.1・3・21・23・25–26　有限ジェットと形式ジェット
+
+[第 $n$ ジェット](../ANNSUedaBridge/FiniteModelProposition.lean)は $J^{n+1}$ で定まる複素空間で、[形式ジェット](../ANNSUedaBridge/FormalJetFunctorProposition.lean)は $J$ に沿う完備化です。どちらもモデルの射に対して関手的です。各有限段から形式ジェットへの射はこの作用と両立し、モデルの同型は有限段と形式ジェットの同型を同時に与えます。IV.2.25 の構成では、[有限段からの写像の両立](../ANNSUedaBridge/FormalColimitProposition.lean)を開集合上の切断で確かめます。
+
+[IV.2.23](../ANNSUedaBridge/FormalAmbientMonoProposition.lean) では同じ複素空間上で零点集合の等しい二つの連接イデアルを扱います。もとの空間への自然な射と可換な完備化の同型は一意に存在します。有限ジェット自体が同型である必要はありません。
+
+```lean
+import ANNSUedaBridge.FiniteModelProposition
+import ANNSUedaBridge.FormalJetFunctorProposition
+import ANNSUedaBridge.FormalAmbientMonoProposition
+
+open ANNS.ChapterIV
+open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change
+
+#check ANM.jet
+#check ANM.proposition_2_3
+#check ANM.formalJet
+#check FormalSpace.Support.proposition_2_23
+#check FormalSpace.Support.proposition_2_23_unique
+#check FormalSpace.Colimit.isColimit
+#check ANM.proposition_2_25
+#check ANM.proposition_2_26
+#check ANM.proposition_2_26_iso
+```
 
 <a id="primitives"></a>
 

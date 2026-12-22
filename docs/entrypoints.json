@@ -7218,6 +7218,9 @@
     "ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.asymptotically_zero"
   ],
   "IV.2.23": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Support.proposition_2_23",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Support.proposition_2_23_unique",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Support.compare_trans",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23_over",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.at_point",
@@ -7332,6 +7335,8 @@
     "ANNS.ChapterIV.JetTopology.ComparisonLine.reduced_hypersurface"
   ],
   "IV.2.1": [
+    "ANNS.ChapterIV.ANM.jet",
+    "ANNS.ChapterIV.AnalyticNeighborhoodSpace.jet",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.thick",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jet_complex",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.onSupport",
@@ -7347,6 +7352,8 @@
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.induced_truncation"
   ],
   "IV.2.21": [
+    "ANNS.ChapterIV.ANM.formalJet",
+    "ANNS.ChapterIV.AnalyticNeighborhoodSpace.formalJet",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.isLimit",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.diagram",
@@ -7676,6 +7683,7 @@
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.jetMap"
   ],
   "IV.2.18": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_18",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusionMap",
     "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.object",
@@ -7738,5 +7746,91 @@
     "ANNS.ChapterV.Affine.LittleOAtInfinity",
     "ANNS.ChapterV.Affine.Calculus.formula_379",
     "ANNS.ChapterV.Affine.Calculus.formula_380"
+  ],
+  "IV.1.1": [
+    "ANNS.ChapterIV.ANM"
+  ],
+  "IV.1.2": [
+    "ANNS.ChapterIV.ANM.center"
+  ],
+  "IV.1.3": [
+    "ANNS.ChapterIV.ANM.definition_1_3",
+    "ANNS.ChapterIV.ANM.Rep.arrow_eq",
+    "ANNS.ChapterIV.ANM.definition_1_3_sections"
+  ],
+  "IV.1.4": [
+    "ANNS.ChapterIV.ANM.lemma_1_4",
+    "ANNS.ChapterIV.ANM.centerFunctor"
+  ],
+  "IV.1.5": [
+    "ANNS.ChapterIV.ANM.compose"
+  ],
+  "IV.1.6": [
+    "ANNS.ChapterIV.ANM.proposition_1_6"
+  ],
+  "IV.1.7": [
+    "ANNS.ChapterIV.ANM.lemma_1_7"
+  ],
+  "IV.1.9": [
+    "ANNS.ChapterIV.AnalyticNeighborhoodSpace"
+  ],
+  "IV.1.10": [
+    "ANNS.ChapterIV.ANM.proposition_1_10"
+  ],
+  "IV.1.11": [
+    "ANNS.ChapterIV.AnalyticNeighborhoodSpace.center",
+    "ANNS.ChapterIV.AnalyticNeighborhoodSpace.unique_center"
+  ],
+  "IV.2.3": [
+    "ANNS.ChapterIV.ANM.proposition_2_3"
+  ],
+  "IV.2.10": [
+    "ANNS.ChapterIV.JetTopology.FormalCylinder.example_2_10",
+    "ANNS.ChapterIV.JetTopology.FormalCylinder.example_2_10_sections",
+    "ANNS.ChapterIV.JetTopology.FormalCylinder.example_2_10_local",
+    "ANNS.ChapterIV.JetTopology.FormalDisc.example_2_10_point",
+    "ANNS.ChapterIV.JetTopology.FormalDisc.example_2_10_truncation"
+  ],
+  "IV.2.13": [
+    "ANNS.ChapterIV.SteinSequence.mini_exercise_2_13"
+  ],
+  "IV.2.14": [
+    "ANNS.ChapterIV.SteinLimit.lemma_2_14",
+    "ANNS.ChapterIV.SteinLimit.Frisch.frisch"
+  ],
+  "IV.2.15": [
+    "ANNS.ChapterIV.SteinLimit.proposition_2_15"
+  ],
+  "IV.2.16": [
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_i",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii_B",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_i_converse",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.AnalyticFamily.tensor_stalk_iff",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_i_forward",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.theorem_2_16_ii_A",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.compact_cartanA",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.analytic_complete",
+    "ANNS.ChapterIV.SteinLimit.FormalModules.sections_unique"
+  ],
+  "IV.2.17": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.proposition_2_17",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.proposition_2_17_with_formula_156"
+  ],
+  "IV.2.19": [
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_19",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.proposition_2_19_natural",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.coherentCompletion",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.coherentTensorIso"
+  ],
+  "IV.2.25": [
+    "ANNS.ChapterIV.ANM.proposition_2_25",
+    "ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.Colimit.isColimit",
+    "ANNS.ChapterIV.ANM.formalMap_finite"
+  ],
+  "IV.2.26": [
+    "ANNS.ChapterIV.ANM.proposition_2_26",
+    "ANNS.ChapterIV.ANM.proposition_2_26_iso"
   ]
 }

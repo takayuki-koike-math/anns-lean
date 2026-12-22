@@ -28,7 +28,7 @@ The [assumption registry](ASSUMPTIONS.md) records the proof of the former triang
 
 ## Chapters IV and V
 
-The [guide to formal complex spaces](FORMAL_SPACES.md#formal-spaces) covers the intrinsic thickenings in IV.2.7–8, the inclusion of complex spaces in IV.2.9 and the category in IV.2.11. [IV.2.18](FORMAL_SPACES.md#completion) gives the canonical map from the completion, injectivity on stalks and closed embeddings of finite thickenings. Verifying both conditions of IV.2.7 for all such completions remains a separate step.
+The [guide to formal complex spaces](FORMAL_SPACES.md#formal-spaces) connects intrinsic thickenings to coherent modules and [Theorems A and B](FORMAL_SPACES.md#formal-modules). [IV.2.17–19](FORMAL_SPACES.md#closed-formal) give closed formal subspaces, the formal space associated to a coherent ideal and exactness of completion on coherent modules. See [models](FORMAL_SPACES.md#models) and [jet functors](FORMAL_SPACES.md#jets) for the comparison maps.
 
 [Finite jets and stalks](JET_LIMIT.md) covers IV.2.1, IV.2.4 and IV.2.20–21 for a fixed model, including the comparison derived from the two-variable holomorphic local ring. [Holomorphic germs and Ueda’s invertible sheaf](ADIC_GERMS.md) covers the coefficient calculation in IV.2.20, IV.2.22–24, the divergent formal unit in IV.6.4 and the comparison class in IV.6.5.
 

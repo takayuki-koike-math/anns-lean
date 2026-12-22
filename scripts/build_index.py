@@ -106,6 +106,11 @@ def declaration_index():
             if match is None:
                 # Named instances cited on p. 365 and in III.2.65.
                 match = re.match(r'^(instance) (compactAlgebra_complete|mono_inclusion)\s', line)
+            if match is None and path.parent.name == 'ANNSUedaBridge' and path.stem in (
+                    'FormalClosedKernel', 'FormalClosedModule', 'FormalTensorPulled',
+                    'FormalIVStalkFormula', 'FormalIVStageComparison', 'FormalIVGerms', 'NeighborhoodModelCategory'):
+                # Named instances in the constructions of IV.1.6, IV.2.14 and IV.2.16–19.
+                match = re.match(r'^(?:scoped )?(instance) (level_epi|project_epi|formalModuleAt|indexDirected|indexNonempty|indexOrder|toStage_epi|system|repSetoid|proposition_1_6)\s', line)
             if match:
                 name = '.'.join(namespace+[match.group(2)])
                 if name in result:
@@ -259,7 +264,7 @@ def products():
     # The original inventory is restricted to Chapters I–III. Append the
     # manually reviewed entries using the same ANNS 1.2 page convention.
     ueda = read_json('ueda-index.json')
-    if [r['id'] for r in ueda] != ['IV.2.1', 'IV.2.4', 'IV.2.7', 'IV.2.8', 'IV.2.9', 'IV.2.11', 'IV.2.18', 'IV.2.20', 'IV.2.21', 'IV.2.22', 'IV.2.23', 'IV.2.24', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.1', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.5', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.6.14', 'IV.6.15', 'IV.7.1', 'IV.7.2', 'IV.7.3', 'IV.7.4', 'IV.8.3', 'IV.8.4', 'IV.8.5', 'IV.8.7', 'IV.8.11', 'IV.8.13', 'V.2.1', 'V.3.4', 'V.3.6', 'V.4.4', 'V.4.5', 'V.4.6', 'V.4.7', 'V.4.8', 'V.4.10'] or any(
+    if [r['id'] for r in ueda] != ['IV.1.1', 'IV.1.2', 'IV.1.3', 'IV.1.4', 'IV.1.5', 'IV.1.6', 'IV.1.7', 'IV.1.9', 'IV.1.10', 'IV.1.11', 'IV.2.1', 'IV.2.3', 'IV.2.4', 'IV.2.7', 'IV.2.8', 'IV.2.9', 'IV.2.10', 'IV.2.11', 'IV.2.13', 'IV.2.14', 'IV.2.15', 'IV.2.16', 'IV.2.17', 'IV.2.18', 'IV.2.19', 'IV.2.20', 'IV.2.21', 'IV.2.22', 'IV.2.23', 'IV.2.24', 'IV.2.25', 'IV.2.26', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.1', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.5', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.6.14', 'IV.6.15', 'IV.7.1', 'IV.7.2', 'IV.7.3', 'IV.7.4', 'IV.8.3', 'IV.8.4', 'IV.8.5', 'IV.8.7', 'IV.8.11', 'IV.8.13', 'V.2.1', 'V.3.4', 'V.3.6', 'V.4.4', 'V.4.5', 'V.4.6', 'V.4.7', 'V.4.8', 'V.4.10'] or any(
             r['printed_page'] + 18 != r['pdf_page'] or r['id'] not in coverage
             or not r['en'] or not r['ja'] for r in ueda):
         raise ValueError('Missing or inconsistent Ueda entries')
@@ -364,7 +369,7 @@ def products():
               '[Flat line bundles](ELLIPTIC_LINE.md) · [平坦直線束](ELLIPTIC_LINE.ja.md).', '']
     lines += ['For IV.8.13 and V.4.6 see [Ueda theory](UEDA.md) · [上田理論](UEDA.ja.md). See also [Elliptic suspensions](SUSPENSION.md) · [楕円曲線の懸垂](SUSPENSION.ja.md).', '']
     lines += ['For IV.8.11 and V.4.10 see [Conjugacy jets and affine line bundles](JETS_AND_AFFINE.md) · [共役ジェットとアフィン直線束](JETS_AND_AFFINE.ja.md).', '']
-    lines += ['For IV.2.7–9, IV.2.11, IV.2.18 and V.4.7–8 see [Formal complex spaces and pluriharmonic primitives](FORMAL_SPACES.md) · [形式複素空間と多重調和な原始コチェイン](FORMAL_SPACES.ja.md).', '']
+    lines += ['For IV.1.1–7, 9–11, IV.2.1, 3, 7–11, 13–19, 21, 23, 25–26 and V.4.7–8 see [Formal complex spaces and pluriharmonic primitives](FORMAL_SPACES.md) · [形式複素空間と多重調和な原始コチェイン](FORMAL_SPACES.ja.md).', '']
     lines += ['For IV.2.1, IV.2.4 and IV.2.20–22 see [Finite jets and inverse limits](JET_LIMIT.md) · [有限ジェットと逆極限](JET_LIMIT.ja.md).', '']
     lines += ['For IV.2.20, IV.2.22–24 and IV.6.4–5 see [Stalks and jets](ADIC_GERMS.md) · [茎とジェット](ADIC_GERMS.ja.md).', '']
     lines += ['For IV.2.23, IV.3.2–3, IV.3.7, IV.6.1–4 and IV.6.15 see [Formal principles](FORMAL_PRINCIPLE.md) · [形式原理](FORMAL_PRINCIPLE.ja.md).', '']

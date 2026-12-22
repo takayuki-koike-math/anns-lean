@@ -42,6 +42,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
 | Bound the Laurent coefficients of a univalent exterior map and the diameter of the compact set it omits. | [Area theorem and III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
 | Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
+| On a formal complex space with Stein zeroth stage, prove global generation and higher cohomology vanishing for coherent modules. | [Cartan’s theorems A and B, IV.2.16](docs/FORMAL_SPACES.md#formal-modules) |
 | Embed the local ring of a complex space at a point of the center into the stalk of the completed structure sheaf. | [Stalk map in IV.2.18](docs/FORMAL_SPACES.md#completion) · [Lean examples](Examples/FormalSpaces.lean) |
 | Write a holomorphic Čech 1-cocycle with values in a unitary flat line bundle on a compact Kähler manifold as the coboundary of a pluriharmonic 0-cochain. | [V.4.7 and the finite normal jet in V.4.8](docs/FORMAL_SPACES.md#primitives) · [Lean examples](Examples/UedaPrimitives.lean) |
 | A smooth compact connected curve of positive finite type in a complex surface admits a strictly plurisubharmonic function on a punctured neighborhood. | [Ueda’s theorem, V.4.6](Examples/UedaFiniteType.lean) |
@@ -87,9 +88,9 @@ Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Ch
 | [Chapter III, §2](docs/CHAPTER_III.md) | 168 | 0 | 0 | 39 | 207 |
 | [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [Exercises III.1–3](docs/CHAPTER_III.md) | 3 | 0 | 0 | 0 | 3 |
-| [Selected results in Chapter IV](docs/UEDA.md) | 11 | 0 | 21 | 8 | 40 |
+| [Selected results in Chapter IV](docs/UEDA.md) | 26 | 0 | 20 | 14 | 60 |
 | [Selected results in Chapter V](docs/UEDA.md) | 8 | 0 | 1 | 0 | 9 |
-| **Total** | **593** | **0** | **23** | **94** | **710** |
+| **Total** | **608** | **0** | **22** | **100** | **730** |
 
 **Lean-checked** means Lean verified the proof under the stated hypotheses. For III.1.37 this covers the mathematical content. **Conditional** counts main statements that take an [external theorem](docs/ASSUMPTIONS.md) as a hypothesis. **Partial** means only part of the original item has been formalized. Stronger variants may still need extra inputs.
 
@@ -99,11 +100,11 @@ All 12 indexed items labelled *Question*, *Problem* or *Conjecture* remain refer
 
 The table covers 29 of the 30 items in III §3. The [numbered index](docs/THEOREM_INDEX.md) also links to the lecture notes.
 
-The finder has 734 Lean entries, including these 710 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 167 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
+The finder has 754 Lean entries, including these 730 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 147 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
 
 ## Search
 
-[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.87.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
+[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.88.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
 
 [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
 
@@ -119,13 +120,13 @@ Search for `IV.8.11` to check whether a given conjugacy jet extends by one degre
 
 ## Build and reuse
 
-Use the [v0.87.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.87.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
+Use the [v0.88.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.88.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.87.0"
+rev = "v0.88.0"
 ```
 
 Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
@@ -222,7 +223,7 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 <details>
 <summary>Ueda theory, formal neighborhoods and suspensions</summary>
 
-Use [IV.2.7–9 and IV.2.11](docs/FORMAL_SPACES.md#formal-spaces) to view a complex space as a formal complex space and to work with its intrinsic thickenings. [IV.2.18](docs/FORMAL_SPACES.md#completion) covers the canonical map from a completion and injectivity on stalks. The general assertion that every such completion is a formal complex space is outside the current proof.
+The [formal spaces guide](docs/FORMAL_SPACES.md#formal-spaces) covers coherence of the structure sheaf, Noetherian stalks and recovery of coherent modules from finite stages. [IV.2.16](docs/FORMAL_SPACES.md#formal-modules) gives global generation and higher cohomology vanishing when the zeroth stage is Stein. [IV.2.18–19](docs/FORMAL_SPACES.md#completion) construct the formal completion along a coherent ideal and prove that completion preserves short exact sequences of coherent modules.
 
 A formal unit can lift to a holomorphic unit at every finite order without coming from a single holomorphic germ. See the [factorial series in IV.2.22 and IV.6.4](docs/ADIC_GERMS.md). [IV.6.5](Examples/UedaComparison.lean) constructs Ueda’s invertible sheaf from a line bundle whose restriction to the center is unitary flat.
 
@@ -298,7 +299,7 @@ The [roadmap](docs/ROADMAP.md) lists remaining work. Please report discrepancies
 
 ## Migration notes
 
-The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.87.0 and check the declarations and hypotheses used in your project.
+The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.88.0 and check the declarations and hypotheses used in your project.
 
 **[Migrating applications of III.2.72](docs/RESOLUTION.md#migrating-earlier-applications).** Replace uses of `DesingularizationInput` with `theorem_2_72_ordered`. The old premise required a single tower indexed by the natural numbers for every space. It has a counterexample. The new theorem uses the local finiteness condition on p. 442 of the notes.
 
@@ -306,6 +307,6 @@ The history was revised and the tags and releases from v0.61.0 through v0.80.0 h
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, 0.87.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, 0.88.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

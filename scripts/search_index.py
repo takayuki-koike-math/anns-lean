@@ -27,6 +27,7 @@ def render():
     dynamics_guides = {'III.3.23': 'exterior-convergence', 'III.3.18': 'local-dynamics', 'III.3.24': 'local-dynamics', 'III.3.30': 'siegel-compacta', 'III.3.27': 'siegel-compacta'}
     formal_guides = {'IV.2.7': 'formal-spaces', 'IV.2.8': 'formal-spaces', 'IV.2.9': 'formal-spaces', 'IV.2.11': 'formal-spaces', 'IV.2.18': 'completion', 'V.4.7': 'primitives', 'V.4.8': 'primitives'}
     jet_affine_guides = {'IV.8.11': 'obstruction', 'V.4.10': 'affine'}
+    formal_guides.update({'IV.2.10': 'formal-spaces', 'IV.2.13': 'stein-compacta', 'IV.2.14': 'stein-compacta', 'IV.2.15': 'stein-compacta', 'IV.2.16': 'formal-modules', 'IV.2.17': 'closed-formal', 'IV.2.18': 'completion', 'IV.2.19': 'coherent-completion', 'IV.1.1': 'models', 'IV.1.2': 'models', 'IV.1.3': 'models', 'IV.1.4': 'models', 'IV.1.5': 'models', 'IV.1.6': 'models', 'IV.1.7': 'models', 'IV.1.9': 'models', 'IV.1.10': 'models', 'IV.1.11': 'models', 'IV.2.1': 'jets', 'IV.2.3': 'jets', 'IV.2.21': 'jets', 'IV.2.23': 'jets', 'IV.2.25': 'jets', 'IV.2.26': 'jets'})
     rows = []
     # Share module and source data between entries to keep the offline file small.
     modules, declarations = {}, {}
@@ -56,7 +57,7 @@ def render():
             rows[-1].update(guide="JETS_AND_AFFINE", guideAnchor=jet_affine_guides[key])
         if key in formal_guides:
             rows[-1].update(guide="FORMAL_SPACES", guideAnchor=formal_guides[key])
-        if key in guides:
+        if key in guides and key not in formal_guides:
             rows[-1]["guide"] = guides[key]
         if r.get("scope_ja"):
             rows[-1]["scopeJa"] = r["scope_ja"]
@@ -69,11 +70,11 @@ def render():
         if r["external_inputs"]:
             rows[-1]["externalInputs"] = r["external_inputs"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 710 and sum(r["preferred"] for r in rows) == 6320
+    assert len(rows) == 730 and sum(r["preferred"] for r in rows) == 6374
     assert {r["id"] for r in rows} == preferred.keys()
     assert preferred["II.1.1"][0] == "SiegelMajorant.theorem_II_1_1"
     assert sorted(r["id"] for r in rows if r["status"] == "conditional") == []
-    assert sorted(r["id"] for r in rows if r["status"] == "partial") == ['III.3.6', 'IV.2.18', 'IV.2.22', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.14', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.8.13', 'IV.8.3', 'IV.8.5', 'IV.8.7', 'V.3.4']
+    assert sorted(r["id"] for r in rows if r["status"] == "partial") == ['III.3.6', 'IV.2.22', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.14', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.8.13', 'IV.8.3', 'IV.8.5', 'IV.8.7', 'V.3.4']
     # This standalone theorem has no lecture number or printed page.
     extra = read("riemann-supplement")
     api = {x["name"]: x for x in read("api")}
@@ -160,18 +161,18 @@ def render():
     rows_by_id = {r["id"]: r for r in rows}
     decl_items = list(declarations)
     assert len(notes["suspensionPins"]) == 28
-    assert len(notes["resolutionPins"]) == 268
+    assert len(notes["resolutionPins"]) == 307
     for pin in notes["suspensionPins"] + notes["resolutionPins"]:
         row = rows_by_id[pin["id"]]
         mod = modules[pin["import_module"]]
         assert any(decl_items[i][:2] == (pin["declaration"], mod) for i in row["loc"])
         assert set(pin["queries"]) <= set(notes["keywords"][pin["id"]])
-    assert len(notes['references']) == 167 and len(notes['equations']) == 395
+    assert len(notes['references']) == 147 and len(notes['equations']) == 395
     for ref in notes['references']:
         if ref['kind'] in ('Question', 'Problem', 'Conjecture'):
             assert ref['status'] == 'notes' and ref['id'] not in preferred and not ref['loc']
     references = {r['id'] for r in notes['references']}
-    assert len(references) == 167 and len(references | preferred.keys()) == 877
+    assert len(references) == 147 and len(references | preferred.keys()) == 877
     assert {f'II.1.{n}' for n in range(1, 8)} <= (references | preferred.keys())
     assert {'II.1.1', 'IV.8.13', 'V.4.6'} <= preferred.keys()
     assert preferred['IV.8.13'][0] == 'ANNS.ChapterIV.SmoothCurve.theorem_8_13'
@@ -194,4 +195,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("ANNS I–V, 710 entries, 6,320 selected citations + compact Riemann surface supplement + 23 Oka entries")
+    print("ANNS I–V, 730 entries, 6,374 selected citations + compact Riemann surface supplement + 23 Oka entries")
