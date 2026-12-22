@@ -1,5 +1,7 @@
 # III.2.96–97　解析的部分集合上の積分
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。旧入力なしで利用するには `theorem_2_96_direct` を使えます。
+
 III.2.96 の積分カレントは[正則部分からの直接構成](REGULAR_STOKES_THEOREM.ja.md)で任意次元の閉性まで得られます。`Integration.IsIntegral` との同値は [`isIntegral_iff_regular`](../ANNS/ChapterIII/AnalyticIntegral.lean#L77) です。以下では滑らかな固有改変を使う別の証明と、III.2.97 を説明します。
 
 `import ANNS.ChapterIII.AnalyticIntegrationCurrents` で利用できる。主な名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration`。
@@ -10,7 +12,7 @@ III.2.96 の積分カレントは[正則部分からの直接構成](REGULAR_STO
 - `standard_current` は周囲の複素多様体の純次元、閉解析的部分集合、その被約構造の各点での次元、p ≤ n と、III.2.72 の `Resolution.DesingularizationInput` を取る。第 I 章のテスト空間に必要な座標被覆とコンパクト消耗列は構成する。
 - `theorem_2_96` は同じ主張を任意の被覆と消耗列で与える。結論は `∃! T, IsIntegral … T`。最初の引数群には周囲のアトラスの純次元証明を渡す。`Source.exhaustions` は消耗列の交換を扱う。
 - `of_source` には固有改変のデータだけを渡せる。滑らかな場合の `theorem_2_96_smooth`、零次元の `theorem_2_96_zero` は特異点解消の存在を仮定しない。空集合でも点ごとの次元条件を使える。
-- この固有モデルを使う経路では `source_of_resolution` に III.2.72 の入力を与えます。一般の存在には [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_96_direct` が使え、有限射影による質量評価と正則部分の Stokes だけで十分です。
+- `source_of_resolution` は旧入力を取るため、実際の構成には使えません。一般の存在には [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_96_direct` が使え、有限射影による質量評価と正則部分の Stokes だけで十分です。
 
 ## 公式 (172)
 

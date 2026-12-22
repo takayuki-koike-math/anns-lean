@@ -1,5 +1,7 @@
 # III.2.98　Weil 因子の積分カレント
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。旧入力なしで利用するには `remark_2_98_hom_direct` を使えます。
+
 `import ANNS.ChapterIII.WeilDivisorCurrents` で利用できる。名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent`。
 ANNS v1.2 p.454 に従い、D に付随する直線束 [D] とカレント T_D を区別する。
 

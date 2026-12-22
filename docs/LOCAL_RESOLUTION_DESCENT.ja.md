@@ -1,15 +1,18 @@
 # III.2.71–72　主化の貼り合わせと特異集合の解消
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。特異集合がコンパクトな場合の有限解消には `Marked.Samuel.compact_singular_resolution` を使えます。
+
 ANNS v1.2, pp.441–442。一般の存在を用いる箇所と、点ごとの計算だけで処理できる箇所を分けています。
 
 ```lean
 import ANNS.ChapterIII.LocalResolutionDescent
+import ANNS.ChapterIII.SamuelCompactResolution
 open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 #check PointPrincipal.isolated_reduced_2_71
 #check PointPrincipal.discrete_2_71
 #check PrincipalizationInput.withGluing
-#check PrincipalizationInput.remark_2_72_compact
+#check Marked.Samuel.compact_singular_resolution
 #check IdentityGluing.Separated.isolated_towers
 #check IdentityGluing.Separated.isolated_2_72
 ```
@@ -22,7 +25,7 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 ## III.2.72
 
-`IdentityGluing` は開部分とその外で定義された恒等射を、構造層を含めて貼り合わせます。特異集合全体を含む近傍上の局所有限塔からの延長を `resolve_singular_from_local` で使います。`PrincipalizationInput.remark_2_72_compact` はコンパクトな特異集合の上で有限段にし、さらに全逆像のイデアルを主化して単純正規交差を得ます。
+`IdentityGluing` は開部分とその外で定義された恒等射を、構造層を含めて貼り合わせます。特異集合全体を含む近傍上の局所有限塔からの延長を `resolve_singular_from_local` で使います。`PrincipalizationInput.remark_2_72_compact` は旧入力を要求するため、特異集合がコンパクトでもこの含意は使えません。
 
 `IdentityGluing.Separated` では互いに離れた有限個の部分に対する列を段数の和の列に統合します。`isolated_2_72` はコンパクトな特異集合の各点を一つずつ取り出す開近傍とその上での解消を受け取り、固有改変、正則部分での同型、特異集合の逆像の SNC、有限列を返します。`isolated_towers` は各点を解消する局所有限塔から使えます。特異点の局所解消そのものはこれらの仮定です。
 
@@ -37,9 +40,9 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 * `PointPrincipal.initial_2_71` は、K と台の共通部分の各点での初項に関する条件 `InitialAt` または極大イデアルの冪の簡約から式 (168) を得ます。台の孤立性は仮定しません。`initial_steps` は有限性と、該当する点の個数以下という段数の上界も含みます。
 
-## 外部入力と検査
+## 主化と解消の仮定・検査
 
-一般の主化の存在 `PrincipalizationInput` は ANNS が引用する [BM1, Remark 1.8, Theorem 1.10]、[Wl, Theorem 2.0.3, §4.1, §§5–7] に対応します。一般の解消塔の存在 `DesingularizationInput` は [BM1, Theorem 1.6 とその後の議論]、[BM2]、[Wl, Theorem 2.0.1, Proposition 4.0.2, §4.3, §§5–7] に対応します。両方とも使用時に引数で与えます。全域への貼り合わせを独立に仮定する必要はありません。
+主化の入力には [`Marked.principalization_input`](../ANNS/ChapterIII/MarkedPrincipalizationInput.lean) を渡せます。解消の場合は[有限解消の条件と旧版からの移行](RESOLUTION.ja.md)を確認してください。
 
 [用例](../Examples/LocalResolutionDescent.lean) と [依存検査](../Verification/LocalResolutionDescentAudit.lean) を収録しています。茎の計算からの一点・孤立点の主化と、点ごとの解消からの大域化では、一般の主化、貼り合わせ付き主化、一般の解消塔の存在を使っていないことも検査します。
 

@@ -1,5 +1,7 @@
 # III.2.102–103、118　Siu 分解の局所ポテンシャルの構成
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。旧入力なしで利用するには `theorem_2_103_direct` を使えます。
+
 ANNS v1.2 p.457、pp.470–471。入口は `import ANNS.ChapterIII.SiuPotentialComparison`。
 [用例](../Examples/SiuPotentialComparison.lean) と [依存検査](../Verification/SiuPotentialComparisonAudit.lean)。
 
@@ -7,7 +9,7 @@ ANNS v1.2 p.457、pp.470–471。入口は `import ANNS.ChapterIII.SiuPotentialC
 
 名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu`。
 [III.2.103 の分解の証明](SIU_DECOMPOSITION.ja.md) における `LocalPotentials` を
-III.2.118 から導いた。従来の定理もそのまま呼び出せる。
+III.2.118 から導いた。
 
 下表の解析性は [SiuLevels.analytic_input](SIU_ANALYTICITY.ja.md) で証明済みです。任意の正の複素次元で [`theorem_2_103_direct`](../ANNS/ChapterIII/DirectSiuDecomposition.lean#L39) が使えます。下表では個々の中間定理の仮定を示します。
 
@@ -17,7 +19,7 @@ III.2.118 から導いた。従来の定理もそのまま呼び出せる。
 | `maximal_coefficient` | 素因子を引いて正値性を保つ係数と Lelong 数の下限の比較の両向き | 該当する積分カレントを指定 |
 | `theorem_2_103_curve` | 曲線上の Siu 分解、上位集合、残余、係数と一意性 | なし |
 | `with_given_terms`、`smooth_primes` | 積分カレントの族を与えた場合、または全ての素因子が滑らかな場合 | 正の有理数での上位集合の解析性 |
-| `theorem_2_103_of_analyticity` | 正の純次元での一般の分解と一意性 | 上記の解析性と III.2.96 の解消入力 |
+| `theorem_2_103_of_analyticity` | 正の純次元での一般の分解と一意性 | 上記の解析性と、反例のある旧入力 |
 
 上位集合の解析性と各素因子のカレントを内部で導く経路は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_103_direct`、`formula_175_direct` です。
 

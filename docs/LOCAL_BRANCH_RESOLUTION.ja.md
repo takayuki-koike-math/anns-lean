@@ -20,4 +20,4 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial
 * [解消](../ANNS/ChapterIII/LocalCrossingResolution.lean) は枝数の上限が n+1 なら高々 n 段です。特異集合がコンパクトなら、枝数の上界を構成し、滑らかな固有改変、正則部分上の同型、特異集合の全逆像の単純正規交差性を備えた有限列と定常な塔が得られます。旧来の [共通の表示](NEIGHBORHOOD_RESOLUTION.ja.md) で A 成分なら、上限は A−1 に改善されます。
 * 次元の上限が d なら高々 d 段です。連結な場合と任意のコンパクト集合の近傍では、数値の上界を指定せず有限解消が得られます。[既存の正規交差の定義](../ANNS/ChapterIII/LocalCrossingHypersurface.lean) からも適用でき、周囲の多様体が d+1 次元以下なら被約な超曲面を高々 d 段で解消できます。
 
-一般の被約複素空間の解消は残ります。Oka 第258–261分冊の31本を採用しました。[利用例29件](../Examples/LocalBranchResolution.lean) と [公理・依存検査](../Verification/LocalBranchResolutionAudit.lean)。
+一般の被約複素空間と自然数順の塔については[旧入力への反例](RESOLUTION.ja.md)を参照してください。Oka 第258–261分冊の31本を採用しました。[利用例29件](../Examples/LocalBranchResolution.lean) と [公理・依存検査](../Verification/LocalBranchResolutionAudit.lean)。

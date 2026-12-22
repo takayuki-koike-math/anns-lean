@@ -2,7 +2,7 @@
 
 [日本語](STATIONARY.ja.md) · [ANNS, p. 442](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460) · [Chapter III](CHAPTER_III.md) · [Examples](../Examples/ResolutionStages.lean)
 
-This result constructs a global limit of modifications of a reduced complex space. The existence of a suitable sequence of blowups in full generality remains open here.
+This criterion constructs a resolution from a given sequence of modifications. The [counterexample to a globally ordered tower](RESOLUTION.md) shows that this criterion cannot apply to every reduced complex space. For compact singular loci, use the [finite resolution theorem](../Examples/SamuelCompactResolution.lean) directly.
 
 ```lean
 import ANNS.ChapterIII.StableStrategy
@@ -33,4 +33,4 @@ Two local branches through a point may belong to one global irreducible componen
 
 The third [example](../Examples/ResolutionStages.lean) uses [Schedule.Strategy](../ANNS/ChapterIII/StableStrategy.lean). Fix a compact exhaustion, a collection of allowed states at each step and a starting state. From every allowed state, give a finite sequence of blowups with centers away from the previous compact set. The new state must be allowed and the total transform must be simple near the next compact set.
 
-`resolved_of_strategy` concatenates these finite sequences and constructs the resolution. Establishing such a finite extension procedure for every reduced complex space remains open here.
+`resolved_of_strategy` concatenates these finite sequences and constructs the resolution.

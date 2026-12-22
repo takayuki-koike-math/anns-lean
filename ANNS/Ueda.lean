@@ -10,3 +10,4 @@ public import ANNSUedaBridge.AsymptoticPicard
 public import ANNSUedaBridge.FormalTrichotomy
 public import ANNSUedaBridge.MetricCriterion
 public import ANNSUedaBridge.BanachPrimitive
+public import ANNSUedaBridge.AdicFrameIndependence

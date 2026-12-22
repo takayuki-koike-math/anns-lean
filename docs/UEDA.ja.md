@@ -10,6 +10,9 @@ $X$ を Hausdorff な複素曲面、$C$ をその中の滑らかなコンパク�
 ```lean
 import ANNS.Ueda
 
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
+
 #check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
 #check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
 #check ANNS.ChapterIV.SmoothCurve.theorem_8_13
@@ -17,6 +20,10 @@ import ANNS.Ueda
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
 ```
+
+## IV.6.15　強 1 凸複素多様体の例外集合
+
+[IV.6.15](FORMAL_PRINCIPLE.ja.md) は、例外集合に沿って形式的に自明な正則直線束が、近傍を縮めると正則に自明になることを任意次元で示します。IV.2.23 の定義イデアルによらない完備化、IV.6.1–4 の形式原理の定義と同型の比較、IV.3.2–3・7 の次数0と1の係数表示も同じ案内にまとめています。
 
 ## IV.3・IV.6　直線束の形式原理
 
@@ -94,7 +101,7 @@ example {X : Type} [TopologicalSpace X] [T2Space X] [ChartedSpace (ℂ × ℂ) X
   theorem_4_6_normalized hs hc hk hf
 ```
 
-両定理とも、明記した幾何学的・解析的仮定のもとで、外部定理を別途引数として渡す必要はありません。
+IV.8.13 と V.4.6 は、明記した幾何学的・解析的仮定のもとで、外部定理を別途引数として渡す必要はありません。
 プロジェクトのほかの箇所に残る入力は[仮定一覧](ASSUMPTIONS.md)にあります。
 Lean が検査するのは形式化した命題の証明で、講義ノートの記述との対応は別途吟味が必要です。
 

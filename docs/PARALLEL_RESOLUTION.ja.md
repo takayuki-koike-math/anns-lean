@@ -19,4 +19,4 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel
 * [開閉分割による判定](../ANNS/ChapterIII/ParallelFibreCriterion.lean) は正規交差以外でも使えます。任意の可算な開閉分割に対し、全体にこの解消があることと各部分にあることが同値です。[塔の直和](../ANNS/ChapterIII/ParallelTower.lean) の局所有限性には、コンパクト集合と交わる成分が有限個であることを使います。
 * [特異集合だけに仮定する有限段の結果](../ANNS/ChapterIII/LocalCrossingSingular.lean) も利用できます。`near_set` は指定した集合に属する特異点だけで局所表示を仮定し、集合の開近傍の解消を与えます。
 
-一般の被約複素空間に対する特異点解消は引き続き外部入力です。Oka 第262–266分冊の27本を採用しました。[利用例37件](../Examples/ParallelResolution.lean) と [公理・依存検査](../Verification/ParallelResolutionAudit.lean)。
+旧入力への反例と[特異集合がコンパクトな場合の有限解消](RESOLUTION.ja.md)も参照してください。Oka 第262–266分冊の27本を採用しました。[利用例37件](../Examples/ParallelResolution.lean) と [公理・依存検査](../Verification/ParallelResolutionAudit.lean)。

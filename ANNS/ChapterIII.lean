@@ -203,5 +203,16 @@ public import ANNS.ChapterIII.CompactHomologyGeneral
 public import ANNS.ChapterIII.AffineDomains
 public import ANNS.ChapterIII.OpenConfigurations
 public import ANNS.ChapterIII.StableStrategy
+public import ANNS.ChapterIII.EmbeddingDimensionDescent
+public import ANNS.ChapterIII.SamuelJetComparison
+public import ANNS.ChapterIII.SamuelExtrema
+public import ANNS.ChapterIII.SamuelThresholdComparison
+public import ANNS.ChapterIII.SamuelMinorSheaf
+public import ANNS.ChapterIII.SamuelPersistence
+public import ANNS.ChapterIII.SamuelTaylorApprox
+public import ANNS.ChapterIII.SamuelConstantGain
+public import ANNS.ChapterIII.SamuelCompactResolution
+public import ANNS.ChapterIII.NaturalTrialObstruction
+public import ANNS.ChapterIII.NaturalTowerCounterexample
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

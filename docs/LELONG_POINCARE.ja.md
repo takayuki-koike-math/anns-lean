@@ -1,11 +1,13 @@
 # III.2.99、式 (173)　Lelong–Poincaré の公式
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。旧入力なしで利用するには `theorem_2_99_direct` を使えます。
+
 `import ANNS.ChapterIII.LelongPoincare` で使える。主な名前空間は
 `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong`。
 ANNS v1.2 pp.454–455 の f は構造層の大域切断である。`Regular f` はどの連結成分でも恒等的に 0 でないという仮定。
 `Principal.regular_section` で茎での条件に移し、III.2.59 の Weil 因子 `div h f hf` をそのまま使う。
 
-- `theorem_2_99` は `∃! T, Formula h a C K f hf T`。一般の場合、III.2.72 の `DesingularizationInput` を III.2.98 の積分カレントの存在にだけ使う。 同じ一意存在を `theorem_2_99_direct` が解消入力なしで与えます。テスト空間を選ぶ場合は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_99_standard` を使ってください。
+- `theorem_2_99` は `∃! T, Formula h a C K f hf T`。この旧版は積分カレントの存在に `DesingularizationInput` を要求します。 同じ一意存在を `theorem_2_99_direct` が解消入力なしで与えます。テスト空間を選ぶ場合は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_99_standard` を使ってください。
 - `of_divisor` は III.2.98 の積分カレントが既にあるときに使う。既存の積分カレントへの適用、式 (173)、局所係数の存在と一意性に解消の存在定理は不要。
   `of_sources` は重複度が非零の素因子ごとの滑らかな固有改変を使う。`of_smooth` と `of_small` はそれぞれその全てが滑らかな場合と周囲次元が 1 以下の場合で、解消を仮定しない。
 - `Formula.divisor`、`.closed`、`.positive` は実多様体上のコンパクト台テスト形式への作用。`.log` はチャートごとの局所可積分性と多重劣調和代表。`.chart` は全てのチャートでの係数との照合。
@@ -38,4 +40,4 @@ n = 0 では方向も素因子もなく、係数行列は空である。
 一般の零因子を作る `Principal.admissible` は III.2.45 の局所有限な既約成分分解を使う。
 ここから固定版 Oka の証明済み定理 `Oka.Stein.IsStein.cartan` を参照する。これは追加公理ではない。
 `log_rep`、`Ordinary.order`、`rowAction_matrix`、`Matches.unique` と面積公式はこの経路を使わない。
-`DesingularizationInput` を許すのは上の一般存在定理だけである。
+同じ番号の定理を参照するときは、宣言名の末尾に `_direct` または `_standard` があるかも確認してください。

@@ -10,6 +10,9 @@ for plurisubharmonic functions at positive finite type.
 ```lean
 import ANNS.Ueda
 
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
+
 #check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
 #check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
 #check ANNS.ChapterIV.SmoothCurve.theorem_8_13
@@ -17,6 +20,10 @@ import ANNS.Ueda
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
 ```
+
+## IV.6.15 · Exceptional sets of strongly 1-convex manifolds
+
+[IV.6.15](FORMAL_PRINCIPLE.md) gives a holomorphic trivialization after shrinking for line bundles formally trivial along the exceptional set, in any dimension. The guide also covers comparison of completions in IV.2.23, the definitions and comparisons in IV.6.1–4, and the coefficient descriptions in degrees zero and one in IV.3.2–3 and IV.3.7.
 
 ## IV.3 and IV.6 · The formal principle for line bundles
 
@@ -97,8 +104,7 @@ example {X : Type} [TopologicalSpace X] [T2Space X] [ChartedSpace (ℂ × ℂ) X
   theorem_4_6_normalized hs hc hk hf
 ```
 
-Both results use their stated geometric or analytic hypotheses. Neither requires a separate
-external theorem as an argument. The [assumptions register](ASSUMPTIONS.md) describes
+IV.8.13 and V.4.6 require only their stated geometric and analytic hypotheses. The [assumptions register](ASSUMPTIONS.md) describes
 external inputs elsewhere in the project. Lean checks the formal statements. Their
 correspondence to the notes is a separate question.
 

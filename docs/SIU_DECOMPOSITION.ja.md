@@ -1,5 +1,7 @@
 # III.2.103、式 (175)　Siu 分解
 
+**旧版からの移行**　[旧入力 `DesingularizationInput` には反例があります](RESOLUTION.ja.md)。この仮定を取る含意の前提は満たせません。旧入力なしで利用するには `theorem_2_103_direct` を使えます。
+
 `import ANNS.ChapterIII.SiuDecomposition` で使える。ANNS v1.2 p.457。
 主な名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu`。
 

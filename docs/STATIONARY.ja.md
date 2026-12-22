@@ -2,7 +2,7 @@
 
 [English](STATIONARY.md) · [原文 442 頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460) · [第III章](CHAPTER_III.ja.md) · [用例](../Examples/ResolutionStages.lean)
 
-被約複素空間の特異点解消における、大域的な極限の構成を扱います。一般の被約複素空間で、必要なブローアップ列の存在は未解決です。
+与えられた改変列から被約複素空間の解消を構成する判定条件です。[自然数順の解消塔への反例](RESOLUTION.ja.md)により、すべての被約複素空間にこの条件を適用することはできません。特異集合がコンパクトなら[有限解消](SAMUEL_COMPACT_RESOLUTION.ja.md)を直接使えます。
 
 ```lean
 import ANNS.ChapterIII.StableStrategy
@@ -35,4 +35,4 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Stationary
 
 [用例](../Examples/ResolutionStages.lean)の三つ目は、無限列を先に選ばず、[Schedule.Strategy](../ANNS/ChapterIII/StableStrategy.lean) を与える方法です。コンパクト排尽を一つ決めます。各段階で許される状態と初期状態を指定し、許される状態から直前のコンパクト集合上を変えずに次の集合の近傍まで解消を延ばせることを示します。延長には有限個のブローアップを使い、次の状態も許されることが必要です。
 
-`resolved_of_strategy` は、有限列を順につなぎ、各コンパクト集合上で安定する列と解消を構成します。この十分条件を一般の被約複素空間で満たすアルゴリズムの構成は残っています。
+`resolved_of_strategy` は有限列を順につなぎ、各コンパクト集合上で安定する列と解消を構成します。
