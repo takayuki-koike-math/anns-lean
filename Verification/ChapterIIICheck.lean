@@ -1128,6 +1128,7 @@ import ANNSUedaBridge.PerezAngleLimit
 import ANNSUedaBridge.PerezLimitChart
 import ANNS.ChapterIII.PerezLinearization
 import ANNS.ChapterIII.SiegelInterior
+import ANNSUedaBridge.PerezOnlyPeriodic
 import ANNS.ChapterIII.PerezAngleLimits
 import ANNS.ChapterIII.PerezRadialLimits
 import ANNS.ChapterIII.PerezStolz
@@ -1135,7 +1136,12 @@ import ANNS.ChapterIII.PerezRotationLimits
 import ANNS.ChapterIII.PerezSupport
 import ANNS.ChapterIII.PerezBoundaryDynamics
 import ANNS.ChapterIII.PerezBoundaryOrbit
+import ANNSUedaBridge.PerezDenseBoundary
 import ANNS.ChapterIII.PerezApproachZero
+import ANNSUedaBridge.PerezComparison266
+import ANNSUedaBridge.PerezAngleTransport
+import ANNSUedaBridge.PerezDiscLimitOrbits
+import ANNSUedaBridge.PerezConstructedCompactum
 import ANNS.ChapterIII.EllipticVariationExercise
 import ANNS.ChapterIII.EllipticVariationLocal
 import ANNS.ChapterIII.EllipticVariationNoLift
@@ -3780,6 +3786,9 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.linearizable_iff_normalized
 #check ANNS.ChapterIII.Dynamics.Perez.interior_of_diophantine
 
+-- ANNS III.3.27
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_27
+
 -- ANNS III.3.28
 #check ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles
 #check ANNS.ChapterIII.Dynamics.Perez.lemma_3_28
@@ -3799,6 +3808,7 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.boundary_aemeasurable
 
 -- ANNS III.3.30
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_30
 #check ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266
 #check ANNS.ChapterIII.Dynamics.Perez.rotation_of_two_limits
 #check ANNS.ChapterIII.Dynamics.Perez.rotation_of_conjugate_limit
@@ -3806,6 +3816,15 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_comparison
 #check ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_external_rotation
 #check ANNS.ChapterIII.Dynamics.Perez.external_ergodic
+#check ANNS.ChapterIII.Dynamics.Perez.comparison_266
+#check ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.in_chart
+#check ANNS.ChapterIII.Dynamics.Perez.dense_compactum
+#check ANNS.ChapterIII.Dynamics.Perez.DiscLimit
+#check ANNS.ChapterIII.Dynamics.Perez.DiscLimit.external_angle
+#check ANNS.ChapterIII.Dynamics.Perez.compactum_with_disc_limit
+#check ANNS.ChapterIII.Dynamics.Perez.compactum_with_external_angle
+#check ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.rotation_of_266
+#check ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_disc_limit
 
 -- ANNS III.Ex.1
 #check ANNS.ChapterIII.EllipticVariation.exercise_3_1

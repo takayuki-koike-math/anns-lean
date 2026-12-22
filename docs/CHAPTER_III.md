@@ -2,7 +2,7 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **283 entries**. These cover the 45 items of §1, 207 items of §2, [28 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **284 entries**. These cover the 45 items of §1, 207 items of §2, [29 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
 
 ## Inspect the hypotheses
 
@@ -225,7 +225,7 @@ For explicit models, see [the descent of $dz$ on a complex torus](../Examples/El
 
 ## Selected results in §3 · Local dynamics
 
-Of 30 entries, 23 have Lean-checked proofs, three record definitions and two cover part of the statement. III.3.25 and III.3.27 link only to the notes.
+Of 30 entries, 25 have Lean-checked proofs and three record definitions. The two remaining items are remarks. [III.3.6](#circle-conjugacy) covers the real analytic case, with the smooth case still outstanding. [III.3.25](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=598) links only to the notes.
 
 | ANNS | Scope |
 |---|---|
@@ -248,12 +248,13 @@ Of 30 entries, 23 have Lean-checked proofs, three record definitions and two cov
 | [III.3.23](#exterior-convergence) | The normalized exterior maps and their inverses converge locally uniformly, including at infinity in reciprocal coordinates. The conjugated maps extend and converge across the unit circle, and their rotation numbers converge modulo one. |
 | [III.3.24](#siegel-compacta) | For a real quadratic irrational rotation number, the closure of a Siegel disk in the domain meets its boundary. |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | Given a Siegel compactum and an irrational rotation angle, linearizability is equivalent to the origin being in its interior. |
+| [III.3.27](#siegel-compacta) | For an irrational rotation angle, zero is the only periodic point of each $K$ constructed in the proof of III.3.18. |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | Angular limits almost everywhere. The exterior harmonic measure defined by these boundary values has full support. |
-| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean) · Partial | For an irrational angle, given a Siegel compactum, an exterior map with radial boundary values and the rotation comparison (266), the points with dense two-sided orbit form a dense Gδ of full harmonic measure in the boundary. The comparison for an arbitrary given compactum is still needed. |
+| [III.3.30](#siegel-compacta) | For an irrational rotation angle and each $K$ constructed in III.3.18, boundary points with dense two-sided orbit form a dense $G_\delta$ of full exterior harmonic measure. |
 
 <a id="siegel-compacta"></a>
 
-### III.3.18 and III.3.24 · Invariant Siegel compacta
+### III.3.18, 24, 27 and 30 · Siegel compacta and their dynamics
 
 Let $f$ fix zero with $f'(0)=e^{2\pi i\theta}$. An [admissible domain](../ANNS/ChapterIII/PerezCompactum.lean) $U$ is a bounded Jordan domain containing zero on whose closure both $f$ and its inverse branch are holomorphic. The [theorem in III.3.18](../ANNSUedaBridge/PerezInvariantCompactum.lean) produces a compact connected set $K$ with connected complement such that
 
@@ -265,14 +266,27 @@ Here $f^{-1}$ denotes the specified inverse branch. The angle $\theta$ may be ra
 
 For a real quadratic irrational $\theta$, [III.3.24](../ANNSUedaBridge/PerezBoundaryContact.lean) gives a Siegel disk inside $U$ whose closure meets $\partial U$. Filling the bounded holes of the closure gives a Siegel compactum. To compare its external rotation number with $\theta$ in (265), one first works on smaller closed disks in the linearizing coordinate and then passes to the limit by [III.3.23(ii)](#exterior-convergence).
 
-The [approximation argument](../ANNS/ChapterIII/PerezApproximation.lean) for III.3.18 passes from quadratic irrational angles to any angle. It constructs a compactum. In III.3.30 the compactum is specified in advance, so the existence theorem alone does not give (266) for that set.
+The proof of III.3.18 [approximates the rotation angle by real quadratic irrationals](../ANNS/ChapterIII/PerezApproximation.lean) and takes a subsequence of the corresponding compacta that converges in Hausdorff distance. Filling the bounded holes in the limit gives $K$. The theorem [`compactum_with_disc_limit`](../ANNSUedaBridge/PerezConstructedCompactum.lean) supplies both $K$ and [`DiscLimit f U θ K`](../ANNSUedaBridge/PerezDiscLimitOrbits.lean), which records the existence of the approximating sequence.
+
+**Which compacta are covered?** For irrational $\theta$, the statements of [III.3.27](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=600) and [III.3.30](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=602) in the notes concern **each $K$ constructed in the proof of III.3.18**. An earlier version of this guide mistakenly listed an extension to arbitrary Siegel compacta as necessary for III.3.30. That extension lies outside the two statements in the notes.
+
+Passing to the limit in (265) gives [equation (266)](../ANNSUedaBridge/PerezComparison266.lean). The external rotation number equals $\theta$ modulo one. The proof `DiscLimit.external_angle` derives this comparison, so callers can use both results without supplying it.
+
+- [`proposition_3_27`](../ANNSUedaBridge/PerezOnlyPeriodic.lean) identifies the periodic set $\{x\in K : f^q(x)=x\text{ for some }q\geq 1\}$ with $\{0\}$.
+- [`theorem_3_30`](../ANNSUedaBridge/PerezDenseBoundary.lean) shows that the points whose two-sided orbit is dense in $\partial K$ form a dense $G_\delta$ of full exterior harmonic measure in $\partial K$. Choose any exterior conformal map and any representative of its angular boundary values almost everywhere with respect to normalized circle length. [`ExternalAngle.in_chart`](../ANNSUedaBridge/PerezAngleTransport.lean) transfers the comparison to this choice of chart.
+
+The [first two examples](../Examples/PerezBoundaryDynamics.lean) apply the theorems individually. The third starts with the admissible domain, the multiplier condition and irrationality of $\theta$. It uses `dense_compactum` to construct $K$ and obtains both conclusions on that same set.
 
 ```lean
 import ANNSUedaBridge.PerezInvariantCompactum
 import ANNSUedaBridge.PerezBoundaryContact
+import ANNSUedaBridge.PerezOnlyPeriodic
+import ANNSUedaBridge.PerezDenseBoundary
 
 #check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
 #check ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_27
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_30
 ```
 
 **Which bounds can I use for an exterior map?** Let $h$ be as in (263), with $0\in K\subseteq\overline{B}(0,M)$. Write $a$ for the leading coefficient, $c=|a|$ and $b_m$ for the [coefficient of $z^{-m}$](../ANNS/ChapterIII/PerezOddLaurent.lean). The theorem `lemma_3_22` proves convergence of the series below and gives

@@ -274,12 +274,13 @@
   "III.3.21": "Three uniform estimates in an exterior collar",
   "III.3.28": "Almost everywhere angular limits of the exterior map",
   "III.3.29": "Exterior harmonic measure and its support",
-  "III.3.30": "Dense two-sided orbits on the boundary",
+  "III.3.30": "Pérez-Marco’s theorem on dense two-sided orbits and full harmonic measure",
   "III.3.13": "Siegel linearization by Newton corrections, quadratic transfer and the Schwarzian derivative",
   "III.3.22": "The area theorem and Laurent coefficient estimates for the exterior map",
   "III.3.11": "Analytic circle linearization under the global Herman and local Brjuno criteria",
   "III.3.12": "The Brjuno–Yoccoz criterion for linearization",
   "III.3.23": "Convergence of exterior maps, analytic continuation across the circle and continuity of rotation numbers",
   "III.3.5": "Herman’s analytic circle linearization for real quadratic irrationals",
-  "III.3.24": "Boundary contact of Siegel disks for real quadratic irrational rotation numbers"
+  "III.3.24": "Boundary contact of Siegel disks for real quadratic irrational rotation numbers",
+  "III.3.27": "The origin is the only periodic point in a Siegel compactum constructed in III.3.18"
 }

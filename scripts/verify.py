@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release85BatchAudit.lean': ('RELEASE85_INPUT_FREE', 120, 3),
     'Release84BatchAudit.lean': ('RELEASE84_INPUT_FREE', 337, 3),
     'Release83BatchAudit.lean': ('RELEASE83_INPUT_FREE', 655, 3),
     'Release82BatchAudit.lean': ('RELEASE82_INPUT_FREE', 888, 3),
@@ -33,6 +34,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release85BatchAudit.lean': '022ca6ce34d3db4ebf6eeb19ef54d821ffdf0444f5ff602fde0a334e0e4e06df',
     'Release84BatchAudit.lean': '0eb350e3ca10e9e08dcb22296da52cead091e8c6d52e519f7f48d38e33a83830',
     'Release83BatchAudit.lean': '9fb27b809d9e7f7d62d2229a9e13b3d86f8531711ff1ae3c13cb37a69c69f9fb',
     'Release82BatchAudit.lean': '5961f923ab439bd4fe1399b9d2985e2fee6c0be7b885d6912cb0b8d9d1f596a2',
@@ -45,7 +47,7 @@ PINNED_CHECKS = {
     'Release77InputAudit.lean': 'c3d8f18844822b25ad437fc707d909dab50b747cdbf28856c6e72b817e9d7e04',
     'CupInputsAudit.lean': 'a4ad425f978202d37194d9f649a1d85af644a17b110d19ad83347f485d3b2963',
     'CellsAudit.lean': 'e1a2c28c7a4144f9fb5dbf464bfbc089f8a452660dcf734823f905daeecbb11e',
-    'Catalog.lean': 'f934afdb4ac8e45cbd9573e8a0ff489dfcd06e33cc79465709dd9237d965b580',
+    'Catalog.lean': '270feaa69983f09a4fc8ac28aff9f43758f02c83062a6cdf7668911ca351aa12',
 }
 
 
@@ -144,11 +146,11 @@ def metadata_checks():
         if not hits or hits[0]['id'] != item:
             raise ValueError(f'Unexpected lecture reference for {term}')
     dynamics = {
-        **{f'III.3.{n}': 'proved' for n in (1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 26, 28)},
+        **{f'III.3.{n}': 'proved' for n in (1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 30)},
         **{f'III.3.{n}': 'definition' for n in (7, 17, 29)},
-        **{f'III.3.{n}': 'partial' for n in (6, 30)},
+        'III.3.6': 'partial',
     }
-    pending = {f'III.3.{n}' for n in (25, 27)}
+    pending = {'III.3.25'}
     if ({row['id'] for row in refs if row['id'].startswith('III.3.')} != pending
             or any(rows[k]['status'] != 'not-started' or rows[k]['lean_declarations']
                    or rows[k]['external_inputs'] for k in pending)):
@@ -156,11 +158,15 @@ def metadata_checks():
     exterior = 'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.'
     if entries['III.3.23'][:2] != [exterior + 'lemma_3_23_i', exterior + 'lemma_3_23_ii']:
         raise ValueError('Expected both parts of III.3.23 in lecture order')
-    for item in ('III.3.18', 'III.3.23', 'III.3.24'):
+    for item in ('III.3.18', 'III.3.23', 'III.3.24', 'III.3.27', 'III.3.30'):
         if not entries.get(item) or rows[item]['remaining'] or rows[item]['external_inputs']:
             raise ValueError(f'Incomplete coverage for {item}')
     if entries['III.3.18'][0].endswith('.theorem_3_18_of_quadratic'):
         raise ValueError('III.3.18 must open the existence theorem without a boundary contact input')
+    conditional_orbits = 'ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266'
+    if (entries['III.3.30'][0] == conditional_orbits
+            or conditional_orbits not in rows['III.3.30']['lean_declarations']):
+        raise ValueError('Check the complete and conditional forms of III.3.30')
     ueda_results = {
         'IV.2.1': 'definition',
         'IV.2.4': 'proved',
@@ -301,6 +307,9 @@ def metadata_checks():
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition'),
         (('III.3.18', 'Pérez-Marco', 'ペレス・マルコ'), 'III.3.18', 'ANNSUedaBridge.PerezInvariantCompactum', 'ANNS.ChapterIII.Dynamics.Perez.theorem_3_18'),
         (('III.3.24', 'Siegel disk', 'Siegel 円板の境界接触'), 'III.3.24', 'ANNSUedaBridge.PerezBoundaryContact', 'ANNS.ChapterIII.Dynamics.Perez.proposition_3_24'),
+        (('III.3.27', '周期点', 'periodic points'), 'III.3.27', 'ANNSUedaBridge.PerezOnlyPeriodic', 'ANNS.ChapterIII.Dynamics.Perez.proposition_3_27'),
+        (('III.3.30', '稠密軌道', 'dense orbits'), 'III.3.30', 'ANNSUedaBridge.PerezDenseBoundary', 'ANNS.ChapterIII.Dynamics.Perez.theorem_3_30'),
+        (('(266)', '式 (266)', 'equation (266)'), 'III.3.30', 'ANNSUedaBridge.PerezComparison266', 'ANNS.ChapterIII.Dynamics.Perez.comparison_266'),
         (('III.3.23(ii)', '回転数の連続性', 'common annulus'), 'III.3.23',
          'ANNSUedaBridge.PerezCommonContinuity',
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii'),
@@ -529,9 +538,6 @@ def metadata_checks():
         (('III.3.28',), 'III.3.28',
          'ANNS.ChapterIII.PerezAngleLimits',
          'ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles'),
-        (('III.3.30',), 'III.3.30',
-         'ANNS.ChapterIII.PerezRotationLimits',
-         'ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266'),
         (('III.2.(202)',), 'III.2.(202)',
          'ANNS.ChapterIII.CupUnconditional',
          'ANNS.ChapterIII.IntersectionCup.formula_202_integral'),
@@ -553,13 +559,13 @@ def metadata_checks():
     # Index only files shipped with this release. The combined digest below
     # pins their normalized contents, including the Chapter III extensions.
     paths = provenance['extension_sources']
-    if (len(paths) != 1368 or paths != sorted(set(paths))
+    if (len(paths) != 1393 or paths != sorted(set(paths))
             or any(not re.fullmatch(r'ANNS/ChapterIII/[A-Za-z0-9_]+[.]lean', p) for p in paths)):
         raise ValueError('Unexpected Chapter III file list')
     def normalized_sha(path):
         return hashlib.sha256((ROOT/path).read_bytes().replace(b'\r\n', b'\n')).hexdigest()
 
-    if normalized_sha('ANNS/ChapterIII.lean') != 'd364cc25dca22a2270383bca5adb5d35da90fb485b557338de76cd9d5ff09862':
+    if normalized_sha('ANNS/ChapterIII.lean') != '298cfa680016350d1a13759e649f5fb7957614ac07767ecae6018685810c6734':
         raise ValueError('Unexpected Chapter III root module')
     extensions = {path: normalized_sha(path) for path in paths}
     oka = json.loads((ROOT/'docs/OKA_SOURCES.json').read_text(encoding='utf-8'))
@@ -615,10 +621,10 @@ def metadata_checks():
     older = re.findall(r'^#check (\S+)', compatibility, re.M)
     if (len(older) != 382 or len(set(older)) != len(older)
             or not set(older).isdisjoint(extra + declared)
-            or len(declared) != 32759 or len(set(declared)) != 31973
+            or len(declared) != 32860 or len(set(declared)) != 32074
             or len(extra) != 1969 or len(legacy) != 2
             or not legacy.issubset(rows['III.1.18']['lean_declarations'])
-            or len(set(extra + declared)) != 33526
+            or len(set(extra + declared)) != 33627
             or sorted(set(extra + declared) - legacy) != sorted(re.findall(r'^#check (\S+)', main_sample, re.M))):
         raise ValueError('Chapter III declaration check is out of sync')
     partial_formulas = []
@@ -677,12 +683,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 2877:
+    if len(ueda['release_hashes']) != 2885:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 4245 or digest != '5c6b699eb51783bd5fb422b3882e761b628493bc312351c3f9208fa9be12cae9':
+    if len(pinned) != 4278 or digest != 'e32355104bbfbe84482a3593e3c16d9a54b19c7704a6fc411c44a5ec7b53547c':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:

@@ -1,0 +1,107 @@
+{
+  "version": "v0.85.0",
+  "parent": "75a341bfa2f583ed55e10b301a73277cf9b9b8fc",
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "method": "Incremental build with matching compiled dependencies and checked module files. Replayed all new proof modules in the Lean kernel, compiled both library roots and checked the examples and catalogs.",
+  "modules": 33,
+  "public_declarations": 101,
+  "example_files": 1,
+  "examples": 3,
+  "kernel_constants": 120,
+  "closure_differences": 14,
+  "checks": {
+    "Catalog": 34007,
+    "CatalogCheck": 74816,
+    "ChapterIIICheck": 2127,
+    "Integration": 329
+  },
+  "proof_audits": {
+    "Release85BatchAudit.lean": {
+      "roots": 120,
+      "reachable": 79657,
+      "excluded": 3
+    },
+    "Release84BatchAudit.lean": {
+      "roots": 337,
+      "reachable": 77011,
+      "excluded": 3
+    },
+    "Release83BatchAudit.lean": {
+      "roots": 655,
+      "reachable": 157035,
+      "excluded": 3
+    },
+    "Release82BatchAudit.lean": {
+      "roots": 888,
+      "reachable": 138155,
+      "excluded": 3
+    },
+    "Release81BatchAudit.lean": {
+      "roots": 3058,
+      "reachable": 157339,
+      "excluded": 3
+    },
+    "Release80BatchAudit.lean": {
+      "roots": 616,
+      "reachable": 74214,
+      "excluded": 3
+    },
+    "Release79BatchAudit.lean": {
+      "roots": 369,
+      "reachable": 69740,
+      "excluded": 3
+    },
+    "Release78GlobalAudit.lean": {
+      "roots": 8,
+      "reachable": 79985,
+      "excluded": 3
+    },
+    "Release78InputAudit.lean": {
+      "roots": 25,
+      "reachable": 96103,
+      "excluded": 4
+    },
+    "Release78BatchAudit.lean": {
+      "roots": 1566,
+      "reachable": 121530,
+      "excluded": 2
+    },
+    "Release77InputAudit.lean": {
+      "roots": 2373,
+      "reachable": 119483,
+      "excluded": 3
+    },
+    "CupInputsAudit.lean": {
+      "roots": 9,
+      "reachable": 106737,
+      "excluded": 3
+    },
+    "CellsAudit.lean": {
+      "roots": 6,
+      "reachable": 110272,
+      "excluded": 2
+    }
+  },
+  "axiom_counts": {
+    "AUDIT_OK": 154953,
+    "UEDA_AUDIT_OK": 29340,
+    "OKA_AUDIT_OK": 32709,
+    "SIEGEL_AUDIT_OK": 566
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "finder": {
+    "ids": 901,
+    "aliases": 1317,
+    "links": 56437,
+    "verifications": 101,
+    "formulas": 80,
+    "stamp": "2559b076edb5c353238c2f78f7b4e108ec39666415a4bb4eca574bfed4c912d3"
+  },
+  "example_manifest": "f237626af026ff31c3daa44d3f160209d820da94b89f1912dea438b64e928b7c",
+  "module_manifest": "9412dbd0293d89eb8616597ab699b22ab67cf54c9923f5f8e009827e59b272c1",
+  "notes_only_check": "passed"
+}

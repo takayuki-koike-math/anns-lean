@@ -5,10 +5,10 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-235 entries have Lean-checked proofs, 0 require additional inputs, 2 entries cover part of the statement and 46 record definitions or notation.
+237 entries have Lean-checked proofs, 0 require additional inputs, 1 entry covers part of the statement and 46 record definitions or notation.
 Check the match with the original statement separately.
 
-This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–24, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–24, III.3.26–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
 III.2.55 includes the construction of a compatible real analytic triangulation. III.2.72 gives one global resolution with a finite factorization on each relatively compact open subset. The ordered centers restrict to each open set. A [counterexample](RESOLUTION.md) refutes the old global sequence requirement. III.2.71 proves principalization in any dimension near a compact set. Reduced curves and reduced spaces with normal crossing hypersurface models at their singular points admit resolutions directly. For restriction in III.2.100, local integrability with respect to the induced volume on the regular locus suffices. In the supplement, (202) and (203) now use integral fundamental cycles. The [assumption registry](ASSUMPTIONS.md) lists these hypotheses.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
@@ -304,9 +304,10 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.3.23](THEOREM_INDEX.md#iii-3-23) | Convergence of exterior maps, analytic continuation across the circle and continuity of rotation numbers | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
 | [III.3.24](THEOREM_INDEX.md#iii-3-24) | Boundary contact of Siegel disks for real quadratic irrational rotation numbers | 579 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_24`](../ANNSUedaBridge/PerezBoundaryContact.lean#L23) |
 | [III.3.26](THEOREM_INDEX.md#iii-3-26) | Linearization and the interior of a Siegel compactum | 581 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_26`](../ANNS/ChapterIII/PerezLinearization.lean#L56) |
+| [III.3.27](THEOREM_INDEX.md#iii-3-27) | The origin is the only periodic point in a Siegel compactum constructed in III.3.18 | 582 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_27`](../ANNSUedaBridge/PerezOnlyPeriodic.lean#L17) |
 | [III.3.28](THEOREM_INDEX.md#iii-3-28) | Almost everywhere angular limits of the exterior map | 583 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles`](../ANNS/ChapterIII/PerezAngleLimits.lean#L18) |
 | [III.3.29](THEOREM_INDEX.md#iii-3-29) | Definition · Exterior harmonic measure and its support | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full`](../ANNS/ChapterIII/PerezRotationLimits.lean#L25) |
-| [III.3.30](THEOREM_INDEX.md#iii-3-30) | Partially formalized · Dense two-sided orbits on the boundary | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266`](../ANNS/ChapterIII/PerezRotationLimits.lean#L80) |
+| [III.3.30](THEOREM_INDEX.md#iii-3-30) | Pérez-Marco’s theorem on dense two-sided orbits and full harmonic measure | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_30`](../ANNSUedaBridge/PerezDenseBoundary.lean#L22) |
 
 ## Exercises
 

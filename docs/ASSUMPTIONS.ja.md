@@ -71,11 +71,12 @@
 
 - [式 (202)・(203)](INTEGRAL_INTERSECTION_NUMBERS.ja.md) で交点数とカップ積を比較する際に使う滑らかな向き付き分割は、純次元のコンパクト Hausdorff 複素多様体について構成済みです。`b : A.Pure n` から [`triangulable_of_pure b`](../ANNS/ChapterIII/CupTriangulable.lean) を作り、従来の `pairing` などに渡せます。III.2.55 の実解析的な零点集合への適合条件や、一般の滑らかな多様体の三角形分割とは適用範囲が異なります。[補足の式番号](CHAPTER_III_SUPPLEMENT.md)は番号付きの項目と別に集計します。 [分割に必要な条件と旧入力の記録](ASSUMPTIONS.md#smooth-oriented-triangulation)も参照してください。 同じ開被覆のもとですべての直線束の組に使える分割を得るには [`pairing_ordinary_cells`](../ANNS/ChapterIII/CupTriangulatedComparison.lean) を使えます。
 - [III.3.11](CHAPTER_III.ja.md#herman-global) の局所 Brjuno 条件と大域 Herman 条件は、ともに必要十分条件です。対象は指定した回転数をもつ写像全体で、局所版では正の帯幅を固定し、回転に十分近い写像に限ります。
-- ANNS の部分形式化は全体で23件です。[第III章 §3](CHAPTER_III.ja.md#local-dynamics) には III.3.6 と III.3.30 の2件があります。
+- ANNS 全体で部分形式化は22件です。[第III章](CHAPTER_III.ja.md#local-dynamics)で該当するのは Remark III.3.6 のみです。Remark III.3.25 は原典を参照してください。
 - [III.3.6](CHAPTER_III.ja.md#circle-conjugacy) は、回転数が Diophantine 条件を満たし、向きを保つ実解析的な円周微分同相写像について、実解析的な共役の存在を示します。滑らかな場合は未収録です。
 - [III.3.18 と III.3.24](CHAPTER_III.ja.md#siegel-compacta) は許容領域と固定点での乗数を用います。実二次無理数の場合の境界接触は III.3.24 で示します。III.3.18 はこの結果を証明中で使い、任意の回転角について Siegel コンパクト集合を構成します。
 - [III.3.23](CHAPTER_III.ja.md#exterior-convergence) では各コンパクト集合と、極限集合の穴を埋めた集合について、正規化した外部写像を与えます。(i) では全列と逆写像が無限遠を含めて収束します。(ii) は各集合を保つ正則写像の共通近傍での局所一様収束を仮定します。円周上の写像を与えれば、`lemma_3_23_ii` で単位円をまたぐ収束と回転数の収束が得られます。`common_annulus_exists` は円周上の写像も構成します。
-- [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean) は指定したコンパクト集合と外部写像に対する回転数の比較式 (266) を使います。III.3.18 で集合を一つ構成しても、任意に与えた集合についての比較は残ります。
+- [III.3.27 と III.3.30](CHAPTER_III.ja.md#siegel-compacta) の対象は、回転角 $\theta$ が無理数のとき、III.3.18 の証明で構成した各 $K$ です。`DiscLimit f U θ K` は、角度とコンパクト集合の近似列が存在し、極限集合の穴を埋めると $K$ になることを表します。[式 (266)](../ANNSUedaBridge/PerezComparison266.lean) はこの構成から導きます。利用者が回転数の比較を仮定する必要はありません。
+- III.3.27 は $K$ の周期点全体が $\{0\}$ であることを示します。III.3.30 は外部等角写像と、正規化円周測度に関してほとんど至る所で定まる境界値の代表を任意に選んで適用できます。[三つ目の用例](../Examples/PerezBoundaryDynamics.lean)では、許容領域、乗数の条件、$\theta$ の無理性を与えると、同じ $K$ に対する両方の結論が得られます。
 - [III.3.12](CHAPTER_III.ja.md#brjuno-yoccoz) は、無理数 θ に対して [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) が Brjuno 条件の必要十分性を与えます。従来の [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) が仮定する `Quadratic.FiniteEstimate θ` は、新しい宣言の仮定にも証明にも使いません。
 - [有限ジェットと茎](JET_LIMIT.ja.md)の IV.2.1 と IV.2.21 では周囲の空間とイデアルを固定します。IV.2.4 は有限次の肥厚の間の閉埋め込みを与えます。IV.2.20 では ℂ² 内の直線 `w = 0` から二つの環を計算し、原点で完備化層の茎から局所環の完備化への自然写像が単射で全射でないことを示します。中心の孤立点では同型です。
 - IV.2.22 は部分形式化です。構造層の逆極限、茎をとる操作との非可換性、[発散する形式単元](ADIC_GERMS.ja.md)を扱い、異なる表示でのジェットの一般的な比較は残ります。IV.2.24 では複素直線上の二つの指定イデアルを比較します。IV.6.4 は複素多様体の一点での局所自明性と発散する形式単元、IV.6.5 は上田の可逆層の定義を収録しています。中心への制限は自明で、その枠は別途選びます。

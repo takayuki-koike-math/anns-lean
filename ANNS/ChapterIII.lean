@@ -297,5 +297,7 @@ public import ANNSUedaBridge.CremerFormalConclusion
 public import ANNSUedaBridge.CremerGrowth
 public import ANNSUedaBridge.WeldingLiftConclusion
 public import ANNSUedaBridge.PerezInvariantCompactum
+public import ANNSUedaBridge.PerezDenseBoundary
+public import ANNSUedaBridge.PerezOnlyPeriodic
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/

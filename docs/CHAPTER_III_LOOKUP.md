@@ -8,7 +8,7 @@
 
 [English](CHAPTER_III_LOOKUP.en.md)
 
-III.1.1–45、III.2.1–209（Question 2件を除く）、III.3.1–24・26・28–30、章末問題 III.1–3 の全番号に対応します。部分形式化の範囲と仮定は各項目で確認できます。III.1.37 は式 (135) など数学的内容に限ります。
+III.1.1–45、III.2.1–209（Question 2件を除く）、III.3.1–24・26–30、章末問題 III.1–3 の全番号に対応します。部分形式化の範囲と仮定は各項目で確認できます。III.1.37 は式 (135) など数学的内容に限ります。
 III.2.55 の適合三角形分割は実解析的三角形分割の構成を含みます。III.2.72 では全体を一つの射で解消し、相対コンパクトな各開集合への制限が有限段に分解します。大域的な中心の順序も開集合への制限と両立します。[反例](RESOLUTION.ja.md)は全空間で一つの自然数列を要求した旧入力に対するものです。III.2.71 の主化は任意次元でコンパクト集合の近傍について証明しています。被約曲線や特異点ごとに正規交差超曲面となる被約空間では特異点解消も得られます。III.2.100 の特異解析集合への制限には、正則部分の誘導体積に関する局所可積分性を使います。滑らかな固有モデルは不要です。補足表の式 (202) と (203) では、整数基本サイクルを構成して証明します。[追加仮定と使用箇所の一覧](ASSUMPTIONS.md)で個々の前提を確認できます。
 [式 (120)–(135)、(138)–(186)、(196)–(204)、(218)–(220)、(229)–(230)、(246)、(395) と本文5か所の補足表](CHAPTER_III_SUPPLEMENT.md) も参照できます。
 
@@ -303,9 +303,10 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.3.23](THEOREM_INDEX.md#iii-3-23) | 外部写像の収束、単位円をまたぐ正則延長と回転数の連続性 | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
 | [III.3.24](THEOREM_INDEX.md#iii-3-24) | 回転数が実二次無理数のときの Siegel 円板の境界接触 | 579 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_24`](../ANNSUedaBridge/PerezBoundaryContact.lean#L23) |
 | [III.3.26](THEOREM_INDEX.md#iii-3-26) | 線形化可能性と Siegel コンパクト集合の内点 | 581 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_26`](../ANNS/ChapterIII/PerezLinearization.lean#L56) |
+| [III.3.27](THEOREM_INDEX.md#iii-3-27) | III.3.18 で構成した Siegel コンパクト集合の周期点は原点のみ | 582 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_27`](../ANNSUedaBridge/PerezOnlyPeriodic.lean#L17) |
 | [III.3.28](THEOREM_INDEX.md#iii-3-28) | 外部写像のほとんど至る所での非接線極限 | 583 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles`](../ANNS/ChapterIII/PerezAngleLimits.lean#L18) |
 | [III.3.29](THEOREM_INDEX.md#iii-3-29) | 定義　外部調和測度とその台 | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full`](../ANNS/ChapterIII/PerezRotationLimits.lean#L25) |
-| [III.3.30](THEOREM_INDEX.md#iii-3-30) | 部分形式化　境界上の稠密な両側軌道 | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266`](../ANNS/ChapterIII/PerezRotationLimits.lean#L80) |
+| [III.3.30](THEOREM_INDEX.md#iii-3-30) | Pérez-Marco の境界軌道定理（稠密な両側軌道と外部調和測度） | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_30`](../ANNSUedaBridge/PerezDenseBoundary.lean#L22) |
 
 ## 章末問題
 

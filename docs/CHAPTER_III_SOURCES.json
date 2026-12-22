@@ -1,5 +1,5 @@
 {
-  "version": "0.84.0",
+  "version": "0.85.0",
   "entries": {
     "III.1.1": {
       "source": "III.1 pp.332–334、mathlib ContinuousLinearEquiv"
@@ -857,8 +857,8 @@
       "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full"
     },
     "III.3.30": {
-      "source": "ANNS v1.2, p. 584.",
-      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266"
+      "source": "ANNS v1.2, pp. 581, 584. Comparison (266) and dense two-sided orbits on the boundary of each compactum constructed in III.3.18.",
+      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_30"
     },
     "III.3.13": {
       "source": "ANNS v1.2, p. 567.",
@@ -883,6 +883,10 @@
     "III.3.24": {
       "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_24",
       "source": "ANNS v1.2, pp. 579–580. External rotation comparison (265), boundary contact and the filled closure of a Siegel disc."
+    },
+    "III.3.27": {
+      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_27",
+      "source": "ANNS v1.2, pp. 581–582. The fixed points of positive iterates on each compactum constructed in III.3.18, using (266)."
     }
   },
   "supplemental_ids": [
@@ -4407,6 +4411,9 @@
     "ANNS/ChapterIII/PerezApproximation.lean",
     "ANNS/ChapterIII/PerezAreaLimit.lean",
     "ANNS/ChapterIII/PerezAreaTheorem.lean",
+    "ANNS/ChapterIII/PerezArgumentCount.lean",
+    "ANNS/ChapterIII/PerezArgumentFactors.lean",
+    "ANNS/ChapterIII/PerezArgumentFinite.lean",
     "ANNS/ChapterIII/PerezAverages.lean",
     "ANNS/ChapterIII/PerezBessel.lean",
     "ANNS/ChapterIII/PerezBesselBase.lean",
@@ -4434,9 +4441,15 @@
     "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
     "ANNS/ChapterIII/PerezContactTransport.lean",
     "ANNS/ChapterIII/PerezContactUniform.lean",
+    "ANNS/ChapterIII/PerezContourDomain.lean",
+    "ANNS/ChapterIII/PerezContourLog.lean",
+    "ANNS/ChapterIII/PerezContourProjection.lean",
+    "ANNS/ChapterIII/PerezContourRetraction.lean",
+    "ANNS/ChapterIII/PerezContourWinding.lean",
     "ANNS/ChapterIII/PerezCoordinateDisc.lean",
     "ANNS/ChapterIII/PerezDenseOrbits.lean",
     "ANNS/ChapterIII/PerezDiskUniqueness.lean",
+    "ANNS/ChapterIII/PerezDisplacementWinding.lean",
     "ANNS/ChapterIII/PerezEllipse.lean",
     "ANNS/ChapterIII/PerezEnclosure.lean",
     "ANNS/ChapterIII/PerezExteriorCollar.lean",
@@ -4446,6 +4459,8 @@
     "ANNS/ChapterIII/PerezExteriorOnto.lean",
     "ANNS/ChapterIII/PerezExteriorRecover.lean",
     "ANNS/ChapterIII/PerezExteriorUniqueness.lean",
+    "ANNS/ChapterIII/PerezFactorProduct.lean",
+    "ANNS/ChapterIII/PerezFactorSingle.lean",
     "ANNS/ChapterIII/PerezFill.lean",
     "ANNS/ChapterIII/PerezFilledImage.lean",
     "ANNS/ChapterIII/PerezFixedPoint.lean",
@@ -4456,12 +4471,18 @@
     "ANNS/ChapterIII/PerezInverseDisk.lean",
     "ANNS/ChapterIII/PerezInverseUniform.lean",
     "ANNS/ChapterIII/PerezIrrationalRim.lean",
+    "ANNS/ChapterIII/PerezIterateCircle.lean",
+    "ANNS/ChapterIII/PerezIterateCollar.lean",
+    "ANNS/ChapterIII/PerezIterateConjugacy.lean",
+    "ANNS/ChapterIII/PerezIterateSide.lean",
     "ANNS/ChapterIII/PerezJordanExterior.lean",
     "ANNS/ChapterIII/PerezJordanIndex.lean",
     "ANNS/ChapterIII/PerezJordanLog.lean",
     "ANNS/ChapterIII/PerezLaurentUpper.lean",
     "ANNS/ChapterIII/PerezLimit.lean",
     "ANNS/ChapterIII/PerezLinearization.lean",
+    "ANNS/ChapterIII/PerezLocalZerosFinite.lean",
+    "ANNS/ChapterIII/PerezLocalZerosProduct.lean",
     "ANNS/ChapterIII/PerezMovingComposition.lean",
     "ANNS/ChapterIII/PerezNormalizedExterior.lean",
     "ANNS/ChapterIII/PerezNormalizedLimit.lean",
@@ -4474,6 +4495,10 @@
     "ANNS/ChapterIII/PerezOddTail.lean",
     "ANNS/ChapterIII/PerezOmitted.lean",
     "ANNS/ChapterIII/PerezOuter.lean",
+    "ANNS/ChapterIII/PerezPeriodicExternal.lean",
+    "ANNS/ChapterIII/PerezPeriodicIterate.lean",
+    "ANNS/ChapterIII/PerezPeriodicPoint.lean",
+    "ANNS/ChapterIII/PerezPeriodicWinding.lean",
     "ANNS/ChapterIII/PerezPerturbation.lean",
     "ANNS/ChapterIII/PerezPolar.lean",
     "ANNS/ChapterIII/PerezPolarBase.lean",
@@ -4486,6 +4511,9 @@
     "ANNS/ChapterIII/PerezRegularPart.lean",
     "ANNS/ChapterIII/PerezRotationDynamics.lean",
     "ANNS/ChapterIII/PerezRotationLimits.lean",
+    "ANNS/ChapterIII/PerezSecantFamily.lean",
+    "ANNS/ChapterIII/PerezSecantScale.lean",
+    "ANNS/ChapterIII/PerezSecantWinding.lean",
     "ANNS/ChapterIII/PerezShear.lean",
     "ANNS/ChapterIII/PerezStolz.lean",
     "ANNS/ChapterIII/PerezSupport.lean",
@@ -4493,6 +4521,7 @@
     "ANNS/ChapterIII/PerezSupportFunction.lean",
     "ANNS/ChapterIII/PerezSupportGeometry.lean",
     "ANNS/ChapterIII/PerezSupportMaximum.lean",
+    "ANNS/ChapterIII/PerezTurnsHomotopy.lean",
     "ANNS/ChapterIII/PoincareCanonicalCurvature.lean",
     "ANNS/ChapterIII/PoincareCanonicalMetric.lean",
     "ANNS/ChapterIII/PoincareChartOverlap.lean",

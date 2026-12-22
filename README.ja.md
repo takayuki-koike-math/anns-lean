@@ -38,6 +38,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | 向きを保つ実解析的な円周微分同相写像と回転との実解析的共役を得る | [回転数が実二次無理数または Diophantine 条件を満たす場合、III.3.5–6](docs/CHAPTER_III.ja.md#circle-conjugacy) |
 | 同じ回転数をもつ円周微分同相写像すべての解析的線形化を、回転に十分近い場合と近さを問わない場合とで判定する | [Brjuno 条件と Herman 条件、III.3.11](docs/CHAPTER_III.ja.md#herman-global) · [用例](Examples/HermanCriteria.lean) |
 | 原点を固定し乗数の絶対値が 1 である正則な芽に対し、原点を含み、指定した許容領域の境界に接する不変な連結コンパクト集合を得る | [Pérez-Marco の定理、III.3.18](docs/CHAPTER_III.ja.md#siegel-compacta) · [用例](Examples/PerezContact.lean) |
+| 回転角が無理数のとき、III.3.18 の証明で構成した各 $K$ の周期点と、境界で両側軌道が稠密な点の外部調和測度を求める | [III.3.27 と III.3.30](docs/CHAPTER_III.ja.md#siegel-compacta) · [用例](Examples/PerezBoundaryDynamics.lean) |
 | 無理数 $\theta$ に対し、二次式 $z \mapsto e^{2\pi i\theta}z + z^2$ が原点で線形化可能であるための必要十分条件を求める | [Brjuno–Yoccoz の判定 III.3.12](docs/CHAPTER_III.ja.md#brjuno-yoccoz) |
 | 外部単葉写像の Laurent 係数と像の補集合の直径を評価する。 | [面積定理と III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
 | 任意の被約複素空間に順序付きの局所有限な特異点解消が存在する | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [自然数順の一つの塔を要求すると生じる反例](Examples/NaturalTowerCounterexample.lean) |
@@ -80,11 +81,11 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | [第II章と章末問題](docs/CHAPTER_II_LOOKUP.md) | 107 | 0 | 0 | 27 | 134 |
 | [第III章 §1](docs/CHAPTER_III.ja.md) | 41 | 0 | 0 | 4 | 45 |
 | [第III章 §2](docs/CHAPTER_III.ja.md) | 168 | 0 | 0 | 39 | 207 |
-| [第III章 §3 抜粋](docs/CHAPTER_III.ja.md#local-dynamics) | 23 | 0 | 2 | 3 | 28 |
+| [第III章 §3 抜粋](docs/CHAPTER_III.ja.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [第III章 章末問題 III.1–3](docs/CHAPTER_III.ja.md) | 3 | 0 | 0 | 0 | 3 |
 | [第IV章 抜粋](docs/UEDA.ja.md) | 9 | 0 | 20 | 5 | 34 |
 | [第V章 抜粋](docs/UEDA.ja.md) | 5 | 0 | 1 | 0 | 6 |
-| **計** | **586** | **0** | **23** | **91** | **700** |
+| **計** | **588** | **0** | **22** | **91** | **701** |
 
 **Lean 検証済み** は記載の仮定のもとで Lean が形式証明を検査した項目です。III.1.37 は数学的内容を対象にしています。**仮定付き** は主要な結論に[外部定理](docs/ASSUMPTIONS.ja.md)の入力が必要な項目、**部分形式化** は原文の一部を扱う項目です。より強い形には追加の仮定が必要なことがあります。
 
@@ -92,19 +93,19 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 
 講義ノートで *Question*、*Problem*、*Conjecture* と記された12件は、今後も原典への案内だけを掲載します。これらについて研究上の先取権を主張しません。他の研究者による独立した研究や発表を制約する意図もありません。
 
-第III章 §3 は30項目中28項目を収録しています。部分形式化の III.3.6 と III.3.30 は、[第III章の案内](docs/CHAPTER_III.ja.md#local-dynamics)で収録範囲を確認できます。[番号別索引](docs/THEOREM_INDEX.md)では III.3.25 と III.3.27 を原典参照としています。
+第III章 §3 は30項目中29項目を収録しています。第III章で残るのは二つの Remark です。[III.3.6](docs/CHAPTER_III.ja.md#circle-conjugacy) は実解析的な場合を収録し、滑らかな場合は未収録です。III.3.25 は[番号別索引](docs/THEOREM_INDEX.md)から原典を参照できます。
 
-Lean の検索対象は ANNS の700項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計724件です。講義ノートのみの177件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
+Lean の検索対象は ANNS の701項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計725件です。講義ノートのみの176件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
 
 ## 検索
 
-[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.84.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
+[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.85.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
 
 [第I章](docs/CHAPTER_I_LOOKUP.md) · [第II章](docs/CHAPTER_II_LOOKUP.md) · [第III章](docs/CHAPTER_III_LOOKUP.md)
 
 番号（`III.2.55`）、用語（`適合三角形分割`）、宣言名（`analytic_pair_global`）で検索できます。宣言を選ぶとソースへのリンクと `import`、`#check` の例が出ます。ダウンロード版はオフラインでも検索でき、**日本語** に切り替えられます。
 
-例えば `III.3.11` で円周上の解析的共役の局所・大域の必要十分条件、`Pérez-Marco` で不変コンパクト集合の存在、`共通円環` で単位円をまたぐ収束、`canonical_index_formula` で曲線上の指数和を探せます。
+たとえば `III.3.11` で円周上の解析的共役の必要十分条件、`Pérez-Marco` で不変コンパクト集合の存在を探せます。`周期点`、`稠密軌道`、`式 (266)` で、III.3.18 の構成で得られる集合上の力学系と外部回転数の比較を検索できます。
 
 [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` または `優収束` で見つかります。講義ノートのみの項目には PDF へのリンクがあります。講義ページは更新時期によって以前の版を表示することがあります。
 
@@ -112,13 +113,13 @@ Lean の検索対象は ANNS の700項目、[Riemann 面に関する補足](docs
 
 ## ビルドと利用
 
-以下の用例は [v0.84.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.84.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
+以下の用例は [v0.85.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.85.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.84.0"
+rev = "v0.85.0"
 ```
 
 更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[ホモロジーの例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、例のコードを新しい Lean ファイルに貼り付けてください。
@@ -281,7 +282,7 @@ python3 scripts/verify.py
 
 ## 旧版からの移行
 
-公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.84.0 を指定し、利用する宣言と仮定を確認してください。
+公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.85.0 を指定し、利用する宣言と仮定を確認してください。
 
 **[III.2.72 の旧入力をお使いの方へ](docs/RESOLUTION.ja.md#以前の利用箇所の移行)**　すべての被約複素空間で自然数順の塔が一つ取れると仮定した旧入力 `DesingularizationInput` には反例があります。原文442頁の局所有限性に対応する `theorem_2_72_ordered` に移行してください。
 
@@ -289,6 +290,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, 0.84.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, 0.85.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

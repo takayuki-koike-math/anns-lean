@@ -7,18 +7,17 @@
     "proved": 121
   },
   "status_counts": {
-    "proved": 585,
+    "proved": 587,
     "definition": 91,
     "mathematics": 1,
     "notes": 2,
-    "partial": 23,
-    "not-started": 2
+    "partial": 22,
+    "not-started": 1
   },
   "mathematical_statements": 280,
   "mathematical_status_counts": {
-    "proved": 265,
-    "not-started": 1,
-    "partial": 14
+    "proved": 267,
+    "partial": 13
   },
-  "explicit_declarations": 73556
+  "explicit_declarations": 73657
 }

@@ -2,7 +2,7 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の28項目](#local-dynamics)、章末演習 III.1–3 の計283項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
+[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の29項目](#local-dynamics)、章末演習 III.1–3 の計284項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
 
 ## 宣言と用例の探し方
 
@@ -225,7 +225,7 @@ open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
 
 ## §3 の抜粋　正則写像の局所力学系
 
-30項目のうち、Lean 検証済み23件、定義3件、部分形式化2件です。III.3.25 と III.3.27 は原典参照のみです。
+30項目のうち、25件は Lean 検証済み、3件は定義です。残る2件はともに Remark です。[III.3.6](#circle-conjugacy) は実解析的な場合を収録し、滑らかな場合は未収録です。[III.3.25](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=598) は原典参照のみです。
 
 | 番号 | 形式化の範囲 |
 |---|---|
@@ -248,12 +248,13 @@ open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
 | [III.3.23](#exterior-convergence) | 正規化した外部写像と逆写像の局所一様収束を無限遠まで示します。外部座標に移した写像は単位円をまたいで正則に延長でき、そこでの局所一様収束と回転数の収束が得られます。 |
 | [III.3.24](#siegel-compacta) | 回転数が実二次無理数のとき、許容領域内の Siegel 円板で、その閉包が領域の境界に接するものを構成します。 |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | 無理回転の芽と Siegel コンパクト集合を与えると、線形化可能性と原点がその内点であることが同値です。 |
+| [III.3.27](#siegel-compacta) | 回転角が無理数のとき、III.3.18 の証明で構成した各 $K$ の周期点は原点だけです。 |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | ほとんどすべての角度で角極限が存在します。境界値で定めた外部調和測度の台が境界全体に一致します。 |
-| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean)（部分） | 無理回転角に対し、Siegel コンパクト集合、外部写像とその動径境界値、回転数の比較式 (266) を与えると、両側軌道が稠密な点は境界で稠密な Gδ 集合をなし、その補集合の調和測度は零です。任意に与えたコンパクト集合での比較は未収録です。 |
+| [III.3.30](#siegel-compacta) | 回転角が無理数のとき、III.3.18 の証明で構成した各 $K$ について、両側軌道が $\partial K$ で稠密な点の集合は、$\partial K$ の稠密な $G_\delta$ 集合で、外部調和測度は 1 です。 |
 
 <a id="siegel-compacta"></a>
 
-### III.3.18 と III.3.24　不変な Siegel コンパクト集合
+### III.3.18、24、27、30　Siegel コンパクト集合とその上の力学系
 
 $f$ は原点を固定し、$f'(0)=e^{2\pi i\theta}$ とします。[許容領域](../ANNS/ChapterIII/PerezCompactum.lean) $U$ は原点を含む有界 Jordan 領域で、その閉包の近傍で $f$ と指定した逆写像の枝がともに正則なものです。[III.3.18](../ANNSUedaBridge/PerezInvariantCompactum.lean) により、補集合が連結な連結コンパクト集合 $K$ で、次を満たすものが存在します。
 
@@ -265,14 +266,27 @@ $$
 
 $\theta$ が実二次無理数のとき、[III.3.24](../ANNSUedaBridge/PerezBoundaryContact.lean) は $U$ 内の Siegel 円板で、その閉包が $\partial U$ に接するものを与えます。この閉包の有界な穴を埋めると Siegel コンパクト集合が得られます。式 (265) で外部回転数を $\theta$ と比較するには、線形化座標で半径の小さい閉円板を取り、[III.3.23(ii)](#exterior-convergence) で極限に移ります。
 
-III.3.18 は[実二次無理数による近似](../ANNS/ChapterIII/PerezApproximation.lean)で任意の角度について一つのコンパクト集合を構成します。III.3.30 では対象のコンパクト集合があらかじめ指定されるので、この存在定理だけではその集合についての比較式 (266) は得られません。
+III.3.18 の証明では、[実二次無理数で回転角を近似](../ANNS/ChapterIII/PerezApproximation.lean)し、対応するコンパクト集合列の部分列を Hausdorff 距離で収束させます。極限集合の穴を埋めたものが $K$ です。`compactum_with_disc_limit` は [この構成](../ANNSUedaBridge/PerezConstructedCompactum.lean)による $K$ とともに、そのような近似列の存在を表す [`DiscLimit f U θ K`](../ANNSUedaBridge/PerezDiscLimitOrbits.lean) を返します。
+
+**どの $K$ に適用できるか**　原文の [III.3.27](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=600) と [III.3.30](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=602) は、ともに **III.3.18 の証明で構成した各 $K$** が対象です。適用には $\theta$ の無理性が必要です。以前の案内では、任意に指定した Siegel コンパクト集合への拡張を III.3.30 の残課題としていました。この拡張は原文の範囲外です。
+
+近似列の各項での式 (265) から極限に移ると、外部回転数が $\theta$ と法 1 で一致するという[式 (266)](../ANNSUedaBridge/PerezComparison266.lean) が得られます。`DiscLimit.external_angle` がこの比較を証明するので、次の定理に式 (266) を入力する必要はありません。
+
+- [`proposition_3_27`](../ANNSUedaBridge/PerezOnlyPeriodic.lean) は、正の整数 $q$ に対して $f^q(x)=x$ となる $x\in K$ 全体が $\{0\}$ であることを示します。
+- [`theorem_3_30`](../ANNSUedaBridge/PerezDenseBoundary.lean) は、$\partial K$ 上で両側軌道が稠密な点の集合が稠密な $G_\delta$ 集合であり、外部調和測度が 1 であることを示します。外部等角写像と、正規化円周測度に関してほとんど至る所で定まる角境界値の代表は任意に選べます。[`ExternalAngle.in_chart`](../ANNSUedaBridge/PerezAngleTransport.lean) が、選んだ外部座標に回転数の比較を移します。
+
+[三つの用例](../Examples/PerezBoundaryDynamics.lean)のうち、最初の二つは各定理を個別に使います。三つ目は許容領域と乗数の条件、$\theta$ の無理性から `dense_compactum` で $K$ を構成し、同じ $K$ で両方の結論を得ます。
 
 ```lean
 import ANNSUedaBridge.PerezInvariantCompactum
 import ANNSUedaBridge.PerezBoundaryContact
+import ANNSUedaBridge.PerezOnlyPeriodic
+import ANNSUedaBridge.PerezDenseBoundary
 
 #check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
 #check ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_27
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_30
 ```
 
 **外部写像にどの評価を使えるか**　(263) の外部写像 $h$ について $0\in K\subseteq\overline{B}(0,M)$ とします。首項の係数を $a$、その絶対値を $c=|a|$、[$z^{-m}$ の係数](../ANNS/ChapterIII/PerezOddLaurent.lean)を $b_m$ と書くと、`lemma_3_22` により次の級数の収束と各評価が得られます。

@@ -518727,13 +518727,736 @@
       "III.3.21"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "not-started",
-    "lean_declarations": [],
-    "scope": "",
+    "status": "proved",
+    "lean_declarations": [
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.count",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.singleton_of_sum",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.unique",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.factor_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.argument_principle",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.finite_order",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.delta",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.delta_analytic",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.finite",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.region",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.inside",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_maps",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_continuous",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.inside_subset",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_contour",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.region_log",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.unit_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.small_region",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.capRadius",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_eq",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_continuous",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_norm",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_outside",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_on",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_levels",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.near_K",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_near",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.centered_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ringPath",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_continuous",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_loop",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_norm",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_outside",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.contour_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.left_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.displacement",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.re_lt_one",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.remove_product",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.remove_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.free_iterates",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_iterate",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_analytic",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_side",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.thin",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.side_near",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Step",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.one_step",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterated",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.outer_iterate",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.moved",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.image_moved",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.multiplicity_pos",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.finite_zeros",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Zeros",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.zeros_exist",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.factor_on",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.unit_open",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_of_external_rotation",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_external_rotation",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_regular",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.fixed_multiplicity",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_of_266",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_266",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_mem",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_one",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scale_continuous",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scale_ne",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.reciprocal_mem",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.exterior_ratio",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_eq",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_one",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.secant_winding",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.image_turns",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.transport",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.turns_zero",
+      "ANNS.ChapterIII.Dynamics.Perez.Periodic.turns_pow",
+      "ANNS.ChapterIII.Dynamics.Perez.proposition_3_27",
+      "ANNS.ChapterIII.Dynamics.Perez.disc_limit_periodic",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_of_disc_limit",
+      "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_disc_limit"
+    ],
+    "scope": "For an irrational rotation angle and each Siegel compactum K obtained by the construction in III.3.18, zero is the only periodic point in K. For every positive integer q, any point of K fixed by the q-th iterate is zero. The construction gives the external rotation number in (266).",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "lean_locations": []
+    "scope_ja": "回転角が無理数のとき、III.3.18 の方法で構成した各 Siegel コンパクト集合 K で、周期点は原点だけです。どの正整数 q に対しても、K の点が q 回反復で元に戻れば、その点は原点です。式 (266) の外部回転数は構成から導きます。",
+    "lean_locations": [
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.count",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentCount",
+        "file": "ANNS/ChapterIII/PerezArgumentCount.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.singleton_of_sum",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentCount",
+        "file": "ANNS/ChapterIII/PerezArgumentCount.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.unique",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentCount",
+        "file": "ANNS/ChapterIII/PerezArgumentCount.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.factor_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentFactors",
+        "file": "ANNS/ChapterIII/PerezArgumentFactors.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.argument_principle",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentFactors",
+        "file": "ANNS/ChapterIII/PerezArgumentFactors.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.finite_order",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentFinite",
+        "file": "ANNS/ChapterIII/PerezArgumentFinite.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.delta",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezArgumentFinite",
+        "file": "ANNS/ChapterIII/PerezArgumentFinite.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.delta_analytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentFinite",
+        "file": "ANNS/ChapterIII/PerezArgumentFinite.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.finite",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezArgumentFinite",
+        "file": "ANNS/ChapterIII/PerezArgumentFinite.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.region",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezContourDomain",
+        "file": "ANNS/ChapterIII/PerezContourDomain.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.inside",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezContourDomain",
+        "file": "ANNS/ChapterIII/PerezContourDomain.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_maps",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourDomain",
+        "file": "ANNS/ChapterIII/PerezContourDomain.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_continuous",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourDomain",
+        "file": "ANNS/ChapterIII/PerezContourDomain.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.inside_subset",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourDomain",
+        "file": "ANNS/ChapterIII/PerezContourDomain.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_contour",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourLog",
+        "file": "ANNS/ChapterIII/PerezContourLog.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.region_log",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourLog",
+        "file": "ANNS/ChapterIII/PerezContourLog.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.unit_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourLog",
+        "file": "ANNS/ChapterIII/PerezContourLog.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.small_region",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourLog",
+        "file": "ANNS/ChapterIII/PerezContourLog.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.capRadius",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezContourProjection",
+        "file": "ANNS/ChapterIII/PerezContourProjection.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourProjection",
+        "file": "ANNS/ChapterIII/PerezContourProjection.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_continuous",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourProjection",
+        "file": "ANNS/ChapterIII/PerezContourProjection.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_norm",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourProjection",
+        "file": "ANNS/ChapterIII/PerezContourProjection.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.cap_outside",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourProjection",
+        "file": "ANNS/ChapterIII/PerezContourProjection.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezContourRetraction",
+        "file": "ANNS/ChapterIII/PerezContourRetraction.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_on",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourRetraction",
+        "file": "ANNS/ChapterIII/PerezContourRetraction.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_levels",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourRetraction",
+        "file": "ANNS/ChapterIII/PerezContourRetraction.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.near_K",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourRetraction",
+        "file": "ANNS/ChapterIII/PerezContourRetraction.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.retract_near",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourRetraction",
+        "file": "ANNS/ChapterIII/PerezContourRetraction.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.centered_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ringPath",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_continuous",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_loop",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_norm",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 57
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_outside",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.ring_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.contour_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezContourWinding",
+        "file": "ANNS/ChapterIII/PerezContourWinding.lean",
+        "line": 66
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.left_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezDisplacementWinding",
+        "file": "ANNS/ChapterIII/PerezDisplacementWinding.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.displacement",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezDisplacementWinding",
+        "file": "ANNS/ChapterIII/PerezDisplacementWinding.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.re_lt_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezDisplacementWinding",
+        "file": "ANNS/ChapterIII/PerezDisplacementWinding.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.remove_product",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezFactorProduct",
+        "file": "ANNS/ChapterIII/PerezFactorProduct.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.remove_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezFactorSingle",
+        "file": "ANNS/ChapterIII/PerezFactorSingle.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.free_iterates",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCircle",
+        "file": "ANNS/ChapterIII/PerezIterateCircle.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_iterate",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCircle",
+        "file": "ANNS/ChapterIII/PerezIterateCircle.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_analytic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCircle",
+        "file": "ANNS/ChapterIII/PerezIterateCircle.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.circle_side",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCircle",
+        "file": "ANNS/ChapterIII/PerezIterateCircle.lean",
+        "line": 53
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.thin",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCollar",
+        "file": "ANNS/ChapterIII/PerezIterateCollar.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.side_near",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateCollar",
+        "file": "ANNS/ChapterIII/PerezIterateCollar.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Step",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezIterateConjugacy",
+        "file": "ANNS/ChapterIII/PerezIterateConjugacy.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.one_step",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateConjugacy",
+        "file": "ANNS/ChapterIII/PerezIterateConjugacy.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterated",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateConjugacy",
+        "file": "ANNS/ChapterIII/PerezIterateConjugacy.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer",
+        "kind": "structure",
+        "module": "ANNS.ChapterIII.PerezIterateSide",
+        "file": "ANNS/ChapterIII/PerezIterateSide.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.outer_iterate",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateSide",
+        "file": "ANNS/ChapterIII/PerezIterateSide.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.moved",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateSide",
+        "file": "ANNS/ChapterIII/PerezIterateSide.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.image_moved",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezIterateSide",
+        "file": "ANNS/ChapterIII/PerezIterateSide.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.multiplicity_pos",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezLocalZerosFinite",
+        "file": "ANNS/ChapterIII/PerezLocalZerosFinite.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.finite_zeros",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezLocalZerosFinite",
+        "file": "ANNS/ChapterIII/PerezLocalZerosFinite.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Zeros",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezLocalZerosProduct",
+        "file": "ANNS/ChapterIII/PerezLocalZerosProduct.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.zeros_exist",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezLocalZerosProduct",
+        "file": "ANNS/ChapterIII/PerezLocalZerosProduct.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.factor_on",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezLocalZerosProduct",
+        "file": "ANNS/ChapterIII/PerezLocalZerosProduct.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.unit_open",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezLocalZerosProduct",
+        "file": "ANNS/ChapterIII/PerezLocalZerosProduct.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_of_external_rotation",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicExternal",
+        "file": "ANNS/ChapterIII/PerezPeriodicExternal.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_external_rotation",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicExternal",
+        "file": "ANNS/ChapterIII/PerezPeriodicExternal.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_regular",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicIterate",
+        "file": "ANNS/ChapterIII/PerezPeriodicIterate.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicIterate",
+        "file": "ANNS/ChapterIII/PerezPeriodicIterate.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.fixed_multiplicity",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicIterate",
+        "file": "ANNS/ChapterIII/PerezPeriodicIterate.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_of_266",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicPoint",
+        "file": "ANNS/ChapterIII/PerezPeriodicPoint.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_266",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicPoint",
+        "file": "ANNS/ChapterIII/PerezPeriodicPoint.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.Outer.winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicWinding",
+        "file": "ANNS/ChapterIII/PerezPeriodicWinding.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.iterate_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezPeriodicWinding",
+        "file": "ANNS/ChapterIII/PerezPeriodicWinding.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_mem",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.clip_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scale_continuous",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scale_ne",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantFamily",
+        "file": "ANNS/ChapterIII/PerezSecantFamily.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.reciprocal_mem",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.exterior_ratio",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_eq",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.scaleAt_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantScale",
+        "file": "ANNS/ChapterIII/PerezSecantScale.lean",
+        "line": 49
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.secant_winding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantWinding",
+        "file": "ANNS/ChapterIII/PerezSecantWinding.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.image_turns",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezSecantWinding",
+        "file": "ANNS/ChapterIII/PerezSecantWinding.lean",
+        "line": 51
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.transport",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezTurnsHomotopy",
+        "file": "ANNS/ChapterIII/PerezTurnsHomotopy.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.turns_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezTurnsHomotopy",
+        "file": "ANNS/ChapterIII/PerezTurnsHomotopy.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.Periodic.turns_pow",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.PerezTurnsHomotopy",
+        "file": "ANNS/ChapterIII/PerezTurnsHomotopy.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_27",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezOnlyPeriodic",
+        "file": "ANNSUedaBridge/PerezOnlyPeriodic.lean",
+        "line": 17
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.disc_limit_periodic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezPeriodicConstruction",
+        "file": "ANNSUedaBridge/PerezPeriodicConstruction.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_of_disc_limit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezPeriodicLimit",
+        "file": "ANNSUedaBridge/PerezPeriodicLimit.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.periodic_set_of_disc_limit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezPeriodicLimit",
+        "file": "ANNSUedaBridge/PerezPeriodicLimit.lean",
+        "line": 31
+      }
+    ]
   },
   {
     "id": "III.3.28",
@@ -518919,7 +519642,7 @@
       "III.3.26"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "partial",
+    "status": "proved",
     "lean_declarations": [
       "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266",
       "ANNS.ChapterIII.Dynamics.Perez.rotation_of_two_limits",
@@ -518927,13 +519650,24 @@
       "ANNS.ChapterIII.Dynamics.Perez.SiegelCompactum.approach_zero",
       "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_comparison",
       "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_external_rotation",
-      "ANNS.ChapterIII.Dynamics.Perez.external_ergodic"
+      "ANNS.ChapterIII.Dynamics.Perez.external_ergodic",
+      "ANNS.ChapterIII.Dynamics.Perez.exterior_semiconj",
+      "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.in_chart",
+      "ANNS.ChapterIII.Dynamics.Perez.comparison_266",
+      "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.rotation_of_266",
+      "ANNS.ChapterIII.Dynamics.Perez.compactum_with_disc_limit",
+      "ANNS.ChapterIII.Dynamics.Perez.compactum_with_external_angle",
+      "ANNS.ChapterIII.Dynamics.Perez.theorem_3_30",
+      "ANNS.ChapterIII.Dynamics.Perez.dense_compactum",
+      "ANNS.ChapterIII.Dynamics.Perez.DiscLimit",
+      "ANNS.ChapterIII.Dynamics.Perez.DiscLimit.external_angle",
+      "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_disc_limit"
     ],
-    "scope": "For a given Siegel compactum and exterior map, rotation comparison (266) implies that the points with dense two-sided orbits form a dense Gδ of full harmonic measure. Positivity on open sets is proved. Two successive uniform limits of circle maps give the comparison when the approximating maps are conjugate to the prescribed rotations.",
+    "scope": "For an irrational rotation angle and each Siegel compactum K constructed in III.3.18, the points with dense two-sided orbit in the boundary of K form a dense Gδ set of full exterior harmonic measure. This holds for any exterior chart and any representative of its almost everywhere boundary values for normalized circle length. The proof derives the rotation comparison (266) from the construction.",
     "external_inputs": [],
-    "remaining": "Constructing the analytic approximations and proving uniform convergence for the compacta in III.3.18 remains to be done.",
+    "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "与えられた Siegel コンパクト集合と外部写像の下で、回転数の比較式 (266) から両側軌道が稠密な点の集合は稠密な Gδ で全測度をもつことを示します。調和測度の全台性は証明済みです。回転に共役な円周写像から二段階の一様極限を与えれば比較式を導けます。",
+    "scope_ja": "回転角が無理数のとき、III.3.18 の方法で構成した各 Siegel コンパクト集合 K について、両側軌道が境界で稠密な点の集合は境界の稠密な Gδ 集合で、外部調和測度は 1 です。外部等角写像と、正規化円周測度に関してほとんど至る所で定まる境界値の代表は任意に選べます。回転数の比較式 (266) は構成から証明します。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_266",
@@ -518983,6 +519717,83 @@
         "module": "ANNS.ChapterIII.PerezRotationDynamics",
         "file": "ANNS/ChapterIII/PerezRotationDynamics.lean",
         "line": 74
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.exterior_semiconj",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezAngleTransport",
+        "file": "ANNSUedaBridge/PerezAngleTransport.lean",
+        "line": 20
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.in_chart",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezAngleTransport",
+        "file": "ANNSUedaBridge/PerezAngleTransport.lean",
+        "line": 75
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.comparison_266",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezComparison266",
+        "file": "ANNSUedaBridge/PerezComparison266.lean",
+        "line": 20
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.rotation_of_266",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezComparison266",
+        "file": "ANNSUedaBridge/PerezComparison266.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.compactum_with_disc_limit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezConstructedCompactum",
+        "file": "ANNSUedaBridge/PerezConstructedCompactum.lean",
+        "line": 18
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.compactum_with_external_angle",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezConstructedCompactum",
+        "file": "ANNSUedaBridge/PerezConstructedCompactum.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_30",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezDenseBoundary",
+        "file": "ANNSUedaBridge/PerezDenseBoundary.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.dense_compactum",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezDenseBoundary",
+        "file": "ANNSUedaBridge/PerezDenseBoundary.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.DiscLimit",
+        "kind": "def",
+        "module": "ANNSUedaBridge.PerezDiscLimitOrbits",
+        "file": "ANNSUedaBridge/PerezDiscLimitOrbits.lean",
+        "line": 21
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.DiscLimit.external_angle",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezDiscLimitOrbits",
+        "file": "ANNSUedaBridge/PerezDiscLimitOrbits.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Perez.dense_orbits_of_disc_limit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.PerezDiscLimitOrbits",
+        "file": "ANNSUedaBridge/PerezDiscLimitOrbits.lean",
+        "line": 42
       }
     ]
   },
