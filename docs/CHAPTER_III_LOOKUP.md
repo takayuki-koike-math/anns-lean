@@ -242,7 +242,7 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.2.175](THEOREM_INDEX.md#iii-2-175) | 強擬凸境界と連接係数の有限性 | 514 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.StronglyPseudoconvex.finite`](../ANNS/ChapterIII/BumpTheorem.lean#L58) |
 | [III.2.176](THEOREM_INDEX.md#iii-2-176) | Koebe の一意化定理 | 515 | — | [`ANNS.ChapterIII.Uniformization.theorem_2_176`](../ANNS/ChapterIII/UniformKoebe.lean#L55) |
 | [III.2.177](THEOREM_INDEX.md#iii-2-177) | コンパクト Riemann 面の射影性と直線束の正値性 | 516 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177`](../ANNS/ChapterIII/CompactCurveProjectivity.lean#L51) |
-| [III.2.178](THEOREM_INDEX.md#iii-2-178) | 普遍被覆の分類、正準束の次数と正則1形式から作るベクトル場の指数和 | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
+| [III.2.178](THEOREM_INDEX.md#iii-2-178) | 普遍被覆の分類、正準束の次数と正則1形式から作るベクトル場の指数和 | 517 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification`](../ANNS/ChapterIII/CurveUniformizationCriterion.lean#L69) |
 | [III.2.179](THEOREM_INDEX.md#iii-2-179) | 極を指定した有理型関数による劣準位集合上の Runge 近似 | 518 | — | [`ANNS.ChapterIII.CurveRunge.proposition_2_179`](../ANNS/ChapterIII/RungePuncturedCurve.lean#L78) |
 | [III.2.181](THEOREM_INDEX.md#iii-2-181) | 強 1 凸多様体の正則凸性 | 519 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.one_convex`](../ANNS/ChapterIII/GrauertConvexity.lean#L43) |
 | [III.2.182](THEOREM_INDEX.md#iii-2-182) | 大域正則関数で分離できない点の集合 | 520 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.equal_values`](../ANNS/ChapterIII/GrauertContraction.lean#L42) |
@@ -288,11 +288,11 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.3.8](THEOREM_INDEX.md#iii-3-8) | 超吸引不動点の Böttcher 座標 | 563 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_8`](../ANNSUedaBridge/DynamicsBoettcher.lean#L27) |
 | [III.3.9](THEOREM_INDEX.md#iii-3-9) | 三次多項式 3w − 4w³ の線形化 | 564 | 905 | [`ANNS.ChapterIV.Suspension.Koenigs.mini_3_9`](../ANNSUeda/Suspension/Koenigs.lean#L36) |
 | [III.3.10](THEOREM_INDEX.md#iii-3-10) | Kœnigs と Siegel の線形化定理 | 564 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_10`](../ANNSUedaBridge/DynamicsSiegel.lean#L39) |
-| [III.3.11](THEOREM_INDEX.md#iii-3-11) | 部分形式化　Herman 条件による円周の解析的共役と共役の正則性が失われる例 | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean#L24) |
+| [III.3.11](THEOREM_INDEX.md#iii-3-11) | 円周の解析的線形化の必要十分条件（大域 Herman・局所 Brjuno） | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_optimal`](../ANNSUedaBridge/HermanOptimal.lean#L22) |
 | [III.3.12](THEOREM_INDEX.md#iii-3-12) | Brjuno–Yoccoz の線形化判定 | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean#L53) |
 | [III.3.13](THEOREM_INDEX.md#iii-3-13) | Newton 補正、二次式からの移行、シュワルツ微分による Siegel の線形化 | 567 | — | [`ANNS.ChapterIII.Dynamics.herman`](../ANNSUedaBridge/HermanIdentification.lean#L61) |
-| [III.3.14](THEOREM_INDEX.md#iii-3-14) | 強い Cremer 条件の下での小周期軌道 | 568 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_14`](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) |
-| [III.3.15](THEOREM_INDEX.md#iii-3-15) | 強い Cremer 条件を満たす非可算個の角度 | 569 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_15`](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) |
+| [III.3.14](THEOREM_INDEX.md#iii-3-14) | 強い Cremer 条件による小周期軌道と形式的線形化の発散 | 568 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_14`](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) |
+| [III.3.15](THEOREM_INDEX.md#iii-3-15) | 強い Cremer 条件を満たす角の集合の稠密 Gδ 性と Haar 測度零 | 569 | — | [`ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure`](../ANNSUedaBridge/CremerMeasure.lean#L22) |
 | [III.3.16](THEOREM_INDEX.md#iii-3-16) | 乗数 −1 の一次分数変換の線形化 | 570 | — | [`ANNS.ChapterIII.Dynamics.example_3_16`](../ANNS/ChapterIII/MobiusInvolution.lean#L89) |
 | [III.3.17](THEOREM_INDEX.md#iii-3-17) | 定義　許容領域・充填・Siegel コンパクト集合 | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.SiegelCompactum`](../ANNS/ChapterIII/PerezCompactum.lean#L49) |
 | [III.3.18](THEOREM_INDEX.md#iii-3-18) | 部分形式化　Pérez-Marco の不変コンパクト集合の存在 | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic`](../ANNS/ChapterIII/PerezApproximation.lean#L75) |

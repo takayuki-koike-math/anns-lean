@@ -909,6 +909,13 @@ import ANNS.ChapterIII.PoincareCurveDegree
 import ANNS.ChapterIII.CurveModelForms
 import ANNS.ChapterIII.PoincareModelForms
 import ANNS.ChapterIII.CurveKodairaSystems
+import ANNS.ChapterIII.CurveModelProjectivity
+import ANNS.ChapterIII.CurveModelKodaira
+import ANNS.ChapterIII.CurveUniformizedNumbers
+import ANNS.ChapterIII.CurveUniformizedModel
+import ANNS.ChapterIII.CurveUniformizationCriterion
+import ANNS.ChapterIII.CurveGenusObstruction
+import ANNS.ChapterIII.CurveEllipticFrame
 import ANNS.ChapterIII.PlaneCoverCriterion
 import ANNS.ChapterIII.CurveSphereCover
 import ANNS.ChapterIII.CurveEllipticCover
@@ -1000,6 +1007,15 @@ import ANNSUedaBridge.SchroederSmallDivisors
 import ANNSUedaBridge.DynamicsInverseCoordinate
 import ANNSUedaBridge.DynamicsRotationDisc
 import ANNSUeda.Suspension.KoenigsInverse
+import ANNSUedaBridge.HermanOptimal
+import ANNSUedaBridge.HermanOptimalRational
+import ANNSUedaBridge.HermanOptimalLocal
+import ANNSUedaBridge.WeldingLiftConclusion
+import ANNSUedaBridge.HermanOptimalSeparation
+import ANNSUedaBridge.HermanOptimalGlobal
+import ANNSUedaBridge.HermanOptimalExamples
+import ANNSUedaBridge.HermanOptimalComparison
+import ANNSUedaBridge.HermanAxisConstruction
 import ANNSUedaBridge.HermanGlobal
 import ANNSUedaBridge.SmoothCounterexample
 import ANNSUedaBridge.WeldingOutsideChart
@@ -1050,6 +1066,11 @@ import ANNSUedaBridge.NewtonStep
 import ANNSUedaBridge.SmallCyclesCremer
 import ANNSUedaBridge.SmallCyclesRoot
 import ANNSUedaBridge.SmallCyclesSequence
+import ANNSUedaBridge.CremerFormalConclusion
+import ANNSUedaBridge.CremerFormalData
+import ANNSUedaBridge.CremerFormalChart
+import ANNSUedaBridge.CremerMeasure
+import ANNSUedaBridge.CremerDivergence
 import ANNSUedaBridge.SmallCyclesBaire
 import ANNSUedaBridge.SmallCyclesUniversal
 import ANNS.ChapterIII.MobiusInvolution
@@ -3235,8 +3256,18 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.elliptic_prescribed
 #check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.disk_prescribed
 #check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.degree_iff_system
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_systems
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.uniformized
 
 -- ANNS III.2.178
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_cover
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_cover
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_cover
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_criterion
 #check ANNS.ChapterIII.Uniformization.lemma_2_178_disk
 #check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.marked_iff
 #check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.disk_iff
@@ -3514,6 +3545,19 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIV.Suspension.Koenigs.hyperbolic
 
 -- ANNS III.3.11
+#check ANNS.ChapterIII.Dynamics.remark_3_11_optimal
+#check ANNS.ChapterIII.Dynamics.remark_3_11_global_class
+#check ANNS.ChapterIII.Dynamics.remark_3_11_local_iff
+#check ANNS.ChapterIII.Dynamics.remark_3_11_smooth_rotation
+#check ANNS.ChapterIII.Dynamics.remark_3_11_separation
+#check ANNS.ChapterIII.Dynamics.remark_3_11_global_failure
+#check ANNS.ChapterIII.Dynamics.remark_3_11_local_counterexample
+#check ANNS.ChapterIII.Dynamics.remark_3_11_equation_255
+#check ANNS.ChapterIII.Dynamics.remark_3_11_width_independent
+#check ANNS.ChapterIII.Dynamics.remark_3_11_quadratic
+#check ANNS.ChapterIII.Dynamics.remark_3_11_all_germs
+#check ANNS.ChapterIII.Dynamics.remark_3_11_global_class_trace
+#check ANNS.ChapterIII.Dynamics.Herman.universal_inverse_step
 #check ANNS.ChapterIII.Dynamics.remark_3_11_global
 #check ANNS.ChapterIII.Dynamics.remark_3_11_smooth
 #check ANNS.ChapterIII.Dynamics.Welding.JordanDisk.exterior_chart
@@ -3586,8 +3630,14 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.SmallCycles.proposition_3_14
 #check ANNS.ChapterIII.SmallCycles.Normalized.formula_257
 #check ANNS.ChapterIII.SmallCycles.Small.max_tendsto
+#check ANNS.ChapterIII.Dynamics.proposition_3_14_formal
+#check ANNS.ChapterIII.Dynamics.Schroeder.cremer_formal
+#check ANNS.ChapterIII.Dynamics.Schroeder.no_analytic_coordinate
 
 -- ANNS III.3.15
+#check ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure
+#check ANNS.ChapterIII.Dynamics.CremerMeasure.universal_measure
+#check ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_brjuno
 #check ANNS.ChapterIII.SmallCycles.proposition_3_15
 #check ANNS.ChapterIII.SmallCycles.universal_residual
 #check ANNS.ChapterIII.SmallCycles.universal_uncountable

@@ -60,11 +60,11 @@ def render():
         if r["external_inputs"]:
             rows[-1]["externalInputs"] = r["external_inputs"]
     assert all(set(table) == {r["id"] for r in rows} for table in labels.values())
-    assert len(rows) == 699 and sum(r["preferred"] for r in rows) == 6187
+    assert len(rows) == 699 and sum(r["preferred"] for r in rows) == 6216
     assert {r["id"] for r in rows} == preferred.keys()
     assert preferred["II.1.1"][0] == "SiegelMajorant.theorem_II_1_1"
     assert sorted(r["id"] for r in rows if r["status"] == "conditional") == []
-    assert sorted(r["id"] for r in rows if r["status"] == "partial") == ['III.3.11', 'III.3.18', 'III.3.23', 'III.3.30', 'III.3.6', 'IV.2.22', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.14', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.8.13', 'IV.8.3', 'IV.8.5', 'IV.8.7', 'V.3.4']
+    assert sorted(r["id"] for r in rows if r["status"] == "partial") == ['III.3.18', 'III.3.23', 'III.3.30', 'III.3.6', 'IV.2.22', 'IV.3.2', 'IV.3.3', 'IV.3.4', 'IV.3.5', 'IV.3.6', 'IV.3.7', 'IV.3.8', 'IV.3.9', 'IV.6.14', 'IV.6.2', 'IV.6.3', 'IV.6.4', 'IV.6.6', 'IV.6.7', 'IV.6.8', 'IV.8.13', 'IV.8.3', 'IV.8.5', 'IV.8.7', 'V.3.4']
     # This standalone theorem has no lecture number or printed page.
     extra = read("riemann-supplement")
     api = {x["name"]: x for x in read("api")}
@@ -151,7 +151,7 @@ def render():
     rows_by_id = {r["id"]: r for r in rows}
     decl_items = list(declarations)
     assert len(notes["suspensionPins"]) == 28
-    assert len(notes["resolutionPins"]) == 200
+    assert len(notes["resolutionPins"]) == 217
     for pin in notes["suspensionPins"] + notes["resolutionPins"]:
         row = rows_by_id[pin["id"]]
         mod = modules[pin["import_module"]]
@@ -185,4 +185,4 @@ if __name__ == "__main__":
             raise SystemExit("Search index is out of date. Run python3 scripts/search_index.py")
     else:
         target.write_text(output, encoding="utf-8", newline="\n")
-    print("ANNS I–V, 699 entries, 6,187 selected citations + compact Riemann surface supplement + 23 Oka entries")
+    print("ANNS I–V, 699 entries, 6,216 selected citations + compact Riemann surface supplement + 23 Oka entries")

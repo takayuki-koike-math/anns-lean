@@ -1,5 +1,5 @@
 {
-  "version": "0.82.0",
+  "version": "0.83.0",
   "entries": {
     "III.1.1": {
       "source": "III.1 pp.332–334、mathlib ContinuousLinearEquiv"
@@ -666,10 +666,12 @@
       "source": "ANNS v1.2, p. 515, III.2.176, [Ab2, §§4–5], [De4, VIII (11.12)–(11.13)]. Compact case via III.2.127, III.2.177, (220). Noncompact proof via a dipole, Dirichlet approximation and Stokes. Unnumbered consequences on p. 515 via I.7.31, II.3.81, III.2.154, III.2.165 and (193)."
     },
     "III.2.177": {
-      "source": "ANNS v1.2, pp. 516–517, III.2.177. Alternative proof via III.2.136, 141, 172, (196), (219)–(220), Exercise III.2."
+      "source": "ANNS v1.2, pp. 516–517. Includes the proof by uniformization and the alternative proof via III.2.136, 141, 172, (196), (219)–(220), Exercise III.2.",
+      "entrypoint": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177"
     },
     "III.2.178": {
-      "source": "ANNS v1.2, pp. 515–517, III.2.178 and (219), III.2.3(ii), III.2.127, III.2.176–177. See also the normalized plane quotients after III.2.176 on p. 515."
+      "source": "ANNS v1.2, pp. 515–517, III.2.178 and (219), III.2.3(ii), III.2.127, III.2.176–177. See also the normalized plane quotients after III.2.176 on p. 515. The classification by genus is also available independently of (219).",
+      "entrypoint": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification"
     },
     "III.2.179": {
       "source": "ANNS v1.2, pp. 518–519, III.2.179. Proof using III.1.23, III.2.65, III.2.177, Stein approximation and Oka.Cartan.entire_extension_of_germs. Unnumbered material preceding III.2.179, pp. 517–518, [Ah, Chapter 5, §2], [Ru1, Chapter 13]."
@@ -784,7 +786,7 @@
     },
     "III.3.15": {
       "source": "ANNS v1.2, p. 569. ANNS.ChapterIII.SmallCycles.proposition_3_15.",
-      "entrypoint": "ANNS.ChapterIII.SmallCycles.proposition_3_15"
+      "entrypoint": "ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure"
     },
     "III.3.1": {
       "source": "ANNS v1.2, p. 558.",
@@ -867,8 +869,8 @@
       "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22"
     },
     "III.3.11": {
-      "source": "ANNS v1.2, p. 566.",
-      "entrypoint": "ANNS.ChapterIII.Dynamics.remark_3_11_global"
+      "source": "ANNS v1.2, p. 566. Local and global arithmetic criteria for analytic conjugacy, strict inclusions and the smooth conjugacy example.",
+      "entrypoint": "ANNS.ChapterIII.Dynamics.remark_3_11_optimal"
     },
     "III.3.12": {
       "source": "ANNS v1.2, pp. 566–567, Remark III.3.12 and (255).",
@@ -4081,14 +4083,21 @@
     "ANNS/ChapterIII/CurveCoordinateSum.lean",
     "ANNS/ChapterIII/CurveDegreeComparison.lean",
     "ANNS/ChapterIII/CurveDolbeaultIntegral.lean",
+    "ANNS/ChapterIII/CurveEffectiveGrowth.lean",
+    "ANNS/ChapterIII/CurveEllipticFrame.lean",
+    "ANNS/ChapterIII/CurveEllipticSections.lean",
     "ANNS/ChapterIII/CurveFlatFactorMetric.lean",
     "ANNS/ChapterIII/CurveFlatPowerMetric.lean",
     "ANNS/ChapterIII/CurveFlatRootForms.lean",
     "ANNS/ChapterIII/CurveFlatTwist.lean",
+    "ANNS/ChapterIII/CurveGenusObstruction.lean",
     "ANNS/ChapterIII/CurveIntegralPositivity.lean",
     "ANNS/ChapterIII/CurveKodairaSystems.lean",
+    "ANNS/ChapterIII/CurveMarkedPeriods.lean",
     "ANNS/ChapterIII/CurveMetricCorrection.lean",
     "ANNS/ChapterIII/CurveModelForms.lean",
+    "ANNS/ChapterIII/CurveModelKodaira.lean",
+    "ANNS/ChapterIII/CurveModelProjectivity.lean",
     "ANNS/ChapterIII/CurveModelPullback.lean",
     "ANNS/ChapterIII/CurvePointExponent.lean",
     "ANNS/ChapterIII/CurvePointParameter.lean",
@@ -4105,14 +4114,27 @@
     "ANNS/ChapterIII/CurveReframe.lean",
     "ANNS/ChapterIII/CurveRootCurvature.lean",
     "ANNS/ChapterIII/CurveSectionDegree.lean",
+    "ANNS/ChapterIII/CurveSectionInclusion.lean",
     "ANNS/ChapterIII/CurveSectionMultiplicity.lean",
     "ANNS/ChapterIII/CurveSectionZeros.lean",
+    "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+    "ANNS/ChapterIII/CurveSphereJets.lean",
+    "ANNS/ChapterIII/CurveSphereLinearSystem.lean",
+    "ANNS/ChapterIII/CurveSphereSections.lean",
     "ANNS/ChapterIII/CurveStalkOrder.lean",
     "ANNS/ChapterIII/CurveSystemIntegrals.lean",
     "ANNS/ChapterIII/CurveTorusPullback.lean",
     "ANNS/ChapterIII/CurveTranslationDifferential.lean",
     "ANNS/ChapterIII/CurveTranslationFrame.lean",
     "ANNS/ChapterIII/CurveTwistMetric.lean",
+    "ANNS/ChapterIII/CurveTypeReference.lean",
+    "ANNS/ChapterIII/CurveUniformizationCriterion.lean",
+    "ANNS/ChapterIII/CurveUniformizedLines.lean",
+    "ANNS/ChapterIII/CurveUniformizedMetric.lean",
+    "ANNS/ChapterIII/CurveUniformizedModel.lean",
+    "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+    "ANNS/ChapterIII/CurveUniformizedRoots.lean",
+    "ANNS/ChapterIII/CurveUniformizedTypes.lean",
     "ANNS/ChapterIII/CurveUnitaryCriterion.lean",
     "ANNS/ChapterIII/CurveWeightForm.lean",
     "ANNS/ChapterIII/DiagonalPowerArrangements.lean",

@@ -452696,13 +452696,58 @@
       "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.tripleLine",
       "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.triple_iso",
       "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.weil_three",
-      "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.three_class"
+      "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.three_class",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Marked",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.independent",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.periods",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.lattice",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.transport",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.marked_model",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.System",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.system_of_ample",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_systems",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_embedding",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_comparison",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.metric_of_degree",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.referenceMetric",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.sphere_metric",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.elliptic_metric",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.disk_metric",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_positive",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_integral",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.spherical_form",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.elliptic_form",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.hyperbolic_form",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Model",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.punctured_noncompact",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.from_cover",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.uniformized",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_zero",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_one",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_large",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_pos",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree_positive",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Prescribed",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.prescribed_iff",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.metric_iff",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.degree_of_metric",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.genus_of_disk",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Spherical",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.EllipticType",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.DiskType",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.cases_of_model",
+      "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.genus_types"
     ],
-    "scope": "A line bundle is positive exactly when its degree is positive. Degree at least 2g + 1 gives very ampleness, separation of points and first-jet interpolation. For every n > g the surface embeds in projective n-space as the common zero set of finitely many homogeneous polynomials. The proof uses Riemann–Roch. An alternative metric proof gives the projectivity and degree criteria without a uniformization hypothesis. With the respective models supplied, the projective line, a plane cubic from the Weierstrass functions, and a disk covering give reference bundles of degrees 1, 3 and 2g − 2. In the disk case the Poincaré metric induces a positive metric on the original canonical bundle.",
+    "scope": "On a compact connected Riemann surface a line bundle is positive exactly when its degree is positive. Degree at least 2g + 1 gives very ampleness, separation of points and first-jet interpolation. For every n > g the surface embeds in projective n-space as the common zero set of finitely many homogeneous polynomials. An alternative proof constructs a positive reference bundle on the surface by uniformization. Its degree is 1 for genus zero, 3 for genus one and 2g − 2 for higher genus. In the last case the Poincaré metric gives a positive metric on the canonical bundle.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "任意のコンパクト Riemann 面で、次数が 2g+1 以上なら 2 点分離と一次ジェットの全射性を満たす。正値性と次数の正値性が同値で、任意の計量の曲率積分とも照合。n > g の任意の射影次元に固有埋め込みを構成し、像を有限個の斉次方程式で記述。計量による射影性と次数判定の別証明にも一意化の仮定は不要です。個別の計算では各モデルとの同定または被覆を与えます。射影直線、Weierstrass 関数による平面三次曲線、円板被覆の場合に用いる基準の束の次数はそれぞれ 1、3、2g−2 です。円板の場合は Poincaré 計量から元の正準束上に正の計量を構成します。",
+    "scope_ja": "コンパクト連結 Riemann 面上で直線束の正値性と次数の正値性は同値です。次数が 2g+1 以上なら超豊富で、2 点を分離でき、一次ジェットの評価も全射です。任意の n > g について n 次元射影空間への埋め込みと像を定める有限個の斉次方程式を与えます。一意化を使う別証明では元の面上に正の基準線束を構成します。種数 0、1、2 以上に応じて次数はそれぞれ 1、3、2g−2 です。円板被覆の場合は Poincaré 計量から正準束上の正の計量を得ます。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177",
@@ -455461,6 +455506,321 @@
         "module": "ANNS.ChapterIII.WeierstrassTwist",
         "file": "ANNS/ChapterIII/WeierstrassTwist.lean",
         "line": 66
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Marked",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.independent",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.periods",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.lattice",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 47
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.transport",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 57
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.marked_model",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveMarkedPeriods",
+        "file": "ANNS/ChapterIII/CurveMarkedPeriods.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.System",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveModelKodaira",
+        "file": "ANNS/ChapterIII/CurveModelKodaira.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.system_of_ample",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveModelKodaira",
+        "file": "ANNS/ChapterIII/CurveModelKodaira.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_systems",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveModelKodaira",
+        "file": "ANNS/ChapterIII/CurveModelKodaira.lean",
+        "line": 60
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_embedding",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveModelKodaira",
+        "file": "ANNS/ChapterIII/CurveModelKodaira.lean",
+        "line": 67
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveModelProjectivity",
+        "file": "ANNS/ChapterIII/CurveModelProjectivity.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveModelProjectivity",
+        "file": "ANNS/ChapterIII/CurveModelProjectivity.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_comparison",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveTypeReference",
+        "file": "ANNS/ChapterIII/CurveTypeReference.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.metric_of_degree",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveTypeReference",
+        "file": "ANNS/ChapterIII/CurveTypeReference.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.referenceMetric",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.sphere_metric",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.elliptic_metric",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 56
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.disk_metric",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 60
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_positive",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedLines",
+        "file": "ANNS/ChapterIII/CurveUniformizedLines.lean",
+        "line": 64
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_integral",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedMetric",
+        "file": "ANNS/ChapterIII/CurveUniformizedMetric.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.spherical_form",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedMetric",
+        "file": "ANNS/ChapterIII/CurveUniformizedMetric.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.elliptic_form",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedMetric",
+        "file": "ANNS/ChapterIII/CurveUniformizedMetric.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.hyperbolic_form",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedMetric",
+        "file": "ANNS/ChapterIII/CurveUniformizedMetric.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Model",
+        "kind": "inductive",
+        "module": "ANNS.ChapterIII.CurveUniformizedModel",
+        "file": "ANNS/ChapterIII/CurveUniformizedModel.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.punctured_noncompact",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedModel",
+        "file": "ANNS/ChapterIII/CurveUniformizedModel.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.from_cover",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedModel",
+        "file": "ANNS/ChapterIII/CurveUniformizedModel.lean",
+        "line": 57
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.uniformized",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedModel",
+        "file": "ANNS/ChapterIII/CurveUniformizedModel.lean",
+        "line": 72
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_large",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.number_pos",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 46
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree_positive",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedNumbers",
+        "file": "ANNS/ChapterIII/CurveUniformizedNumbers.lean",
+        "line": 70
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Prescribed",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedRoots",
+        "file": "ANNS/ChapterIII/CurveUniformizedRoots.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.prescribed_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedRoots",
+        "file": "ANNS/ChapterIII/CurveUniformizedRoots.lean",
+        "line": 49
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.metric_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedRoots",
+        "file": "ANNS/ChapterIII/CurveUniformizedRoots.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.degree_of_metric",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.genus_of_disk",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 53
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.Spherical",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 59
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.EllipticType",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.DiskType",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 64
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.cases_of_model",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 69
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.genus_types",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizedTypes",
+        "file": "ANNS/ChapterIII/CurveUniformizedTypes.lean",
+        "line": 80
       }
     ]
   },
@@ -455902,13 +456262,43 @@
       "ANNS.ChapterIII.ComplexGeometry.TangentIndex.direction_pow",
       "ANNS.ChapterIII.ComplexGeometry.TangentIndex.direction_conj",
       "ANNS.ChapterIII.ComplexGeometry.TangentIndex.direction_scale",
-      "ANNS.ChapterIII.ComplexGeometry.TangentIndex.direction_unit"
+      "ANNS.ChapterIII.ComplexGeometry.TangentIndex.direction_unit",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.monotoneTwists",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.monotone_of_effective",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.effective_section",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.effective_class",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.class_zero",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_of_genus_one",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_criterion",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.remove_one",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.canonical_split",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.no_canonical_split",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_cover",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_cover",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_obstruction",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.section_bound",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.subtract",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.add_point",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_iff",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.compact_iff",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_map",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_of_torus",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_of_elliptic",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.vanish_two",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_very_ample",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_system",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_of_zero",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.degree_one_sections",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.vanish_negative_one",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_iff",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_cover",
+      "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification"
     ],
-    "scope": "For a compact connected Riemann surface the universal cover is the projective line, the plane or the disk according as the genus is zero, one or greater than one. The last case is equivalent to constancy of every entire curve. The genus-one and disk criteria can be applied without specifying a cover. Given the corresponding models, one can also compute the genus and canonical degree for the projective line and for elliptic curves. For a nonzero holomorphic 1-form and a smooth Hermitian metric on the tangent bundle, the real vector field obtained by metric duality has local index equal to minus the order of the form. Its index sum is −deg K = 2 − 2g by (219). This calculation is specific to these fields. The general Poincaré–Hopf theorem is outside its scope.",
+    "scope": "For a compact connected Riemann surface the universal cover is the projective line, the plane or the disk according as the genus is zero, one or greater than one. One proof of this classification does not use the canonical degree formula (219). The higher-genus case is equivalent to constancy of every entire curve. The genus-one and disk criteria also have versions that require no choice of cover. For a nonzero holomorphic 1-form and a smooth Hermitian metric on the tangent bundle, the real vector field obtained by metric duality has local index equal to minus the order of the form. Its index sum is −deg K = 2 − 2g by (219). This computation is specific to those vector fields.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "標準束の次数は式 (219)。コンパクト Riemann 面上で、種数 0 と射影直線型、種数 1 と楕円曲線・平面被覆型、種数 > 1 と円板被覆型の各同値を証明。普遍被覆の可算性は道の持ち上げから導き、被覆に対する一意化の入力を解消。普遍被覆を指定せず種数1と正規化楕円曲線の同値、種数2以上と円板被覆の同値を導出。後者は全整曲線の定数性とも同値。射影直線型と楕円曲線型の各モデルを与えた計算も収録しました。非零正則1形式と接束の滑らかな Hermitian 計量から作る実ベクトル場の局所指数は零点の位数の負で、指数和は式 (219) により −deg K = 2−2g です。一般の Poincaré–Hopf 定理の証明は含みません。",
+    "scope_ja": "コンパクト連結 Riemann 面の種数が 0、1、2 以上の場合、普遍被覆はそれぞれ射影直線、平面、円板です。この分類には正準束の次数公式 (219) を使わない証明があります。普遍被覆を指定せず種数 1 と楕円曲線型、種数 2 以上と円板被覆型の同値も導きます。後者はすべての整曲線の定数性とも同値です。別の計算では、非零正則 1 形式と接束の滑らかな Hermitian 計量から作る実ベクトル場の局所指数が零点の位数の負に等しく、指数和が式 (219) により −deg K = 2−2g であることを示します。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.marked_iff",
@@ -458821,6 +459211,216 @@
         "module": "ANNS.ChapterIII.TangentWinding",
         "file": "ANNS/ChapterIII/TangentWinding.lean",
         "line": 47
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.monotoneTwists",
+        "kind": "def",
+        "module": "ANNS.ChapterIII.CurveEffectiveGrowth",
+        "file": "ANNS/ChapterIII/CurveEffectiveGrowth.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.monotone_of_effective",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEffectiveGrowth",
+        "file": "ANNS/ChapterIII/CurveEffectiveGrowth.lean",
+        "line": 46
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.effective_section",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEffectiveGrowth",
+        "file": "ANNS/ChapterIII/CurveEffectiveGrowth.lean",
+        "line": 57
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.effective_class",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEffectiveGrowth",
+        "file": "ANNS/ChapterIII/CurveEffectiveGrowth.lean",
+        "line": 63
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.class_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticFrame",
+        "file": "ANNS/ChapterIII/CurveEllipticFrame.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_of_genus_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticFrame",
+        "file": "ANNS/ChapterIII/CurveEllipticFrame.lean",
+        "line": 46
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_criterion",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticFrame",
+        "file": "ANNS/ChapterIII/CurveEllipticFrame.lean",
+        "line": 51
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.remove_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticSections",
+        "file": "ANNS/ChapterIII/CurveEllipticSections.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.canonical_split",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticSections",
+        "file": "ANNS/ChapterIII/CurveEllipticSections.lean",
+        "line": 54
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.no_canonical_split",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveEllipticSections",
+        "file": "ANNS/ChapterIII/CurveEllipticSections.lean",
+        "line": 66
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_cover",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveGenusObstruction",
+        "file": "ANNS/ChapterIII/CurveGenusObstruction.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_cover",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveGenusObstruction",
+        "file": "ANNS/ChapterIII/CurveGenusObstruction.lean",
+        "line": 58
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_obstruction",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveGenusObstruction",
+        "file": "ANNS/ChapterIII/CurveGenusObstruction.lean",
+        "line": 71
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.section_bound",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSectionInclusion",
+        "file": "ANNS/ChapterIII/CurveSectionInclusion.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.subtract",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSectionInclusion",
+        "file": "ANNS/ChapterIII/CurveSectionInclusion.lean",
+        "line": 48
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.add_point",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSectionInclusion",
+        "file": "ANNS/ChapterIII/CurveSectionInclusion.lean",
+        "line": 61
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSmallGenusCovers",
+        "file": "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.compact_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSmallGenusCovers",
+        "file": "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+        "line": 51
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_map",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSmallGenusCovers",
+        "file": "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+        "line": 64
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_of_torus",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSmallGenusCovers",
+        "file": "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+        "line": 71
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_of_elliptic",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSmallGenusCovers",
+        "file": "ANNS/ChapterIII/CurveSmallGenusCovers.lean",
+        "line": 82
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.vanish_two",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereJets",
+        "file": "ANNS/ChapterIII/CurveSphereJets.lean",
+        "line": 43
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_very_ample",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereJets",
+        "file": "ANNS/ChapterIII/CurveSphereJets.lean",
+        "line": 52
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_system",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereLinearSystem",
+        "file": "ANNS/ChapterIII/CurveSphereLinearSystem.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_of_zero",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereLinearSystem",
+        "file": "ANNS/ChapterIII/CurveSphereLinearSystem.lean",
+        "line": 50
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.degree_one_sections",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereSections",
+        "file": "ANNS/ChapterIII/CurveSphereSections.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.vanish_negative_one",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveSphereSections",
+        "file": "ANNS/ChapterIII/CurveSphereSections.lean",
+        "line": 47
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.one_iff",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizationCriterion",
+        "file": "ANNS/ChapterIII/CurveUniformizationCriterion.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_cover",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizationCriterion",
+        "file": "ANNS/ChapterIII/CurveUniformizationCriterion.lean",
+        "line": 55
+      },
+      {
+        "name": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification",
+        "kind": "theorem",
+        "module": "ANNS.ChapterIII.CurveUniformizationCriterion",
+        "file": "ANNS/ChapterIII/CurveUniformizationCriterion.lean",
+        "line": 69
       }
     ]
   },
@@ -498537,7 +499137,7 @@
       "III.3.5"
     ],
     "reference_extraction": "automatic mentions, including following discussion; not proof dependencies",
-    "status": "partial",
+    "status": "proved",
     "lean_declarations": [
       "ANNS.ChapterIII.Dynamics.remark_3_11_smooth",
       "ANNS.ChapterIII.Dynamics.Welding.JordanDisk.exterior_chart",
@@ -500164,13 +500764,338 @@
       "ANNS.ChapterIII.Dynamics.Herman.EdgeWeight.right",
       "ANNS.ChapterIII.Dynamics.Herman.Welded",
       "ANNS.ChapterIII.Dynamics.Herman.weldedChart_high",
-      "ANNS.ChapterIII.Dynamics.Herman.weldedChart_near"
+      "ANNS.ChapterIII.Dynamics.Herman.weldedChart_near",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angular_small",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_central",
+      "ANNS.ChapterIII.Dynamics.Herman.small_step",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.term_bound",
+      "ANNS.ChapterIII.Dynamics.Herman.angleError",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.error_diff",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_diff",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.error_le",
+      "ANNS.ChapterIII.Dynamics.Herman.angularTerm",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_diff",
+      "ANNS.ChapterIII.Dynamics.Herman.weight_diff",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.correction_diff",
+      "ANNS.ChapterIII.Dynamics.Herman.discWeight",
+      "ANNS.ChapterIII.Dynamics.Herman.correctionAngle",
+      "ANNS.ChapterIII.Dynamics.Herman.discAngle",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_norm",
+      "ANNS.ChapterIII.Dynamics.Herman.weight_norm",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.exponent",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_lt",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_slit",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_axis",
+      "ANNS.ChapterIII.Dynamics.Herman.vertical_norm",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_height",
+      "ANNS.ChapterIII.Dynamics.Herman.combine_terms",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_positive",
+      "ANNS.ChapterIII.Dynamics.Herman.weight_conj",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_real",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_im",
+      "ANNS.ChapterIII.Dynamics.Herman.angle_zero",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.relative_angle",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_step",
+      "ANNS.ChapterIII.Dynamics.Herman.band_neg",
+      "ANNS.ChapterIII.Dynamics.Herman.angular_neg",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_turn",
+      "ANNS.ChapterIII.Dynamics.Herman.weight_neg_mul",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.angle_update",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_control",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.angle_period",
+      "ANNS.ChapterIII.Dynamics.Herman.identify_axis",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_disc",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.axis_disc",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_bounded",
+      "ANNS.ChapterIII.Dynamics.Herman.Normalizes.change_unit",
+      "ANNS.ChapterIII.Dynamics.Herman.Normalizes.unit_next",
+      "ANNS.ChapterIII.Dynamics.Herman.Normalizes.unit_number",
+      "ANNS.ChapterIII.Dynamics.Herman.quotient_construction",
+      "ANNS.ChapterIII.Dynamics.Herman.universal_inverse_step",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.interval_weld",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_weld",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_identify",
+      "ANNS.ChapterIII.Dynamics.Herman.axisInterval",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_bounds",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_smooth",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.segment_wide",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unit_overlap",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_range",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_recover",
+      "ANNS.ChapterIII.Dynamics.Herman.physicalSegment",
+      "ANNS.ChapterIII.Dynamics.Herman.segment_param",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_match",
+      "ANNS.ChapterIII.Dynamics.Herman.branchRegion",
+      "ANNS.ChapterIII.Dynamics.Herman.advanceAt",
+      "ANNS.ChapterIII.Dynamics.Herman.branchRegion_open",
+      "ANNS.ChapterIII.Dynamics.Herman.advance_straight",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_cross",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_hol",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_deriv",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.outerBands_clear",
+      "ANNS.ChapterIII.Dynamics.Herman.straight_interior",
+      "ANNS.ChapterIII.Dynamics.Herman.crossing_interior",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_period",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_exists",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_value",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_size",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_eq",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unit_agree",
+      "ANNS.ChapterIII.Dynamics.Herman.cylinderStep",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_apply",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_bound",
+      "ANNS.ChapterIII.Dynamics.Herman.outerBands",
+      "ANNS.ChapterIII.Dynamics.Herman.straightRegion",
+      "ANNS.ChapterIII.Dynamics.Herman.crossingRegion",
+      "ANNS.ChapterIII.Dynamics.Herman.outerBands_open",
+      "ANNS.ChapterIII.Dynamics.Herman.straightRegion_open",
+      "ANNS.ChapterIII.Dynamics.Herman.crossingRegion_open",
+      "ANNS.ChapterIII.Dynamics.Herman.outerBands_near",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeTarget",
+      "ANNS.ChapterIII.Dynamics.Herman.crossStep",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.edge_close",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.target_value",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.target_size",
+      "ANNS.ChapterIII.Dynamics.Herman.missing_position",
+      "ANNS.ChapterIII.Dynamics.Herman.missing_near",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.offset",
+      "ANNS.ChapterIII.Dynamics.Herman.short_period_overlap",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_eq",
+      "ANNS.ChapterIII.Dynamics.Herman.branch_choices",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_seam",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.same",
+      "ANNS.ChapterIII.Dynamics.Herman.branch_width",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_shift",
+      "ANNS.ChapterIII.Dynamics.Herman.unitAdvance",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_size",
+      "ANNS.ChapterIII.Dynamics.Herman.straight",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_value",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_size",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_eq_of",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_eq_of",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_bound",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_at_mark",
+      "ANNS.ChapterIII.Dynamics.Herman.defect_continuous",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_continuous",
+      "ANNS.ChapterIII.Dynamics.Herman.defect",
+      "ANNS.ChapterIII.Dynamics.Herman.discTerm_mul",
+      "ANNS.ChapterIII.Dynamics.Herman.discRatio_sub",
+      "ANNS.ChapterIII.Dynamics.Herman.defect_zero",
+      "ANNS.ChapterIII.Dynamics.Herman.fixedHeight",
+      "ANNS.ChapterIII.Dynamics.Herman.fixedHeight_im",
+      "ANNS.ChapterIII.Dynamics.Herman.fixedHeight_turn",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_mark",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack_apply",
+      "ANNS.ChapterIII.Dynamics.Herman.ratio_numerator",
+      "ANNS.ChapterIII.Dynamics.Herman.ratio_denominator",
+      "ANNS.ChapterIII.Dynamics.Herman.discRatio_image",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_image",
+      "ANNS.ChapterIII.Dynamics.Herman.quotientLift",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_near",
+      "ANNS.ChapterIII.Dynamics.Herman.quotientLift_period",
+      "ANNS.ChapterIII.Dynamics.Herman.angleLog",
+      "ANNS.ChapterIII.Dynamics.Herman.angle_norm",
+      "ANNS.ChapterIII.Dynamics.Herman.angle_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.turn_log",
+      "ANNS.ChapterIII.Dynamics.Herman.angleLog_small",
+      "ANNS.ChapterIII.Dynamics.Herman.angular_add",
+      "ANNS.ChapterIII.Dynamics.Herman.angular_unique",
+      "ANNS.ChapterIII.Dynamics.Herman.term_den_bound",
+      "ANNS.ChapterIII.Dynamics.Herman.term_den_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.fraction_near",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_near",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_regular",
+      "ANNS.ChapterIII.Dynamics.Herman.punctured_away",
+      "ANNS.ChapterIII.Dynamics.Herman.eventually_offMarks",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_analytic",
+      "ANNS.ChapterIII.Dynamics.Herman.inAnnulus_nhds",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_value",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_step",
+      "ANNS.ChapterIII.Dynamics.Herman.discTerm",
+      "ANNS.ChapterIII.Dynamics.Herman.discRatio",
+      "ANNS.ChapterIII.Dynamics.Herman.rotationRatio",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.den_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.den_norm",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.term_small",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_turn",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_image",
+      "ANNS.ChapterIII.Dynamics.Herman.unitRatio",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unitRatio_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unitRatio_near",
+      "ANNS.ChapterIII.Dynamics.Herman.unitRatio_integer",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_signal",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_univalent",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_bounded",
+      "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.exponential",
+      "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.mirror",
+      "ANNS.ChapterIII.Dynamics.Herman.clearOfCuts",
+      "ANNS.ChapterIII.Dynamics.Herman.MotionBound.buffer",
+      "ANNS.ChapterIII.Dynamics.Herman.MotionBound.local_period",
+      "ANNS.ChapterIII.Dynamics.Herman.Room.log_gap",
+      "ANNS.ChapterIII.Dynamics.Herman.Room.space",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeLoss",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeLoss_lower",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeLoss_exp",
+      "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.edge",
+      "ANNS.ChapterIII.Dynamics.Herman.crossBand",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.overlap",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.overlap_unit",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData",
+      "ANNS.ChapterIII.Dynamics.Herman.universal_period_data",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.inner",
+      "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction",
+      "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction.chartStep",
+      "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction.inverse",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious",
+      "ANNS.ChapterIII.Dynamics.Herman.stepFloor",
+      "ANNS.ChapterIII.Dynamics.Herman.stepFloor_large",
+      "ANNS.ChapterIII.Dynamics.Herman.height_tall",
+      "ANNS.ChapterIII.Dynamics.Herman.minimum_cost",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeMove",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeMove_inner",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeMove_outer",
+      "ANNS.ChapterIII.Dynamics.Herman.MotionBound.near",
+      "ANNS.ChapterIII.Dynamics.Herman.MotionBound.reg_inside",
+      "ANNS.ChapterIII.Dynamics.Herman.edgeMove_reg_outside",
+      "ANNS.ChapterIII.Dynamics.Herman.unit_mode",
+      "ANNS.ChapterIII.Dynamics.Herman.unit_oscillation",
+      "ANNS.ChapterIII.Dynamics.Herman.MotionBound",
+      "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.uniform_motion",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_optimal",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_equation_255",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_quadratic",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_all_germs",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_width_independent",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_local_counterexample",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_global_iff",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_global_trace_iff",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_global_failure",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_local_iff",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_wide_iff",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_no_trace_iff",
+      "ANNS.ChapterIII.Dynamics.Herman.GloballyLinearizable.irrational",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_global_class",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_global_class_trace",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_separation",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_back",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_error",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_horizontal",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_inverse",
+      "ANNS.ChapterIII.Dynamics.Herman.unit_sub_band",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_crossing",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.unit_interval",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_drift",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_re",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.end_interval",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.angular_shrink",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_height",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.orbit_chart",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_undo",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_seam",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_flat",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_turn",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_tangent",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_lower",
+      "ANNS.ChapterIII.Dynamics.Herman.physicalAngle",
+      "ANNS.ChapterIII.Dynamics.Herman.centralWindow",
+      "ANNS.ChapterIII.Dynamics.Herman.window_convex",
+      "ANNS.ChapterIII.Dynamics.Herman.window_axis",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.window_interior",
+      "ANNS.ChapterIII.Dynamics.Herman.small_window",
+      "ANNS.ChapterIII.Dynamics.Herman.InAnnulus",
+      "ANNS.ChapterIII.Dynamics.Herman.turn_nonzero",
+      "ANNS.ChapterIII.Dynamics.Herman.turn_modulus",
+      "ANNS.ChapterIII.Dynamics.Herman.turn_annulus",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_add",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_neg",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_mark",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_norm_arg",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_weight",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.denominator",
+      "ANNS.ChapterIII.Dynamics.Herman.exp_error",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_small",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_centered",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.avoids",
+      "ANNS.ChapterIII.Dynamics.Herman.discShift",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack",
+      "ANNS.ChapterIII.Dynamics.Herman.offMarks",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack_identity",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack_reverse",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack_ne",
+      "ANNS.ChapterIII.Dynamics.Herman.discBack_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.stepFactor",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_reg",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_scaled",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_near",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_change",
+      "ANNS.ChapterIII.Dynamics.Herman.markRadius",
+      "ANNS.ChapterIII.Dynamics.Herman.bandRadius",
+      "ANNS.ChapterIII.Dynamics.Herman.expMargin",
+      "ANNS.ChapterIII.Dynamics.Herman.mark_pos",
+      "ANNS.ChapterIII.Dynamics.Herman.bandRadius_pos",
+      "ANNS.ChapterIII.Dynamics.Herman.margin_pos",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.pos",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.height",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_lt",
+      "ANNS.ChapterIII.Dynamics.Herman.bandRadius_one",
+      "ANNS.ChapterIII.Dynamics.Herman.margin_one",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_square",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_close",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.product",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.plain",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.min_pos",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_real",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_one",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_one_le",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.norm_shift",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.product_small",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.no_collision",
+      "ANNS.ChapterIII.Dynamics.Herman.periodExp_sub_period",
+      "ANNS.ChapterIII.Dynamics.Herman.Spacious.valid",
+      "ANNS.ChapterIII.Dynamics.Herman.PeriodData.valid_reg",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_of_smooth_disk",
+      "ANNS.ChapterIII.Dynamics.remark_3_11_smooth_rotation",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.not_realAnalytic",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.no_rotation",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.no_surjection",
+      "ANNS.ChapterIII.Dynamics.Welding.projected_log",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.example_data",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.separate",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.arithmetic",
+      "ANNS.ChapterIII.Dynamics.Welding.trace_of_realAnalytic",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.no_rotation",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.no_trace",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.non_herman",
+      "ANNS.ChapterIII.Dynamics.Welding.Diffeo.orientation",
+      "ANNS.ChapterIII.Dynamics.Welding.Diffeo.realAnalytic",
+      "ANNS.ChapterIII.Dynamics.Welding.Diffeo.speed",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.linearizable",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.brjuno",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothTrace.contDiff_lift",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.rotates",
+      "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.angle",
+      "ANNS.ChapterIII.Dynamics.Welding.RegularCircle",
+      "ANNS.ChapterIII.Dynamics.Welding.regular_of_traces",
+      "ANNS.ChapterIII.Dynamics.Welding.Diffeo.regular",
+      "ANNS.ChapterIII.Dynamics.Welding.projectedPath",
+      "ANNS.ChapterIII.Dynamics.Welding.tangentFactor",
+      "ANNS.ChapterIII.Dynamics.Welding.tangent_nonzero",
+      "ANNS.ChapterIII.Dynamics.Welding.projected_deriv",
+      "ANNS.ChapterIII.Dynamics.Welding.projected_id",
+      "ANNS.ChapterIII.Dynamics.Welding.projected_mem"
     ],
-    "scope": "An orientation-preserving real analytic circle diffeomorphism whose rotation number satisfies Herman’s condition is analytically conjugate to that rotation. The conjugacy and its inverse extend holomorphically near the circle. The global result requires no prescribed strip width or smallness assumption. Separate examples exhibit smooth but nonanalytic conjugacy and failure of absolute continuity. The local Brjuno result gives sufficiency. Global linearizability is invariant under passing to a continued fraction tail.",
+    "scope": "All orientation-preserving real analytic circle diffeomorphisms of rotation number θ are analytically conjugate to the rotation if and only if θ satisfies Herman’s condition. For irrational θ and any fixed strip width r > 0, the corresponding criterion for all such maps sufficiently close to the rotation on that strip is the Brjuno condition. The inclusions Diophantine ⊊ Herman ⊊ Brjuno are strict. One example admits smooth conjugacy but no analytic conjugacy.",
     "external_inputs": [],
-    "remaining": "The global necessity of Herman’s condition and the local converse still require an additional step. The new reductions use InverseStep, whose geometric construction remains incomplete. The earlier local argument for non-Brjuno angles assumes QuadraticCompacta for the quadratic family.",
+    "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "向きを保つ実解析的円周微分同相の回転数が Herman 条件を満たせば、その回転と実解析的に共役です。帯幅の下限や摂動の小ささは仮定しません。連分数の尾部への移行で大域的線形化可能性が保たれます。大域的な必要性と局所版の逆向きには、幾何学的な一段の構成が残ります。新しい帰着は InverseStep を仮定します。従来の非 Brjuno 角に対する局所的な逆向きの議論は QuadraticCompacta を仮定します。",
+    "scope_ja": "回転数 θ をもつ向きを保つ実解析的円周微分同相がすべてその回転と実解析的に共役になるための必要十分条件は、θ が Herman 条件を満たすことです。無理数 θ と任意の帯幅 r > 0 を固定し、その帯上で回転に十分近い写像すべてに限ると、必要十分条件は Brjuno 条件です。いずれも写像の族全体についての判定です。Diophantine ⊊ Herman ⊊ Brjuno の真の包含と、滑らかに共役でも実解析的に共役ではない例も収録しています。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.Dynamics.remark_3_11_smooth",
@@ -511553,6 +512478,2281 @@
         "module": "ANNSUedaBridge.HermanWallWeld",
         "file": "ANNSUedaBridge/HermanWallWeld.lean",
         "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angular_small",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleCentral",
+        "file": "ANNSUedaBridge/HermanAngleCentral.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_central",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleCentral",
+        "file": "ANNSUedaBridge/HermanAngleCentral.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.small_step",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleCentral",
+        "file": "ANNSUedaBridge/HermanAngleCentral.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.term_bound",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleControl",
+        "file": "ANNSUedaBridge/HermanAngleControl.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angleError",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAngleControl",
+        "file": "ANNSUedaBridge/HermanAngleControl.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.error_diff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleControl",
+        "file": "ANNSUedaBridge/HermanAngleControl.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_diff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleControl",
+        "file": "ANNSUedaBridge/HermanAngleControl.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.error_le",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleControl",
+        "file": "ANNSUedaBridge/HermanAngleControl.lean",
+        "line": 46
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angularTerm",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAngleDerivative",
+        "file": "ANNSUedaBridge/HermanAngleDerivative.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_diff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleDerivative",
+        "file": "ANNSUedaBridge/HermanAngleDerivative.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.weight_diff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleDerivative",
+        "file": "ANNSUedaBridge/HermanAngleDerivative.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.correction_diff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleDerivative",
+        "file": "ANNSUedaBridge/HermanAngleDerivative.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discWeight",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.correctionAngle",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discAngle",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_norm",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.weight_norm",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.exponent",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_lt",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_slit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleFactors",
+        "file": "ANNSUedaBridge/HermanAngleFactors.lean",
+        "line": 49
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_axis",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleHeight",
+        "file": "ANNSUedaBridge/HermanAngleHeight.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.vertical_norm",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleHeight",
+        "file": "ANNSUedaBridge/HermanAngleHeight.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_height",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleHeight",
+        "file": "ANNSUedaBridge/HermanAngleHeight.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.combine_terms",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAnglePositive",
+        "file": "ANNSUedaBridge/HermanAnglePositive.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_positive",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAnglePositive",
+        "file": "ANNSUedaBridge/HermanAnglePositive.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.weight_conj",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleReal",
+        "file": "ANNSUedaBridge/HermanAngleReal.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_real",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleReal",
+        "file": "ANNSUedaBridge/HermanAngleReal.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_im",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleReal",
+        "file": "ANNSUedaBridge/HermanAngleReal.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angle_zero",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleRelative",
+        "file": "ANNSUedaBridge/HermanAngleRelative.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.relative_angle",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleRelative",
+        "file": "ANNSUedaBridge/HermanAngleRelative.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_step",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleStep",
+        "file": "ANNSUedaBridge/HermanAngleStep.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.band_neg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleTurn",
+        "file": "ANNSUedaBridge/HermanAngleTurn.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angular_neg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleTurn",
+        "file": "ANNSUedaBridge/HermanAngleTurn.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angle_turn",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleTurn",
+        "file": "ANNSUedaBridge/HermanAngleTurn.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.weight_neg_mul",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleTurn",
+        "file": "ANNSUedaBridge/HermanAngleTurn.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.angle_update",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleUpdate",
+        "file": "ANNSUedaBridge/HermanAngleUpdate.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_control",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleVariation",
+        "file": "ANNSUedaBridge/HermanAngleVariation.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.weight_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleVariation",
+        "file": "ANNSUedaBridge/HermanAngleVariation.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angle_period",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAngleVariation",
+        "file": "ANNSUedaBridge/HermanAngleVariation.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.identify_axis",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisAnalytic",
+        "file": "ANNSUedaBridge/HermanAxisAnalytic.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_disc",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisAngles",
+        "file": "ANNSUedaBridge/HermanAxisAngles.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.axis_disc",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisAngles",
+        "file": "ANNSUedaBridge/HermanAxisAngles.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_bounded",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisBounded",
+        "file": "ANNSUedaBridge/HermanAxisBounded.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Normalizes.change_unit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisChange",
+        "file": "ANNSUedaBridge/HermanAxisChange.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Normalizes.unit_next",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisChange",
+        "file": "ANNSUedaBridge/HermanAxisChange.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Normalizes.unit_number",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisChange",
+        "file": "ANNSUedaBridge/HermanAxisChange.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.quotient_construction",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisConstruction",
+        "file": "ANNSUedaBridge/HermanAxisConstruction.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.universal_inverse_step",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisConstruction",
+        "file": "ANNSUedaBridge/HermanAxisConstruction.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.interval_weld",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisEndpoints",
+        "file": "ANNSUedaBridge/HermanAxisEndpoints.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_weld",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisEndpoints",
+        "file": "ANNSUedaBridge/HermanAxisEndpoints.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_identify",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisExtension",
+        "file": "ANNSUedaBridge/HermanAxisExtension.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.axisInterval",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAxisInterval",
+        "file": "ANNSUedaBridge/HermanAxisInterval.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_bounds",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisInterval",
+        "file": "ANNSUedaBridge/HermanAxisInterval.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.interval_smooth",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisInterval",
+        "file": "ANNSUedaBridge/HermanAxisInterval.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.segment_wide",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisOverlap",
+        "file": "ANNSUedaBridge/HermanAxisOverlap.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unit_overlap",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisOverlap",
+        "file": "ANNSUedaBridge/HermanAxisOverlap.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_range",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisRecovery",
+        "file": "ANNSUedaBridge/HermanAxisRecovery.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_recover",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisRecovery",
+        "file": "ANNSUedaBridge/HermanAxisRecovery.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.physicalSegment",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanAxisWindow",
+        "file": "ANNSUedaBridge/HermanAxisWindow.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.segment_param",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisWindow",
+        "file": "ANNSUedaBridge/HermanAxisWindow.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.axis_match",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanAxisWindow",
+        "file": "ANNSUedaBridge/HermanAxisWindow.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.branchRegion",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.advanceAt",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.branchRegion_open",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.advance_straight",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_cross",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAdvance",
+        "file": "ANNSUedaBridge/HermanBranchAdvance.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_hol",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAnalytic",
+        "file": "ANNSUedaBridge/HermanBranchAnalytic.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_deriv",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAnalytic",
+        "file": "ANNSUedaBridge/HermanBranchAnalytic.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchAnalytic",
+        "file": "ANNSUedaBridge/HermanBranchAnalytic.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.outerBands_clear",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchBuffers",
+        "file": "ANNSUedaBridge/HermanBranchBuffers.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.straight_interior",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchBuffers",
+        "file": "ANNSUedaBridge/HermanBranchBuffers.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.crossing_interior",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchBuffers",
+        "file": "ANNSUedaBridge/HermanBranchBuffers.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_period",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchCover",
+        "file": "ANNSUedaBridge/HermanBranchCover.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_exists",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchCover",
+        "file": "ANNSUedaBridge/HermanBranchCover.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_value",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchCrossing",
+        "file": "ANNSUedaBridge/HermanBranchCrossing.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_size",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchCrossing",
+        "file": "ANNSUedaBridge/HermanBranchCrossing.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_eq",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchCrossing",
+        "file": "ANNSUedaBridge/HermanBranchCrossing.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unit_agree",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDescent",
+        "file": "ANNSUedaBridge/HermanBranchDescent.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.cylinderStep",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchDescent",
+        "file": "ANNSUedaBridge/HermanBranchDescent.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_apply",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDescent",
+        "file": "ANNSUedaBridge/HermanBranchDescent.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_bound",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDescent",
+        "file": "ANNSUedaBridge/HermanBranchDescent.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.outerBands",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.straightRegion",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.crossingRegion",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.outerBands_open",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.straightRegion_open",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.crossingRegion_open",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.outerBands_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchDomains",
+        "file": "ANNSUedaBridge/HermanBranchDomains.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeTarget",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchEdge",
+        "file": "ANNSUedaBridge/HermanBranchEdge.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.crossStep",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchEdge",
+        "file": "ANNSUedaBridge/HermanBranchEdge.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.edge_close",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchEdge",
+        "file": "ANNSUedaBridge/HermanBranchEdge.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.target_value",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchEdge",
+        "file": "ANNSUedaBridge/HermanBranchEdge.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.target_size",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchEdge",
+        "file": "ANNSUedaBridge/HermanBranchEdge.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.missing_position",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchMissing",
+        "file": "ANNSUedaBridge/HermanBranchMissing.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.missing_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchMissing",
+        "file": "ANNSUedaBridge/HermanBranchMissing.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.offset",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchPeriod",
+        "file": "ANNSUedaBridge/HermanBranchPeriod.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.short_period_overlap",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchPeriod",
+        "file": "ANNSUedaBridge/HermanBranchPeriod.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchRepresentatives",
+        "file": "ANNSUedaBridge/HermanBranchRepresentatives.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_eq",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchRepresentatives",
+        "file": "ANNSUedaBridge/HermanBranchRepresentatives.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.branch_choices",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchRepresentatives",
+        "file": "ANNSUedaBridge/HermanBranchRepresentatives.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_seam",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchShared",
+        "file": "ANNSUedaBridge/HermanBranchShared.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.same",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchShared",
+        "file": "ANNSUedaBridge/HermanBranchShared.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.branch_width",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchShift",
+        "file": "ANNSUedaBridge/HermanBranchShift.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.advance_shift",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchShift",
+        "file": "ANNSUedaBridge/HermanBranchShift.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unitAdvance",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchShift",
+        "file": "ANNSUedaBridge/HermanBranchShift.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.step_size",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchShift",
+        "file": "ANNSUedaBridge/HermanBranchShift.lean",
+        "line": 46
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.straight",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanBranchStraight",
+        "file": "ANNSUedaBridge/HermanBranchStraight.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_value",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchStraight",
+        "file": "ANNSUedaBridge/HermanBranchStraight.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_size",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchStraight",
+        "file": "ANNSUedaBridge/HermanBranchStraight.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.straight_eq_of",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchUnique",
+        "file": "ANNSUedaBridge/HermanBranchUnique.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.crossing_eq_of",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanBranchUnique",
+        "file": "ANNSUedaBridge/HermanBranchUnique.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_bound",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionBound",
+        "file": "ANNSUedaBridge/HermanFractionBound.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_at_mark",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionBound",
+        "file": "ANNSUedaBridge/HermanFractionBound.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.defect_continuous",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionContinuous",
+        "file": "ANNSUedaBridge/HermanFractionContinuous.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_continuous",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionContinuous",
+        "file": "ANNSUedaBridge/HermanFractionContinuous.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.defect",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionDefect",
+        "file": "ANNSUedaBridge/HermanFractionDefect.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discTerm_mul",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionDefect",
+        "file": "ANNSUedaBridge/HermanFractionDefect.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discRatio_sub",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionDefect",
+        "file": "ANNSUedaBridge/HermanFractionDefect.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.defect_zero",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionDefect",
+        "file": "ANNSUedaBridge/HermanFractionDefect.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.fixedHeight",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionFixed",
+        "file": "ANNSUedaBridge/HermanFractionFixed.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.fixedHeight_im",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFixed",
+        "file": "ANNSUedaBridge/HermanFractionFixed.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.fixedHeight_turn",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFixed",
+        "file": "ANNSUedaBridge/HermanFractionFixed.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_mark",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFixed",
+        "file": "ANNSUedaBridge/HermanFractionFixed.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack_apply",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFormula",
+        "file": "ANNSUedaBridge/HermanFractionFormula.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.ratio_numerator",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFormula",
+        "file": "ANNSUedaBridge/HermanFractionFormula.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.ratio_denominator",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionFormula",
+        "file": "ANNSUedaBridge/HermanFractionFormula.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discRatio_image",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionImage",
+        "file": "ANNSUedaBridge/HermanFractionImage.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_image",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionImage",
+        "file": "ANNSUedaBridge/HermanFractionImage.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.quotientLift",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionLift",
+        "file": "ANNSUedaBridge/HermanFractionLift.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLift",
+        "file": "ANNSUedaBridge/HermanFractionLift.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLift",
+        "file": "ANNSUedaBridge/HermanFractionLift.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.quotientLift_period",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLift",
+        "file": "ANNSUedaBridge/HermanFractionLift.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angleLog",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angle_norm",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angle_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.turn_log",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angleLog_small",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angular_add",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.angular_unique",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionLog",
+        "file": "ANNSUedaBridge/HermanFractionLog.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.term_den_bound",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionNear",
+        "file": "ANNSUedaBridge/HermanFractionNear.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.term_den_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionNear",
+        "file": "ANNSUedaBridge/HermanFractionNear.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.fraction_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionNear",
+        "file": "ANNSUedaBridge/HermanFractionNear.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionNear",
+        "file": "ANNSUedaBridge/HermanFractionNear.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_regular",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionRegular",
+        "file": "ANNSUedaBridge/HermanFractionRegular.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.punctured_away",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionRegular",
+        "file": "ANNSUedaBridge/HermanFractionRegular.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.eventually_offMarks",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionRegular",
+        "file": "ANNSUedaBridge/HermanFractionRegular.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_analytic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionRemoval",
+        "file": "ANNSUedaBridge/HermanFractionRemoval.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.inAnnulus_nhds",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionRemoval",
+        "file": "ANNSUedaBridge/HermanFractionRemoval.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_value",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionStep",
+        "file": "ANNSUedaBridge/HermanFractionStep.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.ratio_step",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionStep",
+        "file": "ANNSUedaBridge/HermanFractionStep.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discTerm",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discRatio",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.rotationRatio",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.den_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.den_norm",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.term_small",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionTerms",
+        "file": "ANNSUedaBridge/HermanFractionTerms.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_turn",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionTurn",
+        "file": "ANNSUedaBridge/HermanFractionTurn.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_image",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionTurn",
+        "file": "ANNSUedaBridge/HermanFractionTurn.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unitRatio",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanFractionUnit",
+        "file": "ANNSUedaBridge/HermanFractionUnit.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnit",
+        "file": "ANNSUedaBridge/HermanFractionUnit.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unitRatio_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnit",
+        "file": "ANNSUedaBridge/HermanFractionUnit.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.unitRatio_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnit",
+        "file": "ANNSUedaBridge/HermanFractionUnit.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unitRatio_integer",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnit",
+        "file": "ANNSUedaBridge/HermanFractionUnit.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_signal",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnivalent",
+        "file": "ANNSUedaBridge/HermanFractionUnivalent.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_univalent",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnivalent",
+        "file": "ANNSUedaBridge/HermanFractionUnivalent.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.lift_bounded",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanFractionUnivalent",
+        "file": "ANNSUedaBridge/HermanFractionUnivalent.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.exponential",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionBand",
+        "file": "ANNSUedaBridge/HermanMotionBand.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.mirror",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionBand",
+        "file": "ANNSUedaBridge/HermanMotionBand.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.clearOfCuts",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionBuffer",
+        "file": "ANNSUedaBridge/HermanMotionBuffer.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.MotionBound.buffer",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionBuffer",
+        "file": "ANNSUedaBridge/HermanMotionBuffer.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.MotionBound.local_period",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionBuffer",
+        "file": "ANNSUedaBridge/HermanMotionBuffer.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Room.log_gap",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionGap",
+        "file": "ANNSUedaBridge/HermanMotionGap.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Room.space",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionGap",
+        "file": "ANNSUedaBridge/HermanMotionGap.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeLoss",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionLoss",
+        "file": "ANNSUedaBridge/HermanMotionLoss.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeLoss_lower",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionLoss",
+        "file": "ANNSUedaBridge/HermanMotionLoss.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeLoss_exp",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionLoss",
+        "file": "ANNSUedaBridge/HermanMotionLoss.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.edge",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionLoss",
+        "file": "ANNSUedaBridge/HermanMotionLoss.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.crossBand",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionOverlap",
+        "file": "ANNSUedaBridge/HermanMotionOverlap.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.overlap",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionOverlap",
+        "file": "ANNSUedaBridge/HermanMotionOverlap.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.overlap_unit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionOverlap",
+        "file": "ANNSUedaBridge/HermanMotionOverlap.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.HermanMotionPeriod",
+        "file": "ANNSUedaBridge/HermanMotionPeriod.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.universal_period_data",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionPeriod",
+        "file": "ANNSUedaBridge/HermanMotionPeriod.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.inner",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionPeriod",
+        "file": "ANNSUedaBridge/HermanMotionPeriod.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionReduction",
+        "file": "ANNSUedaBridge/HermanMotionReduction.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction.chartStep",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionReduction",
+        "file": "ANNSUedaBridge/HermanMotionReduction.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.QuotientConstruction.inverse",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionReduction",
+        "file": "ANNSUedaBridge/HermanMotionReduction.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.HermanMotionSpace",
+        "file": "ANNSUedaBridge/HermanMotionSpace.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.stepFloor",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionSpace",
+        "file": "ANNSUedaBridge/HermanMotionSpace.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.stepFloor_large",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionSpace",
+        "file": "ANNSUedaBridge/HermanMotionSpace.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.height_tall",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionSpace",
+        "file": "ANNSUedaBridge/HermanMotionSpace.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.minimum_cost",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionSpace",
+        "file": "ANNSUedaBridge/HermanMotionSpace.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeMove",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeMove_inner",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeMove_outer",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.MotionBound.near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.MotionBound.reg_inside",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.edgeMove_reg_outside",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionStep",
+        "file": "ANNSUedaBridge/HermanMotionStep.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unit_mode",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionTail",
+        "file": "ANNSUedaBridge/HermanMotionTail.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unit_oscillation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionTail",
+        "file": "ANNSUedaBridge/HermanMotionTail.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.MotionBound",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.HermanMotionUniform",
+        "file": "ANNSUedaBridge/HermanMotionUniform.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.BoundedLift.uniform_motion",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanMotionUniform",
+        "file": "ANNSUedaBridge/HermanMotionUniform.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_optimal",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimal",
+        "file": "ANNSUedaBridge/HermanOptimal.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_equation_255",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalComparison",
+        "file": "ANNSUedaBridge/HermanOptimalComparison.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_quadratic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalComparison",
+        "file": "ANNSUedaBridge/HermanOptimalComparison.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_all_germs",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalComparison",
+        "file": "ANNSUedaBridge/HermanOptimalComparison.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_width_independent",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalComparison",
+        "file": "ANNSUedaBridge/HermanOptimalComparison.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_local_counterexample",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalExamples",
+        "file": "ANNSUedaBridge/HermanOptimalExamples.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_global_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalGlobal",
+        "file": "ANNSUedaBridge/HermanOptimalGlobal.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_global_trace_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalGlobal",
+        "file": "ANNSUedaBridge/HermanOptimalGlobal.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_global_failure",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalGlobal",
+        "file": "ANNSUedaBridge/HermanOptimalGlobal.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_local_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalLocal",
+        "file": "ANNSUedaBridge/HermanOptimalLocal.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_wide_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalLocal",
+        "file": "ANNSUedaBridge/HermanOptimalLocal.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_no_trace_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalLocal",
+        "file": "ANNSUedaBridge/HermanOptimalLocal.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.GloballyLinearizable.irrational",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalRational",
+        "file": "ANNSUedaBridge/HermanOptimalRational.lean",
+        "line": 21
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_global_class",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalRational",
+        "file": "ANNSUedaBridge/HermanOptimalRational.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_global_class_trace",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalRational",
+        "file": "ANNSUedaBridge/HermanOptimalRational.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_separation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanOptimalSeparation",
+        "file": "ANNSUedaBridge/HermanOptimalSeparation.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_back",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalBuffer",
+        "file": "ANNSUedaBridge/HermanPhysicalBuffer.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_error",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalBuffer",
+        "file": "ANNSUedaBridge/HermanPhysicalBuffer.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_horizontal",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalBuffer",
+        "file": "ANNSUedaBridge/HermanPhysicalBuffer.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_inverse",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalBuffer",
+        "file": "ANNSUedaBridge/HermanPhysicalBuffer.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.unit_sub_band",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalCrossing",
+        "file": "ANNSUedaBridge/HermanPhysicalCrossing.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_crossing",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalCrossing",
+        "file": "ANNSUedaBridge/HermanPhysicalCrossing.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.unit_interval",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalDomain",
+        "file": "ANNSUedaBridge/HermanPhysicalDomain.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_drift",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalDomain",
+        "file": "ANNSUedaBridge/HermanPhysicalDomain.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_re",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalDomain",
+        "file": "ANNSUedaBridge/HermanPhysicalDomain.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.end_interval",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalDomain",
+        "file": "ANNSUedaBridge/HermanPhysicalDomain.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.angular_shrink",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalHeight",
+        "file": "ANNSUedaBridge/HermanPhysicalHeight.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_height",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalHeight",
+        "file": "ANNSUedaBridge/HermanPhysicalHeight.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.orbit_chart",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalOrbit",
+        "file": "ANNSUedaBridge/HermanPhysicalOrbit.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_undo",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalSeam",
+        "file": "ANNSUedaBridge/HermanPhysicalSeam.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_seam",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalSeam",
+        "file": "ANNSUedaBridge/HermanPhysicalSeam.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_flat",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalStraight",
+        "file": "ANNSUedaBridge/HermanPhysicalStraight.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.physical_turn",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalTurn",
+        "file": "ANNSUedaBridge/HermanPhysicalTurn.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_tangent",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalVertical",
+        "file": "ANNSUedaBridge/HermanPhysicalVertical.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.window_lower",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalVertical",
+        "file": "ANNSUedaBridge/HermanPhysicalVertical.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.physicalAngle",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.centralWindow",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.window_convex",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.window_axis",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.window_interior",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.small_window",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanPhysicalWindow",
+        "file": "ANNSUedaBridge/HermanPhysicalWindow.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.InAnnulus",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.HermanScaleAnnulus",
+        "file": "ANNSUedaBridge/HermanScaleAnnulus.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.turn_nonzero",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleAnnulus",
+        "file": "ANNSUedaBridge/HermanScaleAnnulus.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.turn_modulus",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleAnnulus",
+        "file": "ANNSUedaBridge/HermanScaleAnnulus.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.turn_annulus",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleAnnulus",
+        "file": "ANNSUedaBridge/HermanScaleAnnulus.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_add",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleCover",
+        "file": "ANNSUedaBridge/HermanScaleCover.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_neg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleCover",
+        "file": "ANNSUedaBridge/HermanScaleCover.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_mark",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleCover",
+        "file": "ANNSUedaBridge/HermanScaleCover.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_norm_arg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleCover",
+        "file": "ANNSUedaBridge/HermanScaleCover.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_weight",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleDenominator",
+        "file": "ANNSUedaBridge/HermanScaleDenominator.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.denominator",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleDenominator",
+        "file": "ANNSUedaBridge/HermanScaleDenominator.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.exp_error",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleExponential",
+        "file": "ANNSUedaBridge/HermanScaleExponential.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_small",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleExponential",
+        "file": "ANNSUedaBridge/HermanScaleExponential.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_centered",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleExponential",
+        "file": "ANNSUedaBridge/HermanScaleExponential.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.avoids",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleExponential",
+        "file": "ANNSUedaBridge/HermanScaleExponential.lean",
+        "line": 42
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discShift",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.offMarks",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack_identity",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack_reverse",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack_ne",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.discBack_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMobius",
+        "file": "ANNSUedaBridge/HermanScaleMobius.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.stepFactor",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleMultiplier",
+        "file": "ANNSUedaBridge/HermanScaleMultiplier.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMultiplier",
+        "file": "ANNSUedaBridge/HermanScaleMultiplier.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_scaled",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMultiplier",
+        "file": "ANNSUedaBridge/HermanScaleMultiplier.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_near",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMultiplier",
+        "file": "ANNSUedaBridge/HermanScaleMultiplier.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.factor_change",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleMultiplier",
+        "file": "ANNSUedaBridge/HermanScaleMultiplier.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.markRadius",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.bandRadius",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.expMargin",
+        "kind": "def",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.mark_pos",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.bandRadius_pos",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.margin_pos",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.pos",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.height",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_lt",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.bandRadius_one",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.margin_one",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 44
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.mark_square",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleParameters",
+        "file": "ANNSUedaBridge/HermanScaleParameters.lean",
+        "line": 47
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_close",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScalePerturbation",
+        "file": "ANNSUedaBridge/HermanScalePerturbation.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.product",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleProduct",
+        "file": "ANNSUedaBridge/HermanScaleProduct.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.plain",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleProduct",
+        "file": "ANNSUedaBridge/HermanScaleProduct.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.min_pos",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleProduct",
+        "file": "ANNSUedaBridge/HermanScaleProduct.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_real",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleRotation",
+        "file": "ANNSUedaBridge/HermanScaleRotation.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_one",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleRotation",
+        "file": "ANNSUedaBridge/HermanScaleRotation.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_one_le",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleRotation",
+        "file": "ANNSUedaBridge/HermanScaleRotation.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.norm_shift",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleTransport",
+        "file": "ANNSUedaBridge/HermanScaleTransport.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.product_small",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleTransport",
+        "file": "ANNSUedaBridge/HermanScaleTransport.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.no_collision",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleTransport",
+        "file": "ANNSUedaBridge/HermanScaleTransport.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.periodExp_sub_period",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleValid",
+        "file": "ANNSUedaBridge/HermanScaleValid.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.Spacious.valid",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleValid",
+        "file": "ANNSUedaBridge/HermanScaleValid.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Herman.PeriodData.valid_reg",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.HermanScaleValid",
+        "file": "ANNSUedaBridge/HermanScaleValid.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_of_smooth_disk",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftConclusion",
+        "file": "ANNSUedaBridge/WeldingLiftConclusion.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.remark_3_11_smooth_rotation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftConclusion",
+        "file": "ANNSUedaBridge/WeldingLiftConclusion.lean",
+        "line": 34
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.not_realAnalytic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftConsequences",
+        "file": "ANNSUedaBridge/WeldingLiftConsequences.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.no_rotation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftConsequences",
+        "file": "ANNSUedaBridge/WeldingLiftConsequences.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample.no_surjection",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftConsequences",
+        "file": "ANNSUedaBridge/WeldingLiftConsequences.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.projected_log",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftCoordinate",
+        "file": "ANNSUedaBridge/WeldingLiftCoordinate.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothCounterexample",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.WeldingLiftExample",
+        "file": "ANNSUedaBridge/WeldingLiftExample.lean",
+        "line": 27
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.example_data",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftExample",
+        "file": "ANNSUedaBridge/WeldingLiftExample.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.separate",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftMatch",
+        "file": "ANNSUedaBridge/WeldingLiftMatch.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.arithmetic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftMatch",
+        "file": "ANNSUedaBridge/WeldingLiftMatch.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.trace_of_realAnalytic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftObstruction",
+        "file": "ANNSUedaBridge/WeldingLiftObstruction.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.no_rotation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftObstruction",
+        "file": "ANNSUedaBridge/WeldingLiftObstruction.lean",
+        "line": 31
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.no_trace",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftObstruction",
+        "file": "ANNSUedaBridge/WeldingLiftObstruction.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.non_herman",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftObstruction",
+        "file": "ANNSUedaBridge/WeldingLiftObstruction.lean",
+        "line": 45
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.Diffeo.orientation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftOrientation",
+        "file": "ANNSUedaBridge/WeldingLiftOrientation.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.Diffeo.realAnalytic",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftOrientation",
+        "file": "ANNSUedaBridge/WeldingLiftOrientation.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.Diffeo.speed",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftPositive",
+        "file": "ANNSUedaBridge/WeldingLiftPositive.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.linearizable",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftQuadratic",
+        "file": "ANNSUedaBridge/WeldingLiftQuadratic.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothDisc.brjuno",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftQuadratic",
+        "file": "ANNSUedaBridge/WeldingLiftQuadratic.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothTrace.contDiff_lift",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftRegular",
+        "file": "ANNSUedaBridge/WeldingLiftRegular.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.rotates",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftRotation",
+        "file": "ANNSUedaBridge/WeldingLiftRotation.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.SmoothOnly.angle",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftRotation",
+        "file": "ANNSUedaBridge/WeldingLiftRotation.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.RegularCircle",
+        "kind": "def",
+        "module": "ANNSUedaBridge.WeldingLiftSmooth",
+        "file": "ANNSUedaBridge/WeldingLiftSmooth.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.regular_of_traces",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSmooth",
+        "file": "ANNSUedaBridge/WeldingLiftSmooth.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.Diffeo.regular",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSmooth",
+        "file": "ANNSUedaBridge/WeldingLiftSmooth.lean",
+        "line": 41
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.projectedPath",
+        "kind": "def",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.tangentFactor",
+        "kind": "def",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 24
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.tangent_nonzero",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.projected_deriv",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.projected_id",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 38
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Welding.projected_mem",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.WeldingLiftSpeed",
+        "file": "ANNSUedaBridge/WeldingLiftSpeed.lean",
+        "line": 43
       }
     ]
   },
@@ -512341,13 +515541,35 @@
       "ANNS.ChapterIII.SmallCycles.Normalized.germ",
       "ANNS.ChapterIII.SmallCycles.Small.obstructs",
       "ANNS.ChapterIII.SmallCycles.bound",
-      "ANNS.ChapterIII.SmallCycles.cremer_iff"
+      "ANNS.ChapterIII.SmallCycles.cremer_iff",
+      "ANNS.ChapterIII.Dynamics.Schroeder.model_germ",
+      "ANNS.ChapterIII.Dynamics.Schroeder.model_iff",
+      "ANNS.ChapterIII.Dynamics.Schroeder.no_analytic_coordinate",
+      "ANNS.ChapterIII.Dynamics.proposition_3_14_formal",
+      "ANNS.ChapterIII.Dynamics.Schroeder.cremer_formal",
+      "ANNS.ChapterIII.Dynamics.Schroeder.inverse_of_positive",
+      "ANNS.ChapterIII.Dynamics.Schroeder.no_open_rotation",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.inverse",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.not_summable",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.of_radius",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.radius_iff",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.inverse_diverges",
+      "ANNS.ChapterIII.Dynamics.Schroeder.scale_coordinate",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate",
+      "ANNS.ChapterIII.Dynamics.Schroeder.formal_coordinate_unique",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.recurrence",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.coefficients_eq",
+      "ANNS.ChapterIII.Dynamics.Schroeder.radius_zero_terms",
+      "ANNS.ChapterIII.Dynamics.Schroeder.radius_zero_point",
+      "ANNS.ChapterIII.Dynamics.Schroeder.cremer_no_model",
+      "ANNS.ChapterIII.Dynamics.Schroeder.nonresonant_of_unit",
+      "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.cremer_zero"
     ],
-    "scope": "For a monic polynomial of degree d ≥ 2 fixing zero with a unit multiplier μ of infinite order, condition (256) for some A > 1 gives cycles whose least periods tend to infinity and whose maximum moduli tend to zero. The germ is not analytically linearizable.",
+    "scope": "For a monic polynomial of degree d ≥ 2 fixing zero with a unit multiplier μ of infinite order, condition (256) for some A > 1 gives cycles whose least periods tend to infinity and whose maximum moduli tend to zero. The germ is not analytically linearizable. The normalized formal linearizing coordinate is unique. It diverges at every nonzero point. Both the coordinate and its formal inverse have radius of convergence zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "次数 d ≥ 2 のモニック多項式が原点を固定し、乗数 μ が絶対値 1 で無限位数とします。ある A > 1 で (256) が成り立てば、最小周期が無限大に発散し、軌道全体が原点に近づく周期軌道列が存在します。この芽は解析的に線形化できません。",
+    "scope_ja": "次数 d ≥ 2 のモニック多項式が原点を固定し、乗数 μ が絶対値 1 で無限位数とします。ある A > 1 で (256) が成り立てば、最小周期が無限大に発散し、軌道全体が原点に近づく周期軌道列が存在します。この芽は解析的に線形化できません。正規化された形式的線形化座標は一意で、原点以外のすべての点で発散します。座標とその形式的逆級数の収束半径はともに零です。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.SmallCycles.proposition_3_14",
@@ -512432,6 +515654,160 @@
         "module": "ANNSUedaBridge.SmallCyclesLiminf",
         "file": "ANNSUedaBridge/SmallCyclesLiminf.lean",
         "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.model_germ",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalChart",
+        "file": "ANNSUedaBridge/CremerFormalChart.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.model_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalChart",
+        "file": "ANNSUedaBridge/CremerFormalChart.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.no_analytic_coordinate",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalChart",
+        "file": "ANNSUedaBridge/CremerFormalChart.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.proposition_3_14_formal",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalConclusion",
+        "file": "ANNSUedaBridge/CremerFormalConclusion.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.cremer_formal",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalData",
+        "file": "ANNSUedaBridge/CremerFormalData.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.inverse_of_positive",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalDirection",
+        "file": "ANNSUedaBridge/CremerFormalDirection.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.no_open_rotation",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalDisc",
+        "file": "ANNSUedaBridge/CremerFormalDisc.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.inverse",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalInverse",
+        "file": "ANNSUedaBridge/CremerFormalInverse.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.not_summable",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalInverse",
+        "file": "ANNSUedaBridge/CremerFormalInverse.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.of_radius",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalRadius",
+        "file": "ANNSUedaBridge/CremerFormalRadius.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.radius_iff",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalRadius",
+        "file": "ANNSUedaBridge/CremerFormalRadius.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.inverse_diverges",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalReverse",
+        "file": "ANNSUedaBridge/CremerFormalReverse.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.scale_coordinate",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalScaling",
+        "file": "ANNSUedaBridge/CremerFormalScaling.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate",
+        "kind": "structure",
+        "module": "ANNSUedaBridge.CremerFormalSeries",
+        "file": "ANNSUedaBridge/CremerFormalSeries.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.formal_coordinate_unique",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalSeries",
+        "file": "ANNSUedaBridge/CremerFormalSeries.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.recurrence",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalSeries",
+        "file": "ANNSUedaBridge/CremerFormalSeries.lean",
+        "line": 35
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.coefficients_eq",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalSeries",
+        "file": "ANNSUedaBridge/CremerFormalSeries.lean",
+        "line": 39
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.radius_zero_terms",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalTerms",
+        "file": "ANNSUedaBridge/CremerFormalTerms.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.radius_zero_point",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalTerms",
+        "file": "ANNSUedaBridge/CremerFormalTerms.lean",
+        "line": 36
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.cremer_no_model",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalZero",
+        "file": "ANNSUedaBridge/CremerFormalZero.lean",
+        "line": 23
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.nonresonant_of_unit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalZero",
+        "file": "ANNSUedaBridge/CremerFormalZero.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.Schroeder.FormalCoordinate.cremer_zero",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerFormalZero",
+        "file": "ANNSUedaBridge/CremerFormalZero.lean",
+        "line": 31
       }
     ]
   },
@@ -512462,13 +515838,36 @@
       "ANNS.ChapterIII.SmallCycles.cremer_residual",
       "ANNS.ChapterIII.SmallCycles.universal",
       "ANNS.ChapterIII.SmallCycles.universal_polynomials",
-      "ANNS.ChapterIII.SmallCycles.normalized_quadratic"
+      "ANNS.ChapterIII.SmallCycles.normalized_quadratic",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_brjuno",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_linearization",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.diophantine_growth",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.growth_excludes",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.logarithmic_bound",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.log_squeeze",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_null",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_measure",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.quotient_null",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.parameters_null",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.level",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.level_open",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.level_dense",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.cremer_levels",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.irrational_gdelta",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.cremer_gdelta",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.parameters_gdelta",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.denom_ge",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.log_index",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.constant_index",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.polynomial_index",
+      "ANNS.ChapterIII.Dynamics.CremerMeasure.root_limit"
     ],
-    "scope": "For each d ≥ 2 and A > 1 the irrational angles in ℝ/ℤ satisfying (256) form a residual, dense, uncountable set. The simultaneous condition for all such d and A also holds on a residual uncountable set.",
+    "scope": "For each d ≥ 2 and A > 1 the irrational angles in ℝ/ℤ satisfying (256) form a dense uncountable Gδ set of Haar measure zero. The angles satisfying the condition simultaneously for all such d and A form a residual, dense, uncountable set of Haar measure zero.",
     "external_inputs": [],
     "remaining": "",
     "mathlib_basis": [],
-    "scope_ja": "d ≥ 2 と A > 1 を固定すると、(256) を満たす ℝ/ℤ の無理回転角は残余集合をなし、稠密で非可算です。全ての d と A に同時に使える角も残余集合をなし、非可算です。",
+    "scope_ja": "d ≥ 2 と A > 1 を固定すると、(256) を満たす ℝ/ℤ の無理回転角は稠密な非可算 Gδ 集合をなし、Haar 測度は零です。すべての d と A について同時に条件を満たす角の集合も残余集合で、稠密かつ非可算であり、Haar 測度は零です。",
     "lean_locations": [
       {
         "name": "ANNS.ChapterIII.SmallCycles.proposition_3_15",
@@ -512553,6 +515952,167 @@
         "module": "ANNSUedaBridge.SmallCyclesQuadratic",
         "file": "ANNSUedaBridge/SmallCyclesQuadratic.lean",
         "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_brjuno",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerDivergence",
+        "file": "ANNSUedaBridge/CremerDivergence.lean",
+        "line": 25
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_linearization",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerDivergence",
+        "file": "ANNSUedaBridge/CremerDivergence.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.diophantine_growth",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerGrowth",
+        "file": "ANNSUedaBridge/CremerGrowth.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.growth_excludes",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerGrowth",
+        "file": "ANNSUedaBridge/CremerGrowth.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.logarithmic_bound",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerLogBound",
+        "file": "ANNSUedaBridge/CremerLogBound.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.log_squeeze",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerLogSqueeze",
+        "file": "ANNSUedaBridge/CremerLogSqueeze.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerMeasure",
+        "file": "ANNSUedaBridge/CremerMeasure.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_null",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerMeasure",
+        "file": "ANNSUedaBridge/CremerMeasure.lean",
+        "line": 28
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_measure",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerMeasure",
+        "file": "ANNSUedaBridge/CremerMeasure.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.quotient_null",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerNull",
+        "file": "ANNSUedaBridge/CremerNull.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.parameters_null",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerNull",
+        "file": "ANNSUedaBridge/CremerNull.lean",
+        "line": 30
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.level",
+        "kind": "def",
+        "module": "ANNSUedaBridge.CremerOpenSets",
+        "file": "ANNSUedaBridge/CremerOpenSets.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.level_open",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerOpenSets",
+        "file": "ANNSUedaBridge/CremerOpenSets.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.level_dense",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerOpenSets",
+        "file": "ANNSUedaBridge/CremerOpenSets.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.cremer_levels",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerOpenSets",
+        "file": "ANNSUedaBridge/CremerOpenSets.lean",
+        "line": 40
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.irrational_gdelta",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerParameterSet",
+        "file": "ANNSUedaBridge/CremerParameterSet.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.cremer_gdelta",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerParameterSet",
+        "file": "ANNSUedaBridge/CremerParameterSet.lean",
+        "line": 33
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.parameters_gdelta",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerParameterSet",
+        "file": "ANNSUedaBridge/CremerParameterSet.lean",
+        "line": 37
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.denom_ge",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerPower",
+        "file": "ANNSUedaBridge/CremerPower.lean",
+        "line": 22
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.log_index",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerPower",
+        "file": "ANNSUedaBridge/CremerPower.lean",
+        "line": 26
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.constant_index",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerPower",
+        "file": "ANNSUedaBridge/CremerPower.lean",
+        "line": 29
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.polynomial_index",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerPower",
+        "file": "ANNSUedaBridge/CremerPower.lean",
+        "line": 32
+      },
+      {
+        "name": "ANNS.ChapterIII.Dynamics.CremerMeasure.root_limit",
+        "kind": "theorem",
+        "module": "ANNSUedaBridge.CremerRootLimit",
+        "file": "ANNSUedaBridge/CremerRootLimit.lean",
+        "line": 22
       }
     ]
   },

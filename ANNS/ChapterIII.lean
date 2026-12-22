@@ -291,5 +291,10 @@ public import ANNS.ChapterIII.SphereCanonicalDegree
 public import ANNSUedaBridge.HermanLegGeometry
 public import ANNS.ChapterIII.PerezCommonComposition
 public import ANNSUedaBridge.HermanCircleCases
+public import ANNS.ChapterIII.CurveModelProjectivity
+public import ANNS.ChapterIII.CurveUniformizationCriterion
+public import ANNSUedaBridge.CremerFormalConclusion
+public import ANNSUedaBridge.CremerGrowth
+public import ANNSUedaBridge.WeldingLiftConclusion
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/

@@ -3959,7 +3959,19 @@
       "Poincaré 計量",
       "positivity of the canonical bundle",
       "円板被覆と曲率",
-      "disk covering curvature"
+      "disk covering curvature",
+      "一意化による射影性",
+      "一意化と射影埋め込み",
+      "一意化による正値性",
+      "projectivity via uniformization",
+      "positivity via uniformization",
+      "via_uniformization",
+      "正の基準線束",
+      "共通の基準線束",
+      "種数と基準線束",
+      "positive reference bundle",
+      "common reference bundle",
+      "common_reference"
     ],
     "III.2.178": [
       "コンパクトリーマン面",
@@ -4005,7 +4017,26 @@
       "球面上のベクトル場",
       "tangent bundle of the projective line",
       "canonical degree of the projective line",
-      "vector field on the Riemann sphere"
+      "vector field on the Riemann sphere",
+      "種数による一意化",
+      "普遍被覆の分類",
+      "種数と普遍被覆",
+      "種数と一意化",
+      "種数による分類",
+      "次数公式によらない分類",
+      "classification by genus",
+      "universal cover classification",
+      "genus and universal cover",
+      "uniformization by genus",
+      "CurveTypes.classification",
+      "種数0の普遍被覆",
+      "種数 0 の普遍被覆",
+      "genus zero universal cover",
+      "種数1の普遍被覆",
+      "種数 1 の普遍被覆",
+      "genus one universal cover",
+      "高種数の普遍被覆",
+      "higher genus universal cover"
     ],
     "III.2.179": [
       "ルンゲ近似定理",
@@ -4329,7 +4360,119 @@
       "Herman 条件の必要性への帰着",
       "Herman necessity with InverseStep",
       "逆向きの幾何学的一段",
-      "Herman chart step"
+      "Herman chart step",
+      "Herman and Brjuno",
+      "Herman–Brjuno",
+      "Herman Brjuno",
+      "Herman と Brjuno",
+      "HermanとBrjuno",
+      "Herman 条件と Brjuno 条件",
+      "Herman条件とBrjuno条件",
+      "エルマン条件とブリュノ条件",
+      "円周の線形化",
+      "円周の解析的線形化",
+      "円周線形化の必要十分条件",
+      "円周の線形化の必要十分条件",
+      "円周微分同相の線形化",
+      "円周微分同相の線形化の必要十分条件",
+      "III.3.11 の必要十分条件",
+      "III.3.11の必要十分条件",
+      "local and global linearization",
+      "circle linearization criteria",
+      "analytic circle linearization",
+      "optimal circle linearization",
+      "Diophantine Herman Brjuno",
+      "Diophantine ⊊ Herman ⊊ Brjuno",
+      "大域 Herman 条件",
+      "大域 Herman条件",
+      "大域Herman 条件",
+      "大域Herman条件",
+      "大域的な Herman 条件",
+      "大域的 Herman 条件",
+      "大域 エルマン条件",
+      "大域エルマン条件",
+      "大域 Herman",
+      "大域Herman",
+      "Herman 条件と大域線形化",
+      "Herman 条件と大域的線形化",
+      "大域線形化の必要十分条件",
+      "大域的線形化の必要十分条件",
+      "global Herman criterion",
+      "global Herman condition",
+      "global Herman’s condition",
+      "global Herman's condition",
+      "global Herman",
+      "Herman condition for global linearization",
+      "Herman’s condition for global linearization",
+      "global linearization",
+      "Herman条件",
+      "Herman数",
+      "Herman条件の必要十分性",
+      "Herman 条件の必要十分性",
+      "Herman 条件の必要性",
+      "Herman条件の必要性",
+      "Herman の必要十分条件",
+      "Hermanの必要十分条件",
+      "大域的線形化",
+      "大域線形化",
+      "大域的な解析的共役",
+      "Herman criterion",
+      "Herman class",
+      "Herman necessity",
+      "global circle linearization",
+      "global linearization criterion",
+      "局所 Brjuno 条件",
+      "局所 Brjuno条件",
+      "局所Brjuno 条件",
+      "局所Brjuno条件",
+      "局所的な Brjuno 条件",
+      "局所的 Brjuno 条件",
+      "局所 ブリュノ条件",
+      "局所ブリュノ条件",
+      "局所 Brjuno",
+      "局所Brjuno",
+      "Brjuno 条件と局所的線形化",
+      "局所線形化の必要十分条件",
+      "局所的線形化の必要十分条件",
+      "local Brjuno condition",
+      "local Brjuno’s condition",
+      "local Brjuno's condition",
+      "local Brjuno",
+      "Brjuno condition for local linearization",
+      "Brjuno’s condition for local linearization",
+      "Brjuno 条件と局所線形化",
+      "Brjuno条件と局所線形化",
+      "Brjuno 条件の局所判定",
+      "Brjuno 条件による局所線形化",
+      "ブリュノ条件と局所線形化",
+      "円周微分同相の局所線形化",
+      "局所的な円周線形化",
+      "local Brjuno criterion",
+      "local circle linearization",
+      "local Brjuno linearization",
+      "linearization on a strip",
+      "滑らかだが解析的でない共役",
+      "滑らかに共役だが解析的に共役でない",
+      "滑らかな共役と解析的共役",
+      "smooth nonanalytic conjugacy",
+      "smooth but not analytically conjugate",
+      "Brjuno but not Herman",
+      "Brjuno 数だが Herman 数でない",
+      "局所線形化と大域線形化の違い",
+      "local but not global linearization",
+      "non-Herman angle",
+      "非 Herman 角",
+      "non-Brjuno angle on a strip",
+      "非 Brjuno 角の円周微分同相",
+      "Brjuno series on a strip",
+      "式 (255) と局所線形化",
+      "(255) と円周線形化",
+      "strip width independence",
+      "帯幅によらない線形化",
+      "局所線形化と二次式",
+      "local circle linearization and quadratic germs",
+      "Herman inverse step",
+      "Herman の逆向きの一段"
     ],
     "III.3.12": [
       "Bruno condition",
@@ -4468,7 +4611,19 @@
       "(257)",
       "(258)",
       "小周期軌道",
-      "強い Cremer 条件"
+      "強い Cremer 条件",
+      "形式的線形化の発散",
+      "形式的線形化座標",
+      "形式的線形化",
+      "形式的逆級数の発散",
+      "Cremer 条件と発散",
+      "Cremer 級数の発散",
+      "発散する線形化級数",
+      "divergent linearization",
+      "formal linearization",
+      "divergence of formal linearization",
+      "divergent formal conjugacy",
+      "Cremer divergence"
     ],
     "III.3.15": [
       "クレメール条件",
@@ -4495,7 +4650,21 @@
       "小周期軌道",
       "(256)",
       "Cremer 条件を満たす角",
-      "クレメール条件を満たす角度"
+      "クレメール条件を満たす角度",
+      "Cremer 条件と測度",
+      "Cremer 測度",
+      "クレマー条件と測度",
+      "稠密 Gδ 集合",
+      "稠密Gδ集合",
+      "強い Cremer 条件と Haar 測度零",
+      "Cremer angles of measure zero",
+      "Cremer measure",
+      "Cremer dense Gδ",
+      "Cremer angles and Haar measure",
+      "普遍 Cremer 角",
+      "universal Cremer angles",
+      "Cremer and Brjuno",
+      "Cremer 条件と Brjuno 条件"
     ],
     "III.3.16": [
       "周期2",
@@ -160839,14 +161008,19 @@
     },
     {
       "id": "III.3.11",
-      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_smooth",
-      "import_module": "ANNSUedaBridge.SmoothCounterexample",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_smooth_rotation",
+      "import_module": "ANNSUedaBridge.WeldingLiftConclusion",
       "queries": [
         "滑らかな円周共役の反例",
         "滑らかに共役",
         "解析的に共役でない",
         "smooth circle counterexample",
-        "smooth but not analytic conjugacy"
+        "smooth but not analytic conjugacy",
+        "滑らかだが解析的でない共役",
+        "滑らかに共役だが解析的に共役でない",
+        "滑らかな共役と解析的共役",
+        "smooth nonanalytic conjugacy",
+        "smooth but not analytically conjugate"
       ]
     },
     {
@@ -161297,8 +161471,8 @@
     },
     {
       "id": "III.3.11",
-      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_global",
-      "import_module": "ANNSUedaBridge.HermanGlobal",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_global_class",
+      "import_module": "ANNSUedaBridge.HermanOptimalRational",
       "queries": [
         "Herman 数",
         "Herman 条件",
@@ -161310,7 +161484,45 @@
         "円周微分同相の大域線形化",
         "エルマン数",
         "エルマン条件",
-        "global analytic circle conjugacy"
+        "global analytic circle conjugacy",
+        "大域 Herman 条件",
+        "大域 Herman条件",
+        "大域Herman 条件",
+        "大域Herman条件",
+        "大域的な Herman 条件",
+        "大域的 Herman 条件",
+        "大域 エルマン条件",
+        "大域エルマン条件",
+        "大域 Herman",
+        "大域Herman",
+        "Herman 条件と大域線形化",
+        "Herman 条件と大域的線形化",
+        "大域線形化の必要十分条件",
+        "大域的線形化の必要十分条件",
+        "global Herman criterion",
+        "global Herman condition",
+        "global Herman’s condition",
+        "global Herman's condition",
+        "global Herman",
+        "Herman condition for global linearization",
+        "Herman’s condition for global linearization",
+        "global linearization",
+        "Herman条件",
+        "Herman数",
+        "Herman条件の必要十分性",
+        "Herman 条件の必要十分性",
+        "Herman 条件の必要性",
+        "Herman条件の必要性",
+        "Herman の必要十分条件",
+        "Hermanの必要十分条件",
+        "大域的線形化",
+        "大域線形化",
+        "大域的な解析的共役",
+        "Herman criterion",
+        "Herman class",
+        "Herman necessity",
+        "global circle linearization",
+        "global linearization criterion"
       ]
     },
     {
@@ -161335,20 +161547,72 @@
     },
     {
       "id": "III.3.11",
-      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic",
-      "import_module": "ANNSUedaBridge.HermanHierarchy",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_optimal",
+      "import_module": "ANNSUedaBridge.HermanOptimal",
       "queries": [
         "Herman 数と Brjuno 数",
-        "Herman and Brjuno numbers"
+        "Herman and Brjuno numbers",
+        "Herman and Brjuno",
+        "Herman–Brjuno",
+        "Herman Brjuno",
+        "Herman と Brjuno",
+        "HermanとBrjuno",
+        "Herman 条件と Brjuno 条件",
+        "Herman条件とBrjuno条件",
+        "エルマン条件とブリュノ条件",
+        "円周の線形化",
+        "円周の解析的線形化",
+        "円周線形化の必要十分条件",
+        "円周の線形化の必要十分条件",
+        "円周微分同相の線形化",
+        "円周微分同相の線形化の必要十分条件",
+        "III.3.11 の必要十分条件",
+        "III.3.11の必要十分条件",
+        "local and global linearization",
+        "circle linearization criteria",
+        "analytic circle linearization",
+        "optimal circle linearization",
+        "Diophantine Herman Brjuno",
+        "Diophantine ⊊ Herman ⊊ Brjuno"
       ]
     },
     {
       "id": "III.3.11",
-      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_local",
-      "import_module": "ANNSUedaBridge.CircleBrjunoLocal",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_local_iff",
+      "import_module": "ANNSUedaBridge.HermanOptimalLocal",
       "queries": [
         "Brjuno 条件による局所共役",
-        "local Brjuno linearization on a strip"
+        "local Brjuno linearization on a strip",
+        "局所 Brjuno 条件",
+        "局所 Brjuno条件",
+        "局所Brjuno 条件",
+        "局所Brjuno条件",
+        "局所的な Brjuno 条件",
+        "局所的 Brjuno 条件",
+        "局所 ブリュノ条件",
+        "局所ブリュノ条件",
+        "局所 Brjuno",
+        "局所Brjuno",
+        "Brjuno 条件と局所的線形化",
+        "局所線形化の必要十分条件",
+        "局所的線形化の必要十分条件",
+        "local Brjuno condition",
+        "local Brjuno’s condition",
+        "local Brjuno's condition",
+        "local Brjuno",
+        "Brjuno condition for local linearization",
+        "Brjuno’s condition for local linearization",
+        "Brjuno 条件と局所線形化",
+        "Brjuno条件と局所線形化",
+        "Brjuno 条件の局所判定",
+        "Brjuno 条件による局所線形化",
+        "ブリュノ条件と局所線形化",
+        "円周微分同相の局所線形化",
+        "局所的な円周線形化",
+        "local Brjuno criterion",
+        "local circle linearization",
+        "local Brjuno linearization",
+        "linearization on a strip"
       ]
     },
     {
@@ -161758,6 +162022,199 @@
         "tangent bundle of the projective line",
         "canonical degree of the projective line",
         "vector field on the Riemann sphere"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_separation",
+      "import_module": "ANNSUedaBridge.HermanOptimalSeparation",
+      "queries": [
+        "Brjuno but not Herman",
+        "Brjuno 数だが Herman 数でない",
+        "局所線形化と大域線形化の違い",
+        "local but not global linearization"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_global_failure",
+      "import_module": "ANNSUedaBridge.HermanOptimalGlobal",
+      "queries": [
+        "non-Herman angle",
+        "非 Herman 角"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_local_counterexample",
+      "import_module": "ANNSUedaBridge.HermanOptimalExamples",
+      "queries": [
+        "non-Brjuno angle on a strip",
+        "非 Brjuno 角の円周微分同相"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_equation_255",
+      "import_module": "ANNSUedaBridge.HermanOptimalComparison",
+      "queries": [
+        "Brjuno series on a strip",
+        "式 (255) と局所線形化",
+        "(255) と円周線形化"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_width_independent",
+      "import_module": "ANNSUedaBridge.HermanOptimalComparison",
+      "queries": [
+        "strip width independence",
+        "帯幅によらない線形化"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_quadratic",
+      "import_module": "ANNSUedaBridge.HermanOptimalComparison",
+      "queries": [
+        "局所線形化と二次式",
+        "local circle linearization and quadratic germs"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.Herman.universal_inverse_step",
+      "import_module": "ANNSUedaBridge.HermanAxisConstruction",
+      "queries": [
+        "Herman inverse step",
+        "Herman の逆向きの一段"
+      ]
+    },
+    {
+      "id": "III.3.14",
+      "declaration": "ANNS.ChapterIII.Dynamics.proposition_3_14_formal",
+      "import_module": "ANNSUedaBridge.CremerFormalConclusion",
+      "queries": [
+        "形式的線形化の発散",
+        "形式的線形化座標",
+        "形式的線形化",
+        "形式的逆級数の発散",
+        "Cremer 条件と発散",
+        "Cremer 級数の発散",
+        "発散する線形化級数",
+        "divergent linearization",
+        "formal linearization",
+        "divergence of formal linearization",
+        "divergent formal conjugacy",
+        "Cremer divergence"
+      ]
+    },
+    {
+      "id": "III.3.15",
+      "declaration": "ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure",
+      "import_module": "ANNSUedaBridge.CremerMeasure",
+      "queries": [
+        "Cremer 条件と測度",
+        "Cremer 測度",
+        "クレマー条件と測度",
+        "稠密 Gδ 集合",
+        "稠密Gδ集合",
+        "強い Cremer 条件と Haar 測度零",
+        "Cremer angles of measure zero",
+        "Cremer measure",
+        "Cremer dense Gδ",
+        "Cremer angles and Haar measure"
+      ]
+    },
+    {
+      "id": "III.3.15",
+      "declaration": "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_measure",
+      "import_module": "ANNSUedaBridge.CremerMeasure",
+      "queries": [
+        "普遍 Cremer 角",
+        "universal Cremer angles"
+      ]
+    },
+    {
+      "id": "III.3.15",
+      "declaration": "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_brjuno",
+      "import_module": "ANNSUedaBridge.CremerDivergence",
+      "queries": [
+        "Cremer and Brjuno",
+        "Cremer 条件と Brjuno 条件"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization",
+      "import_module": "ANNS.ChapterIII.CurveModelProjectivity",
+      "queries": [
+        "一意化による射影性",
+        "一意化と射影埋め込み",
+        "一意化による正値性",
+        "projectivity via uniformization",
+        "positivity via uniformization",
+        "via_uniformization"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference",
+      "import_module": "ANNS.ChapterIII.CurveModelProjectivity",
+      "queries": [
+        "正の基準線束",
+        "共通の基準線束",
+        "種数と基準線束",
+        "positive reference bundle",
+        "common reference bundle",
+        "common_reference"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification",
+      "import_module": "ANNS.ChapterIII.CurveUniformizationCriterion",
+      "queries": [
+        "種数による一意化",
+        "普遍被覆の分類",
+        "種数と普遍被覆",
+        "種数と一意化",
+        "種数による分類",
+        "次数公式によらない分類",
+        "classification by genus",
+        "universal cover classification",
+        "genus and universal cover",
+        "uniformization by genus",
+        "CurveTypes.classification"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_cover",
+      "import_module": "ANNS.ChapterIII.CurveGenusObstruction",
+      "queries": [
+        "種数0の普遍被覆",
+        "種数 0 の普遍被覆",
+        "genus zero universal cover"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_cover",
+      "import_module": "ANNS.ChapterIII.CurveGenusObstruction",
+      "queries": [
+        "種数1の普遍被覆",
+        "種数 1 の普遍被覆",
+        "genus one universal cover"
+      ]
+    },
+    {
+      "id": "III.2.178",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_cover",
+      "import_module": "ANNS.ChapterIII.CurveUniformizationCriterion",
+      "queries": [
+        "高種数の普遍被覆",
+        "higher genus universal cover"
       ]
     }
   ]

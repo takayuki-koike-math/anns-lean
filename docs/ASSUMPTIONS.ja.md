@@ -70,8 +70,8 @@
 ## 交点数の式と部分形式化の範囲
 
 - [式 (202)・(203)](INTEGRAL_INTERSECTION_NUMBERS.ja.md) で交点数とカップ積を比較する際に使う滑らかな向き付き分割は、純次元のコンパクト Hausdorff 複素多様体について構成済みです。`b : A.Pure n` から [`triangulable_of_pure b`](../ANNS/ChapterIII/CupTriangulable.lean) を作り、従来の `pairing` などに渡せます。III.2.55 の実解析的な零点集合への適合条件や、一般の滑らかな多様体の三角形分割とは適用範囲が異なります。[補足の式番号](CHAPTER_III_SUPPLEMENT.md)は番号付きの項目と別に集計します。 [分割に必要な条件と旧入力の記録](ASSUMPTIONS.md#smooth-oriented-triangulation)も参照してください。 同じ開被覆のもとですべての直線束の組に使える分割を得るには [`pairing_ordinary_cells`](../ANNS/ChapterIII/CupTriangulatedComparison.lean) を使えます。
-- [第III章 §3](CHAPTER_III.ja.md#local-dynamics) の部分形式化は 6、11、18、23、30 の5件です。III.3.18 は実二次無理数の場合の境界接触、III.3.30 は一般の場合の回転数の比較式 (266) が残ります。
-- [III.3.11](CHAPTER_III.ja.md#herman-global) は Herman 条件の大域的な十分性を示します。大域的な必要性は未収録です。非 Brjuno 角での局所的な逆向きの議論には `QuadraticCompacta` を仮定します。
+- [III.3.11](CHAPTER_III.ja.md#herman-global) の局所 Brjuno 条件と大域 Herman 条件は、ともに必要十分条件です。対象は指定した回転数をもつ写像全体で、局所版では正の帯幅を固定し、回転に十分近い写像に限ります。
+- [第III章 §3](CHAPTER_III.ja.md#local-dynamics) の部分形式化は 6、18、23、30 の4件です。III.3.18 は実二次無理数の場合の境界接触、III.3.30 は一般の場合の回転数の比較式 (266) が残ります。
 - [III.3.6](CHAPTER_III.ja.md#circle-conjugacy) は、回転数が Diophantine 条件を満たし、向きを保つ実解析的な円周微分同相写像について、実解析的な共役の存在を示します。滑らかな場合は未収録です。
 - [III.3.23(i)](CHAPTER_III.ja.md#exterior-convergence) では各コンパクト集合と、極限集合の穴を埋めた集合について、正規化した外部写像を与えます。全列の収束と無限遠を含む逆写像の収束が得られます。(ii) は単位円の外側の共通円環までです。単位円をまたぐ正則延長と収束、回転数の連続性は未収録です。
 - [III.3.12](CHAPTER_III.ja.md#brjuno-yoccoz) は、無理数 θ に対して [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) が Brjuno 条件の必要十分性を与えます。従来の [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) が仮定する `Quadratic.FiniteEstimate θ` は、新しい宣言の仮定にも証明にも使いません。

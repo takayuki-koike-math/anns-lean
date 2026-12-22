@@ -5,7 +5,7 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-231 entries have Lean-checked proofs, 0 require additional inputs, 5 entries cover part of the statement and 46 record definitions or notation.
+232 entries have Lean-checked proofs, 0 require additional inputs, 4 entries cover part of the statement and 46 record definitions or notation.
 Check the match with the original statement separately.
 
 This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–23, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
@@ -243,7 +243,7 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.2.175](THEOREM_INDEX.md#iii-2-175) | Finiteness at strongly pseudoconvex boundaries with coherent coefficients | 514 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.StronglyPseudoconvex.finite`](../ANNS/ChapterIII/BumpTheorem.lean#L58) |
 | [III.2.176](THEOREM_INDEX.md#iii-2-176) | Koebe uniformization and classification by the universal cover | 515 | — | [`ANNS.ChapterIII.Uniformization.theorem_2_176`](../ANNS/ChapterIII/UniformKoebe.lean#L55) |
 | [III.2.177](THEOREM_INDEX.md#iii-2-177) | Projectivity of compact Riemann surfaces and positivity of line bundles | 516 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.theorem_2_177`](../ANNS/ChapterIII/CompactCurveProjectivity.lean#L51) |
-| [III.2.178](THEOREM_INDEX.md#iii-2-178) | Universal covers, canonical degree and the index sum for a holomorphic differential | 517 | — | [`ANNS.ChapterIII.Uniformization.lemma_2_178_disk`](../ANNS/ChapterIII/UniformKoebe.lean#L64) |
+| [III.2.178](THEOREM_INDEX.md#iii-2-178) | Universal covers, canonical degree and the index sum for a holomorphic differential | 517 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification`](../ANNS/ChapterIII/CurveUniformizationCriterion.lean#L69) |
 | [III.2.179](THEOREM_INDEX.md#iii-2-179) | Runge approximation with prescribed poles, Mittag-Leffler and Weierstrass | 518 | — | [`ANNS.ChapterIII.CurveRunge.proposition_2_179`](../ANNS/ChapterIII/RungePuncturedCurve.lean#L78) |
 | [III.2.181](THEOREM_INDEX.md#iii-2-181) | Holomorphic convexity of strongly 1-convex manifolds | 519 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.one_convex`](../ANNS/ChapterIII/GrauertConvexity.lean#L43) |
 | [III.2.182](THEOREM_INDEX.md#iii-2-182) | Points not separated by global holomorphic functions | 520 | — | [`ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Bump.equal_values`](../ANNS/ChapterIII/GrauertContraction.lean#L42) |
@@ -289,11 +289,11 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.3.8](THEOREM_INDEX.md#iii-3-8) | Böttcher coordinates at a superattracting fixed point | 563 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_8`](../ANNSUedaBridge/DynamicsBoettcher.lean#L27) |
 | [III.3.9](THEOREM_INDEX.md#iii-3-9) | Linearization of the cubic 3w − 4w³ | 564 | 905 | [`ANNS.ChapterIV.Suspension.Koenigs.mini_3_9`](../ANNSUeda/Suspension/Koenigs.lean#L36) |
 | [III.3.10](THEOREM_INDEX.md#iii-3-10) | Kœnigs and Siegel linearization theorems | 564 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_10`](../ANNSUedaBridge/DynamicsSiegel.lean#L39) |
-| [III.3.11](THEOREM_INDEX.md#iii-3-11) | Partially formalized · Analytic circle conjugacy under Herman’s condition and examples of irregular conjugacy | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean#L24) |
+| [III.3.11](THEOREM_INDEX.md#iii-3-11) | Analytic circle linearization under the global Herman and local Brjuno criteria | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_optimal`](../ANNSUedaBridge/HermanOptimal.lean#L22) |
 | [III.3.12](THEOREM_INDEX.md#iii-3-12) | The Brjuno–Yoccoz criterion for linearization | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean#L53) |
 | [III.3.13](THEOREM_INDEX.md#iii-3-13) | Siegel linearization by Newton corrections, quadratic transfer and the Schwarzian derivative | 567 | — | [`ANNS.ChapterIII.Dynamics.herman`](../ANNSUedaBridge/HermanIdentification.lean#L61) |
-| [III.3.14](THEOREM_INDEX.md#iii-3-14) | Small cycles under a strong Cremer condition | 568 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_14`](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) |
-| [III.3.15](THEOREM_INDEX.md#iii-3-15) | Uncountably many angles satisfying the strong Cremer condition | 569 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_15`](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) |
+| [III.3.14](THEOREM_INDEX.md#iii-3-14) | Small cycles and divergence of formal linearization under a strong Cremer condition | 568 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_14`](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) |
+| [III.3.15](THEOREM_INDEX.md#iii-3-15) | Angles satisfying the strong Cremer condition form a dense Gδ set of Haar measure zero | 569 | — | [`ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure`](../ANNSUedaBridge/CremerMeasure.lean#L22) |
 | [III.3.16](THEOREM_INDEX.md#iii-3-16) | A linearizable Möbius involution with multiplier −1 | 570 | — | [`ANNS.ChapterIII.Dynamics.example_3_16`](../ANNS/ChapterIII/MobiusInvolution.lean#L89) |
 | [III.3.17](THEOREM_INDEX.md#iii-3-17) | Definition · Admissible domains, filling and Siegel compacta | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.SiegelCompactum`](../ANNS/ChapterIII/PerezCompactum.lean#L49) |
 | [III.3.18](THEOREM_INDEX.md#iii-3-18) | Partially formalized · Pérez-Marco’s existence theorem for Siegel compacta | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic`](../ANNS/ChapterIII/PerezApproximation.lean#L75) |

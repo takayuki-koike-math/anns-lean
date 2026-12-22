@@ -6799,9 +6799,19 @@
     "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.sphere_prescribed",
     "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.elliptic_prescribed",
     "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.disk_prescribed",
-    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.degree_iff_system"
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.degree_iff_system",
+    "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization",
+    "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference",
+    "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_systems",
+    "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.reference_degree",
+    "ANNS.ChapterIII.ComplexGeometry.CurveUniformization.uniformized"
   ],
   "III.2.178": [
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.sphere_cover",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.plane_cover",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.disk_cover",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.frame_criterion",
     "ANNS.ChapterIII.Uniformization.lemma_2_178_disk",
     "ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.marked_iff",
     "ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.disk_iff",
@@ -7059,9 +7069,15 @@
   "III.3.14": [
     "ANNS.ChapterIII.SmallCycles.proposition_3_14",
     "ANNS.ChapterIII.SmallCycles.Normalized.formula_257",
-    "ANNS.ChapterIII.SmallCycles.Small.max_tendsto"
+    "ANNS.ChapterIII.SmallCycles.Small.max_tendsto",
+    "ANNS.ChapterIII.Dynamics.proposition_3_14_formal",
+    "ANNS.ChapterIII.Dynamics.Schroeder.cremer_formal",
+    "ANNS.ChapterIII.Dynamics.Schroeder.no_analytic_coordinate"
   ],
   "III.3.15": [
+    "ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure",
+    "ANNS.ChapterIII.Dynamics.CremerMeasure.universal_measure",
+    "ANNS.ChapterIII.Dynamics.CremerMeasure.excludes_brjuno",
     "ANNS.ChapterIII.SmallCycles.proposition_3_15",
     "ANNS.ChapterIII.SmallCycles.universal_residual",
     "ANNS.ChapterIII.SmallCycles.universal_uncountable"
@@ -7502,6 +7518,19 @@
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.odd_coefficient"
   ],
   "III.3.11": [
+    "ANNS.ChapterIII.Dynamics.remark_3_11_optimal",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_global_class",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_local_iff",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_smooth_rotation",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_separation",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_global_failure",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_local_counterexample",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_equation_255",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_width_independent",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_quadratic",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_all_germs",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_global_class_trace",
+    "ANNS.ChapterIII.Dynamics.Herman.universal_inverse_step",
     "ANNS.ChapterIII.Dynamics.remark_3_11_global",
     "ANNS.ChapterIII.Dynamics.remark_3_11_smooth",
     "ANNS.ChapterIII.Dynamics.Welding.JordanDisk.exterior_chart",

@@ -171,6 +171,14 @@ If each component of S is compact and `Marked.LocallyHypersurface R` holds, use 
 - **III.2.178** characterizes the three cases for the universal cover of a compact Riemann surface by genus zero, one or greater than one, respectively. `Uniformization.lemma_2_178_disk` gives both directions for the disk.
 - **Around III.2.176–179**, [the examples](../Examples/OpenRiemannSurfaces.lean) classify surfaces covered by the complex plane. They also identify the Picard group of an open Riemann surface with its second integral cohomology group and prove the Mittag–Leffler theorem there. The Weierstrass theorem on prescribed zeros and Runge approximation are available on the plane.
 
+[`CurveTypes.classification`](../ANNS/ChapterIII/CurveUniformizationCriterion.lean) proves all three equivalences **without using the canonical degree formula (219)**. Given a simply connected covering of $X$, it equips the cover with the lifted complex atlas. It also identifies $X$ itself as the projective line in genus zero or an elliptic curve in genus one. [Examples](../Examples/CurveUniformizationCriterion.lean)
+
+```lean
+import ANNS.ChapterIII.CurveUniformizationCriterion
+
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveTypes.classification
+```
+
 <a id="curve-metrics"></a>
 ## III.2.177 · Positive metrics on a curve and its canonical bundle
 
@@ -178,10 +186,15 @@ Start with a connected compact Riemann surface $X$, a covering map, and a biholo
 
 For a line bundle of degree $d>0$, the [three model calculations](../Examples/CurveKodairaSystems.lean) give metrics with curvature $d$, $d/3$ and $d/(2g-2)$ times the reference curvature on the projective line, a plane cubic and a disk quotient, respectively. Each calculation uses the specified identification or cover. The general [degree criterion and projectivity result](../ANNS/ChapterIII/CurveKodairaSystems.lean) require no uniformization input.
 
+To start with $X$ alone, use [`common_reference`](../ANNS/ChapterIII/CurveModelProjectivity.lean). Uniformization supplies a positive line bundle on $X$ of degree $1$ in genus zero, $3$ in genus one and $2g-2$ in higher genus. These are the pullback of the hyperplane bundle on the projective line, the hyperplane bundle from a plane cubic model and the canonical bundle, respectively. Powers of the chosen bundle give a projective embedding. [`via_uniformization`](../Examples/CurveModelProjectivity.lean) also shows that a holomorphic line bundle on $X$ admits a positive metric exactly when its degree is positive.
+
 ```lean
 import ANNS.ChapterIII.PoincareCurveDegree
+import ANNS.ChapterIII.CurveModelProjectivity
 
 #check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.common_reference
+#check ANNS.ChapterIII.ComplexGeometry.CurveUniformization.via_uniformization
 ```
 
 <a id="curve-index"></a>
@@ -212,7 +225,7 @@ For explicit models, see [the descent of $dz$ on a complex torus](../Examples/El
 
 ## Selected results in §3 · Local dynamics
 
-Of 30 entries, 19 have Lean-checked proofs, three record definitions and five cover part of the statement. III.3.24, 25 and 27 link only to the notes.
+Of 30 entries, 20 have Lean-checked proofs, three record definitions and four cover part of the statement. III.3.24, 25 and 27 link only to the notes.
 
 | ANNS | Scope |
 |---|---|
@@ -223,11 +236,11 @@ Of 30 entries, 19 have Lean-checked proofs, three record definitions and five co
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | Fixed point types and the Böttcher coordinate of a superattracting germ, unique for each allowed choice of derivative. |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | The sine function conjugates multiplication by 3 to $3w-4w^3$ near zero. The functional equation holds on the whole plane. |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26) and [(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | Kœnigs linearization for a nonzero multiplier off the unit circle and Siegel linearization for a Diophantine rotation. Part (ii) uses [Siegel’s majorant theorem II.1.1](../Examples/Siegel.lean). |
-| [III.3.11](#herman-global) · Partial | Herman’s condition suffices for analytic conjugacy. Examples separate absolute continuity, smoothness and analyticity of conjugacies. |
+| [III.3.11](#herman-global) | For irrational rotation numbers, the local analytic linearization criterion is Brjuno’s condition and the global one is Herman’s. Each criterion quantifies over all maps in the specified class. |
 | [III.3.12](#brjuno-yoccoz) | For irrational $\theta$, the Brjuno condition (255) is equivalent both to linearizability of the quadratic and to linearizability of every holomorphic germ with the same multiplier. |
 | [III.3.13](../ANNSUedaBridge/HermanIdentification.lean) | [Part (i)](#newton-siegel) gives a Newton proof of III.3.10(ii). In part (ii), [`remark_3_13_ii`](../ANNSUedaBridge/QuadraticTransfer.lean) takes a linearization of the quadratic and gives one for the specified germ. Part (iii) gives Herman’s proof by contraction under the lower bound $\lvert 1-\mu^n\rvert\ge c n^{-2}$, with $c>0$. |
-| [III.3.14](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) | A monic polynomial of degree $d\ge2$ fixing zero with irrational unit multiplier satisfying (256) for some $A>1$ has periodic orbits shrinking to zero with least periods tending to infinity. Its germ is not analytically linearizable. |
-| [III.3.15](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) | For fixed $d,A$ as above, the irrational angles satisfying (256) form a residual, dense, uncountable set. |
+| [III.3.14](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) | A monic polynomial of degree $d\ge2$ fixing zero with irrational unit multiplier satisfying (256) for some $A>1$ has periodic orbits shrinking to zero with least periods tending to infinity. Its germ is not analytically linearizable. Its [normalized formal linearization](#cremer-series) has radius zero. |
+| [III.3.15](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) | For fixed $d,A$ as above, the irrational angles satisfying (256) form an uncountable dense $G_\delta$ set of [measure zero](#cremer-series). |
 | [III.3.16](../ANNS/ChapterIII/MobiusInvolution.lean)–[17](../ANNS/ChapterIII/PerezCompactum.lean) | Linearization of a Möbius involution and definitions of admissible domains and Siegel compacta. |
 | [III.3.18](../ANNS/ChapterIII/PerezApproximation.lean) · Partial | Existence reduces to boundary contact for real quadratic irrational angles in III.3.24. That step is an input. |
 | [III.3.19](../ANNS/ChapterIII/PerezHausdorff.lean)–[21](../ANNS/ChapterIII/PerezExteriorEstimates.lean) | Hausdorff limits and invariant fillings. Given the exterior uniformization, the [external circle map](../ANNS/ChapterIII/PerezRotationDynamics.lean) extends holomorphically across the circle. Three estimates hold in the exterior annulus. |
@@ -272,13 +285,30 @@ open ANNS.ChapterIII.Dynamics
 ```
 
 <a id="herman-global"></a>
-### III.3.11 · From Herman’s condition to analytic conjugacy
+### III.3.11 · Brjuno and Herman criteria for analytic circle conjugacy
 
-Let an orientation-preserving real analytic diffeomorphism of the unit circle have rotation number satisfying Herman’s condition. [`remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean) gives an analytic conjugacy to the specified rotation, with holomorphic extensions of the conjugacy and its inverse. It requires neither a small perturbation nor a prescribed strip width. See the [circle examples](../Examples/HermanQuotient.lean). Necessity of the arithmetic condition in the global theorem remains outside this release. The separate [local converse](../ANNSUedaBridge/ExteriorOptimality.lean) for non-Brjuno angles assumes `QuadraticCompacta`.
+Fix a rotation number $\theta$ in turns. The criteria ask when **every** map in a specified class is analytically conjugate to $R_\theta$. An individual map can be linearizable even when the criterion fails. The rotation $R_\theta$ itself is an example.
 
-For irrational $\theta$, [`global_tail_iff`](../Examples/HermanTrace.lean) shows that passing to any continued fraction tail preserves global linearizability in both directions. The [periodic orbit argument](../Examples/HermanCycle.lean) still takes `InverseStep` as an input. [`ChartStep.inverse`](../Examples/HermanLeg.lean) reduces this input to `ChartStep` with $D\ge 3$.
+- **Local.** Let $\theta$ be irrational and fix $r>0$. [`LocalOnStrip θ r`](../ANNSUedaBridge/ExteriorAnalytic.lean) means there is an $\varepsilon>0$ that works for every orientation-preserving circle homeomorphism with a degree-one lift of translation number $\theta$ extending holomorphically to $\lvert\operatorname{Im}z\rvert<r$. If the extension $F$ satisfies $\lvert F(z)-(z+\theta)\rvert<\varepsilon$ throughout the strip, the map is analytically conjugate to $R_\theta$. This uniform assertion is [equivalent to the Brjuno condition](../ANNSUedaBridge/HermanOptimalLocal.lean).
+- **Global.** For any real $\theta$, [`GloballyLinearizable θ`](../ANNSUedaBridge/HermanGermCircle.lean) requires analytic conjugacy for every orientation-preserving real analytic circle diffeomorphism of rotation number $\theta$ modulo one, with no smallness restriction. This is [equivalent to Herman’s condition](../ANNSUedaBridge/HermanOptimalRational.lean). For a given map satisfying the hypotheses, [`remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean) supplies the conjugacy and holomorphic extensions of both directions.
 
-The [example without an absolutely continuous conjugacy](../ANNSUedaBridge/SingularObstruction.lean) and the [example with a smooth conjugacy](../ANNSUedaBridge/SmoothCounterexample.lean) are separate constructions.
+[`remark_3_11_optimal`](../ANNSUedaBridge/HermanOptimal.lean) combines the equivalences and both strict inclusions $\mathrm{Diophantine}\subsetneq\mathrm{Herman}\subsetneq\mathrm{Brjuno}$. The proof [constructs the inverse renormalization step](../ANNSUedaBridge/HermanAxisConstruction.lean). The criteria take no `InverseStep` or `QuadraticCompacta` hypothesis. [Examples](../Examples/HermanCriteria.lean)
+
+```lean
+import ANNSUedaBridge.HermanOptimal
+import ANNSUedaBridge.WeldingLiftConclusion
+
+open ANNS.ChapterIII.Dynamics
+
+#check remark_3_11_local_iff
+#check remark_3_11_global_class
+#check remark_3_11_optimal
+#check remark_3_11_smooth_rotation
+```
+
+**One rotation number, two different conclusions.** [`remark_3_11_smooth_rotation`](../ANNSUedaBridge/WeldingLiftConclusion.lean) gives a Brjuno angle $\theta$ outside the Herman class. Local linearization holds for every positive strip half-width. At the same angle there is a real analytic circle diffeomorphism smoothly conjugate to $R_\theta$ with smooth inverse, yet admitting no analytic conjugacy. See [the example](../Examples/WeldingRotationClass.lean) and the [separate example with no absolutely continuous conjugacy](../ANNSUedaBridge/SingularObstruction.lean). The general smooth case of [III.3.6](#circle-conjugacy) remains to be formalized.
+
+For related proof steps, see [`global_tail_iff`](../Examples/HermanTrace.lean) on passing to a continued fraction tail, the [periodic orbit argument](../Examples/HermanCycle.lean) and [`ChartStep.inverse`](../Examples/HermanLeg.lean).
 
 <a id="newton-siegel"></a>
 ### III.3.13(i) · Linearization by Newton iteration
@@ -286,10 +316,8 @@ The [example without an absolutely continuous conjugacy](../ANNSUedaBridge/Singu
 For a holomorphic germ fixing zero with multiplier $e^{2\pi i\theta}$ and Diophantine $\theta$, [`remark_3_13_i`](../ANNSUedaBridge/NewtonSiegel.lean) gives a normalized linearization, unique as a germ. Rescaling supplies the initial smallness. Each correction controls both the loss of domain and the quadratic error. [Examples](../Examples/NewtonDisk.lean)
 
 ```lean
-import ANNSUedaBridge.HermanGlobal
 import ANNSUedaBridge.NewtonSiegel
 
-#check ANNS.ChapterIII.Dynamics.remark_3_11_global
 #check ANNS.ChapterIII.Dynamics.remark_3_13_i
 ```
 
@@ -334,6 +362,21 @@ example {θ : ℝ} (h : Irrational θ) :
 For the converse, a linearization of the quadratic gives an [initial radius](../ANNSUedaBridge/CollarInitial.lean). Iterating renormalization gives convergence of a [series along the Gauss map](../ANNSUedaBridge/GaussSeries.lean), and [comparison of terms](../ANNSUedaBridge/GaussBrjuno.lean) yields (255). If you used [`remark_3_12 h bc`](../ANNSUedaBridge/QuadraticCriterion.lean), you can now use `remark_3_12_unconditional h` with just the proof of irrationality. The proof does not establish the separate quantitative estimate `Quadratic.FiniteEstimate θ`.
 
 For inverse renormalization, [`straighten_cylinder`](../ANNSUedaBridge/CylinderStraightening.lean) constructs a homeomorphism compatible with translation by $A>0$ and gives the holomorphic coordinate property when both coefficients satisfy `Source A M` with $M\le 1/16$. For $A\ge 1$, [`Window.reconstruction`](../ANNSUedaBridge/CylinderFourier.lean) recovers a width-one window function from its Fourier series on a fundamental interval. [`Profile.patch`](../ANNSUedaBridge/CylinderKernel.lean) and [`Patch.source`](../ANNSUedaBridge/CylinderPeriodization.lean) control the coefficients after localization and periodization.
+
+<a id="cremer-series"></a>
+### III.3.14–15 · Divergence of the linearization and size of the parameter set
+
+Let $P$ be a monic polynomial of degree $d\ge 2$ fixing zero with multiplier $e^{2\pi i\theta}$, where $\theta$ is irrational. Assume (256) for some $A>1$. [`proposition_3_14_formal`](../ANNSUedaBridge/CremerFormalConclusion.lean) gives a unique formal linearization tangent to the identity. The series and its formal inverse both have radius zero. At every nonzero point, [the terms of the linearizing series](../Examples/CremerFormal.lean) fail to tend to zero.
+
+With $d$ and $A$ fixed, [`proposition_3_15_measure`](../ANNSUedaBridge/CremerMeasure.lean) identifies the irrational angles satisfying (256) as a dense $G_\delta$ set of Haar measure zero in $\mathbb R/\mathbb Z$. [Examples](../Examples/CremerMeasure.lean)
+
+```lean
+import ANNSUedaBridge.CremerFormalConclusion
+import ANNSUedaBridge.CremerMeasure
+
+#check ANNS.ChapterIII.Dynamics.proposition_3_14_formal
+#check ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure
+```
 
 ### Petals and Abel coordinates
 
