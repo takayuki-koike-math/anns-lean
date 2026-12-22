@@ -6,10 +6,22 @@
 
 [使い方と適用範囲](CHAPTER_II_052.md) ・ [全章の索引](THEOREM_INDEX.md)
 
-この表は §2、§3 と章末問題を扱います。講義ノートの [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` や `優収束` で検索できます。§1 の7項目は別プロジェクトで扱うため、ANNS の import には含まれません。
+第II章の全節と章末問題を扱います。講義ノートの [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` や `優収束` で検索できます。§1 の7項目は [この用例](../Examples/Siegel.lean) と同じく、`import ANNS.ChapterII.Siegel` で使えます。
 宣言が多いときは `--limit 3` で先頭の 3 件を、`--match formula73` で関連する宣言を選べます。
 
 [English](CHAPTER_II_LOOKUP.en.md)
+
+## §1
+
+| ANNS | 内容 | 本文 | Appendix | 宣言の例 |
+| --- | --- | ---: | ---: | --- |
+| [II.1.1](THEOREM_INDEX.md#ii-1-1) | Siegel の優収束定理 | 207 | — | [`SiegelMajorant.theorem_II_1_1`](../ANNS/ChapterII/Siegel/SiegelMajorantTheorem.lean#L169) |
+| [II.1.2](THEOREM_INDEX.md#ii-1-2) | 形式解の係数の漸化式 | 207 | — | [`SiegelMajorant.complex_formal_equation_iff_recurrence`](../ANNS/ChapterII/Siegel/ComplexFormalEquation.lean#L243) |
+| [II.1.3](THEOREM_INDEX.md#ii-1-3) | 優級数の M = R = 1 への帰着 | 209 | — | [`SiegelMajorant.remark_II_1_3`](../ANNS/ChapterII/Siegel/Remarks.lean#L52) |
+| [II.1.4](THEOREM_INDEX.md#ii-1-4) | Siegel の組合せ不等式 | 210 | — | [`SiegelMajorant.lemma_II_1_4`](../ANNS/ChapterII/Siegel/LemmaII1_4.lean#L137) |
+| [II.1.5](THEOREM_INDEX.md#ii-1-5) | 形式解の係数と優級数の比較 | 212 | — | [`SiegelMajorant.lemma_II_1_5`](../ANNS/ChapterII/Siegel/Remarks.lean#L118) |
+| [II.1.6](THEOREM_INDEX.md#ii-1-6) | 減少列に沿った小分母の積の評価 | 212 | — | [`SiegelMajorant.lemma_II_1_6`](../ANNS/ChapterII/Siegel/LemmaII1_6.lean#L107) |
+| [II.1.7](THEOREM_INDEX.md#ii-1-7) | 再帰的な優数列の指数増大評価 | 214 | — | [`SiegelMajorant.lemma_II_1_7`](../ANNS/ChapterII/Siegel/LemmaII1_7.lean#L179) |
 
 ## §2
 

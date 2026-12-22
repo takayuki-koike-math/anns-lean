@@ -47,10 +47,13 @@
 | 71・72 | [普遍ブローアップ](UNIVERSAL_BLOWUP.ja.md) | 第243–245分冊。被約複素空間上で局所有限生成イデアルが稠密な開集合上で単位イデアルなら、普遍性をもつ固有改変を構成する。 |
 | 71・72・(168) | [滑らかな中心のブローアップ](SMOOTH_CENTER_GEOMETRY.ja.md) | 第246–249分冊。任意次元で、台が滑らかで重複度が局所条件を満たす場合の一段主化と有効 Cartier 因子を構成する。 |
 | 71・(168) | [単項式イデアルの主化](MONOMIAL_PRINCIPALIZATION.ja.md) | 第250–253分冊。有限個の標識をもつ単純正規交差の族に沿って全点で共通の有限な単項式表示があるとき、任意次元で大域的な対数解消を構成する。 |
+| 71・72 | [単項式イデアルと枝の分離](MONOMIAL_SEPARATION.ja.md)・[集合の近傍での解消](NEIGHBORHOOD_RESOLUTION.ja.md) | 第254–257分冊。共通の座標系で与えた単項式族の主化と、正規交差の枝の分離を扱う。 |
+| 72 | [局所的な枝数による解消](LOCAL_BRANCH_RESOLUTION.ja.md) | 第258–261分冊。枝の大域標識は不要で、枝数または次元の上界から有限段の解消を得る。 |
+| 72 | [局所有限な解消](PARALLEL_RESOLUTION.ja.md) | 第262–266分冊。特異点だけに局所正規交差超曲面表示を仮定して、次元や枝数の一様上界を使わずに解消する。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–253分冊については上表の各解説から利用例と検査箇所を確認できます。
+[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–266分冊については上表の各解説から利用例と検査箇所を確認できます。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。

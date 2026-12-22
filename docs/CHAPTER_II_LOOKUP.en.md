@@ -5,12 +5,24 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-Lean checked the proofs for 100 entries. The other 27 record definitions or conventions.
+Lean checked the proofs for 107 entries. The other 27 record definitions or conventions.
 Check the match with the original statement separately.
 
-This table covers §§2–3 and the end exercises. To find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207, search the lecture notes for `Siegel` or `優収束`. A separate project covers II.1.1–7, so importing ANNS does not load these results.
+This table covers all of Chapter II and its end exercises. To find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207, search the lecture notes for `Siegel` or `優収束`. Use `import ANNS.ChapterII.Siegel` for II.1.1–7. See the [example](../Examples/Siegel.lean).
 In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.
 
+
+## §1
+
+| ANNS | Topic | Page | Appendix | Example declaration |
+| --- | --- | ---: | ---: | --- |
+| [II.1.1](THEOREM_INDEX.md#ii-1-1) | Siegel’s majorant theorem | 207 | — | [`SiegelMajorant.theorem_II_1_1`](../ANNS/ChapterII/Siegel/SiegelMajorantTheorem.lean#L169) |
+| [II.1.2](THEOREM_INDEX.md#ii-1-2) | Recursion for the coefficients of the formal solution | 207 | — | [`SiegelMajorant.complex_formal_equation_iff_recurrence`](../ANNS/ChapterII/Siegel/ComplexFormalEquation.lean#L243) |
+| [II.1.3](THEOREM_INDEX.md#ii-1-3) | Reduction of the majorant problem to M = R = 1 | 209 | — | [`SiegelMajorant.remark_II_1_3`](../ANNS/ChapterII/Siegel/Remarks.lean#L52) |
+| [II.1.4](THEOREM_INDEX.md#ii-1-4) | Siegel’s combinatorial inequality | 210 | — | [`SiegelMajorant.lemma_II_1_4`](../ANNS/ChapterII/Siegel/LemmaII1_4.lean#L137) |
+| [II.1.5](THEOREM_INDEX.md#ii-1-5) | Comparison of the formal coefficients with a majorant series | 212 | — | [`SiegelMajorant.lemma_II_1_5`](../ANNS/ChapterII/Siegel/Remarks.lean#L118) |
+| [II.1.6](THEOREM_INDEX.md#ii-1-6) | Reciprocal products along a decreasing sequence | 212 | — | [`SiegelMajorant.lemma_II_1_6`](../ANNS/ChapterII/Siegel/LemmaII1_6.lean#L107) |
+| [II.1.7](THEOREM_INDEX.md#ii-1-7) | Exponential bound for the recursive majorant | 214 | — | [`SiegelMajorant.lemma_II_1_7`](../ANNS/ChapterII/Siegel/LemmaII1_7.lean#L179) |
 
 ## §2
 

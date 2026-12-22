@@ -322,3 +322,17 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.Gluing.existence
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter.step
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter.manifold
+
+-- Chapter III in v0.71.0
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.chart_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.unlabelled_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.near_set
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.near_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.coordinate_powers
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.Separation.resolve_simple
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.Separation.near_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.LocalCrossing.bounded_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.LocalCrossing.dimension_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.LocalCrossing.singular_compact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.normal_crossing
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.remark_2_72
