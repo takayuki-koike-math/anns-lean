@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RegularSliceTransversality
 public import ANNS.ChapterIII.UniqueLocalPrime
 
 /-! # ANNS III.2.99. Every active component is transverse and has its ordinary order on almost all lines -/
@@ -82,10 +83,10 @@ theorem ordinary_slices (hf : NonvanishingGerms F) {T₀ : StrongDual ℂ (Test 
   have he (P : I) : ∀ᵐ t ∂(volume : Measure (Model (n-1))),
       ∀ x ∈ P.val.val ∩ (a.coord q).source,base L (a.coord q x) = t →
         Ordinary h a q L F P.val x := by
-    obtain ⟨s,b,_⟩ := (hG.integral P.val P.property).formula
+    obtain ⟨ha₀,hp,_⟩ := (hG.integral P.val P.property).formula
     obtain ⟨ha,_,hd⟩ := proper_exceptional (hyper h P.val) P.val.property.2.1
       (exponent_cast h hf P.val)
-    exact s.transverse_ae h a b q L P.val.property.1 ha hd
+    exact RegularIntegration.transverse_ae h a ha₀ hp q L ha hd
   exact (ae_all_iff.mpr he).mono (fun _ ht P hp ↦ ht ⟨P,hp⟩)
 
 end Lelong

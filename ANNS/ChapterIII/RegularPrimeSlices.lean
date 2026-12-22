@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RegularSliceTransversality
 public import ANNS.ChapterIII.LocalSiuPotential
 public import ANNS.ChapterIII.PrimeIntegration
 
@@ -73,9 +74,9 @@ variable (β : H n ≃L[ℂ] ℂ × H (n-1))
 theorem clean_ae (ht : IsIntegral h a C K P.val (n-1) T₀) (q : R.space)
     (L : H n →L[ℂ] H (n-1)) :
     ∀ᵐ y ∂(volume : Measure (Model (n-1))),Clean h a q L P y := by
-  obtain ⟨s,b,_⟩ := ht.formula
+  obtain ⟨ha,hp,_⟩ := ht.formula
   have hc : closure (P.val \ ∅) = P.val := by rw [sdiff_empty,P.closed.closure_eq]
-  filter_upwards [s.transverse_ae h a b q L P.property.1 (Modification.empty_analytic R) hc]
+  filter_upwards [RegularIntegration.transverse_ae h a ha hp q L (Modification.empty_analytic R) hc]
     with y hy x hx he
   exact ⟨(hy x hx he).1,(hy x hx he).2.2⟩
 

@@ -14,6 +14,6 @@
 
 * `theorem_2_103_loci ht` はポテンシャル同値類の一意存在を含みます。上位集合は閉解析的で余次元は 1 以上です。`prime_data` は正の一般係数を持つ素因子の可算性、しきい値を固定したときの局所有限性、係数が下限であり一般点で達成されることをまとめます。ここまでは次元によらず特異点解消を使いません。
 * `surface hn ht` は複素次元が 2 以下で `Siu.Result` を返します。`surface_decomposition` は (175) の一意存在、`surface_series` は同じ幾何学的積分カレント族による弱収束と各試験形式での絶対収束を取り出します。III.2.167 の正規化と今回の解析性を使うので、外部入力はありません。
-* 高次元では `theorem_2_103_sources` が各素因子の積分に使う `Integration.Source` の存在だけを受けます。`theorem_2_103_terms` は既に積分カレントがある場合です。`theorem_2_103_general` は III.2.72 の特異点解消の存在を使う条件付きの形です。解析性はすべての入口で内部から得ます。
+* 高次元では `theorem_2_103_sources` が各素因子の積分に使う `Integration.Source` の存在だけを受けます。`theorem_2_103_terms` は既に積分カレントがある場合です。`theorem_2_103_general` は III.2.72 の特異点解消の存在を使う条件付きの形です。解析性はすべての入口で内部から得ます。 正の全次元で [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_103_direct` がこれらの追加入力なしで使えます。
 
 [分解と収束](SIU_DECOMPOSITION.ja.md)・[局所ポテンシャル](SIU_POTENTIAL_COMPARISON.ja.md)・[分冊の記録](OKA_CONNECTIONS.ja.md)。ANNS v1.2 p.457、pp.470–471、[De3, Thm. (2.10), Lem. (2.17), Thm. (2.18)]。第166–170分冊を採用しました。

@@ -39,8 +39,8 @@ open AnalyticGeometry AnalyticGeometry.Intersection
 * (200) と (201) の内在的なカレントは [CompactDivisorPairing](COMPACT_DIVISOR_PAIRING.ja.md) を参照してください。`Integration.Lelong.LocalFormula.ReadsCurrent.full` は正負の局所化カレントと水平試験の一意性から全試験形式での公式を導きます。正負の局所方程式に同時に適合する分割を作り、幾何学的なカレントへの作用と照合します。`formula_201_geometric` は閉実形式を許します。
 * 曲面では (201) の値が III.2.144 で定めた整数の交点数であることを示しました。両方の台がコンパクトなら接触・共通成分・任意の重複度を許して対称です。交点を個別に数える場合には III.2.143 の横断性を使います。
 * (202) は一方の第一 Chern 類が因子の類である場合に `formula_202_cycle` を使えます。必要なのは類の等式です。任意の直線束と任意次元の (203) は [Picard 群の交点数](INTEGRAL_INTERSECTION_NUMBERS.ja.md) に進んでください。十分細かい滑らかな向き付き三角形分割の存在だけを条件とし、整数係数の通常の特異カップ積の評価と照合します。
-* (204) は [ChernProduct.divisorNumber](../ANNS/ChapterIII/ChernIntersectionProduct.lean) を、幾何学的カレントが与えられた場合の積分と同一視します。直後の解析集合 Z の公式は `IsIntegral` が持つ滑らかなモデルを使い、与えたモデルによらないこと、第一 Chern 類だけで決まることを示します。
+* (204) は [ChernProduct.divisorNumber](../ANNS/ChapterIII/ChernIntersectionProduct.lean) を、幾何学的カレントが与えられた場合の積分と同一視します。直後の純 p 次元コンパクト解析集合 Z 上の交点数は、[正則部分での積分](DIRECT_CURRENT_COMPARISON.ja.md)を用いる `CurveMass.OnSubset.unique_intersection` により第一 Chern 類だけで決まります。`tensor_direct` は各因子についての加法性を与えます。ここでの値は複素数で、整数性はこの定理の結論に含まれません。
 
 ## 入力の範囲
 
-曲線の正規化は非コンパクトな場合にも使えます。III.2.96 は p = 1、III.2.98・99・139 は周囲の複素次元が 2 以下のとき、積分カレントの存在に一般の解消を必要としません。III.2.103 の曲面版は [上位集合の解析性](SIU_ANALYTICITY.ja.md) の証明と合わせて追加の仮定なしで使えます。高次元でも[正則部分上の積分](REGULAR_INTEGRATION.ja.md)そのものは直接構成します。一般の場合に閉性まで得るには III.2.72 の解消入力を使います。積分比較自体はそのような大域的な解消定理を仮定しません。
+曲線の正規化は非コンパクトな場合にも使えます。III.2.96 は p = 1、III.2.98・99・139 は周囲の複素次元が 2 以下のとき、積分カレントの存在に一般の解消を必要としません。III.2.103 の曲面版は [上位集合の解析性](SIU_ANALYTICITY.ja.md) の証明と合わせて追加の仮定なしで使えます。高次元でも[正則部分上の積分と閉性](REGULAR_STOKES_THEOREM.ja.md)から[因子の積分カレント](REGULAR_WEIL_CURRENT.ja.md)を直接構成できます。積分比較自体はそのような大域的な解消定理を仮定しません。

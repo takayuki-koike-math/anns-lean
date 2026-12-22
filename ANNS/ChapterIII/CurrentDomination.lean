@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RegularCurrentMajorant
 public import ANNS.ChapterIII.GlobalTestMajorant
 public import ANNS.ChapterIII.IntegratedMajorant
 
@@ -59,12 +60,8 @@ theorem uniform_majorant (f : Test h a C K (p*2)) :
     ∃ g : Test h a C K (p*2),Strong h a C p g.val ∧
       ∀ (A : Set R.space) (T : StrongDual ℂ (Test h a C K (p*2))),
         IsIntegral h a C K A p T → ‖T f‖ ≤ (T g).re := by
-  obtain ⟨g,hg,he⟩ := global_majorant h a C K f
-  refine ⟨g,hg,?_⟩
-  intro A T ht
-  obtain ⟨s,b,_⟩ := ht.formula
-  rw [ht.eq_current s b]
-  exact s.current_majorant h a b C K f g he
+  obtain ⟨g,hg,he⟩ := RegularIntegration.uniform_majorant h a C K f
+  exact ⟨g,hg,fun A T ht => he A T ht.toRegular⟩
 
 end Source
 

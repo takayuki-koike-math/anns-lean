@@ -268,3 +268,36 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.Uniformization.lemma_2_178_disk
 #check ANNS.ChapterIII.IntersectionCup.formula_202_ordinary
 #check ANNS.ChapterIII.IntersectionCup.formula_203_ordinary
+
+-- Chapter III in v0.68.0
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Curve.theorem_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Curve.formula
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Curve.remark_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Curve.finite_centers
+#check ANNS.ChapterIII.RegularIntegration.theorem_2_96
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_direct
+#check ANNS.ChapterIII.RegularIntegration.remark_2_98
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98_direct
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98_hom_direct
+#check ANNS.ChapterIII.RegularIntegration.remark_2_98_hom
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99_direct
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99_standard
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.remark_2_100
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.Potential.restriction
+#check ANNS.ChapterIII.Plurisubharmonic.PotentialCurrent.admissible_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.restriction_2_100
+#check ANNS.ChapterIII.SiuLevels.theorem_2_103_direct
+#check ANNS.ChapterIII.SiuLevels.formula_175_direct
+#check ANNS.ChapterIII.RegularIntegration.ordinary_active
+#check ANNS.ChapterIII.ComplexGeometry.DivisorMetric.lemma_2_139_direct
+#check ANNS.ChapterIII.ComplexGeometry.DivisorMetric.formula_195_direct
+#check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.classification
+#check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.universal_cover
+#check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.marked_iff
+#check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.disk_iff
+#check ANNS.ChapterIII.ComplexGeometry.TranslationCurve.PlaneCover.entire_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.mittag_leffler
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.mittag_leffler_germs
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.weierstrass

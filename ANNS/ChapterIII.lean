@@ -161,5 +161,10 @@ public import ANNS.ChapterIII.FornaessNarasimhan
 public import ANNS.ChapterIII.RiemannMapping
 public import ANNS.ChapterIII.Uniformization
 public import ANNS.ChapterIII.RegularIntegration
+public import ANNS.ChapterIII.OpenRiemannSurfaces
+public import ANNS.ChapterIII.RegularStokesTheorem
+public import ANNS.ChapterIII.CurvePrincipalization
+public import ANNS.ChapterIII.RegularWeilCurrent
+public import ANNS.ChapterIII.DirectCurrentComparison
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

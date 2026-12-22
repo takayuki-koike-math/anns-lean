@@ -3,7 +3,7 @@
 `import ANNS.ChapterIII.SiuDecomposition` で使える。ANNS v1.2 p.457。
 主な名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu`。
 
-[解析性と曲面の最終定理](SIU_ANALYTICITY.ja.md) は `ANNS.ChapterIII.SiuAnalyticity` から使えます。以下の `LocalPotentials` は III.2.118、`AnalyticInput` は III.2.134 を使って証明済みです。一般の高次元で残るのは素因子の積分カレントの存在です。
+[解析性と曲面の最終定理](SIU_ANALYTICITY.ja.md) は `ANNS.ChapterIII.SiuAnalyticity` から使えます。以下の `LocalPotentials` は III.2.118、`AnalyticInput` は III.2.134 を使って証明済みです。任意の正の複素次元で素因子の積分カレントを直接構成した最終定理は [`theorem_2_103_direct`](../ANNS/ChapterIII/DirectSiuDecomposition.lean#L39) です。
 
 ## 中間定理の入口と入力の範囲
 
@@ -16,7 +16,7 @@
   実数しきい値は `rational_iff` と固定版 Oka の `Grauert.AnalyticSets.arbitrary` で回収した。
   曲線では `pole_card_bound` が円板内の極の個数を境界の上界と内点の値から抑え、`curve_levels` が解析性を証明する。
   `curve` は局所表示の存在だけを仮定し、`Residual.on_curve` は残余の全 Lelong 数が零と示す。
-- III.2.72 の `Resolution.DesingularizationInput` は III.2.96 による積分カレントの存在にだけ用いた。
+- III.2.72 の `Resolution.DesingularizationInput` は III.2.96 による積分カレントの存在にだけ用いた。 [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_103_direct` と `formula_175_direct` はこの仮定を除いています。
   積分カレントの族が既にあれば `with_terms`、全ての素因子が滑らかなら `of_smooth_primes` が使える。
   既約成分の分解には III.2.45 を通じて Oka の証明済みの Cartan の定理を使う。
 

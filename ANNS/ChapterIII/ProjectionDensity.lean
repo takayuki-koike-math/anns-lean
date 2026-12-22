@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.DivisorIntegralLocal
 public import ANNS.ChapterIII.HorizontalVolume
 
 /-! # ANNS III.2.99. The density of a horizontal projection test on the source of integration -/

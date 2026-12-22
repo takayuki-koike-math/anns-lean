@@ -62,14 +62,8 @@ theorem single_iff (P : Component R) :
     rw [F.single P]
     exact hf.integral P (by simp [Principal.single_apply])
   intro ht
-  obtain ⟨s,_,_⟩ := ht.formula
-  obtain ⟨F,hf⟩ := active_of h a C K (Principal.single P) (by
-    intro Q hq
-    have : Q = P := by
-      by_contra e
-      exact hq (ite_eq_right e)
-    subst Q
-    exact ⟨s⟩)
+  obtain ⟨F,hF⟩ := family_exists_direct h a C K
+  have hf := hF.active (Principal.single P)
   refine ⟨F,hf,?_⟩
   rw [F.single]
   exact (hf.integral P (by simp [Principal.single_apply])).unique ht

@@ -38,12 +38,17 @@
 | 57・(164) | [Łojasiewicz の勾配不等式](GRADIENT_WITHOUT_RESOLUTION.ja.md) | 第171・172分冊。任意次元の実解析関数で主化・解消の入力を除いた。 |
 | 88 | [Fornæss–Narasimhan の円板判定](FORNAESS_NARASIMHAN.ja.md) | 第173～179分冊の40本。局所射影と比較原理、連続多重劣調和補間、特異点での局所延長、非被約を含む円板判定 |
 | 96・(172) | [正則部分上の積分](REGULAR_INTEGRATION.ja.md) | 第180–186分冊。局所射影、体積評価、分割に依存しない絶対収束、カレントの連続性、双次数、半正値性、測度係数。 |
+| 96 | [特異集合を横切る Stokes](REGULAR_STOKES_THEOREM.ja.md) | 第187–192分冊。式 (172) の閉性を特異点解消なしに示し、積分カレントの存在と一意性を任意次元で証明。 |
+| 96・98・99・103 | [一般の因子と切片](REGULAR_WEIL_CURRENT.ja.md) | 第193–196分冊。固有な源との比較、正則部分の切片公式と例外集合、任意次元の因子積分と一意性。 |
+| 96・98・99・103・139・(204) | [正則部分による直接構成](DIRECT_CURRENT_COMPARISON.ja.md) | 第197・198分冊。一般の解消への依存を外し、固有モデルでの計算は比較補題に移した。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第186分冊までの受け渡しのうち統合した 1014 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。
 * ANNS 本体の `SteinDolbeault` と `CompleteDolbeault` で III.2.155 の形式・カレントによる結論を III.2.116・165 と接続します。
 * 用例は分冊の利用例を各入口ごとにまとめ、III.2.155 には形式の解を取り出す例まで加えました。公理と宣言依存は `Verification/`、番号と宣言の照合は [Catalog](../Verification/Catalog.lean) にあります。
+
+* 第198分冊で差し替えた21本には、以前の本体由来の19本と、分冊から受領済みの2本（RegularCurrentType、RegularIntegralComparison）を含みます。[変更履歴](regular-integration-revisions.json) に旧版・新版のハッシュと旧分冊の対応を保存しました。

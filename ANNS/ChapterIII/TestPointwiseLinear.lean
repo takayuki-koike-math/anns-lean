@@ -1,7 +1,9 @@
 module
 
+public import ANNS.ChapterI.ChartScalarReconstruction
 public import ANNS.ChapterIII.StrongTraceForm
-public import ANNS.ChapterIII.RationalLelongLevels
+public import ANNS.ChapterIII.IntegrationCharacterization
+public import ANNS.ChapterIII.IntegrationMeasures
 
 /-! # ANNS III.2.103. Linear operations on the actual compactly supported tests and smoothness in all coordinates -/
 

@@ -1,7 +1,8 @@
 module
 
 public import ANNS.ChapterIII.SumIntegral
-public import ANNS.ChapterIII.DivisorIntegralLocal
+public import ANNS.ChapterIII.IntegrationCharacterization
+public import ANNS.ChapterIII.IntegrationMeasures
 public import ANNS.ChapterIII.HolomorphicJacobian
 
 /-! # ANNS III.2.99. Normalized projection tests and the real Jacobian in paired coordinates -/

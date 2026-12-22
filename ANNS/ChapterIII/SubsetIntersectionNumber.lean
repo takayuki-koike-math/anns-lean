@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.DirectSubsetTrace
 public import ANNS.ChapterIII.SubsetGeometricProduct
 
 /-! # ANNS III.2, after (204). Intersections on arbitrary compact pure-dimensional analytic subsets -/
@@ -72,8 +73,10 @@ theorem choices {C' : Centers A.manifold (chartDim a)} {K' : CompactExhaustion X
     (ht' : IsIntegral A.manifold (chartDim a) C' K' Z p T')
     (χ' : Cutoff A.manifold (chartDim a) Z) :
     evaluateOn a C K T₀ χ f = evaluateOn a C' K' T' χ' f := by
-  obtain ⟨s,b,_⟩ := ht.formula
-  exact (model a C K ha hc s b T₀ ht χ f).trans (model a C' K' ha hc s b T' ht' χ' f).symm
+  obtain ⟨χ₀⟩ := exists_cutoff A.manifold (chartDim a) hc
+  let α := product (List.ofFn f)
+  exact (independentTest a C K χ α T₀ ht ha ht χ₀).trans
+    (independentTest a C' K' χ' α T' ht' ha ht χ₀).symm
 
 theorem symmetric (σ : Equiv.Perm (Fin p)) :
     evaluateOn a C K T₀ χ (f ∘ σ) = evaluateOn a C K T₀ χ f := by
@@ -85,11 +88,16 @@ theorem symmetric (σ : Equiv.Perm (Fin p)) :
 include ht ha hc in
 theorem classes {g : Fin p → Factor A} (e : ∀ i,cl (f i) = cl (g i)) :
     evaluateOn a C K T₀ χ f = evaluateOn a C K T₀ χ g := by
-  obtain ⟨s,b,_⟩ := ht.formula
-  rw [model a C K ha hc s b _ ht,model a C K ha hc s b _ ht]
-  apply compare (regular s) (functional ha hc s b) [] (u:=List.ofFn f) (v:=List.ofFn g)
-  simp only [List.map_ofFn]
-  exact congrArg List.ofFn (funext e)
+  cases p with
+  | zero =>
+    have eq : f = g := funext fun i => Fin.elim0 i
+    rw [eq]
+  | succ p =>
+    obtain ⟨χ₀⟩ := exists_cutoff A.manifold (chartDim a) hc
+    rw [choices a C K ha hc T₀ ht χ f ht χ₀,choices a C K ha hc T₀ ht χ g ht χ₀]
+    apply (directTrace a C K χ₀ T₀ ht).same_classes [] (u:=List.ofFn f) (v:=List.ofFn g)
+    simp only [List.map_ofFn]
+    exact congrArg List.ofFn (funext e)
 
 include ht ha hc in
 theorem first_chern {g : Fin p → Factor A}
@@ -98,6 +106,43 @@ theorem first_chern {g : Fin p → Factor A}
     evaluateOn a C K T₀ χ f = evaluateOn a C K T₀ χ g := by
   let _ := A.locallyCompact
   exact classes a C K ha hc T₀ ht χ f (fun i => cl_congr _ _ _ (e i))
+
+open Reduction Dimension
+open scoped ENat
+
+include C K ha hc in
+/-- The intersection number after (204) for all choices with fixed Chern classes. -/
+theorem unique_intersection (hd : ∀ z, localDim (subspace A.object Z) z = p) (hp : p ≤ n) :
+    ∃! v : ℂ, ∀ (C' : Centers A.manifold (chartDim a)) (K' : CompactExhaustion X)
+      (T' : StrongDual ℂ (Source.Test A.manifold (chartDim a) C' K' (p*2))),
+      IsIntegral A.manifold (chartDim a) C' K' Z p T' →
+      ∀ (χ' : Cutoff A.manifold (chartDim a) Z) (g : Fin p → Factor A),
+      (∀ i, Picard.c1 (example_2_31_i A.manifold) (Line.cl (f i).obj) =
+          Picard.c1 (example_2_31_i A.manifold) (Line.cl (g i).obj)) →
+      evaluateOn a C' K' T' χ' g = v := by
+  obtain ⟨T,hT,_⟩ := theorem_2_96_direct A.manifold (chartDim a) C K ha hd hp
+  obtain ⟨cut⟩ := exists_cutoff A.manifold (chartDim a) hc
+  refine ⟨evaluateOn a C K T cut f,?_,fun v hv => (hv C K T hT cut f (fun _ => rfl)).symm⟩
+  intro C' K' T' ht' χ' g e
+  exact ((choices a C K ha hc T hT cut f ht' χ').trans
+    (first_chern a C' K' ha hc T' ht' χ' f e)).symm
+
+/-- Additivity of the same intersection pairing in any slot, evaluated
+on the regular locus even when no smooth model has been specified. -/
+theorem tensor_direct
+    {T : StrongDual ℂ (Source.Test A.manifold (chartDim a) C K (p.succ*2))}
+    (hT : IsIntegral A.manifold (chartDim a) C K Z p.succ T)
+    (l r : List (Factor A)) (u w : Factor A)
+    (m : (Line.tensor u.obj w.obj).data.Metric)
+    (d f g : Fin p.succ → Factor A)
+    (hd : List.ofFn d = l ++ ⟨Line.tensor u.obj w.obj,m⟩ :: r)
+    (hf : List.ofFn f = l ++ u :: r) (hg : List.ofFn g = l ++ w :: r) :
+    evaluateOn a C K T χ d = evaluateOn a C K T χ f + evaluateOn a C K T χ g := by
+  let _ := A.locallyCompact
+  let τ := directTrace a C K χ T hT
+  change τ.number (List.ofFn d) = τ.number (List.ofFn f) + τ.number (List.ofFn g)
+  rw [hd,hf,hg]
+  exact τ.tensor_slot l r (example_2_31_i A.manifold) u w m
 
 include ha hc in
 theorem tensor_slot (l r : List (Factor A)) (u w : Factor A)

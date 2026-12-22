@@ -1,6 +1,7 @@
 module
 
-public import ANNS.ChapterIII.TransverseSlices
+public import ANNS.ChapterIII.IntegrationCharacterization
+public import ANNS.ChapterIII.IntegrationMeasures
 
 /-! # ANNS III.2.99. The stalk at a point in an arbitrary chart and the germ of a local equation -/
 
@@ -43,13 +44,11 @@ open scoped ComplexOrder
 variable (h : IsComplexManifold R) (a : h.chart.atlas.Pure n)
     (C : Centers h a) (K : CompactExhaustion R.space)
 
-open Slicing Atlas.Paired MeasureTheory DivisorCurrent
-open Weil (Component Divisor meeting on_compact)
+open Atlas.Paired MeasureTheory
 
 namespace Lelong
 
-open Atlas VanishingOrder Along LocalEquation
-open Oka (HolGerm)
+open Atlas
 
 abbrev domain (q : R.space) : Opens (H n) := ⟨(a.coord q).target,(a.coord q).open_target⟩
 

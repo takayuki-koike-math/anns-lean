@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.TransverseSlices
 public import ANNS.ChapterIII.GermParameterChart
 
 /-! # ANNS III.2.99. Actual centered germs of local sections and vanishing along a subset -/

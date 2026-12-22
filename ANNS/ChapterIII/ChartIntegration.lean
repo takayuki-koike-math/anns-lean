@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RegularClosedStokes
 public import ANNS.ChapterIII.FamilyIntegration
 
 /-! # ANNS III.2.100. Realizations of the integration current on an ambient chart and exact comparison across sources -/
@@ -76,10 +77,9 @@ theorem Realizes.functional {V : Opens (H n)}
 
 theorem Realizes.stokes (hQ : Realizes h a C K q T₀ U Ω Q)
     (ht : IsIntegral h a C K A p T₀) (hp : 0 < p) : Frame.Stokes (Q.functional Ω Q.one) := by
-  obtain ⟨t,c,_⟩ := ht.formula
   intro η
-  obtain ⟨f,hf,hz⟩ := t.stokes h a c C K q hp hQ.chart η
-  rw [hQ.value _ f hf,ht.eq_current t c,hz]
+  obtain ⟨f,hf,hz⟩ := RegularIntegration.closed_chart_stokes h a C K q ht.closed hp hQ.chart η
+  rw [hQ.value _ f hf,hz]
 
 variable (h a C K q)
 

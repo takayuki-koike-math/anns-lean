@@ -70,6 +70,12 @@ structure Family (k : ℕ) where
 def Terms (F : Family h a C K ((n-1) * 2)) : Prop :=
   ∀ P : Component R, IsIntegral h a C K P.val (n-1) (F.term P)
 
+theorem family_exists_direct :
+    ∃ F : Family h a C K ((n-1) * 2),Terms h a C K F := by
+  choose T hT _ using fun P : Component R ↦ theorem_2_96_direct h a C K
+    P.property.1 (prime_dimension h a P).2 (Nat.sub_le n 1)
+  exact ⟨⟨T,fun P ↦ (hT P).support⟩,hT⟩
+
 theorem family_of (e : ∀ P : Component R,Nonempty (Source R P.val)) :
     ∃ F : Family h a C K ((n-1) * 2),Terms h a C K F := by
   choose T hT _ using fun P : Component R ↦ of_source h a C K (e P).some

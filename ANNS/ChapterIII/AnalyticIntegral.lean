@@ -1,7 +1,7 @@
 module
 
-public import ANNS.ChapterIII.IntegrationCharacterization
-public import ANNS.ChapterIII.IntegrationMeasures
+public import ANNS.ChapterIII.RegularProperFormula
+public import ANNS.ChapterIII.RegularSourceDimension
 
 /-! # ANNS III.2.96. The integration current and its uniqueness without an existence theorem for resolutions -/
 
@@ -44,11 +44,12 @@ open scoped ComplexOrder
 variable (h : IsComplexManifold R) (a : h.chart.atlas.Pure n)
     (C : Centers h a) (K : CompactExhaustion R.space)
 
-/-- The first field contains the equality of integrals and absolute convergence,
-not just a choice of abstract functional. -/
+/-- The absolutely convergent integral on the regular locus in (172),
+together with its geometric properties. -/
 structure IsIntegral (A : Set R.space) (p : ℕ) (T₀ : StrongDual ℂ (Test h a C K (p * 2))) :
     Prop where
-  formula : ∃ (s : Source R A) (b : s.smooth.chart.atlas.Pure p),s.Computes h a b C K T₀
+  formula : ∃ (ha : AnalyticSubset R A) (hp : ∀ z,localDim (subspace R A) z = p),
+    RegularIntegration.Formula h a C K ha hp T₀
   closed : Closed h a C K (p * 2) T₀
   bidegree : PureCurrent h a C K (n-p) (n-p) (p * 2) T₀
   positive : PositiveCurrent h a C K p T₀
@@ -57,27 +58,49 @@ structure IsIntegral (A : Set R.space) (p : ℕ) (T₀ : StrongDual ℂ (Test h 
   support : supportedOn h a C K A (p * 2) T₀
   compact : IsCompact A → compactSupport h a C K (p * 2) T₀
 
-theorem isIntegral (s : Source R A) (b : s.smooth.chart.atlas.Pure p)
-    (ha : AnalyticSubset R A) (hp : p ≤ n) :
-    IsIntegral h a C K A p (s.current h a b C K) :=
-  ⟨⟨s,b,(s.computes_iff h a b C K _).mpr rfl⟩,
-    s.current_closed h a b C K,s.current_type h a b C K hp,s.current_positive h a b C K,
-    s.current_weak h a b C K hp,s.measure_coefficients h a b C K,
-    s.support_subset h a b C K ha,s.current_compact h a b C K ha⟩
-
 variable {h a C K}
   {T₀ T₁ : StrongDual ℂ (Test h a C K (p * 2))}
 
+theorem IsIntegral.of_regular (ht : RegularIntegration.IsRegularIntegral h a C K A p T₀) :
+    IsIntegral h a C K A p T₀ :=
+  ⟨ht.formula,ht.closed,ht.bidegree,ht.positive,ht.weak,ht.measures,ht.support,ht.compact⟩
+
+theorem IsIntegral.toRegular (ht : IsIntegral h a C K A p T₀) :
+    RegularIntegration.IsRegularIntegral h a C K A p T₀ := by
+  refine ⟨ht.formula,ht.closed,ht.bidegree,ht.positive,ht.weak,ht.measures,?_,
+    ht.support,ht.compact⟩
+  obtain ⟨ha,hp,he⟩ := ht.formula
+  rw [(RegularIntegration.formula_iff h a C K ha hp T₀).mp he]
+  exact (RegularIntegration.regularParam (example_2_31_i h) ha).regular_support h a
+    (RegularIntegration.regular_pure (example_2_31_i h) ha hp) C K ha hp
+
+theorem isIntegral_iff_regular :
+    IsIntegral h a C K A p T₀ ↔ RegularIntegration.IsRegularIntegral h a C K A p T₀ :=
+  ⟨IsIntegral.toRegular,IsIntegral.of_regular⟩
+
 theorem IsIntegral.eq_current (ht : IsIntegral h a C K A p T₀)
     (s : Source R A) (b : s.smooth.chart.atlas.Pure p) :
-    T₀ = s.current h a b C K := by
-  obtain ⟨u,c,hu⟩ := ht.formula
-  exact ((u.computes_iff h a c C K _).mp hu).trans (u.current_unique h a c C K s b)
+    T₀ = s.current h a b C K :=
+  ht.toRegular.eq_current s b
 
 theorem IsIntegral.unique (ht : IsIntegral h a C K A p T₀) (hu : IsIntegral h a C K A p T₁) :
-    T₀ = T₁ := by
-  obtain ⟨u,c,_⟩ := ht.formula
-  exact (ht.eq_current u c).trans (hu.eq_current u c).symm
+    T₀ = T₁ :=
+  ht.toRegular.unique hu.toRegular
+
+variable (h a C K)
+
+theorem isIntegral (s : Source R A) (b : s.smooth.chart.atlas.Pure p)
+    (ha : AnalyticSubset R A) (hp : p ≤ n) :
+    IsIntegral h a C K A p (s.current h a b C K) := by
+  have hd := RegularIntegration.pure_downstairs s h b ha
+  rw [RegularIntegration.source_eq_integral s h a b C K ha hd]
+  exact IsIntegral.of_regular (RegularIntegration.regular_integral h a C K ha hd hp)
+
+theorem theorem_2_96_direct (ha : AnalyticSubset R A)
+    (hd : ∀ z, localDim (subspace R A) z = p) (hp : p ≤ n) :
+    ∃! T₀, IsIntegral h a C K A p T₀ := by
+  simp_rw [isIntegral_iff_regular]
+  exact RegularIntegration.theorem_2_96 h a C K ha hd hp
 
 end Integration
 

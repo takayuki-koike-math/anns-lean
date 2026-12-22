@@ -105,7 +105,7 @@ theorem restriction_2_100 (h₀ : IsIntegral h a C K A p T₀) (hp : 0 < p)
       (∀ x,ClosedRestriction p (M x).form) ∧
       ∀ P' : Data h.chart.atlas, P'.toGlobal = B →
         ∀ x y (N : WedgePatch h a C K T₀ P' y),CompatiblePatches (M x) N := by
-  obtain ⟨s,b,_⟩ := h₀.formula
+  obtain ⟨s,b,_⟩ := id ha
   have hx := (admissibleAlong_iff (a := a) s b he).mp ha
   let M (x : R.space) := Classical.choice ((hx x).patch h₀ hp)
   exact ⟨M,fun x ↦ (M x).positive,fun _ he' x _ N ↦

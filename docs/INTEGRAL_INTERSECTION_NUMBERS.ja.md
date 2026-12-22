@@ -31,3 +31,5 @@ ANNS v1.2 pp.490–491。入口は `import ANNS.ChapterIII.IntegralIntersectionN
 5. `FaceMap.pull_topCup` と `OrientedCells.evaluate_pull` で通常の特異カップ積の評価に戻します。I.7.24 の添字の重複を許す神経で計算したい場合は、良い被覆についての `formula_203_picard` もあります。
 
 本文が参照する [De4, Chap. IV, §8] の比較について、ここで証明した範囲はこれらの第一 Chern 類の積です。任意の de Rham 類の環同型や一般の向き付け可能な位相多様体の基本類の構成全体は主張していません。[依存検査](../Verification/IntegralIntersectionNumbersAudit.lean) も参照してください。
+
+式 (204) に続く純次元コンパクト解析集合上の数値と各因子での加法性は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `unique_intersection`、`tensor_direct` を参照してください。

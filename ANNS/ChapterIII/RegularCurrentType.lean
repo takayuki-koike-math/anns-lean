@@ -1,7 +1,8 @@
 module
 
 public import ANNS.ChapterIII.RegularIntegralCurrent
-public import ANNS.ChapterIII.AnalyticIntegral
+public import ANNS.ChapterIII.IntegrationCharacterization
+public import ANNS.ChapterIII.IntegrationMeasures
 
 /-! # ANNS III.2.96. Support and bidegree of the directly defined regular current. -/
 

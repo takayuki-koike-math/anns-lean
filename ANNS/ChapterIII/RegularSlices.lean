@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RegularProjectedSlices
 public import ANNS.ChapterIII.ProjectionPartition
 
 /-! # ANNS III.2.99. Slicing (172) on the regular part, independent of the smooth modification -/
@@ -54,18 +55,7 @@ variable {h a C K} {q : R.space} {L : H n →L[ℂ] H p} {ψ : H n → ℂ}
 theorem IsIntegral.slices {T₀ : StrongDual ℂ (Test h a C K (p*2))}
     (ht : IsIntegral h a C K A p T₀) {f : Test h a C K (p*2)}
     (hf : Horizontal h a C K q L ψ f) : SumIntegral volume (slicesOf h a A q L ψ) (T₀ f) := by
-  obtain ⟨s,b,_⟩ := ht.formula
-  rw [ht.eq_current s b]
-  apply reindex (s.slices h a b C K q L ψ hf) s.project
-  · intro x hx y hy e
-    exact congrArg Subtype.val (s.good_embedding.injective
-      (show s.project (⟨x,hx.1⟩ : s.good).val = s.project (⟨y,hy.1⟩ : s.good).val from e))
-  · exact fun _ hx ↦ ⟨s.good_iff.mp hx.1,hx.2⟩
-  · exact fun _ _ ↦ rfl
-  · exact fun _ _ ↦ rfl
-  rintro z ⟨hz,hq⟩ _
-  obtain ⟨y,hy,rfl⟩ := s.good_image.ge hz
-  exact ⟨y,⟨hy,hq⟩,rfl⟩
+  exact ht.toRegular.slices hf
 
 def counted (h : IsComplexManifold R) (a : h.chart.atlas.Pure n) (D : Divisor R)
     (q : R.space) (L : H n →L[ℂ] H (n-1)) (ψ : H n → ℂ) (y : Model (n-1)) (x : R.space) :=

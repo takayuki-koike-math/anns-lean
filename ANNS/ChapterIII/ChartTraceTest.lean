@@ -1,5 +1,6 @@
 module
 
+public import ANNS.ChapterIII.RationalLelongLevels
 public import ANNS.ChapterIII.TestPointwiseLinear
 public import ANNS.ChapterIII.TestPointwiseChange
 

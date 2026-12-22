@@ -21,4 +21,4 @@ II.3.82 の滑らかな形式をカレントとして読む写像を、III.2.22 
 
 * `lemma_2_139`、`formula_195`、`example_2_140` は、積分カレントの照合箇所で III.2.98 の定義を満たす対象を引数に取ります。特異点解消は使いません。
 * `lemma_2_139_small` は次元 1 以下で存在と一意性を含みます。`with_sources` では非零成分ごとの積分用の表示で足ります。
-* `general_existence` だけは任意次元で積分カレントを存在させるため、III.2.98 の `remark_2_98` を通じて III.2.72 の `Resolution.DesingularizationInput` を引数に取ります。新たな公理は導入しません。
+* `general_existence` は特異点解消を使う旧経路です。任意次元での `lemma_2_139_direct` と `formula_195_direct` は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) によりこの仮定を除いています。

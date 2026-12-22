@@ -9,7 +9,7 @@ ANNS v1.2 p.457、pp.470–471。入口は `import ANNS.ChapterIII.SiuPotentialC
 [III.2.103 の分解の証明](SIU_DECOMPOSITION.ja.md) における `LocalPotentials` を
 III.2.118 から導いた。従来の定理もそのまま呼び出せる。
 
-下表の解析性は [SiuLevels.analytic_input](SIU_ANALYTICITY.ja.md) で証明済みです。同じページに曲面の最終定理と高次元での仮定を示します。
+下表の解析性は [SiuLevels.analytic_input](SIU_ANALYTICITY.ja.md) で証明済みです。任意の正の複素次元で [`theorem_2_103_direct`](../ANNS/ChapterIII/DirectSiuDecomposition.lean#L39) が使えます。下表では個々の中間定理の仮定を示します。
 
 | 宣言 | 結論 | 中間定理の入力 |
 |---|---|---|
@@ -18,6 +18,8 @@ III.2.118 から導いた。従来の定理もそのまま呼び出せる。
 | `theorem_2_103_curve` | 曲線上の Siu 分解、上位集合、残余、係数と一意性 | なし |
 | `with_given_terms`、`smooth_primes` | 積分カレントの族を与えた場合、または全ての素因子が滑らかな場合 | 正の有理数での上位集合の解析性 |
 | `theorem_2_103_of_analyticity` | 正の純次元での一般の分解と一意性 | 上記の解析性と III.2.96 の解消入力 |
+
+上位集合の解析性と各素因子のカレントを内部で導く経路は [正則部分からの直接構成](DIRECT_CURRENT_COMPARISON.ja.md) の `theorem_2_103_direct`、`formula_175_direct` です。
 
 `Result.decomposition` は分解の存在と一意性、`Result.for_potential` は指定した代表の
 同値類での結論を取り出す。正の次元はテストの双次数から従う。
