@@ -29,3 +29,9 @@ ANNS v1.2 pp.441–442。入口は `import ANNS.ChapterIII.LogResolutions`。
 `compact_resolution` は基底全体がコンパクトなら上の局所入力だけで足りる。
 `compact_support` は台だけがコンパクトな場合。III.2.72 の恒等写像との貼り合わせを含めた `PrincipalizationWithGluing` を使い、`local_input` で局所版も得られる。
 一般の非コンパクト空間上で一つの有限列が常に存在するとは主張しない。
+
+
+[局所解消の大域化](LOCAL_RESOLUTION_DESCENT.ja.md) で `PrincipalizationInput.withGluing` を証明したので、台だけがコンパクトな場合も局所入力から貼り合わせまで行えます。孤立点での主化、任意の開部分への制限、局所存在との同値も参照してください。
+
+
+曲面上での点ブローアップによる構成は [III.2.71・式 (168)](SURFACE_RESOLUTION.ja.md) にまとめました。

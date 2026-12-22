@@ -166,5 +166,9 @@ public import ANNS.ChapterIII.RegularStokesTheorem
 public import ANNS.ChapterIII.CurvePrincipalization
 public import ANNS.ChapterIII.RegularWeilCurrent
 public import ANNS.ChapterIII.DirectCurrentComparison
+public import ANNS.ChapterIII.InducedRestriction
+public import ANNS.ChapterIII.LocalResolutionDescent
+public import ANNS.ChapterIII.SurfaceResolution
+public import ANNS.ChapterIII.CurveResolutionTower
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

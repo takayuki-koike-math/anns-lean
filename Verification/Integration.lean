@@ -301,3 +301,17 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.mittag_leffler
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.mittag_leffler_germs
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.OpenCurve.weierstrass
+
+-- Chapter III in v0.69.0
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.remark_2_100
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.restriction_2_100_full
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.singular_2_100
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.regular_2_100
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.SurfaceDescent.surface_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.SurfaceDescent.surface_168
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.SurfaceDescent.compact_surface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.Exhaustion.normalization_tower
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.Exhaustion.remark_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.Exhaustion.desingularization_input
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.compact_singular_2_72
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.formula_168

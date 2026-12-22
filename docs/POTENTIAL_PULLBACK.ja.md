@@ -31,6 +31,8 @@ u の実数値代表が定める正則分布に i∂∂̄ を作用させた外�
 
 ## 特異解析集合への制限
 
+原文の可積分性から構成するには [誘導体積と制限](INDUCED_RESTRICTION.ja.md) の `Source.Direct.remark_2_100` を使います。以下では比較のために滑らかな固有モデルを用いる版を説明します。
+
 以下の `Source` と `Restriction` は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration` の下にある。
 
 * III.2.96 の積分カレントを `ht : IsIntegral h a C K A p T₀` として固定する。p ≥ 1 とする。
@@ -61,5 +63,5 @@ u の実数値代表が定める正則分布に i∂∂̄ を作用させた外�
 
 ### 仮定と出典
 
-二つの解消を与えたときの比較には、解消の存在定理は不要です。特異解析集合への制限では、[`Source.AdmissibleAlong`](../ANNS/ChapterIII/GlobalSingularWedge.lean) が局所ポテンシャルの可積分性に加えて滑らかな固有モデルの存在を要求します。v0.68.0 の `IsIntegral` の定義にはこの存在条件は含まれません。[追加仮定の一覧](ASSUMPTIONS.md#singular-restriction-model)も参照してください。
+ここで解消を用いた計算を行う場合は、比較したいモデルを別に与えます。`IsIntegral` 自体にモデルの存在は含まれません。[正則部分上の積分による制限](INDUCED_RESTRICTION.ja.md)はこのモデルを必要としません。
 一般の積分カレントの存在については III.2.96 の項に戻る。本文が局所有界な場合に挙げる [De3, §2.A, Proposition (2.1)] は上の証明の外部入力に加えていない。

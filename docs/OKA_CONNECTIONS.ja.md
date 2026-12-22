@@ -2,7 +2,7 @@
 
 ## 公開版での利用
 
-`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが入っています。分冊や追加の ZIP は不要です。第III章はこのうち 147 本を直接 import し、依存先を含めて 2,760 本を使います。
+`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが入っています。分冊や追加の ZIP は不要です。第III章はこのうち 149 本を直接 import し、依存先を含めて 2,760 本を使います。
 
 第III章の検証時には、第I・II章の ANNS v0.52.0、Oka 0.64.0 と Oka 0.1135.0 を使いました。旧版の `Oka/` 以下の全1,660本は両版で一致します。新しい版のみに含まれる [追加の 1,381 本](oka-extension.json) と合わせ、[利用したファイルと出典](CHAPTER_III_SOURCES.json)を確認できます。公開版では [Oka の集約ファイル](../Oka.lean) も 0.1135.0 のものです。
 
@@ -41,10 +41,13 @@
 | 96 | [特異集合を横切る Stokes](REGULAR_STOKES_THEOREM.ja.md) | 第187–192分冊。式 (172) の閉性を特異点解消なしに示し、積分カレントの存在と一意性を任意次元で証明。 |
 | 96・98・99・103 | [一般の因子と切片](REGULAR_WEIL_CURRENT.ja.md) | 第193–196分冊。固有な源との比較、正則部分の切片公式と例外集合、任意次元の因子積分と一意性。 |
 | 96・98・99・103・139・(204) | [正則部分による直接構成](DIRECT_CURRENT_COMPARISON.ja.md) | 第197・198分冊。一般の解消への依存を外し、固有モデルでの計算は比較補題に移した。 |
+| 71・72 | [局所解消の大域化](LOCAL_RESOLUTION_DESCENT.ja.md) | 第205–220分冊。局所主化と解消塔を台の外へ延長し、孤立した点の主化を扱う。 |
+| 71・(168) | [曲面での対数解消](SURFACE_RESOLUTION.ja.md) | 第221–234分冊。曲面上の主化から例外集合を含む単純正規交叉まで。 |
+| 72 | [正規化の点ブローアップへの分解](CURVE_RESOLUTION_TOWER.ja.md) | 第235–242分冊。局所次元1以下の被約空間で、特異点が無限個の場合を含む。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–242分冊については上表の各解説から利用例と検査箇所を確認できます。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。

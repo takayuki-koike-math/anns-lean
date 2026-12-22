@@ -35,4 +35,4 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration
 
 ## III.2.100 の適用範囲
 
-正則写像による引き戻しや滑らかな部分多様体への制限と、特異な解析集合への制限を区別してください。特異な場合、`GlobalSingularWedge` の `AdmissibleAlong` は現段階では局所可積分性に加え、滑らかな固有モデルの存在も要求します。III.2.96 の直接構成だけでは特異ポテンシャルとの積の極限までは従いません。
+[直接構成](INDUCED_RESTRICTION.ja.md) の `Source.Direct.remark_2_100` は局所ポテンシャルの可積分性を使います。滑らかな固有モデルの存在は要求しません。既にそのようなモデルを持つ場合には `Source.restriction_2_100` も使用できます。
