@@ -132,5 +132,16 @@ public import ANNS.ChapterIII.CurveDegree
 public import ANNS.ChapterIII.FlatFiberPeriods
 public import ANNS.ChapterIII.CurveRiemannRoch
 public import ANNS.ChapterIII.FlatFiberTensor
+public import ANNS.ChapterIII.SurfaceIntersections
+public import ANNS.ChapterIII.NemirovskiBoundaryTheorem
+public import ANNS.ChapterIII.OhsawaEstimate
+public import ANNS.ChapterIII.CurveResolutionComparison
+public import ANNS.ChapterIII.SurfaceAdjunction
+public import ANNS.ChapterIII.CompactDivisorPairing
+public import ANNS.ChapterIII.OhsawaRungeTheorem
+public import ANNS.ChapterIII.HartogsExtension
+public import ANNS.ChapterIII.CurveGeometricIntersection
+public import ANNS.ChapterIII.OhsawaHartogsEstimates
+public import ANNS.ChapterIII.OhsawaHartogsTheorem
 
 /-! # ANNS v1.2, Chapter III. Section 1 and selected results from Section 2. See docs/CHAPTER_III.md. -/

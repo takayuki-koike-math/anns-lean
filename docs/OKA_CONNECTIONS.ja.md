@@ -24,10 +24,15 @@
 | 206–208 | [平坦直線束の臨界半径と非分離性](FLAT_FIBER_LIMITS.ja.md) | 第91〜97分冊。座標被覆の Leray 性、自然位相、余境界の極限、制限と消滅半径。 |
 | 209 | [有限位数の係数と基底の H¹](FLAT_FIBER_PERIODS.ja.md) | 第98〜102分冊。式 (241)、周期係数による判定、引き戻し、積、定数項による分裂。 |
 | 209 | [引き戻しと積の同型](FLAT_FIBER_TENSOR.ja.md) | 第103〜105分冊。式 (246)、双方向の制限、分離性・次元の分類。 |
+| 191 | [Nemirovski の定理](NEMIROVSKI.ja.md) | 第106〜109分冊。Levi 平坦境界、レベル帯の積分と接触点の評価。 |
+| 195 | [大沢の補題](OHSAWA_ESTIMATE.ja.md) | 第110分冊。台上の下界による推定と式 (229)・(230)。 |
+| 194 | [大沢の Runge 型近似](OHSAWA_RUNGE.ja.md) | 第111–119分冊。台上での曲率正値性、標準切断の乗算による直極限とコンパクト集合上一様近似。 |
+| 192–193 | [大沢の境界評価と演習](OHSAWA_HARTOGS_ESTIMATES.ja.md) | 第120–130分冊。完備計量・曲率摂動・最高次数の解・台付き消滅からの延長。台の回収は次の行を参照。 |
+| 192 | [大沢の Hartogs 型延長定理](OHSAWA_HARTOGS_THEOREM.ja.md) | 第131・137・138分冊。第137分冊は旧第132–136分冊の併合版。最小作用素で解き、零延長と恒等定理で台を回収することで消滅、一意延長、境界連結性を証明。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第105分冊までの受け渡しのうち統合した 567 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+[対応表](oka-connections.json) に第138分冊までの受け渡しのうち統合した 756 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。
