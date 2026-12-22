@@ -97,5 +97,40 @@ public import ANNS.ChapterIII.UnitaryFlatBundles
 public import ANNS.ChapterIII.UnitaryHodgeTheory
 public import ANNS.ChapterIII.CompactKahlerDoubleLemma
 public import ANNS.ChapterIII.FlatHodgeDecomposition
+public import ANNS.ChapterIII.HodgeExamples
+public import ANNS.ChapterIII.FlatLineUniqueness
+public import ANNS.ChapterIII.FlatLineCriterion
+public import ANNS.ChapterIII.QConvexSpaces
+public import ANNS.ChapterIII.LeviBoundaryDiscs
+public import ANNS.ChapterIII.LeviFlatExamples
+public import ANNS.ChapterIII.SerreWithSupports
+public import ANNS.ChapterIII.MultiplierIdeals
+public import ANNS.ChapterIII.KazamaCalculations
+public import ANNS.ChapterIII.NadelCoherence
+public import ANNS.ChapterIII.NadelManifold
+public import ANNS.ChapterIII.NormalizationAndImages
+public import ANNS.ChapterIII.CoherentTopology
+public import ANNS.ChapterIII.ExceptionalSets
+public import ANNS.ChapterIII.StrongBoundaries
+public import ANNS.ChapterIII.ConvexSpaces
+public import ANNS.ChapterIII.SteinVanishing
+public import ANNS.ChapterIII.LeviEquivalences
+public import ANNS.ChapterIII.KazamaComparison
+public import ANNS.ChapterIII.NadelTheorem
+public import ANNS.ChapterIII.KodairaInterpolation
+public import ANNS.ChapterIII.PuncturedFlatness
+public import ANNS.ChapterIII.UedaEstimate
+public import ANNS.ChapterIII.KodairaUniformInterpolation
+public import ANNS.ChapterIII.FlatFiberFunctions
+public import ANNS.ChapterIII.KodairaEmbedding
+public import ANNS.ChapterIII.PicardExponential
+public import ANNS.ChapterIII.FlatFiberVanishing
+public import ANNS.ChapterIII.PicardTorus
+public import ANNS.ChapterIII.DivisorMetrics
+public import ANNS.ChapterIII.FlatFiberLimits
+public import ANNS.ChapterIII.CurveDegree
+public import ANNS.ChapterIII.FlatFiberPeriods
+public import ANNS.ChapterIII.CurveRiemannRoch
+public import ANNS.ChapterIII.FlatFiberTensor
 
-/-! # ANNS v1.2, Chapter III. Section 1 and III.2.1-121, 123-126, 157, 162-165, 169 and 174. -/
+/-! # ANNS v1.2, Chapter III. Section 1 and selected results from Section 2. See docs/CHAPTER_III.md. -/

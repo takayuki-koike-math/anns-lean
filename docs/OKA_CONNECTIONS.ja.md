@@ -1,0 +1,35 @@
+# 第III章後半の Oka 接続と固定入力
+
+## 公開版での利用
+
+`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが含まれます。分冊や追加の ZIP は不要です。第III章はこのうち 145 本を直接 import し、依存先を含めて 2,760 本を使います。
+
+第III章の検証時には、第I・II章の ANNS v0.52.0、Oka 0.64.0 と Oka 0.1135.0 を使いました。旧版の `Oka/` 以下の全1,660本は両版で一致します。新しい版のみに含まれる [追加の 1,381 本](oka-extension.json) と合わせ、[利用したファイルと出典](CHAPTER_III_SOURCES.json)を確認できます。公開版では [Oka の集約ファイル](../Oka.lean) も 0.1135.0 のものです。
+
+## 本文の番号と入口
+
+| 番号 | 入口 | 主な内容 |
+| --- | --- | --- |
+| 122・166・173–174 | [CoherentTopology](COHERENT_TOPOLOGY.ja.md) | 切断の位相、縮小、有限 Leray 被覆 |
+| 155–157・165 | [SteinVanishing](STEIN_VANISHING.ja.md) | 強 1 完備性からの消滅、一般複素空間の Stein 判定 |
+| 158–160・175 | [StrongBoundaries](STRONG_BOUNDARIES.ja.md) | 境界拡大と有限性 |
+| 162 | [LeviEquivalences](LEVI_EQUIVALENCES.ja.md) | 領域の各条件からの岡–Cartan の定理 |
+| 167–172 | [NormalizationAndImages](NORMALIZATION_AND_IMAGES.ja.md) | 第三連接性、正規化、Stein 分解、固有像、Chow |
+| 181–188 | [ExceptionalSets](EXCEPTIONAL_SETS.ja.md) と [ConvexSpaces](CONVEX_SPACES.ja.md) | 正則凸性、例外集合と Rossi の単射性 |
+| 198–203 | [KazamaComparison](KAZAMA_COMPARISON.ja.md) | 商多様体の層コホモロジー、回転差分、コサイクル |
+| 203 | [PuncturedFlatness](PUNCTURED_FLATNESS.ja.md) | 大域 ∂∂̄ 補題、実第一 Chern 類、平坦性 |
+| 204 | [UedaEstimate](UEDA_ESTIMATE.ja.md) | 平坦な切断の評価と商距離 |
+| 205 | [FlatFiberFunctions](FLAT_FIBER_FUNCTIONS.ja.md) | 四領域の正則関数、Picard 群での位数と冪写像 |
+| 206 | [係数類と消滅判定](FLAT_FIBER_VANISHING.ja.md) | 第85〜90分冊。共通の局所枠、下極限、係数類から四つの領域での消滅判定まで。 |
+| 206–208 | [平坦直線束の臨界半径と非分離性](FLAT_FIBER_LIMITS.ja.md) | 第91〜97分冊。座標被覆の Leray 性、自然位相、余境界の極限、制限と消滅半径。 |
+| 209 | [有限位数の係数と基底の H¹](FLAT_FIBER_PERIODS.ja.md) | 第98〜102分冊。式 (241)、周期係数による判定、引き戻し、積、定数項による分裂。 |
+| 209 | [引き戻しと積の同型](FLAT_FIBER_TENSOR.ja.md) | 第103〜105分冊。式 (246)、双方向の制限、分離性・次元の分類。 |
+
+## 分冊からの受け入れ
+
+[対応表](oka-connections.json) に第105分冊までの受け渡しのうち統合した 567 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+
+* III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
+* `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。
+* ANNS 本体の `SteinDolbeault` と `CompleteDolbeault` で III.2.155 の形式・カレントによる結論を III.2.116・165 と接続します。
+* 用例は分冊の利用例を各入口ごとにまとめ、III.2.155 には形式の解を取り出す例まで加えました。公理と宣言依存は `Verification/`、番号と宣言の照合は [Catalog](../Verification/Catalog.lean) にあります。
