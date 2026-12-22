@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.76.0"
+rev = "main"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -24,7 +24,7 @@ import Oka.GrauertLocalNormalization
 #check Oka.Grauert.grauert_hausdorff
 ```
 
-Run the following from that directory. Keep the resulting `lake-manifest.json`. To reproduce the [earlier Oka 0.640.0 snapshot](https://github.com/takayuki-koike-math/anns-lean/tree/2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62), set `rev` to `"2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62"`.
+Run the following from that directory. Keep the resulting `lake-manifest.json`.
 
 ```sh
 lake update anns
@@ -37,7 +37,7 @@ The package name is `anns`. Lean imports use the capitalized name `Oka`. The mod
 
 ## Hypercohomology of complexes
 
-Oka 0.1135.0 adds five results for complexes. Existing imports from v0.60.0, including those for base change of coherent sheaves, remain available. The five imports below correspond in order to the five declarations.
+Oka 0.1135.0 adds five results for complexes. Existing imports, including those for base change of coherent sheaves, remain available. The five imports below correspond in order to the five declarations.
 
 ```lean
 import Oka.HyperGrauert
@@ -134,7 +134,7 @@ import Oka.RingedAnalyticTheorem
 #check Oka.Grauert.Ringed.IsComplexSpace.grauert_on_support
 ```
 
-Build the last example with `lake build Oka.RingedAnalyticTheorem`. For a project pinned to **v0.55.0**, `import Oka.GrauertTheorem` already provides Cartan A and B, the three theorems on open sets and `Oka.Grauert.grauert` in the second-countable atlas setting.
+Build the last example with `lake build Oka.RingedAnalyticTheorem`. `import Oka.GrauertTheorem` already provides Cartan A and B, the three theorems on open sets and `Oka.Grauert.grauert` in the second-countable atlas setting.
 
 ## Using the ANNS definitions
 
@@ -142,6 +142,6 @@ The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second cohe
 
 ## Scope and verification
 
-ANNS Lean v0.76.0 retains [all 4,276 Oka 0.1135.0 modules](OKA_SOURCES.json) from v0.75.0. [Chapter III](CHAPTER_III.md) uses 152 direct imports and 2,810 modules including their dependencies. The [root module](../Oka.lean) imports 1,211 modules directly. See the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+The package includes [Oka 0.1135.0](OKA_SOURCES.json). See the [root module](../Oka.lean) and the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
-See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.
+See the [verification steps](VERIFICATION.md) for checks on the combined libraries.

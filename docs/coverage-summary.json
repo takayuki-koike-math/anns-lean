@@ -1,0 +1,24 @@
+{
+  "catalog_items": 704,
+  "numbered_items": 691,
+  "chapter_end_exercises": 13,
+  "exercise_items": 121,
+  "exercise_status_counts": {
+    "proved": 121
+  },
+  "status_counts": {
+    "proved": 579,
+    "definition": 91,
+    "mathematics": 1,
+    "notes": 2,
+    "not-started": 4,
+    "partial": 27
+  },
+  "mathematical_statements": 280,
+  "mathematical_status_counts": {
+    "proved": 261,
+    "not-started": 3,
+    "partial": 16
+  },
+  "explicit_declarations": 70381
+}

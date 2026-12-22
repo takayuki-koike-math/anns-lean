@@ -40,7 +40,7 @@ The two lists of stages can differ. For example, blowing up a Cartier divisor ca
 
 **Multiplicity over a point.** For a fixed ordered resolution, [`ResolvedFamily.maxMultiplicity`](../ANNS/ChapterIII/SyncSingularMultiplicity.lean) takes the maximum over the fiber of the multiplicities of the pulled-back singular ideal along the local normal crossing components. The maximum is attained and is zero exactly off the singular locus. It is upper semicontinuous. For each natural number m the set where the maximum exceeds m is analytic. [`ResolvedFamily.max_in_charts`](../ANNS/ChapterIII/SyncMultiplicityTest.lean) tests an upper bound in adapted coordinates. Import `ANNS.ChapterIII.ResolutionMultiplicity` for these results.
 
-**If you used v0.73.0 or earlier**, check whether your proof takes `Resolution.DesingularizationInput` as an argument. Version 0.74.0 proved its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
+**Migrating older proofs.** Check whether your proof takes `Resolution.DesingularizationInput` as an argument. The library proves its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
 
 ## When each connected component of the singular locus is compact
 

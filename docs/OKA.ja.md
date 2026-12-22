@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.76.0"
+rev = "main"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -24,7 +24,7 @@ import Oka.GrauertLocalNormalization
 #check Oka.Grauert.grauert_hausdorff
 ```
 
-同じ場所で以下を実行します。生成した `lake-manifest.json` を保存してください。Oka 0.640.0 の[先行公開版](https://github.com/takayuki-koike-math/anns-lean/tree/2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62)を再現する場合は、`rev` に `"2a9e5f11f6cc0aded3144e4ce6e7743c00db2b62"` を指定できます。
+同じ場所で以下を実行します。生成した `lake-manifest.json` を保存してください。
 
 ```sh
 lake update anns
@@ -37,7 +37,7 @@ lake env lean Quick.lean
 
 ## 複体の超コホモロジー
 
-Oka 0.1135.0 で加わった次の5件は、v0.60.0 から使える連接層の底変換定理と併用できます。既存の import はそのまま使えます。下の5行の import は、その下の5件の宣言と順に対応します。
+Oka 0.1135.0 で加わった次の5件は、連接層の底変換定理と併用できます。既存の import はそのまま使えます。下の5行の import は、その下の5件の宣言と順に対応します。
 
 ```lean
 import Oka.HyperGrauert
@@ -134,7 +134,7 @@ import Oka.RingedAnalyticTheorem
 #check Oka.Grauert.Ringed.IsComplexSpace.grauert_on_support
 ```
 
-この例のビルドは `lake build Oka.RingedAnalyticTheorem` です。従来の **v0.55.0** に固定したプロジェクトでも、`import Oka.GrauertTheorem` により A・B、開集合上の三定理、第二可算性を仮定したアトラス版の `Oka.Grauert.grauert` を利用できます。
+この例のビルドは `lake build Oka.RingedAnalyticTheorem` です。`import Oka.GrauertTheorem` により A・B、開集合上の三定理、第二可算性を仮定したアトラス版の `Oka.Grauert.grauert` を利用できます。
 
 ## ANNS の定義を使う場合
 
@@ -142,6 +142,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-ANNS Lean v0.76.0 では v0.75.0 の [Oka 0.1135.0 全4,276モジュール](OKA_SOURCES.json)をそのまま利用できます。[第III章](CHAPTER_III.ja.md)は152本を直接 import し、依存先を含む2,810本を使います。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
+このパッケージには [Oka 0.1135.0](OKA_SOURCES.json) が含まれます。[集約ファイル](../Oka.lean)および[第III章で使うモジュールの対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
 
-ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。
+ANNS と組み合わせた[検証手順](VERIFICATION.md)を参照してください。

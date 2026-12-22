@@ -1,3 +1,271 @@
 # ANNS Lean
 
-This is an intermediate source snapshot in the revised development history. For the current library, index and verification instructions see [main](https://github.com/takayuki-koike-math/anns-lean).
+[日本語](README.ja.md) · **[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean)** · [Examples](#examples) · [Coverage](#coverage) · [Build and reuse](#build-and-reuse) · [Verification](docs/VERIFICATION.md)
+
+## About this project
+
+ANNS Lean is a Lean 4 library of established results in complex analysis, complex geometry and local dynamics. Find a theorem by name or by its number in Takayuki Koike’s [*Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces*](https://tkoike.com/lecture/komaba2026/?lang=en#notes) (ANNS, v1.2). Check its hypotheses, read the proof and import it into your own project.
+
+**The main results included from Chapter III §2 require no [external theorem inputs](docs/ASSUMPTIONS.md).** The library constructs [compatible triangulations](docs/CHAPTER_III.md#triangulations) and [ordered, locally finite resolutions of singularities](docs/RESOLUTION.md) under their respective geometric hypotheses.
+
+## Examples
+
+**Homology of a compact analytic set ([III.2.56](https://tkoike.com/lecture/komaba2026/?lang=en&anns=compact_homology_2_56#lean)).** If $A$ is a compact analytic subset of a complex space, $H_q(A, \mathbb{Z})$ is finitely generated for every $q$. The ambient space may be singular. The final line uses only the hypotheses on the space and the subset, together with the degree $q$.
+
+```lean
+import ANNS.ChapterIII.CompactHomologyGeneral
+
+noncomputable section
+
+open Set
+open ANNS.ChapterII.Ringed ANNS.ChapterIII ANNS.AlgebraicTopology
+open ComplexGeometry ComplexGeometry.AnalyticGeometry
+
+variable {R : LocRingSpC} {A : Set R.space}
+
+example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
+    (hc : IsCompact A) (q : ℕ) : Module.Finite ℤ (IntegralSingularHomology A q) :=
+  compact_homology_2_56 h ha hc q
+```
+
+[Try this in a Lean project](#build-and-reuse) · [See the full example](Examples/ExampleCompactHomology.lean) · [Read the proof](ANNS/ChapterIII/CompactHomologyGeneral.lean)
+
+| What you can prove | Lean code |
+| --- | --- |
+| A coherent sheaf on a Stein space has zero cohomology in positive degrees. | [Cartan’s theorem B](Examples/OkaCartan.lean) |
+| Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
+| Bound the Laurent coefficients of a univalent exterior map and the diameter of the compact set it omits. | [Area theorem and III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
+| Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
+| A smooth compact connected curve of positive finite type in a complex surface admits a strictly plurisubharmonic function on a punctured neighborhood. | [Ueda’s theorem, V.4.6](Examples/UedaFiniteType.lean) |
+
+<details>
+<summary>More Lean examples by topic</summary>
+
+| Topic | Lean examples |
+| --- | --- |
+| One-variable complex analysis | [Liouville’s theorem](Examples/OneSidedLiouville.lean) · [Lelong–Poincaré formula](Examples/LelongPoincare.lean) |
+| Formal power series | [Siegel’s majorant theorem](Examples/Siegel.lean) |
+| Sheaf cohomology | [Resolutions with flat coefficients](Examples/FlatSheafResolutions.lean) · [Compact supports](Examples/CompactIntegrationFormula.lean) |
+| Several complex variables | [Hartogs’ theorem](Examples/SeparateAnalyticity.lean) · [Oka’s first coherence theorem](Examples/FirstCoherence.lean) |
+| Riemann surfaces | [Uniformization and universal covers](Examples/Uniformization.lean) · [Riemann mapping theorem](Examples/RiemannMapping.lean) |
+| Integration currents | [Closedness and uniqueness](Examples/RegularStokesTheorem.lean) · [Weil divisors](Examples/RegularWeilCurrent.lean) · [Restriction](Examples/InducedRestriction.lean) · [Applications without resolution](docs/CHAPTER_III.md#integration-current) |
+| Complex geometry | [Line bundles on the projective line](Examples/ProjectiveDegrees.lean) · [Smooth plane curves](Examples/SmoothPlaneCurves.lean) · [Serre duality](Examples/SerreDualityNoncompact.lean) |
+| Triangulations and homology | [Curves](Examples/CurveTriangulations.lean) · [Products and diagonals](Examples/CurveProducts.lean) · [Smooth pairs](Examples/SmoothNeighborhoods.lean) · [Local contractibility and finite generation](Examples/ExampleCompactHomology.lean) |
+| Blowups | [Universal property](Examples/UniversalBlowup.lean) · [Smooth centers](Examples/SmoothCenterGeometry.lean) |
+| Principalization and resolution | [Coordinate monomials](Examples/MonomialSeparation.lean) · [Finite sequences](Examples/LocalBranchResolution.lean) · [Locally finite towers](Examples/ParallelResolution.lean) · [Local hypersurfaces and the gradient inequality](Examples/LocalHypersurfaces.lean) · [Finite stages](Examples/ResolutionStages.lean) |
+| III.2.72 | [Compact singular locus](Examples/SamuelCompactResolution.lean) · [Near compact sets](Examples/CompactPartResolution.lean) · [Local factorizations](Examples/LocalResolutionFactors.lean) · [Gluing](Examples/LocalResolutionSNC.lean) · [Counterexample](Examples/NaturalTowerCounterexample.lean) · [One tower and two towers](Examples/LocalResolutionSeries.lean) |
+| [IV.2](docs/JET_LIMIT.md) | [The plane example](Examples/PlaneCompletion.lean) · [Inverse limits and stalks](Examples/FiniteJetLimit.lean) |
+| Germs and line bundles | [Finite jets and formal units](Examples/HolomorphicJets.lean) · [Ueda’s invertible sheaf](Examples/UedaComparison.lean) |
+| Formal neighborhoods | [Strong 1-convexity](Examples/FormalLine.lean) · [Surfaces](Examples/RossiPrinciple.lean) · [Changing ideals](Examples/AdicInvariance.lean) · [Degree zero](Examples/GlobalSections.lean) · [Degree one](Examples/PowerClasses.lean) |
+| Formal principle for line bundles | [Criterion](Examples/EllipticLine.lean) · [Kernel example](Examples/EllipticLineWitness.lean) · [Formal series](Examples/JetSeries.lean) · [Best constants](Examples/FlatBounds.lean) |
+| Ueda theory | [Linearization](Examples/UedaLinearization.lean) · [Finite type and growth](Examples/UedaFiniteType.lean) |
+| Elliptic suspensions | [Holonomy and type](Examples/UedaSuspension.lean) · [Small cycles](Examples/UedaSmallCycles.lean) · [Jets and metrics](Examples/UedaJetMetric.lean) |
+| [Oka library](docs/OKA.md) | [Cartan A and B](Examples/OkaCartan.lean) · [Grauert](Examples/OkaGrauert.lean) · [Generic base change](Examples/OkaGeneric.lean) · [Hypercohomology](Examples/OkaHyper.lean) |
+
+</details>
+
+## Coverage
+
+Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Chapter III applies them to several complex variables, complex spaces, Riemann surfaces and [local dynamics](docs/CHAPTER_III.md#local-dynamics). The selections from Chapters IV and V focus on [Ueda theory](docs/UEDA.md) and [elliptic suspensions](docs/SUSPENSION.md).
+
+| ANNS v1.2 | Lean-checked | Conditional | Partial | Definitions and notation | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) | 230 | 0 | 0 | 13 | 243 |
+| [Chapter II and exercises](docs/CHAPTER_II_LOOKUP.en.md) | 107 | 0 | 0 | 27 | 134 |
+| [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 0 | 4 | 45 |
+| [Chapter III, §2](docs/CHAPTER_III.md) | 168 | 0 | 0 | 39 | 207 |
+| [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 17 | 0 | 6 | 3 | 26 |
+| [Exercises III.1–3](docs/CHAPTER_III.md) | 3 | 0 | 0 | 0 | 3 |
+| [Selected results in Chapter IV](docs/UEDA.md) | 9 | 0 | 20 | 5 | 34 |
+| [Selected results in Chapter V](docs/UEDA.md) | 5 | 0 | 1 | 0 | 6 |
+| **Total** | **580** | **0** | **27** | **91** | **698** |
+
+**Lean-checked** means Lean verified the proof under the stated hypotheses. For III.1.37 this covers the mathematical content. **Conditional** counts main statements that take an [external theorem](docs/ASSUMPTIONS.md) as a hypothesis. **Partial** means only part of the original item has been formalized. Stronger variants may still need extra inputs.
+
+Of the 209 numbered items in Chapter III §2, 168 have Lean-checked proofs and 39 are definitions or notation. The table excludes two items that link only to the notes.
+
+Entries labelled *Question* or *Problem* in the notes will remain references to the original text only. We claim no research priority on these questions and intend no restriction on independent research or publication by others.
+
+The table covers 26 of the 30 items in III §3. The [numbered index](docs/THEOREM_INDEX.md) lists the other four (5, 24, 25 and 27) as lecture references. [III.3.23](docs/CHAPTER_III.md#exterior-convergence) covers subsequential convergence of exterior maps and locally uniform convergence of their inverses at finite points.
+
+The finder has 722 Lean entries, including these 698 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 179 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
+
+## Search
+
+[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/heads/main/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
+
+[Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
+
+Search by number (`III.2.55`), topic (`compatible triangulation`) or Lean name (`analytic_pair_global`). Choose a declaration to see its source, import and `#check` command. You can search the downloaded HTML offline.
+
+Try `Brjuno necessity` or `local uniform convergence of inverse maps` to find the corresponding declarations.
+
+Try `Siegel` or `優収束` to find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207. Entries available only in the lecture notes link to the PDF. The lecture page may run an earlier version.
+
+Search for `III.2.72` for resolution, `IV.2.20` for germs and formal series, `IV.2.21` for inverse limits of jets, `IV.6.5` for Ueda’s invertible sheaf, `IV.6.15` for the formal principle, `(309)` for suspensions or `V.4.6` for finite type.
+
+## Build and reuse
+
+The current development version (Lake package `0.81.0-dev`) is available on `main`. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
+
+```toml
+[[require]]
+name = "anns"
+git = "https://github.com/takayuki-koike-math/anns-lean.git"
+rev = "main"
+```
+
+Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
+
+```sh
+lake update anns
+lake build ANNS.ChapterIII.CompactHomologyGeneral
+```
+
+To use another result, find its module in the [search tool](#search) and run `lake build` with that module name. The sections below give the imports and `#check` commands for several common cases.
+
+<details>
+<summary>Triangulations, deformation retractions and homology</summary>
+
+**III.2.55–56.** Let A be an analytic subset of a pure-dimensional complex manifold and C an analytic subset of A. [`theorem_2_55_global`](ANNS/ChapterIII/WeierstrassComplexGlobal.lean) makes A and C subcomplexes of one ambient triangulation. [`analytic_pair_global`](ANNS/ChapterIII/AnalyticNeighborhoodGlobal.lean) gives arbitrarily small open neighborhoods of C **in A** that strongly deformation retract onto C. If A is compact, `compact_homology_global` proves finite generation of its integral singular homology in every degree. A [separate proof](Examples/ExampleCompactHomology.lean) works in arbitrary ambient complex spaces.
+
+The original `theorem_2_55`, `analytic_pair` and `compact_homology` are still available. Pass [`real_triangulation`](ANNS/ChapterIII/WeierstrassGlobal.lean) as their first argument. See [the Chapter III guide](docs/CHAPTER_III.md#triangulations) for closed complex subspaces, curves and configuration spaces.
+
+`lake build ANNS.ChapterIII.AnalyticNeighborhoodGlobal`
+
+```lean
+import ANNS.ChapterIII.AnalyticNeighborhoodGlobal
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry
+
+#check real_triangulation
+#check theorem_2_55_global
+#check analytic_pair_global
+#check compact_homology_global
+```
+
+For a smaller build, look up the specific module first. For instance, run `lake build ANNS.Riemann.Triangulation` for the [finite triangulation of compact Riemann surfaces](docs/RIEMANN.md).
+
+```lean
+import ANNS.Riemann.Triangulation
+
+#check ANNS.Riemann.compact_riemann_triangulable
+```
+
+</details>
+
+<details>
+<summary>Principalization and resolution of singularities</summary>
+
+**III.2.71 and (168).** Given a coherent ideal on a complex manifold that is nonzero on every connected component, `Marked.theorem_2_71` constructs a log resolution near any compact set. The effective divisor in (168) records the multiplicities. Use `Marked.principalization_input` for earlier lemmas taking `PrincipalizationInput`.
+
+**III.2.72.** Use `Marked.Synchronization.theorem_2_72_ordered` from `ANNS.ChapterIII.SyncOrderedResolutionTheorem` for any reduced complex space. One proper modification is an isomorphism over the regular locus. Over each relatively compact open set it factors into finitely many blowups with smooth closed centers. If the singular locus is compact, the same map has a finite factorization on the whole space.
+
+If each connected component of the singular locus is compact, `IdentityGluing.Neighbourhoods.resolve_compact_components` gives the additional option of one tower indexed by the natural numbers. See the [hypotheses and migration guide](docs/RESOLUTION.md) for other variants.
+
+For principalization and resolution of singularities, pass the following module names to `lake build`.
+
+```lean
+import ANNS.ChapterIII.MarkedPrincipalizationInput
+import ANNS.ChapterIII.TowerMixedComponents
+import ANNS.ChapterIII.StableStrategy
+import ANNS.ChapterIII.SamuelCompactResolution
+import ANNS.ChapterIII.NaturalTowerCounterexample
+import ANNS.ChapterIII.CompactPartResolution
+import ANNS.ChapterIII.LocalResolutionSNC
+import ANNS.ChapterIII.LocalResolutionSeries
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check Marked.theorem_2_71
+#check Marked.principalization_input
+#check Marked.Samuel.compact_singular_resolution
+#check Marked.CompactPart.finite_near
+#check LocalBlowups.Compatible.log_singular
+#check IdentityGluing.Neighbourhoods.resolve_compact_components
+#check LocalBlowups.two_not_one
+#check NaturalTower.Sheets.not_desingularizationInput
+#check IdentityGluing.Neighbourhoods.mixed_components
+#check Stationary.resolved_iff_settles
+```
+
+</details>
+
+<details>
+<summary>Ueda theory, formal neighborhoods and suspensions</summary>
+
+A formal unit can lift to a holomorphic unit at every finite order without coming from a single holomorphic germ. See the [factorial series in IV.2.22 and IV.6.4](docs/ADIC_GERMS.md). [IV.6.5](Examples/UedaComparison.lean) constructs Ueda’s invertible sheaf from a line bundle whose restriction to the center is unitary flat.
+
+Use [IV.8.13](Examples/UedaLinearization.lean) for linearization at infinite type under the stated normal bundle hypotheses. At positive finite type $m$, [V.4.6](Examples/UedaFiniteType.lean) gives a strictly plurisubharmonic function of growth $r^{-a}$ for each $a>m$ and a constancy theorem for plurisubharmonic germs of growth $o(r^{-b})$ for some $0<b<m$. For [elliptic suspensions](docs/SUSPENSION.md), see how to read the type from the return map.
+
+For Ueda theory, run `lake build ANNS.Ueda`. The package [includes the dependencies](docs/UEDA_SOURCES.md).
+
+```lean
+import ANNS.Ueda
+
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.remark_2_20
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.all_finite_not_joint
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso
+#check ANNS.ChapterIV.JetTopology.AnalyticLine.example_2_24
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.definition_6_5
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
+#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
+#check ANNS.ChapterIV.Suspension.suspension_309
+#check ANNS.ChapterIV.Suspension.Data.remark_4_7_4_fixed
+#check ANNS.ChapterV.theorem_4_6
+#check ANNS.ChapterV.theorem_4_6_normalized
+#check ANNS.ChapterV.theorem_4_6_little_o
+```
+
+</details>
+
+<details>
+<summary>Look up imports from a local checkout</summary>
+
+In a checkout of this repository, you can use Python 3.11 or later to look up imports before building.
+
+```sh
+python3 scripts/lookup.py IV.6.15 --lean --match Bundle.theorem_6_15
+python3 scripts/lookup.py IV.6.14 --lean --match corollary_6_14
+python3 scripts/lookup.py IV.8.13 --lean --limit 1
+python3 scripts/lookup.py V.4.6 --lean --limit 3
+python3 scripts/lookup.py IV.7.4 --lean --limit 1
+python3 scripts/lookup.py III.2.71 --lean --match Marked.theorem_2_71
+python3 scripts/lookup.py III.2.72 --lean --match theorem_2_72_ordered
+python3 scripts/lookup.py III.2.72 --lean --match compact_singular_resolution
+python3 scripts/lookup.py III.2.72 --lean --match CompactPart.finite_near
+python3 scripts/lookup.py III.2.72 --lean --match Compatible.log_singular
+python3 scripts/lookup.py III.2.72 --lean --match not_desingularizationInput
+python3 scripts/lookup.py IV.2.24 --lean --match example_2_24
+python3 scripts/lookup.py IV.6.5 --lean --match definition_6_5
+```
+
+</details>
+
+## Verification and authorship
+
+OpenAI Codex generated the Lean code under Takayuki Koike’s mathematical direction, often following the proofs in his notes. Koike relies on Codex’s explanations because he cannot yet read Lean independently. The correspondence between each formal statement and the lecture notes requires separate mathematical review.
+
+With Git and Elan installed, run the following commands from the repository root to build the library, check the examples and audit the axioms. [Verification details](docs/VERIFICATION.md)
+
+```sh
+lake exe cache get
+python3 scripts/verify.py
+```
+
+The [roadmap](docs/ROADMAP.md) lists remaining work. Please report discrepancies with the ANNS number and full Lean declaration name.
+
+## Migration notes
+
+**[Migrating applications of III.2.72](docs/RESOLUTION.md#migrating-earlier-applications).** Replace uses of `DesingularizationInput` with `theorem_2_72_ordered`. The old premise required a single tower indexed by the natural numbers for every space. It has a counterexample. The new theorem uses the local finiteness condition on p. 442 of the notes.
+
+**Integration currents.** For III.2.100, use `Source.Direct.remark_2_100` and the [integrability condition on the regular locus](docs/INDUCED_RESTRICTION.ja.md). For the earlier change to `Integration.IsIntegral.formula`, see the [migration note](docs/CHAPTER_III.md#integration-current).
+
+## Citation and license
+
+Takayuki Koike, *ANNS Lean*, 0.81.0-dev (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+
+Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

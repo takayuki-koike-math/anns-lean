@@ -1,0 +1,178 @@
+{
+  "baseline": "4102dafa31b41f279ad996907919cc8ad7102193",
+  "dependencies": {
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "plausible": "0d8633efc105d6b15b59a8103614ae0291ee8827",
+    "LeanSearchClient": "146200e1ecbf7397e361475b5c0905adc5fe0670",
+    "importGraph": "cf947504529b8e2ee114e852133d13e4ac923e9b",
+    "proofwidgets": "197b8bdfd8bbfea6dff6ac04170a710b231c3aaa",
+    "aesop": "637fdbb8689a3387a82568b07355231f892144d7",
+    "Qq": "ad0c9f87cfe7b41b93446472004724a1646a22f4",
+    "batteries": "87486d547af639cb39c01f0d2f8025aa47d7dde1",
+    "Cli": "c830de39b67d5d447d854a4e390fff9bb0a9c897"
+  },
+  "files": {
+    "ANNS/ChapterII/Siegel/AppendixA2Basics.lean": {
+      "original": "da59e7b9ea599af1e157f04dd55bb1cf087c3f0fa13c4ba1045d52fbfa4c8fd1",
+      "import_only": "da59e7b9ea599af1e157f04dd55bb1cf087c3f0fa13c4ba1045d52fbfa4c8fd1",
+      "integrated": "4143d9e19fadeb7a086799d544e8e1b705373b25a0b90c65f4ec196fda7f7dd7"
+    },
+    "ANNS/ChapterII/Siegel/AppendixA2Cases.lean": {
+      "original": "eef804d5291249eb05a9a18310299cfdb378e10f69004627d94f0886baab398b",
+      "import_only": "fd50945773070f97a9ac9241621de0f2f6888e3c7a49b40b7c3f38f4b0377520",
+      "integrated": "938b355e1606ea4e420295356f20c5e121c37962930ce5273de3737d4179152c"
+    },
+    "ANNS/ChapterII/Siegel/AppendixA2ListBridge.lean": {
+      "original": "d65022483cd30f699157f4b961a4141a25daf43bb63a176c3e0966bf2e881a4a",
+      "import_only": "1c41e997f84e6a29472bef6f5ee5f2af7d5e85cf2435e84bdbfedee3ef6bf0d3",
+      "integrated": "1c41e997f84e6a29472bef6f5ee5f2af7d5e85cf2435e84bdbfedee3ef6bf0d3"
+    },
+    "ANNS/ChapterII/Siegel/AppendixA2Products.lean": {
+      "original": "b58856f97e2214a0c252631675a31a5d8a93278560d5e4a679cacab5d3567638",
+      "import_only": "4b01fa4350eeaecde6aaece5492abec2b1293fe340675406b2acd231b6959adc",
+      "integrated": "4b01fa4350eeaecde6aaece5492abec2b1293fe340675406b2acd231b6959adc"
+    },
+    "ANNS/ChapterII/Siegel/ChainProductBound.lean": {
+      "original": "32582feb6c97f9b6e9ef9b7a06289149301ca5e66a491bd05b35f68c611504fb",
+      "import_only": "d6394130f5881d295e4217f1aab5e68118b3d73e74fd2c64ea2ce0942bc0c42f",
+      "integrated": "d6394130f5881d295e4217f1aab5e68118b3d73e74fd2c64ea2ce0942bc0c42f"
+    },
+    "ANNS/ChapterII/Siegel/ChainProducts.lean": {
+      "original": "716674fe3ab680dc94a69f95cda05b896c2207ad29a2de50d95ff6d0c92a79ed",
+      "import_only": "b4c0b20b31d35ab92e3524c3456387799bcd4b0bdae601eb8970c77ec95757b4",
+      "integrated": "a39fdb0a7d00cc6b8a7176035acac2e1e7aaa1c8247a8501d4dbeb0662287d3b"
+    },
+    "ANNS/ChapterII/Siegel/CoefficientMajorant.lean": {
+      "original": "8c1888e385cdabb72290a26e2498dd21291b521fa7fe5708664ec7048739af81",
+      "import_only": "804edf014b80cbe2965927fc69ce6c3bb5118c4eea426c7cee7683a0bc8d238c",
+      "integrated": "804edf014b80cbe2965927fc69ce6c3bb5118c4eea426c7cee7683a0bc8d238c"
+    },
+    "ANNS/ChapterII/Siegel/ComparisonMass.lean": {
+      "original": "69cc17c6ee7b7be8d5f3dbcf4c0ec0674a375a5d793b771ebfaaec51a96d5421",
+      "import_only": "eea761e85b302e23a10abb5790d107f6474d597971eff87bad1109ceafa872fd",
+      "integrated": "be01447c2898f00fb5f1c03d4d20564a839128db062f9bede0c4622b356332ac"
+    },
+    "ANNS/ChapterII/Siegel/ComparisonRecursion.lean": {
+      "original": "e163c7f782e14e6a11e1dd05670061c9e60e4f318c29ee38841635421df2a254",
+      "import_only": "2bb36b69caa23ecbd074c08257a8496cef5ef08db8bf65bdf085f778df4e8e01",
+      "integrated": "2479e1e06c955bd0b16a1b95edc6029420b2aa01aade0613e6f372ffbda13de9"
+    },
+    "ANNS/ChapterII/Siegel/ComplexFormalEquation.lean": {
+      "original": "3ccd5e906e69b29c13a00f28c68cae5c059e9c4bd56a53f90a33bf07fb674728",
+      "import_only": "69f4ef80a33aebd225f83fe151854e41aea31c2999167a320c2e44b7c9ee881e",
+      "integrated": "4d33fa6fc32fad29f851d11bae04a47fa4074990a8a540344c46c6bd88d4949b"
+    },
+    "ANNS/ChapterII/Siegel/DeletionBounds.lean": {
+      "original": "4ee07438dad7949209d932808d8cd43d3e6e85c53f3b43febdb8f75911f375d8",
+      "import_only": "77445102d2248c84792f91b1ce0f632fe6d1950e8c73d4e7d8d93fb4e58937f6",
+      "integrated": "77445102d2248c84792f91b1ce0f632fe6d1950e8c73d4e7d8d93fb4e58937f6"
+    },
+    "ANNS/ChapterII/Siegel/DeltaDecomposition.lean": {
+      "original": "1cde78804c7cb040dd51b6652435c1764fe4608a9be68d7e32a359beeb4704f8",
+      "import_only": "00dffd9f8f782f6fd337bd264dc07b97044fd272612103f93acccdfc08c68087",
+      "integrated": "00dffd9f8f782f6fd337bd264dc07b97044fd272612103f93acccdfc08c68087"
+    },
+    "ANNS/ChapterII/Siegel/DeltaIteration.lean": {
+      "original": "93767f759ab984bdf620d07b3b0887dcda1879502bb2b65edebfc534be1a7705",
+      "import_only": "728aefbb5bf271d5fd46bc959a2e5f8c8991627a396451a85efc97a75b9e66bd",
+      "integrated": "728aefbb5bf271d5fd46bc959a2e5f8c8991627a396451a85efc97a75b9e66bd"
+    },
+    "ANNS/ChapterII/Siegel/DeltaPartitions.lean": {
+      "original": "a8506b127362dcce6faefdb5b41b301651f6b336e10626ae3b8e1e8a9a3dfb82",
+      "import_only": "55968a8cd2c3f9128aac9e0ca041ee250c5614ac9cd073c27d7ab8fbb868156a",
+      "integrated": "bcf6616bbd7edabe1cbce38c6f332aa9b74e4146ae3e3cebaee992a188a11df6"
+    },
+    "ANNS/ChapterII/Siegel/DeltaProductAlgebra.lean": {
+      "original": "642daf1a39676dc674d3e28f88f711500bafa31f345817e49e4bcebf1a746c10",
+      "import_only": "4c4d59079a3a90521df9f8ab49fc67d5812f27a00249c5635c6e4a852a716e0c",
+      "integrated": "4c4d59079a3a90521df9f8ab49fc67d5812f27a00249c5635c6e4a852a716e0c"
+    },
+    "ANNS/ChapterII/Siegel/DeltaRecursion.lean": {
+      "original": "15010a69b61ef1493a9e80880a1f0fb79da3177aff353d3e96e0c58d58b2475f",
+      "import_only": "67064de78e30eda51ad8513f88f3060dd590cc427295621a40ea4172266bb3ab",
+      "integrated": "83408bf22729c82964212070bd97711f54efa622ef9c581e61993760da188d3d"
+    },
+    "ANNS/ChapterII/Siegel/DeltaSpineBounds.lean": {
+      "original": "9e2fb7a5bde31675dac0a11a9ea1b66753a9ab07af47b95de025292248224f65",
+      "import_only": "88b678312f6ce6c53a348fae0d5b1567dfd1618f7d98cb8b13de7f0033bd732c",
+      "integrated": "88b678312f6ce6c53a348fae0d5b1567dfd1618f7d98cb8b13de7f0033bd732c"
+    },
+    "ANNS/ChapterII/Siegel/Eq70.lean": {
+      "original": "aaf30fd878263f322c6eebf78e49a15c0b52e7dc8e5f5f21a954d4479034a12d",
+      "import_only": "aaf30fd878263f322c6eebf78e49a15c0b52e7dc8e5f5f21a954d4479034a12d",
+      "integrated": "aaf30fd878263f322c6eebf78e49a15c0b52e7dc8e5f5f21a954d4479034a12d"
+    },
+    "ANNS/ChapterII/Siegel/FormalGeometricExpansion.lean": {
+      "original": "ddb17fb9e491925c48cd44e669cf3c2dbdcf428802cf8cc5b121af9241f5e557",
+      "import_only": "0b38088d2a0b502dad07e22a2f9f95298f482b4a2b442ca41212231e0ae51cc7",
+      "integrated": "0b38088d2a0b502dad07e22a2f9f95298f482b4a2b442ca41212231e0ae51cc7"
+    },
+    "ANNS/ChapterII/Siegel/FormalMajorantEquation.lean": {
+      "original": "31a7d4d68dd1a23a8fd6b67679947c2234055b0b4c993ad01b593f1b5b2e18d9",
+      "import_only": "b7a2ed620c33e856a97cdeb40074a7a7ee057508da52429ce745e1b9429dab9a",
+      "integrated": "52a94d301ad6420fabe5150335f1c5b29994cf62d8ee22a2f6e987a262f5bd10"
+    },
+    "ANNS/ChapterII/Siegel/FormalPowerCoefficients.lean": {
+      "original": "58c32b7e023ab314db6787ad83a8d9172089af7ec1ddf903e7a907f77cc6e49a",
+      "import_only": "2b74a8ea9388ed0f2b30c9170de6cd35cbde74803b1bf2539895784dcdf945f5",
+      "integrated": "5b4885f97c1f26cbbc39b488027570a8590116729a6c1c698281fa273930e1b7"
+    },
+    "ANNS/ChapterII/Siegel/FormalSolutionConstruction.lean": {
+      "original": "64f8569f01b57da7e138716148ac022404f4282f4827b3502237cc261b733869",
+      "import_only": "7dfb5e583b06bd8319849e07cd2e26605b2d4a058dc75e3f12948503c77be9a7",
+      "integrated": "85a30cbd4fbb32c386f0bab059d845a77aadb7bdc3bc3312aa6c5cdef99fd61a"
+    },
+    "ANNS/ChapterII/Siegel/GapMergeBounds.lean": {
+      "original": "798ae3e16152e79aa4c6e1169a15b1e7cca156ebd336800aac07911df88083e2",
+      "import_only": "798ae3e16152e79aa4c6e1169a15b1e7cca156ebd336800aac07911df88083e2",
+      "integrated": "798ae3e16152e79aa4c6e1169a15b1e7cca156ebd336800aac07911df88083e2"
+    },
+    "ANNS/ChapterII/Siegel/GeneralMajorantConvergence.lean": {
+      "original": "6f381c53c78e0a699a3115b61d85abbf8421c525fe759e6defcc7d9ec53f6284",
+      "import_only": "43b51e60198b663dd8bce4ecf25cd7735c1d6cd0b55a86082af42d5f1e890ffc",
+      "integrated": "8253d050c662bc86fae701670bbd84aeac6b82bfd9b30a81d615b6ddc399aad1"
+    },
+    "ANNS/ChapterII/Siegel/LambdaBounds.lean": {
+      "original": "564e04f27ceef557532fae677524f9b61fcab81b5007929990cbbf8c2f730baf",
+      "import_only": "90f6af02d349d89af14d5370489bf507e7c609f926acc88e00ff85e138a8e28a",
+      "integrated": "705ab997781ca65e27b5b7fb4833b60a2b294541f3ca489fdcea87b67100f8d9"
+    },
+    "ANNS/ChapterII/Siegel/LemmaII1_4.lean": {
+      "original": "2657b533e0710d2c1ee324c32f332fc077d696835d7d96094c9e880b92452423",
+      "import_only": "db66cd8d8836788ae3207737c449d27797e8c6ff808da77a106929d043f185f2",
+      "integrated": "db66cd8d8836788ae3207737c449d27797e8c6ff808da77a106929d043f185f2"
+    },
+    "ANNS/ChapterII/Siegel/LemmaII1_6.lean": {
+      "original": "88fdf3abb4a09b4ba2a9982e34f6cfb285d4f31e57994df8db3fd2702d973702",
+      "import_only": "490e8ed06b60527142c9576d40a7bdc6c88da8c7ff5cecd4030843eb7f159ddd",
+      "integrated": "490e8ed06b60527142c9576d40a7bdc6c88da8c7ff5cecd4030843eb7f159ddd"
+    },
+    "ANNS/ChapterII/Siegel/LemmaII1_7.lean": {
+      "original": "6c4c6c802c7a26d4bfc7aa2bc6e48fac920c6f7ec2348e8f556cbc416cf28d6d",
+      "import_only": "286ea148850c83853d5bb61866f7fa4cef4eabb143da02770412d2a165ca37da",
+      "integrated": "d0a69fb019097bedf288de08cd2c961f47f511e5574d389c3692c89c64844b2e"
+    },
+    "ANNS/ChapterII/Siegel/MajorantConvergence.lean": {
+      "original": "2fcbca3d4522b3cd0278977674ce591173ac1cddc68946e9456e845863b62212",
+      "import_only": "d2fb08abc52ff6c174a8a5169faea5d7a01b3ed0d280e9ae264f803e91e0d04d",
+      "integrated": "dbe961aee2a9925937337105a19263518bbf2ab0a0f0d55375fd91d041fa94be"
+    },
+    "ANNS/ChapterII/Siegel/SiegelMajorantTheorem.lean": {
+      "original": "3f4ac9f30667f81632f57313dec6be2d0da18d63a0b60b5ccdd755d36915bfb9",
+      "import_only": "430f4c4da3811c3dafa6e6921ef014b4cf303166404319b819f094824bd72bcb",
+      "integrated": "430f4c4da3811c3dafa6e6921ef014b4cf303166404319b819f094824bd72bcb"
+    },
+    "ANNS/ChapterII/Siegel/SmallDivisorBounds.lean": {
+      "original": "e7716b22c423166c5202fdaf0b8282cc7bf922671bdfa8b3531de549025014c0",
+      "import_only": "d78507ab32df14f2e8f021235fad64cad21442faec2a3f8b44f058a35d689257",
+      "integrated": "d78507ab32df14f2e8f021235fad64cad21442faec2a3f8b44f058a35d689257"
+    }
+  },
+  "new_files": {
+    "ANNS/ChapterII/Siegel.lean": "d65c5948e734cd223040effb7b5830c4242a9516ef7f52c65b5096b45cc6c898",
+    "ANNS/ChapterII/Siegel/Remarks.lean": "ca95a44759281be96413220b2891c1b395ee76bd036392a3be02df7589f98cb4",
+    "Examples/Siegel.lean": "d58faec5230db5eec5e8c55ac2df46c78049a28adc6d27d3ed3f9913f1251f2f",
+    "Verification/SiegelCheck.lean": "64c1e5b081c842bc386bc1ac26c72b7c4943744b3c96a9c7e86708b8f5a3004e"
+  },
+  "algorithm": "SHA-256"
+}

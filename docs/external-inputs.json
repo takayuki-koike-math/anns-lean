@@ -1,0 +1,486 @@
+{
+  "schema_version": 2,
+  "allowed_foundational_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "inputs": [],
+  "note": "The main statements tracked here no longer require an external theorem input. III.2.55 uses the proof of RealTriangulation. The oriented cells needed for (202) and (203) are constructed on compact Hausdorff complex manifolds of pure dimension. III.2.72 uses locally finite ordered blowups. The stronger global sequence requirement remains refuted. Partial formalizations and optional comparisons are tracked separately.",
+  "discharged_inputs": [
+    {
+      "id": "lee-jo2-d5-flow-regularity",
+      "name": "Joint Ck regularity of autonomous ODE solution families",
+      "formal_declaration": "ANNS.Inputs.FlowRegularity",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "Lee-Jo2",
+        "author": "John M. Lee",
+        "title": "Introduction to Smooth Manifolds",
+        "edition": "2nd edition, Springer, 2013",
+        "statement": "Theorem D.5 (Smoothness of ODE Solutions)",
+        "printed_page": 667,
+        "pdf_page": 681,
+        "local_source_sha256": "5174707239612bb43c1e448e4f94090439b346a0f37c087e9e7c1d72d65a1616"
+      },
+      "anns_locations": [
+        "I.4.17",
+        "paragraph following I.4.18",
+        "I.4.19",
+        "Appendix solution of I.4.18, printed p. 814"
+      ],
+      "formal_scope": "For each positive integer k, a time-differentiable solution family of a Ck autonomous vector field on an open subset of a finite-dimensional real normed space is jointly Ck on its open time/initial-point domain. Local Lipschitz continuity follows from k >= 1.",
+      "reason": "ANNS explicitly refers this joint regularity step to Lee Theorem D.5. The pinned mathlib has time regularity and joint continuity/Lipschitz dependence, but no reusable theorem for joint Ck dependence was found.",
+      "independent_results": [
+        "I.4.12",
+        "I.4.13",
+        "I.4.14",
+        "I.4.15",
+        "I.4.20",
+        "ANNS.LocalFlows.IsTimeFlow.add",
+        "ANNS.ChapterI.miniExercise_4_18_time",
+        "ANNS.LocalFlows.IsTimeFlow.continuousOn",
+        "ANNS.LocalFlows.IsTimeFlow.contDiffOn_time",
+        "ANNS.FixedPoint.contDiff_fixedPoint"
+      ],
+      "discharged_in": "0.10.0",
+      "proof_declaration": "ANNS.Inputs.flowRegularity",
+      "formerly_used_by": [
+        "I.4.17",
+        "I.4.18",
+        "I.4.19"
+      ],
+      "status": "proved",
+      "resolution": "The actual Picard integral equation is Ck on C([0,1],E); its vertical derivative at time zero is zero. Implicit-function regularity, local smooth extension and connected continuation prove the full registered proposition without an external premise.",
+      "former_representation": "explicit-proposition-parameter"
+    },
+    {
+      "id": "global-regularization",
+      "name": "Global regularization of singular line bundle metrics with controlled curvature loss",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Hodge.RegularizationInput",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "De1",
+        "author": "J.-P. Demailly",
+        "title": "Estimations L2 pour l’opérateur ∂ d’un fibré vectoriel holomorphe semi-positif au-dessus d’une variété kählérienne complète",
+        "year": 1982,
+        "statement": "Theorem 9.1, pp. 504–505, the regularization used in III.2.113"
+      },
+      "anns_locations": [
+        "III.2.113, formula (187), pp. 464–468",
+        "III.2.135, p. 483"
+      ],
+      "formal_scope": "On a Kähler manifold with a smooth plurisubharmonic exhaustion, let a singular line bundle metric have curvature bounded below by εω for a positive continuous function ε. Assume smooth metrics increasing to it almost everywhere with curvature bounded below by (ε − δᵢ)ω. The nonnegative continuous errors δᵢ have a common continuous majorant and tend to zero almost everywhere.",
+      "former_representation": "explicit-proposition-parameter",
+      "discharged_in": "v0.66.0",
+      "formerly_used_by": [
+        "III.2.113",
+        "III.2.135"
+      ],
+      "proof_declaration": "ANNS.ChapterIII.MetricRegularization.regularization_input",
+      "resolution": "The metric regularization needed for (187) and Nadel vanishing is constructed from the curvature bound and plurisubharmonic exhaustion.",
+      "status": "proved"
+    },
+    {
+      "id": "siu-rational-levels",
+      "name": "Analyticity of Lelong upper level sets at positive rational thresholds",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.AnalyticInput",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "De3",
+        "author": "J.-P. Demailly",
+        "title": "Analytic Methods in Algebraic Geometry",
+        "year": 2012,
+        "statement": "Theorem (2.10), the (1,1) case at positive rational thresholds"
+      },
+      "anns_locations": [
+        "III.2.103, p. 457"
+      ],
+      "formal_scope": "For a positive closed (1,1)-current and any representing family of local potentials, assume that the set of points where the Lelong number is at least q is analytic for every positive rational q.",
+      "former_representation": "explicit-proposition-parameter",
+      "discharged_in": "v0.66.0",
+      "formerly_used_by": [
+        "III.2.103"
+      ],
+      "proof_declaration": "ANNS.ChapterIII.SiuLevels.analytic_input",
+      "resolution": "Analyticity of the upper level sets of Lelong numbers is proved. In dimension at most two the full decomposition needs no additional input.",
+      "status": "proved"
+    },
+    {
+      "id": "singular-disk-criterion",
+      "name": "The disk test at singular points of reduced local models",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.SingularDiskInput",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "FN",
+        "author": "J. E. Fornæss, R. Narasimhan",
+        "title": "The Levi problem on complex spaces with singularities",
+        "year": 1980,
+        "statement": "The local sufficiency direction in III.2.88, also cited as [GPR], Chapter V, Theorem 1.5"
+      },
+      "anns_locations": [
+        "III.2.88, p. 450"
+      ],
+      "formal_scope": "At a singular point of a reduced local model cut out by a coherent ideal, assume that an upper semicontinuous function passing the holomorphic disk test admits a local plurisubharmonic extension.",
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_at_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_reduced",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Potentials.disks_iff"
+      ],
+      "former_representation": "explicit-proposition-parameter",
+      "discharged_in": "v0.67.0",
+      "formerly_used_by": [
+        "III.2.88"
+      ],
+      "proof_declaration": "ANNS.ChapterIII.DiskExtension.singular_disk_input",
+      "status": "proved",
+      "resolution": "Local extension at singular points proves SingularDiskInput. The disk criterion applies to every complex space, including nonreduced ones."
+    },
+    {
+      "id": "local-principalization",
+      "name": "Local principalization of coherent ideals near compact sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10, as cited in III.2.71"
+      },
+      "anns_locations": [
+        "III.2.71, pp. 441–442",
+        "Alternative proof of III.2.57 and (164), p. 432"
+      ],
+      "formal_scope": "Assume PrincipalizationInput for a coherent ideal nonzero on each connected component. Near any compact set it supplies a finite sequence of blowups with smooth closed centers, an invertible extended ideal and a simple normal crossings inverse image of the support.",
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.theorem_2_57",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.gradient_inequality",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+      ],
+      "status": "proved",
+      "former_representation": "explicit-proposition-parameter",
+      "formerly_used_by": [
+        "III.2.71"
+      ],
+      "discharged_in": "v0.73.0",
+      "proof_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.principalization_input",
+      "resolution": "Theorem III.2.71 is proved in arbitrary dimension near any compact set. The principalization step uses compatible smooth centers and supplies the divisor in (168)."
+    },
+    {
+      "id": "smooth-oriented-triangulation",
+      "name": "Smooth oriented triangulations subordinate to open covers",
+      "formal_declaration": "ANNS.ChapterIII.IntersectionCup.Triangulable",
+      "representation": "proved-proposition",
+      "source": {
+        "author": "Takayuki Koike",
+        "title": "Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces",
+        "statement": "ANNS v1.2, (202) and (203), pp. 490–491. Comparison with the integral cup product."
+      },
+      "anns_locations": [
+        "III.2.(202), p. 490",
+        "III.2.(203), p. 491"
+      ],
+      "formal_scope": "On a compact Hausdorff complex manifold of pure complex dimension n, construct oriented smooth cells subordinate to each open cover.",
+      "used_by": [],
+      "additional_applications": [
+        "ANNS.ChapterIII.IntersectionCup.pairing",
+        "ANNS.ChapterIII.IntersectionCup.pairing_ordinary",
+        "ANNS.ChapterIII.IntersectionCup.pairing_surface"
+      ],
+      "note": "This is the proposition used in the intersection pairing. Real analytic triangulation in III.2.55 and triangulation of arbitrary smooth manifolds are separate statements.",
+      "discharged_in": "v0.77.0",
+      "formerly_used_by": [
+        "III.2.(202)",
+        "III.2.(203)"
+      ],
+      "status": "proved",
+      "former_representation": "explicit-proposition-parameter",
+      "proof_declaration": "ANNS.ChapterIII.IntersectionCup.triangulable_of_pure",
+      "resolution": "Both a direct integral cycle argument and a construction of oriented cells are available."
+    },
+    {
+      "id": "real-analytic-triangulation",
+      "name": "Triangulation adapted to real analytic zero sets",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.RealTriangulation",
+      "representation": "proved-proposition",
+      "source": {
+        "bibliography_key": "Lo1",
+        "author": "S. Lojasiewicz",
+        "title": "Triangulation of semi-analytic sets",
+        "year": 1964,
+        "statement": "§3, Theorem 2, p. 464, specialized to real analytic zero sets"
+      },
+      "anns_locations": [
+        "III.2.55, p. 431",
+        "Applications to analytic subsets in III.2.56, pp. 431–432"
+      ],
+      "formal_scope": "For finitely many real analytic zero sets in a Hausdorff second-countable space with a real analytic atlas of fixed dimension, construct one locally finite triangulation in which each set is a union of open simplices.",
+      "used_by": [],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair_global",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology_global"
+      ],
+      "note": "The two III.2.56 applications give a basis of open neighborhoods admitting strong deformation retractions with flat line bundle uniqueness, and finite generation of integral singular homology in every degree when the analytic subset is compact. The older analytic_pair and compact_homology still take an explicit RealTriangulation argument. The more general compact_homology_2_56 for compact analytic subsets of arbitrary complex spaces remains independent of triangulation.",
+      "status": "proved",
+      "former_representation": "explicit-proposition-parameter",
+      "formerly_used_by": [
+        "III.2.55"
+      ],
+      "discharged_in": "v0.78.0",
+      "proof_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.real_triangulation",
+      "previous_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.analytic_pair"
+      ],
+      "resolution": "ANNS.ChapterIII.WeierstrassGlobal proves RealTriangulation. ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_55_global applies this proof to an analytic subset of a pure-dimensional complex manifold and finitely many analytic subsets of it. Import ANNS.ChapterIII.AnalyticNeighborhoodGlobal for this theorem and the two applications in III.2.56."
+    }
+  ],
+  "authorized_pending_inputs": [
+    {
+      "id": "munkres-10-6-smooth-triangulation",
+      "name": "Existence of a locally finite smooth triangulation",
+      "status": "authorized-not-instantiated",
+      "authorization": "User explicitly permits taking smooth-manifold triangulability as an input, 2026-12-08.",
+      "source": {
+        "bibliography_key": "Mu1",
+        "author": "J. R. Munkres",
+        "title": "Elementary Differential Topology",
+        "edition": "ANNS bibliography: Annals of Mathematics Studies 54, Princeton, 1966; local revised-edition scan",
+        "statement": "Theorem 10.6",
+        "printed_pages": [
+          103,
+          104,
+          105
+        ],
+        "pdf_pages": [
+          108,
+          109,
+          110
+        ],
+        "local_source_sha256": "7157fa3f5b9876d75424e6b7dbbca9eb2a8cb8ac4e7df3b9f12c83d3902fc016",
+        "inspection": "Full theorem statement and proof pages rendered and visually inspected."
+      },
+      "anns_locations": [
+        "Chapter I §8.4 (Morse theory), unnumbered discussion on printed p.124 (PDF p.142)",
+        "Lemma I.7.20 open-star consequence"
+      ],
+      "formal_declaration": "ANNS.SimplicialStars.Triangulable",
+      "geometric_data": "ANNS.SimplicialStars.Triangulation",
+      "formal_scope": "Only the topological existence payload: a simplicial complex, a homeomorphism to its barycentric realization, and local finiteness of closed faces. No global theorem asserts this payload for all smooth manifolds.",
+      "proved_parameterized_consequences": [
+        "ANNS.SimplicialStars.Triangulation",
+        "ANNS.SimplicialStars.Triangulation.Vertex",
+        "ANNS.SimplicialStars.Triangulation.openStar",
+        "ANNS.SimplicialStars.Triangulation.isOpen_openStar",
+        "ANNS.SimplicialStars.Triangulation.openStar_nonempty",
+        "ANNS.SimplicialStars.Triangulation.iUnion_openStar",
+        "ANNS.SimplicialStars.Triangulation.locallyFinite_openStar",
+        "ANNS.SimplicialStars.Triangulation.intersectionHomeomorph",
+        "ANNS.SimplicialStars.Triangulation.intersection_nonempty_iff",
+        "ANNS.SimplicialStars.Triangulation.intersection_contractible",
+        "ANNS.SimplicialStars.Triangulation.finite_stars_meeting_compact",
+        "ANNS.SimplicialStars.Triangulation.finite_vertices",
+        "ANNS.SimplicialStars.Triangulation.finite_faces",
+        "ANNS.SimplicialStars.Triangulable",
+        "ANNS.SimplicialStars.goodCover_of_triangulable"
+      ],
+      "used_by": [],
+      "remaining_before_activation": "Instantiate the source theorem for the exact manifold hypotheses, record the dependent ANNS entries as conditional, and supply smooth-face compatibility separately if smooth chains are used.",
+      "not_included": [
+        "Stokes",
+        "de Rham comparison",
+        "Cech-singular comparison",
+        "Poincare duality",
+        "smooth versus continuous singular chain equivalence"
+      ],
+      "separate_project": "Round84 A04 concerns compact complex curves; it is neither imported nor used as the general smooth-manifold theorem."
+    }
+  ],
+  "optional_comparisons": [
+    {
+      "id": "oriented-surface-triangulation",
+      "name": "Orientation data on the open stars of a triangulated surface",
+      "formal_declaration": "ANNS.ChapterIII.SurfaceDegree.Orientation",
+      "representation": "explicit-data-parameter",
+      "source": {
+        "author": "Takayuki Koike",
+        "title": "Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces",
+        "statement": "ANNS v1.2, proof of III.2.141 and the pairing in (196)"
+      },
+      "anns_locations": [
+        "III.2.141, pp. 487–488"
+      ],
+      "formal_scope": "A finite triangulation with ordered vertices and orientation data for the open stars. The data specify dimension, nonempty faces, signs, cancellation at edges and connectivity by adjacent faces.",
+      "used_by": [],
+      "additional_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Picard.Curve.proposition_2_141"
+      ],
+      "note": "Degree and the classification on the projective line follow by actual integration in III.2.141. The comparison with a fundamental class still takes orientation data. No construction of compatible orientation data is claimed.",
+      "formerly_used_by": [
+        "III.2.141"
+      ]
+    }
+  ],
+  "alternative_inputs": [
+    {
+      "id": "local-principal-resolution",
+      "name": "Local resolution of a principal ideal",
+      "formal_declaration": "ANNS.ChapterIII.Gradient.PrincipalResolution",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "bibliography_key": "BM1",
+        "author": "E. Bierstone, P. D. Milman",
+        "title": "Canonical desingularization in characteristic zero by blowing up the maximum strata of a local invariant",
+        "year": 1997,
+        "statement": "Remark 1.8 and Theorem 1.10 in arXiv:alg-geom/9508005v2, local principal case"
+      },
+      "anns_locations": [
+        "III.2.57 and formula (164), p. 432",
+        "Local principal case of III.2.71"
+      ],
+      "formal_scope": "In the given dimension, assume a proper map onto a neighborhood away from the zero set for each nonzero holomorphic germ vanishing at the center, with the normal form required by ResolvedAt over the central fiber. The hypothesis contains no derivative estimates.",
+      "note": "The main proof uses analytic curves. The principal resolution argument is also available without any outside result. GradientBridge.principal_resolution Marked.principalization_input n supplies the parameter in every dimension n. See Examples/LocalHypersurfaces.lean.",
+      "alternative_input": {
+        "id": "local-principalization",
+        "via": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.GradientBridge.principal_resolution"
+      },
+      "formerly_used_by": [
+        "III.2.57"
+      ],
+      "used_by": [],
+      "formerly_supplemental_ids": [
+        "III.2.(164)"
+      ],
+      "status": "alternative-proof-only",
+      "removed_from_primary_in": "v0.67.0",
+      "primary_declarations": [
+        "ANNS.ChapterIII.GradientGraph.theorem_2_57",
+        "ANNS.ChapterIII.GradientGraph.formula_164"
+      ],
+      "additional_applications": [
+        "ANNS.ChapterIII.Gradient.theorem_2_57",
+        "ANNS.ChapterIII.Gradient.formula_164"
+      ],
+      "proof_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.principalization_input"
+    },
+    {
+      "id": "singular-restriction-model",
+      "name": "Smooth proper model for restriction to a singular analytic subset",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.AdmissibleAlong",
+      "representation": "explicit-proposition-parameter",
+      "source": {
+        "author": "Takayuki Koike",
+        "title": "Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces",
+        "statement": "III.2.100, pp. 455–456. Additional hypothesis in the formalization of the singular restriction."
+      },
+      "anns_locations": [
+        "III.2.100, pp. 455–456"
+      ],
+      "used_by": [],
+      "formal_scope": "The singular restriction requires a Source over the analytic subset, a pure dimension on that smooth model and the local integrability condition on the potentials.",
+      "note": "The new proof integrates directly over the regular locus using induced volume. It avoids this hypothesis. It does not construct a smooth proper model. The older result using AdmissibleAlong is still available.",
+      "status": "alternative-proof-only",
+      "formerly_used_by": [
+        "III.2.100"
+      ],
+      "primary_declarations": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.remark_2_100",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.Direct.restriction_2_100_full"
+      ],
+      "replaced_in": "v0.69.0"
+    }
+  ],
+  "supplemental_inputs": [],
+  "refuted_inputs": [
+    {
+      "id": "desingularization-tower",
+      "status": "refuted",
+      "refuted_in": "0.74.0",
+      "name": "One globally natural-number-indexed desingularization tower for every reduced complex space",
+      "formal_declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+      "refutation": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.not_desingularizationInput",
+      "counterexample": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.counterexample",
+      "formerly_used_by": [
+        "III.2.72"
+      ],
+      "used_by": [],
+      "previous_applications": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space",
+        "ANNS.ChapterIII.ComplexGeometry.DivisorMetric.general_existence"
+      ],
+      "retired_by_entry": {
+        "III.2.72": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.necessary",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput.resolve_singular",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.PrincipalizationInput.remark_2_72_compact",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.finite_desingularization",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.resolve_singular",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.remark_2_72_compact",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.compact_space"
+        ],
+        "III.2.96": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.standard_current",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.source_of_resolution"
+        ],
+        "III.2.98": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.family_exists",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98_hom",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98"
+        ],
+        "III.2.99": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99"
+        ],
+        "III.2.103": [
+          "ANNS.ChapterIII.SiuLevels.theorem_2_103_general",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103_of_analyticity",
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Siu.theorem_2_103"
+        ],
+        "III.2.139": [
+          "ANNS.ChapterIII.ComplexGeometry.DivisorMetric.general_existence"
+        ],
+        "III.2.142": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Intersection.exists_sources"
+        ],
+        "III.2.144": [
+          "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Intersection.exists_resolver"
+        ]
+      },
+      "proof_dependencies_checked": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.essential_limit",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.crossings_dimension",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.IdentityGluing.Neighbourhoods.resolve_compact_components",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.IdentityGluing.Neighbourhoods.desingularize_compact_components",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.strict_difference",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.locally_finite_not_tower",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.tower_iff_compact_components",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Samuel.compact_singular_resolution",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.counterexample",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_direct",
+        "ANNS.ChapterIII.RegularIntegration.theorem_2_96",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.DivisorCurrent.remark_2_98_direct",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Lelong.theorem_2_99_standard",
+        "ANNS.ChapterIII.SiuLevels.theorem_2_103_direct",
+        "ANNS.ChapterIII.ComplexGeometry.DivisorMetric.lemma_2_139_direct",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Intersection.formula_198",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Intersection.divisorPair_symm",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.Source.formula_172",
+        "ANNS.ChapterIII.IntersectionCup.pairing_ordinary",
+        "ANNS.ChapterIII.ComplexGeometry.CurveMass.OnSubset.unique_intersection"
+      ],
+      "negative_and_obstruction_results": [
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.no_input",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.not_desingularizationInput",
+        "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Unbounded.no_input"
+      ],
+      "note": "The rationally ordered locally finite blowups of III.2.72 are proved by theorem_2_72_ordered. A single globally natural-number-indexed tower is false. The earlier implications with the refuted premise remain separate."
+    }
+  ]
+}

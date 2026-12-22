@@ -1,0 +1,125 @@
+{
+  "base": "anns-chapter-iii-cross-1.zip",
+  "baseSHA256": "35d597ae72efd536e60646f9dc93c86ad9fd8ccb0598a0f1dcda5c1ecdd622ea",
+  "previousLedger": "c414fa9bd06a5a9b8e4efa5eb82189e958e576903609a377b95f54006dd03e00",
+  "replaced": {
+    "AbsoluteDivisorialSum": {
+      "from": "ad2c0075b4315b16c3bfe44ce200fbb8caf0d096ad49b400957df0eefd19ba5f",
+      "to": "31519006ac47b88697d53823c03ef1d256327e1e1c66a8e58e46404610b3db25",
+      "supersedes": null
+    },
+    "AnalyticIntegral": {
+      "from": "d0e411d146db188a9b665abc4d5ff8475a5727e53ca7e9ca5a5ab230433fba4a",
+      "to": "8eb5aebc51e500347c26d5c4d0665d2d8b48fb850b106ec201fd109ecc60506b",
+      "supersedes": null
+    },
+    "ChartIntegration": {
+      "from": "8faf3915e8ad8fcfd8d208631350575d925869f73eae709c7c63b35f50fec49b",
+      "to": "ae459230ff8a9495417f41c8c7e0feccda3c0168df5d9f9001791e1a8f956512",
+      "supersedes": null
+    },
+    "ChartStalkFormula": {
+      "from": "0a87aa95fdf208bbf0d82c0b5f67bc14a0c0e2c30f9c7b94d64672d7c769424a",
+      "to": "06820673dbaf5e44d102c49d091a715bbd1a974478b098ef38718318f7fd8542",
+      "supersedes": null
+    },
+    "ChartTraceTest": {
+      "from": "22b6c1ba6fda8371d4d4c0391f3d1023f880e4420d0d81ef5017500cdeb0d298",
+      "to": "783b302fe589e18ff0734e50385fc5c9f7a70fa6dfb23ee0132d3f31fdcb35f9",
+      "supersedes": null
+    },
+    "CurrentDomination": {
+      "from": "c218636f41b3333d1c2a0693695d2ecf0700eb66f0047fde2875e48b9f2c1cc8",
+      "to": "3efba9af460dd984303d905fa723ab1b6754a229d6ee6e073bf504aff08d1ce1",
+      "supersedes": null
+    },
+    "DivisorIntegralLocal": {
+      "from": "38e2798b906f71d5ea42bee369427ba31cea53fe62422a769f156fe4dcb0a588",
+      "to": "4315ad5e6ccc9f5aed36bc9a8899706da566616ed6fb98deaaab3926198ba303",
+      "supersedes": null
+    },
+    "GermParameterChart": {
+      "from": "6e1b1fdc94cd735c85535f8fc8e73a5d0efafaee2930e572071791d4fdcdde5b",
+      "to": "b0e37f3946cc767adef71057953d8374b32ced02a40c2528ce588cb5ff639cd3",
+      "supersedes": null
+    },
+    "GlobalSingularWedge": {
+      "from": "b0ab6cb3574d7afc71bf95de375fd03610f78d61905470de0822122227c0ba89",
+      "to": "4d58f37a8d7f9dc803102a5a0b86678ca80c67918f87360e512cfc1c9a71f112",
+      "supersedes": null
+    },
+    "HorizontalVolume": {
+      "from": "252aefea709c5ba401faae6c7f3c940fa2b973e3186664fbc52c005281be9c2d",
+      "to": "72f6383f54079b220c22b3cf7ae612a1cb7ce305e63f7476c758700f3eaf4a69",
+      "supersedes": null
+    },
+    "OrdinarySlices": {
+      "from": "328b16664059ebbbe92ee71fb74e467234266dd4f2410c53e5284daecb4535c5",
+      "to": "f170f63f32268ea8cf0da2f66136b0fec71b2eafe3cbd850b2d2f86c1ffec3c4",
+      "supersedes": null
+    },
+    "PrimeIntegration": {
+      "from": "28beeaf3930d80108052bcff47abb2db7239a7153b8a7933972ee91e23f72121",
+      "to": "6ff6cd7af76e9987355690aad3499ce5bedf9d1718307ea4f45789a840881afe",
+      "supersedes": null
+    },
+    "ProjectionDensity": {
+      "from": "e1ec9574e8a0be0512461d3635dd5ed7260e841d8e259fe15ba18292fad51b5d",
+      "to": "fc5a2cd8311ce8901aecca8258a0b68f010c458edb70e02b05a71324a7c2bb22",
+      "supersedes": null
+    },
+    "RegularCurrentType": {
+      "from": "04d712b99e94a029a1704edcd4c637de9be2fa94d5112052244875f0063fbe27",
+      "to": "e6cd90a68bceb18ecf9790a1894122a743f8280494e763a1ac8e6c4c9f9b7997",
+      "supersedes": {
+        "batch": "regular-measures",
+        "local": "04d712b99e94a029a1704edcd4c637de9be2fa94d5112052244875f0063fbe27",
+        "original": "04d712b99e94a029a1704edcd4c637de9be2fa94d5112052244875f0063fbe27",
+        "path": "ANNS/ChapterIII/RegularCurrentType.lean"
+      }
+    },
+    "RegularIntegralComparison": {
+      "from": "7b3ffa82dc332c43d19fb010060be1cb6e17ddd54838d707b5dea298e0e46291",
+      "to": "a11606564d5d1ebb2657b88a35051d99fe3da0165b5ae9db7aa38e18a52bb541",
+      "supersedes": {
+        "batch": "regular-integral-comparison",
+        "local": "7b3ffa82dc332c43d19fb010060be1cb6e17ddd54838d707b5dea298e0e46291",
+        "original": "7b3ffa82dc332c43d19fb010060be1cb6e17ddd54838d707b5dea298e0e46291",
+        "path": "ANNS/ChapterIII/RegularIntegralComparison.lean"
+      }
+    },
+    "RegularPrimeSlices": {
+      "from": "c5f5b57d97172ed30543c8a906eb36140efdd34a9169f170f536da7a1621b999",
+      "to": "b4786a4bdeddce7fa395d947bcbd3676aeb151bb7834d47795a46db02b9eab1d",
+      "supersedes": null
+    },
+    "RegularSlices": {
+      "from": "aab3da4cd2bd00f17028f0fd8ed9ca071f227b23132ab570da203499b588db73",
+      "to": "de57c410b1e6baf4c75f9a0d958b9ffa0ae4ac7b00413fca4300f9835753fe81",
+      "supersedes": null
+    },
+    "StrongScalarTests": {
+      "from": "4bd5cce61c24a56475331a76f0a78743b8e10e1dd4d984e1b7ad2a0268dcac2d",
+      "to": "9275af85028e7e2a3d2bd076c3e5608aa70e6c88c7dad8ee5daf888a2227e5b0",
+      "supersedes": null
+    },
+    "SubsetIntersectionNumber": {
+      "from": "49aa0411709c8f53c9972d32a1c36a2deb1c54d7be5616b14e8e045d1069c5f9",
+      "to": "1b51558add83ae86db76b5bcd28ce6e0213729f4fa61302bad1bbfc3b0769714",
+      "supersedes": null
+    },
+    "SupportedBanachSteinhaus": {
+      "from": "ed443ff916bafb77c0648d6ff034f3f7125ed53942b9ff16edfef0ddfb384688",
+      "to": "af541b337b3ebf8b2df4ed678df8231fbbc5828293689499ba13e718848e157c",
+      "supersedes": null
+    },
+    "TestPointwiseLinear": {
+      "from": "b66feb17e64808601c4340d64d71cdf6e7e320a071b8cb5baae8b8f43e9ad759",
+      "to": "44a3ff80a1a817a08810d08d5d835d5dc253b0b0627e6820d4512c8c0b38056b",
+      "supersedes": null
+    }
+  },
+  "batch": "regular-integration-delta",
+  "batchSHA256": "b721d7685c4701022326102035469724ee9519d340824c7dda3c6aa548c91eca",
+  "evidenceSHA256": "6f7ee26869b91e125386356f1f7282d06df2d53ae18add234981df8e97f831ca"
+}

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>ANNS Lean · Lecture index</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#142f35;font:16px/1.65 system-ui,sans-serif}
+header{background:#12373c;color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px}header a{color:#fff}strong{font:26px Georgia,serif}
+main{max-width:1280px;margin:32px auto;padding:0 24px;display:grid;grid-template-columns:minmax(280px,32%) minmax(0,1fr);gap:32px}
+h1{font-size:1.45rem;line-height:1.4;margin:10px 0}h2{font-size:1rem;margin:22px 0 6px}a{color:#00635b;text-underline-offset:3px;overflow-wrap:anywhere}
+small,label{font-size:14px;font-weight:600;color:#446566}button,input,select{font:inherit;padding:8px 10px;color:inherit;border:1px solid #c3d1cd;background:white;border-radius:6px}button{cursor:pointer}button:hover{background:#e0f1e9}input{width:100%;margin:6px 0 10px}#count{float:right;padding:8px 0}
+nav{max-height:calc(100vh - 300px);overflow-y:auto;margin:16px 0;border-block:1px solid #c3d1cd}nav button{display:block;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #e1e6e0;padding:13px}
+nav button[aria-current=true]{box-shadow:inset 4px 0 #0e7858;background:#daf0e8}
+article{min-width:0;overflow-wrap:anywhere;background:white;padding:clamp(16px,3vw,34px);border-top:4px solid #177460;align-self:start}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#ebfaf6;background:#12373c;padding:16px;border-radius:6px;font-size:14px}
+p{margin:8px 0 16px}article button{margin:4px 8px 4px 0;font-size:14px}#status{display:block}
+@media(max-width:760px){main{display:block;padding:0 14px;margin:14px auto}nav{max-height:175px}header{font-size:13px}strong{font-size:21px}}
+
+header{flex-wrap:wrap;gap:8px 20px}
+#book{margin-left:auto;font-size:14px}
+#lang{display:flex;background:#0b282b;border-radius:8px;padding:3px}
+#lang button{font-size:14px;border:none;background:transparent;padding:5px 12px}
+#lang button[aria-pressed=true]{background:#fff;color:#12373c}
+#note{font-size:14px;line-height:1.55;margin:14px 0;color:#38585b}
+#counts{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#count{font-variant-numeric:tabular-nums;white-space:nowrap}
+#filters{display:flex;gap:6px;flex-wrap:wrap}
+#filters select{min-width:0;flex:auto;font-size:14px}
+#coverage{font-size:13px;margin:0;color:#446566}
+details{margin:14px 0}
+summary{color:#00635b;cursor:pointer}
+#decls{font-size:14px}
+#options{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 8px}
+#options select{font-size:14px;max-width:100%}
+pre{max-height:45vh;overflow:auto}
+textarea{width:100%}
+#results{max-height:calc(100dvh - 440px);min-height:180px}
+#detail p:last-child{color:#446566;font-size:14px;margin-bottom:0}
+#detail h1{text-wrap:balance}
+@media(max-width:760px){header{padding:12px 14px}#book{order:3;margin:0;width:100%}#results{max-height:160px;min-height:0}#note{font-size:13px}#lang button{padding:5px 8px}}
+pre a{color:inherit}
+#lecture-pages{font-size:.92rem;margin:8px 0;line-height:1.55}
+#lecture-pages summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#lecture-pages details{margin:0;padding:0;border:0}
+#lecture-pages details>div{max-height:10em;overflow:auto;display:flex;flex-wrap:wrap;gap:2px 10px;padding:6px 0}
+#lecture-pages details a{white-space:nowrap;display:inline-block}
+@media print{#lecture-pages{display:none}}
+</style></head>
+<body><header><div><strong>ANNS Lean</strong>　main</div>
+<a id="book" href="https://tkoike.com/lecture/komaba2026/?lang=en#notes">Lecture notes · ANNS v1.2</a>
+<div id="lang" role="group" aria-label="Language / 言語"><button id="en" lang="en">English</button><button id="ja" lang="ja">日本語</button></div></header>
+<main><aside><div id="counts"><label for="q" id="label"></label><small id="count" aria-live="polite"></small></div>
+<input type="search" id="q">
+<div id="filters"><select id="chapter"><option value=""></option><option value="I"></option><option value="II"></option><option value="III"></option><option value="IV">IV</option><option value="V">V</option><option value="A">Appendix</option><option value="supplement"></option><option value="Oka"></option></select>
+<select id="filter" aria-describedby="note"><option value=""></option><option value="proved"></option><option value="partial"></option><option value="definition"></option><option value="notes">Lecture reference</option></select></div>
+<div id="lecture-pages" hidden></div><p id="note"></p><p id="coverage"></p><nav id="results"></nav></aside>
+<article id="detail"></article></main>
+<script type="application/json" id="data">@ROWS@</script><script>
+'use strict';
+const $=x=>document.getElementById(x), bookIndex=JSON.parse($('data').textContent), {declarations,modules,formulas}=bookIndex;
+// Lecture references have no associated import in the release index.
+function foldName(value) {
+ return value.normalize('NFKC').toLowerCase().normalize('NFD')
+   .replace(/([a-z])[\u0300-\u036f]+/g,'$1').normalize('NFC')
+   .replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ł/g,'l').replace(/ß/g,'ss');
+}
+function plainName(value) {
+ return foldName(value).replace(/['’]s\b/g,'').replace(/[\s・‐‑–—−\-]/g,'');
+}
+function initializeNotes(data) {
+ const merged=data.rows.concat(data.references);
+ for(const r of merged) {
+   r.headings=[r.ja,r.en,r.title,...(data.keywords[r.id]||[])].filter(Boolean).map(plainName);
+ }
+ return merged;
+}
+function bestNote(q) {
+ return /^(?:(?:siegel|ジーゲル|ジーゲル氏)(?:の)?(?:type)?(?:majorant(?:theorem)?|優収束(?:定理)?|majorantseries)?|優収束(?:定理)?|majoranttheorem|siegelmajorant\.theorem_ii_1_1(?:_exists)?)$/.test(q);
+}
+function matchNote(r,key) {
+ return (r.id==='II.1.1' && bestNote(key)) || (key.length>1 && r.headings.some(t=>t.includes(key)));
+}
+function lecturePages(data,value,chapter,filter) {
+ if(!value||filter||chapter==='Oka'||chapter==='supplement')return [];
+ const bounds={I:[19,224],II:[225,348],III:[349,604],IV:[605,718],V:[719,772],A:[786,925]}[chapter]||[1,926];
+ const inside=n=>n>=bounds[0]&&n<=bounds[1];
+ const q=foldName(value.trim());
+ const eq=q.match(/^(?:anns\s+)?(?:[ivA]+\.\d+\.\s*)?(?:(?:eq\.?|formula|equation|式)\s*(\d+)|(?:(?:eq\.?|formula|equation|式)\s*)?\(\s*(\d+)\s*\))$/i);
+ if(eq){
+   const pg=data.equations[eq[1]||eq[2]];
+   return inside(pg)?[pg]:[];
+ }
+ if(/[^\x00-\x7f‐‑‒–—−’]/.test(q)||/[\d_]/.test(q))return [];
+ const tokens=[...new Set(q.replace(/['’]s\b/g,'').match(/[a-z]{2,}/g)||[])];
+ if(!tokens.length)return [];
+ const groups=tokens.map(k=>Object.hasOwn(data.words,k)?data.words[k]:[]).sort((a,b)=>a.length-b.length);
+ const rest=groups.slice(1).map(a=>new Set(a));
+ return groups[0].filter(n=>inside(n)&&rest.every(set=>set.has(n)));
+}
+function pageLinks(parent,pages,isJa,expand,pdfUrl) {
+ parent.replaceChildren(); parent.hidden=!pages.length;
+ if(!pages.length)return;
+ const el=(host,tag,s)=>{const e=document.createElement(tag);if(s)e.textContent=s;host.append(e);return e};
+ const box=el(parent,'details');box.open=expand;
+ el(box,'summary',isJa?'講義ノートの該当ページ（PDF・'+pages.length+'件）':'Matching pages in the lecture notes (PDF) · '+pages.length);
+ const render=()=>{
+   if(!box.open||box.children.length>1)return;
+   const links=el(box,'div');
+   for(const page of pages){
+     const link=el(links,'a',page<=18?'PDF '+page:'p. '+(page-18));
+     link.href=pdfUrl+page;link.target='_blank';link.rel='noopener noreferrer';
+     link.title='PDF '+page;
+   }
+ };
+ box.ontoggle=render;render();
+}
+function noteExplanation(r,ja) {
+ return ja?'講義ノートの参照項目です。この検索画面には対応する宣言を掲載していません。'
+          :'This entry links to the lecture notes. This finder lists no corresponding Lean declarations.';
+}
+function topicDeclaration(id,term) {
+ const pin=suspensionPins.get(norm(term));
+ if(pin?.id===id)return pin.declaration;
+ if(id==='III.2.71'){
+  if(/最大接触|maxim(?:al|um) contact/.test(term))return '.Marked.maximal_contact';
+  if(/giraud|ジローの補題/.test(term))return '.Marked.AlongCenter.giraud';
+  if(/admissible cent(?:re|er)|許容中心/.test(term))return '.Marked.centre_iff';
+  if(/controlled transform|制御変換/.test(term))return '.Marked.AlongCenter.factors';
+ }
+ if(id==='V.4.6'){
+  if(/定数性|増大度|第2定理|growth|constancy/.test(term))return '.theorem_4_6_little_o';
+  if(/正規化ポテンシャル|ueda normalized/.test(term))return '.theorem_4_6_normalized';
+ }
+ return '';
+}
+// End lecture reference helpers.
+
+const rows=initializeNotes(bookIndex);
+const norm=x=>x.normalize('NFKC').toLowerCase().trim().replace(/[‐‑‒–−]/g,'-').replace(/\s+/g,' ');
+const declText=declarations.map(([name,mod])=>norm(name+' '+modules[mod]));
+for(const r of rows)r.terms=norm([r.ja,r.en,r.title,r.scope,r.scopeJa||''].join(' '));
+const pdf='https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=';
+const src='https://github.com/takayuki-koike-math/anns-lean/blob/main/';
+function add(parent,tag,text,url){
+ const e=document.createElement(tag);e.textContent=text;
+ if(url){e.href=url;e.target='_blank';e.rel='noopener noreferrer'}
+ parent.append(e);return e
+}
+const suspensionIds=new Set(bookIndex.suspensionPins.map(pin=>pin.id));
+const indexedUeda=id=>/^(?:III\.3\.|IV\.|V\.)/.test(id)&&bookIndex.rows.some(row=>row.id===id);
+let selected=location.hash.slice(1)||'I.9.3';
+if(location.hash&&(selected.startsWith('II.1.')||indexedUeda(selected)||bookIndex.references.some(r=>r.id===selected)))$('q').value=selected;
+if(/^III\.2\.\((?:149|16[4-9]|17[0-9]|18[0-7]|196|197|198|199|200|201|202|203|204|218|219|220|229|230|246)\)$/.test(selected))$('q').value=selected;
+let lang=new URL(location.href).searchParams.get('lang')==='ja'?'ja':'en';
+const tr=(en,ja)=>lang==='ja'?ja:en;
+const kind=r=>tr(r.kind,{'Conjecture':'予想','Problem':'問題','Notation':'記号','Observation':'観察','Supplement':'補足','Theorem':'定理','Lemma':'補題','Proposition':'命題','Corollary':'系','Remark':'注意','Example':'例','Definition':'定義','Exercise':'章末問題','Mini-Exercise':'小演習','Question':'問題'}[r.kind]);
+function label(status){
+ if(status==='notes')return tr('Lecture reference','原典参照');
+ if(status==='mathematics')return tr('Lean-checked (mathematical content only)','Lean検証済み（数学的内容のみ）');
+ if(status==='proved')return tr('Lean-checked','Lean検証済み');
+ if(status==='partial')return tr('Partially formalized','部分形式化');
+ if(status==='conditional')return tr('Conditional','仮定付き');
+ return tr('Definition / notation','定義・記号');
+}
+function language(next){
+ const current=$('decls'), mode=$('options')?.querySelector('select').value;
+ const expanded=$('detail').querySelector('details')?.open;
+ lang=next;
+ document.documentElement.lang=lang;
+ document.title='ANNS Lean · '+tr('Lecture index','講義ノートの索引');
+ const url=new URL(location.href);
+ if(next==='ja')url.searchParams.set('lang','ja');else url.searchParams.delete('lang');
+ if(url.href!==location.href){try{history.replaceState(null,'',url)}catch{/* Local file URL restrictions. */}}
+ for(const name of ['en','ja'])$(name).setAttribute('aria-pressed',String(lang===name));
+ $('book').textContent=tr('Lecture notes','講義ノート')+' · ANNS v1.2';
+ $('book').href='https://tkoike.com/lecture/komaba2026/?lang='+lang+'#notes';
+ $('q').placeholder=tr('III.2.163, Grauert, Chern','III.2.163、Grauert、連接性');
+ $('label').textContent=tr('Number, topic or Lean name','番号・用語・Lean 宣言名');
+ $('chapter').setAttribute('aria-label',tr('Chapter','章'));
+ for(const opt of $('chapter').options)opt.textContent=opt.value==='A'?tr('Appendix','付録'):opt.value==='Oka'?'Oka':opt.value==='supplement'?tr('Supplement','補足'):opt.value?tr('Chapter '+opt.value,'第'+opt.value+'章'):tr('All chapters','全章');
+ $('coverage').textContent=tr('Find Lean declarations for 698 entries in Chapters I and II, Chapter III §§1–2, selected results in III §3 and Chapters IV–V, and the end exercises. Search the Riemann surface supplement, 23 Oka entries, 179 further references and English keywords in the PDF.','第I・II章、第III章 §1・§2、各章末問題と第III章 §3・第IV・V章から選んだ項目を合わせ、698項目の Lean 宣言を検索できます。Riemann 面の補足、Oka の23項目、原典への案内179項目と英語本文の語も検索できます。');
+ add($('coverage'),'a',tr(' Chapter III formulas and passages',' 第III章の式と本文の補足表'),src+'docs/CHAPTER_III_SUPPLEMENT.md');
+ $('filter').setAttribute('aria-label',tr('Formalization status','形式化の状況'));
+ for(const opt of $('filter').options)opt.textContent=opt.value?label(opt.value):tr('All entries','すべて');
+ $('results').setAttribute('aria-label',tr('Results','検索結果'));
+ $('note').textContent=tr('Lean-checked means Lean verified a proof of the formal statement. Partial entries cover only the indicated parts of the statement. Check correspondence with the notes separately.','「Lean検証済み」は、Lean 上の命題に対する証明が検査を通ったことを示します。「部分形式化」は原文の一部を対象とします。原文との対応は別途確認が必要です。');
+ add($('note'),'a',tr(' Assumptions by result',' 追加仮定と使用箇所の一覧'),src+'docs/ASSUMPTIONS.md');
+ search();
+ if(current&&$('decls')){
+  $('decls').value=current.value;
+  $('options').querySelector('select').value=mode;
+  $('detail').querySelector('details').open=expanded;
+  $('decls').oninput();
+ }
+}
+function show(r,query){
+ const d=$('detail');d.replaceChildren();
+ if(!r){
+  if(!$('lecture-pages').hidden){
+   add(d,'h1',tr('Lecture notes','講義ノート'));
+   add(d,'p',tr('No corresponding heading or Lean name. See the matching PDF pages.','番号・見出し・Lean 宣言の一致はありません。PDF の該当ページをご覧ください。'));
+  }else add(d,'p',tr('No matches','該当項目がありません'));
+  return;
+ }
+ selected=r.id;
+ const anchor=formulaNumber()?'III.2.('+formulaNumber()+')':r.id;
+ if(location.hash!=='#'+anchor)history.replaceState(null,'','#'+anchor);
+ for(const el of $('results').children)el.setAttribute('aria-current',String(el.dataset.key===r.id));
+ add(d,'small',kind(r)+' '+r.id+'　·　'+label(r.status));
+ add(d,'h1',r[lang]);
+ if(r.status==='notes'||r.status==='external'){
+  add(d,'a','ANNS p. '+r.page+' (PDF)',pdf+r.pdf);
+  add(d,'p',noteExplanation(r,lang==='ja'));
+  return;
+ }
+ if(r.chapter==='Oka'){
+  add(d,'a',tr('Setup and hypotheses','導入方法と仮定'),src+'docs/'+tr('OKA.md','OKA.ja.md'));
+  d.append('　');
+  add(d,'a',tr('Oka index','Oka の索引'),src+'docs/OKA_INDEX.md');
+ }else if(r.chapter==='supplement'){
+  add(d,'a',tr('Proof guide','証明の解説'),src+'docs/'+tr('RIEMANN.md','RIEMANN.ja.md'));
+  d.append('　');
+  add(d,'a',tr('Finite good cover example','有限良被覆の利用例'),src+'Examples/RiemannFinite.lean');
+ }else add(d,'a','ANNS p. '+r.page,pdf+r.pdf);
+ if(['IV.8.13','V.4.6'].includes(r.id)){
+  d.append('　');
+  add(d,'a',tr('Ueda theory and examples','上田理論と用例'),src+'docs/'+tr('UEDA.md','UEDA.ja.md'));
+ }
+ if(r.guide){
+  d.append('　');
+  add(d,'a',tr('Guide and examples','解説と用例'),src+'docs/'+r.guide+tr('.md','.ja.md'));
+ }
+ if(suspensionIds.has(r.id)){
+  d.append('　');
+  add(d,'a',tr('Elliptic suspensions and Ueda type','楕円曲線の懸垂と上田型'),src+'docs/'+tr('SUSPENSION.md','SUSPENSION.ja.md'));
+ }
+ if(r.appendix){d.append('　');add(d,'a',tr('Appendix p. ','付録 p. ')+r.ap,pdf+r.appendix)}
+ const number=formulaNumber();
+ if(number&&formulas[number].parent===r.id){
+  const f=formulas[number], box=add(d,'div','');
+  add(box,'a',tr('Formula ','式 ')+'('+number+')',pdf+f.pdf);
+  box.append('　');
+  add(box,'a',tr('Supplementary table','式の補足表'),src+'docs/CHAPTER_III_SUPPLEMENT.md');
+  if(f.general){
+   box.append(' · ');
+   add(box,'a',tr('Any dimension','任意次元')+' · theorem_2_71',src+f.general.file+'#L'+f.general.line).title=f.general.name;
+  }
+  if(f.surface){
+   box.append(' · ');
+   add(box,'a',tr('Surface case','曲面の場合')+' · surface_168',src+f.surface.file+'#L'+f.surface.line).title=f.surface.name;
+   if(f.monomial){box.append(' · ');add(box,'a',tr('Monomial case','単項式の場合')+' · monomial_2_71',src+f.monomial.file+'#L'+f.monomial.line).title=f.monomial.name;}
+  }
+  if(f.status){
+  add(box,'p',label(f.status)+' · '+tr(f.scope+' '+f.remaining,f.scopeJa));
+  for(const id of f.inputs)add(box,'a',tr('Assumption','仮定の詳細'),src+'docs/ASSUMPTIONS.md#'+id);
+ }
+ const code=add(box,'pre','');
+  add(code,'a','import '+f.module+'\n\n#check '+f.name,src+f.file+'#L'+f.line);
+ }
+ const retired=new Set(r.retired||[]);
+ const warning=tr('The old DesingularizationInput is false. An implication using this premise gives no geometric result.','旧入力 DesingularizationInput は反証済みです。これを前提とする含意から幾何的結論は得られません。');
+ if(r.id==='III.2.72'){
+  const alert=add(d,'p','');
+  add(alert,'strong',tr('Theorem III.2.72 holds with locally finite ordered blowups. The old requirement of a single sequence indexed by the natural numbers is false.','III.2.72 の局所有限な順序付き解消は証明済みです。全体を自然数順に並べる旧条件には反例があります。'));
+  alert.append(' ');
+  add(alert,'a',tr('Which theorem to use','利用できる定理'),src+'docs/RESOLUTION'+tr('.md','.ja.md'));
+ }
+ const scope=add(d,'details','');
+ add(scope,'summary',tr('Scope and assumptions',r.scopeJa?'形式化の範囲と仮定':'形式化の範囲と仮定（英文）'));
+ const useJa=lang==='ja'&&r.scopeJa;
+ const scopeText=useJa?r.scopeJa:r.scope;
+ add(scope,'p',scopeText).lang=useJa?'ja':'en';scope.open=['conditional','partial','external','notes'].includes(r.status)||scopeText.length<=500;
+ if(r.remaining&&!useJa)add(scope,'p',r.remaining);
+ const assumptions={'real-analytic-triangulation':['Real analytic triangulation','実解析的三角形分割'],'local-principalization':['Local principalization','局所主化']};
+ for(const key of r.externalInputs||[]){
+  const name=assumptions[key];
+  add(scope,'a',name?tr(...name):tr('Required assumption','必要な仮定の詳細'),src+'docs/ASSUMPTIONS.md#'+key);
+ }
+
+ add(d,'h2',tr('Lean declarations','Lean 宣言'));
+ const match=add(d,'input','');match.type='search';match.id='decls';
+ match.placeholder=tr('Filter this entry by Lean name or module','この項目の宣言名・モジュール名を絞り込む');
+ match.setAttribute('aria-label',match.placeholder);
+ if(query&&norm(r.id)!==topicNumbers.get(query)&&r.loc.some(i=>declText[i].includes(query)))match.value=norm($('q').value)===query?$('q').value.trim():query;
+ const suggested=topicDeclaration(r.id,query);
+ const options=add(d,'div','');options.id='options';
+ const limit=add(options,'select','');
+ limit.setAttribute('aria-label',tr('Declarations to display','表示する宣言'));
+ for(const [value,label] of [['short',tr('Short list','抜粋')],['recommended',tr('Recommended','推奨')],['all',tr('All declarations','全宣言')]]){
+  add(limit,'option',label).value=value
+ }
+ const count=add(options,'small','');count.setAttribute('aria-live','polite');
+ const block=add(d,'div','');
+ function copy(label,text){
+  add(block,'button',label).onclick=async()=>{
+   try{await navigator.clipboard.writeText(text);$('status').textContent=tr('Copied','コピーしました')}
+   catch{const t=add(block,'textarea',text);t.select();$('status').textContent=tr('Copy the selection','選択部分をコピーしてください')}
+  }
+ }
+ function render(){
+  block.replaceChildren();
+  const term=norm(match.value);
+  const entries=r.loc.filter(i=>declText[i].includes(term));
+  if(term){
+   const rank=i=>declarations[i][0]===match.value.trim()?-2:
+    norm(declarations[i][0])===term?-1:norm(declarations[i][0]).endsWith('.'+term)?0:1;
+   entries.sort((a,b)=>rank(a)-rank(b));
+  }
+  const preferred=r.loc.slice(0,r.preferred).filter(i=>declText[i].includes(term));
+  const mode=limit.value;
+  const pin=!term&&suggested?entries.find(i=>declarations[i][0].endsWith(suggested)):undefined;
+  const shortlist=term?entries:pin===undefined?preferred:[pin,...preferred.filter(i=>i!==pin)];
+  const items=mode==='short'?shortlist.slice(0,6):mode==='recommended'?preferred:entries;
+  count.textContent=items.length+' / '+entries.length+tr(' declarations',' 宣言');
+  if(!items.length){add(block,'p',tr('No matches in this selection','選択した範囲に該当する宣言はありません'));return}
+  const loc=items.map(i=>declarations[i]);
+  const note=(r.externalInputs||[]).map(key=>'-- '+r.id+' '+tr('general statement','一般の主張')+' · '+label(r.status)+' · docs/ASSUMPTIONS.md#'+key);
+  if(r.status==='partial')note.push('-- '+r.id+' · '+label(r.status));
+  if(r.id==='III.2.72')note.push('-- '+tr('One global resolution gives finite chains on relatively compact open sets.','一つの大域解消を各相対コンパクト開集合で有限列に分解します。'));
+  if(r.id==='III.2.72')note.push('-- '+tr('A single globally natural-number-indexed tower was refuted.','全体を自然数順にする旧入力は反証済みです。'));
+  const legacy=loc.some(x=>retired.has(x[0]));
+  if(legacy){
+   add(block,'p',warning);
+   note.push('-- '+warning);
+  }
+  const snippet=[...new Set(loc.map(x=>'import '+modules[x[1]])),'',...note,...loc.map(x=>'#check '+x[0]+(retired.has(x[0])?tr(' -- [refuted premise]',' -- 反証済みの前提'):''))].join('\n');
+  copy(tr('Copy Lean code','Lean コードをコピー'),snippet);
+  const reference=r.chapter==='Oka'?'Oka 0.1135.0, '+r.en:r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
+  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean main, '+reference+' · '+loc[0][0]+(retired.has(loc[0][0])?tr(' (refuted premise)','（反証済みの前提）'):['conditional','partial','external','notes'].includes(r.status)?' ('+label(r.status)+')':''));
+  add(block,'small','').id='status';$('status').setAttribute('aria-live','polite');
+  add(block,'pre',snippet);add(block,'h2',tr('Source files','証明と定義'));
+  for(const [name,mod,line] of loc)add(add(block,'div',retired.has(name)?tr('Refuted premise · ','反証済みの前提 · '):''),'a',name,src+modules[mod].replaceAll('.','/')+'.lean#L'+line);
+ }
+ match.oninput=render;limit.onchange=render;render();
+ add(d,'p',tr('Headings summarize the topics. Source links open main. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は main です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
+}
+const topicNumbers=new Map([["łojasiewicz","iii.2.57"],["lojasiewicz","iii.2.57"],["łojasiewicz gradient inequality","iii.2.57"],["lojasiewicz gradient inequality","iii.2.57"],["gradient inequality","iii.2.57"],["勾配不等式","iii.2.57"],["fornæss-narasimhan","iii.2.88"],["fornaess-narasimhan","iii.2.88"],["fornæss narasimhan","iii.2.88"],["fornaess narasimhan","iii.2.88"],["fornæss","iii.2.88"],["fornaess","iii.2.88"],["正則円板判定","iii.2.88"],["円板判定","iii.2.88"],["holomorphic disk criterion","iii.2.88"],["disk criterion","iii.2.88"],["積分カレント","iii.2.96"],["integration current","iii.2.96"],["current of integration","iii.2.96"],["koebe","iii.2.176"],["koebe uniformization","iii.2.176"],["koebe uniformization theorem","iii.2.176"],["一意化","iii.2.176"],["一意化定理","iii.2.176"],["uniformization","iii.2.176"],["uniformization theorem","iii.2.176"],["universal covering","iii.2.178"],["普遍被覆","iii.2.178"],["integration currents","iii.2.96"],["currents of integration","iii.2.96"],["閉積分カレント","iii.2.96"],["divisor current","iii.2.98"],["divisor currents","iii.2.98"],["integration current of a divisor","iii.2.98"],["weil divisor current","iii.2.98"],["因子の積分カレント","iii.2.98"],["因子カレント","iii.2.98"],["weil 因子の積分カレント","iii.2.98"],["lelong-poincaré","iii.2.99"],["lelong-poincare","iii.2.99"],["poincaré-lelong","iii.2.99"],["poincare-lelong","iii.2.99"],["lelong poincaré","iii.2.99"],["lelong poincare","iii.2.99"],["poincaré lelong","iii.2.99"],["poincare lelong","iii.2.99"],["ルロン・ポアンカレ","iii.2.99"],["ルロン-ポアンカレ","iii.2.99"],["ポアンカレ・ルロン","iii.2.99"],["ポアンカレ-ルロン","iii.2.99"],["lelong-poincaré formula","iii.2.99"],["lelong-poincaré の公式","iii.2.99"],["lelong-poincaréの公式","iii.2.99"],["lelong-poincare formula","iii.2.99"],["lelong-poincare の公式","iii.2.99"],["lelong-poincareの公式","iii.2.99"],["poincaré-lelong formula","iii.2.99"],["poincaré-lelong の公式","iii.2.99"],["poincaré-lelongの公式","iii.2.99"],["poincare-lelong formula","iii.2.99"],["poincare-lelong の公式","iii.2.99"],["poincare-lelongの公式","iii.2.99"],["lelong poincaré formula","iii.2.99"],["lelong poincaré の公式","iii.2.99"],["lelong poincaréの公式","iii.2.99"],["lelong poincare formula","iii.2.99"],["lelong poincare の公式","iii.2.99"],["lelong poincareの公式","iii.2.99"],["poincaré lelong formula","iii.2.99"],["poincaré lelong の公式","iii.2.99"],["poincaré lelongの公式","iii.2.99"],["poincare lelong formula","iii.2.99"],["poincare lelong の公式","iii.2.99"],["poincare lelongの公式","iii.2.99"],["ルロン・ポアンカレ formula","iii.2.99"],["ルロン・ポアンカレ の公式","iii.2.99"],["ルロン・ポアンカレの公式","iii.2.99"],["ルロン-ポアンカレ formula","iii.2.99"],["ルロン-ポアンカレ の公式","iii.2.99"],["ルロン-ポアンカレの公式","iii.2.99"],["ポアンカレ・ルロン formula","iii.2.99"],["ポアンカレ・ルロン の公式","iii.2.99"],["ポアンカレ・ルロンの公式","iii.2.99"],["ポアンカレ-ルロン formula","iii.2.99"],["ポアンカレ-ルロン の公式","iii.2.99"],["ポアンカレ-ルロンの公式","iii.2.99"],["siu","iii.2.103"],["siu decomposition","iii.2.103"],["siu decomposition theorem","iii.2.103"],["siu 分解","iii.2.103"],["siu分解","iii.2.103"],["siu の分解","iii.2.103"],["siuの分解","iii.2.103"],["siu の分解定理","iii.2.103"],["siuの分解定理","iii.2.103"],["siu の上位集合","iii.2.103"],["first chern class of a divisor","iii.2.139"],["real first chern class of a divisor","iii.2.139"],["divisor class and current","iii.2.139"],["因子の第一 chern 類","iii.2.139"],["因子の第一chern類","iii.2.139"],["因子の実第一 chern 類","iii.2.139"],["因子の実第一chern類","iii.2.139"],["因子の第一チャーン類","iii.2.139"],["mittag-leffler","iii.2.179"],["mittag leffler","iii.2.179"],["mittag-leffler theorem","iii.2.179"],["mittag-leffler の定理","iii.2.179"],["mittag-lefflerの定理","iii.2.179"],["principalization","iii.2.71"],["principalisation","iii.2.71"],["local principalization","iii.2.71"],["principalization of ideals","iii.2.71"],["principalization on surfaces","iii.2.71"],["surface principalization","iii.2.71"],["surface principalisation","iii.2.71"],["principalization on a surface","iii.2.71"],["log resolution on surfaces","iii.2.71"],["surface log resolution","iii.2.71"],["log resolution","iii.2.71"],["主化","iii.2.71"],["局所主化","iii.2.71"],["曲面の主化","iii.2.71"],["曲面の主化定理","iii.2.71"],["曲面での主化","iii.2.71"],["曲面上の主化","iii.2.71"],["曲面上のイデアルの主化","iii.2.71"],["曲面の対数解消","iii.2.71"],["イデアルの主化","iii.2.71"],["対数解消","iii.2.71"],["resolution of singularities","iii.2.72"],["desingularization","iii.2.72"],["resolution of curves","iii.2.72"],["curve resolution","iii.2.72"],["resolution of singular curves","iii.2.72"],["resolution of reduced curves","iii.2.72"],["normalization tower","iii.2.72"],["normalization by blowups","iii.2.72"],["normalization of reduced curves","iii.2.72"],["resolution tower","iii.2.72"],["特異点解消","iii.2.72"],["特異点の解消","iii.2.72"],["曲線の解消","iii.2.72"],["被約曲線の解消","iii.2.72"],["曲線の特異点解消","iii.2.72"],["曲線の正規化","iii.2.72"],["被約曲線の正規化","iii.2.72"],["正規化の分解","iii.2.72"],["点ブローアップ","iii.2.72"],["解消塔","iii.2.72"],["restriction of currents","iii.2.100"],["restriction of positive currents","iii.2.100"],["pullback of currents","iii.2.100"],["pullback of positive currents","iii.2.100"],["restriction to a singular analytic subset","iii.2.100"],["induced volume","iii.2.100"],["induced volume on the regular locus","iii.2.100"],["local potentials","iii.2.100"],["カレントの制限","iii.2.100"],["カレントの引き戻し","iii.2.100"],["正閉カレントの制限","iii.2.100"],["正閉カレントの引き戻し","iii.2.100"],["特異集合への制限","iii.2.100"],["特異解析集合への制限","iii.2.100"],["誘導体積","iii.2.100"],["正則部分の誘導体積","iii.2.100"],["局所ポテンシャル","iii.2.100"],["ueda linearization","iv.8.13"],["ueda linearisation","iv.8.13"],["ueda linearization theorem","iv.8.13"],["ueda's linearization theorem","iv.8.13"],["ueda’s linearization theorem","iv.8.13"],["ueda-type linearization","iv.8.13"],["上田の線形化定理","iv.8.13"],["上田の線型化定理","iv.8.13"],["上田線形化定理","iv.8.13"],["上田線型化定理","iv.8.13"],["上田の線形化","iv.8.13"],["上田の線型化","iv.8.13"],["上田の無限型","iv.8.13"],["無限型","iv.8.13"],["infinite type","iv.8.13"],["ueda finite type","v.4.6"],["ueda finite-type theorem","v.4.6"],["ueda finite-type theorems","v.4.6"],["finite ueda type","v.4.6"],["finite type","v.4.6"],["上田の有限型","v.4.6"],["上田の有限型定理","v.4.6"],["有限上田型","v.4.6"],["有限型","v.4.6"],["上田の存在定理","v.4.6"],["上田の定数性定理","v.4.6"],["上田の増大度定理","v.4.6"],["上田の第1定理","v.4.6"],["上田の第2定理","v.4.6"],["spsh exhaustion","v.4.6"],["強多重劣調和関数の存在","v.4.6"],["多重劣調和関数の増大度","v.4.6"],["plurisubharmonic growth","v.4.6"],["psh growth","v.4.6"],["ueda constancy","v.4.6"],["ueda existence","v.4.6"],["ueda normalized","v.4.6"],["上田の正規化ポテンシャル","v.4.6"],["maximal contact","iii.2.71"],["maximum contact","iii.2.71"],["hypersurface of maximal contact","iii.2.71"],["maximal contact hypersurface","iii.2.71"],["最大接触","iii.2.71"],["最大接触超曲面","iii.2.71"],["giraud","iii.2.71"],["giraud’s lemma","iii.2.71"],["giraud's lemma","iii.2.71"],["giraud の補題","iii.2.71"],["giraudの補題","iii.2.71"],["ジローの補題","iii.2.71"],["admissible centre","iii.2.71"],["admissible center","iii.2.71"],["許容中心","iii.2.71"],["controlled transform","iii.2.71"],["制御変換","iii.2.71"]]);
+const suspensionPins=new Map();
+for(const pin of [...bookIndex.suspensionPins,...bookIndex.resolutionPins])for(const query of pin.declaration.endsWith('.suspension_309')?[...pin.queries,'formula 309','equation 309','IV.7.(309)','式(309)']:pin.queries){
+ const q=norm(query);
+ suspensionPins.set(q,pin);
+ topicNumbers.set(q,norm(pin.id));
+}
+function formulaNumber(){
+ const hit=norm($('q').value).match(/^(?:(?:anns\s+)?iii\.2\.\s*|(?:formula|equation|eq\.?|式)\s*)?\(\s*((?:149|16[4-9]|17[0-9]|18[0-7]|196|197|198|199|200|201|202|203|204|218|219|220|229|230|246))\s*\)$/);
+ if(hit)return hit[1];
+ const plain=norm($('q').value).match(/^(?:anns\s+)?(?:formula|equation|eq\.?|式)\s*(\d+)$/);
+ return plain&&formulas[plain[1]]?plain[1]:null;
+}
+function search(){
+ const number=formulaNumber();
+ const term=norm($('q').value);
+ const okaCartan=/^(?:岡|oka)[\s・—-]*(?:カルタン|cartan)(?:の(?:基本)?定理)?$/.test(term);
+ const query=number?norm(formulas[number].parent):okaCartan?'oka-cartan':term.replace(/^anns\s+/,'').replace(/^(theorem|example|proposition|lemma|definition|mini[ -]exercise|corollary|remark|question|problem|conjecture|notation|observation|問題|予想|記号|観察|定理|命題|例|系|補題|定義|小演習|注意)\s*(?=(?:i{1,3}|iv|v|a)\.)/,'').replace(/^(exercise|章末問題)\s*(i{1,3})\.(\d+)$/,'$2.ex.$3').replace(/\.$/,'');
+ const filter=$('filter').value,chapter=$('chapter').value;
+ const numeric=/^(?:i{1,3}|iv|v|a)\./.test(query)&&!topicNumbers.has(query);
+ const key=plainName(query);
+ const exact=rows.some(r=>r.chapter!=='supplement'&&norm(r.id)===query);
+ const hits=rows.filter(r=>(!chapter||chapter===r.chapter)&&(!filter||filter===(number?formulas[number].status||'proved':r.status)||(filter==='proved'&&r.status==='mathematics'))&&
+  (exact?norm(r.id)===query:!query||norm(r.id).startsWith(query)||(!numeric&&(norm(r.id)===topicNumbers.get(query)||r.terms.includes(query)||matchNote(r,key)||r.loc.some(i=>declText[i].includes(query))))));
+ if(query&&!numeric){
+  const first={'滑らかな中心のブローアップ':'III.2.72','blowup along a smooth center':'III.2.72',grauert:'III.2.169',ueda:'III.2.204','上田':'III.2.204',kodaira:'III.2.136','小平':'III.2.136',ohsawa:'III.2.192','大沢':'III.2.192',nemirovski:'III.2.191',nadel:'III.2.135','anns.chapteriii.metricregularization.nadel':'III.2.135','serre duality':'III.2.132'};
+  const rank=r=>bestNote(key)&&r.id==='II.1.1'?-7:r.id===first[query]||norm(r.id)===topicNumbers.get(query)?-5:['ueda','上田','上田理論','ueda theory'].includes(query)&&['IV.8.13','V.4.6'].includes(r.id)?-4:r.id==='Oka.TopDegreeUniversal'&&['base change','base_change','底変換'].includes(query)?-4:r.chapter==='supplement'&&['riemann','triangulation','三角形分割','リーマン面','riemann surface','riemann 面'].includes(query)?-4:r.loc.some(i=>declarations[i][0]===$('q').value.trim())?-3:
+   r.loc.some(i=>norm(declarations[i][0])===query)?-2:
+   norm(r.ja+' '+r.en+' '+r.title).includes(query)?0:
+   r.loc.some(i=>norm(declarations[i][0]).endsWith('.'+query))?1:2;
+  const ranks=new Map(hits.map(r=>[r,rank(r)]));
+  hits.sort((a,b)=>ranks.get(a)-ranks.get(b));
+ }
+ const pages=lecturePages(bookIndex,term,chapter,filter);
+ pageLinks($('lecture-pages'),pages,lang==='ja',!hits.length,pdf);
+ const list=$('results');list.replaceChildren();$('count').textContent=hits.length+' / '+rows.length;
+ for(const r of hits){
+  const b=add(list,'button','');b.dataset.key=r.id;
+  add(b,'small',r.id+' · '+kind(r)+(['conditional','partial','external','notes'].includes(r.status)?' · '+label(r.status):''));
+  add(b,'div',r[lang]);b.onclick=()=>show(r,query)
+ }
+ show((bestNote(key)&&hits.find(r=>r.id==='II.1.1'))||hits.find(r=>norm(r.id)===(topicNumbers.get(query)||query))||hits.find(r=>r.id===selected)||hits[0],query);
+ const active=list.querySelector('[aria-current=true]');if(active)list.scrollTop=active.offsetTop-list.children[0].offsetTop;
+}
+$('q').oninput=search;$('filter').onchange=search;$('chapter').onchange=search;
+window.onhashchange=()=>{selected=location.hash.slice(1);$('q').value=selected.startsWith('II.1.')||indexedUeda(selected)||/^III\.2\.\((?:149|16[4-9]|17[0-9]|18[0-7]|196|197|198|199|200|201|202|203|204|218|219|220|229|230|246)\)$/.test(selected)?selected:'';$('filter').value='';$('chapter').value='';search()};
+$('en').onclick=()=>language('en');$('ja').onclick=()=>language('ja');
+language(lang);
+</script></body></html>
