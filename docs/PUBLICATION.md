@@ -1,6 +1,6 @@
-# Updating the development branch
+# Updating the library
 
-[ANNS Lean](../README.md) is distributed from `main`. Record the commit when running checks or citing the library.
+[ANNS Lean](../README.md) uses `main` for development and version tags for releases. Record the commit when running checks or citing the library.
 
 1. Review the [source edition](source.json), [coverage totals](coverage-summary.json) and [assumptions](ASSUMPTIONS.md). Keep partial results clearly labelled. Keep entries marked *Question* or *Problem* in the notes as references to the original text only.
 2. Align the [citation metadata](../CITATION.cff), [English](../README.md) and [Japanese](../README.ja.md) guides, and [offline index](search.html). Preserve the [Apache 2.0 license](../LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).

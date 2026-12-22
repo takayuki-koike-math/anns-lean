@@ -6433,7 +6433,9 @@
     "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.compact_kahler",
     "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.first_vanishing",
     "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.flat_implies_zero",
-    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.zero_implies_flat"
+    "ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.zero_implies_flat",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_integral_zero",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.traceMap"
   ],
   "III.2.132": [
     "ANNS.ChapterIII.SupportDuality.theorem_2_132_manifold",
@@ -6475,7 +6477,9 @@
     "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.formula_191",
     "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.evaluation_kernel",
     "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.independent_of_basis",
-    "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.VeryAmple"
+    "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.VeryAmple",
+    "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.RootForms.exact_converse",
+    "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.algebraic_systems_with_forms"
   ],
   "III.2.137": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Picard.definition_2_137",
@@ -6703,12 +6707,15 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.frechet",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.independent",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.quotient",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.compact_restriction"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.compact_restriction",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.nilpotent_invisible",
+    "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.topology_eq"
   ],
   "III.2.167": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.normalization",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.third_coherence",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.direct_ring_compatible"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.direct_ring_compatible",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.via_grauert"
   ],
   "III.2.168": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CuspNormalization.intrinsic",
@@ -6723,12 +6730,15 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.reducedMap",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.ringed",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.lift",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.finite_direct_coherent"
   ],
   "III.2.170": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.factorization",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.IsFactorization",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.structureMap"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.structureMap",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.factorization_with_algebra",
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.DiskExample.example_2_170"
   ],
   "III.2.171": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.coherent_support",
@@ -6738,7 +6748,10 @@
   "III.2.172": [
     "ANNS.ChapterIII.ComplexGeometry.Chow.chow",
     "ANNS.ChapterIII.ComplexGeometry.Chow.coordinates",
-    "ANNS.ChapterIII.ComplexGeometry.Chow.ringed"
+    "ANNS.ChapterIII.ComplexGeometry.Chow.ringed",
+    "ANNS.ChapterIII.ComplexGeometry.Chow.projective_iff_algebraic",
+    "ANNS.ChapterIII.ComplexGeometry.Chow.positive_iff_algebraic",
+    "ANNS.ChapterIII.ComplexGeometry.Chow.kahler_form"
   ],
   "III.2.173": [
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentCech.shrinking",
@@ -6775,7 +6788,18 @@
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.very_ample_high",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.interpolation_high",
     "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.projective_equations",
-    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.embedding_dimension"
+    "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.embedding_dimension",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.projective_and_positive",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_degree_zero",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.comparison_by_degree",
+    "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.elliptic_case",
+    "ANNS.ChapterIII.ComplexGeometry.PoincareDescent.positive_original",
+    "ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference",
+    "ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_genus",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.sphere_prescribed",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.elliptic_prescribed",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.disk_prescribed",
+    "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.degree_iff_system"
   ],
   "III.2.178": [
     "ANNS.ChapterIII.Uniformization.lemma_2_178_disk",
@@ -7429,7 +7453,11 @@
     "ANNS.ChapterIII.Dynamics.remark_3_13",
     "ANNS.ChapterIII.Dynamics.Schwarzian.Space.iteration",
     "ANNS.ChapterIII.Dynamics.Schwarzian.Space.contraction",
-    "ANNS.ChapterIII.Dynamics.remark_3_13_ii"
+    "ANNS.ChapterIII.Dynamics.remark_3_13_ii",
+    "ANNS.ChapterIII.Dynamics.remark_3_13_i",
+    "ANNS.ChapterIII.Dynamics.Newton.Arithmetic.correction",
+    "ANNS.ChapterIII.Dynamics.Newton.Arithmetic.step",
+    "ANNS.ChapterIII.Dynamics.Newton.Arithmetic.linearize"
   ],
   "III.3.22": [
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22",
@@ -7464,6 +7492,7 @@
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.odd_coefficient"
   ],
   "III.3.11": [
+    "ANNS.ChapterIII.Dynamics.remark_3_11_global",
     "ANNS.ChapterIII.Dynamics.remark_3_11_smooth",
     "ANNS.ChapterIII.Dynamics.Welding.JordanDisk.exterior_chart",
     "ANNS.ChapterIII.Dynamics.Welding.boundary_of_extends",
@@ -7472,7 +7501,15 @@
     "ANNS.ChapterIII.Dynamics.Welding.boundary_example",
     "ANNS.ChapterIII.Dynamics.remark_3_11",
     "ANNS.ChapterIII.Dynamics.Stability.perturbation",
-    "ANNS.ChapterIII.Dynamics.Welding.exterior_uniformization"
+    "ANNS.ChapterIII.Dynamics.Welding.exterior_uniformization",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_singular",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_no_ac",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_local",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_uniform",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_threshold",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_brjuno_not_herman",
+    "ANNS.ChapterIII.Dynamics.remark_3_11_herman_not_diophantine"
   ],
   "III.3.12": [
     "ANNS.ChapterIII.Dynamics.remark_3_12_unconditional",

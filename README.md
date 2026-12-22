@@ -33,6 +33,8 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | What you can prove | Lean code |
 | --- | --- |
 | A coherent sheaf on a Stein space has zero cohomology in positive degrees. | [Cartan’s theorem B](Examples/OkaCartan.lean) |
+| Construct a positive metric on the canonical bundle of a connected compact Riemann surface covered by the disk and compute its degree $2g-2>0$. | [Calculation for III.2.177](docs/CHAPTER_III.md#curve-metrics) |
+| Analytically conjugate an orientation-preserving real analytic circle diffeomorphism to a rotation under Herman’s arithmetic condition. | [Sufficiency in III.3.11](docs/CHAPTER_III.md#herman-global) |
 | Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
 | Bound the Laurent coefficients of a univalent exterior map and the diameter of the compact set it omits. | [Area theorem and III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
 | Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
@@ -74,11 +76,11 @@ Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Ch
 | [Chapter II and exercises](docs/CHAPTER_II_LOOKUP.en.md) | 107 | 0 | 0 | 27 | 134 |
 | [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 0 | 4 | 45 |
 | [Chapter III, §2](docs/CHAPTER_III.md) | 168 | 0 | 0 | 39 | 207 |
-| [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 17 | 0 | 6 | 3 | 26 |
+| [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 18 | 0 | 5 | 3 | 26 |
 | [Exercises III.1–3](docs/CHAPTER_III.md) | 3 | 0 | 0 | 0 | 3 |
 | [Selected results in Chapter IV](docs/UEDA.md) | 9 | 0 | 20 | 5 | 34 |
 | [Selected results in Chapter V](docs/UEDA.md) | 5 | 0 | 1 | 0 | 6 |
-| **Total** | **580** | **0** | **27** | **91** | **698** |
+| **Total** | **581** | **0** | **26** | **91** | **698** |
 
 **Lean-checked** means Lean verified the proof under the stated hypotheses. For III.1.37 this covers the mathematical content. **Conditional** counts main statements that take an [external theorem](docs/ASSUMPTIONS.md) as a hypothesis. **Partial** means only part of the original item has been formalized. Stronger variants may still need extra inputs.
 
@@ -92,7 +94,7 @@ The finder has 722 Lean entries, including these 698 ANNS items, one [Riemann su
 
 ## Search
 
-[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/heads/main/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
+[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.81.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
 
 [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
 
@@ -106,13 +108,13 @@ Search for `III.2.72` for resolution, `IV.2.20` for germs and formal series, `IV
 
 ## Build and reuse
 
-The current development version (Lake package `0.81.0-dev`) is available on `main`. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
+Use the [v0.81.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.81.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "main"
+rev = "v0.81.0"
 ```
 
 Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
@@ -260,12 +262,14 @@ The [roadmap](docs/ROADMAP.md) lists remaining work. Please report discrepancies
 
 ## Migration notes
 
+The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.81.0 and check the declarations and hypotheses used in your project.
+
 **[Migrating applications of III.2.72](docs/RESOLUTION.md#migrating-earlier-applications).** Replace uses of `DesingularizationInput` with `theorem_2_72_ordered`. The old premise required a single tower indexed by the natural numbers for every space. It has a counterexample. The new theorem uses the local finiteness condition on p. 442 of the notes.
 
 **Integration currents.** For III.2.100, use `Source.Direct.remark_2_100` and the [integrability condition on the regular locus](docs/INDUCED_RESTRICTION.ja.md). For the earlier change to `Integration.IsIntegral.formula`, see the [migration note](docs/CHAPTER_III.md#integration-current).
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, 0.81.0-dev (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, 0.81.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

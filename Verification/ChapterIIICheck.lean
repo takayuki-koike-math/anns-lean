@@ -770,6 +770,8 @@ import ANNS.ChapterIII.HopfFirstBetti
 import ANNS.ChapterIII.UnitaryPicardInjection
 import ANNS.ChapterIII.UnitaryLineClasses
 import ANNS.ChapterIII.UnitaryLineCriterion
+import ANNS.ChapterIII.CurveUnitaryCriterion
+import ANNS.ChapterIII.CurveDolbeaultIntegral
 import ANNS.ChapterIII.SerreActionIndependence
 import ANNS.ChapterIII.SerreNoncompact
 import ANNS.ChapterIII.SerreSixGeometric
@@ -787,6 +789,8 @@ import ANNS.ChapterIII.KodairaEmbeddingTheorem
 import ANNS.ChapterIII.KodairaVeryAmple
 import ANNS.ChapterIII.KodairaAllPowers
 import ANNS.ChapterIII.KodairaIntrinsic
+import ANNS.ChapterIII.KodairaExactConverse
+import ANNS.ChapterIII.KodairaProjectiveForms
 import ANNS.ChapterIII.PicardExactSequence
 import ANNS.ChapterIII.HolomorphicExpSequence
 import ANNS.ChapterIII.PicardPeriodGroup
@@ -868,17 +872,24 @@ import ANNS.ChapterIII.ExactBySections
 import ANNS.ChapterIII.EmbeddingCounit
 import ANNS.ChapterIII.CartanSpace
 import ANNS.ChapterIII.CoherentSectionTopology
+import ANNS.ChapterIII.DoubleSectionTopology
 import ANNS.ChapterIII.NormalizationTheorem
+import ANNS.ChapterIII.GrauertNormalizationCorollary
 import ANNS.ChapterIII.CuspNormalizationTheorem
 import ANNS.ChapterIII.CuspDescentCriterion
 import ANNS.ChapterIII.ProperDirectImage
 import ANNS.ChapterIII.ReducedPull
 import ANNS.ChapterIII.ThickMorphism
 import ANNS.ChapterIII.SteinFactorization
+import ANNS.ChapterIII.SteinFactorizationAlgebra
+import ANNS.ChapterIII.SteinFactorizationExample
 import ANNS.ChapterIII.AnalyticNilSupport
 import ANNS.ChapterIII.OkaProperImages
 import ANNS.ChapterIII.OkaProperRange
 import ANNS.ChapterIII.ChowProjective
+import ANNS.ChapterIII.ChowReducedImage
+import ANNS.ChapterIII.ChowKodairaCriterion
+import ANNS.ChapterIII.ChowKahler
 import ANNS.ChapterIII.CartanSerreNumber
 import ANNS.ChapterIII.CartanSerreHausdorff
 import ANNS.ChapterIII.UniformKoebe
@@ -889,6 +900,15 @@ import ANNS.ChapterIII.CompactCurveProjectivity
 import ANNS.ChapterIII.CurvePositiveDegree
 import ANNS.ChapterIII.CurveVeryAmple
 import ANNS.ChapterIII.CurveProjectiveEmbedding
+import ANNS.ChapterIII.CurveProjectivityByMetrics
+import ANNS.ChapterIII.CurveDegreeComparison
+import ANNS.ChapterIII.CurveReferenceFormula
+import ANNS.ChapterIII.WeierstrassFubiniStudy
+import ANNS.ChapterIII.PoincareOriginalCanonical
+import ANNS.ChapterIII.PoincareCurveDegree
+import ANNS.ChapterIII.CurveModelForms
+import ANNS.ChapterIII.PoincareModelForms
+import ANNS.ChapterIII.CurveKodairaSystems
 import ANNS.ChapterIII.PlaneCoverCriterion
 import ANNS.ChapterIII.CurveSphereCover
 import ANNS.ChapterIII.CurveEllipticCover
@@ -973,6 +993,7 @@ import ANNSUedaBridge.SchroederSmallDivisors
 import ANNSUedaBridge.DynamicsInverseCoordinate
 import ANNSUedaBridge.DynamicsRotationDisc
 import ANNSUeda.Suspension.KoenigsInverse
+import ANNSUedaBridge.HermanGlobal
 import ANNSUedaBridge.SmoothCounterexample
 import ANNSUedaBridge.WeldingOutsideChart
 import ANNSUedaBridge.WeldingFlatReduction
@@ -981,6 +1002,13 @@ import ANNSUedaBridge.WeldingPerturbation
 import ANNSUedaBridge.WeldingBoundaryValues
 import ANNSUedaBridge.WeldingSiegel
 import ANNSUedaBridge.WeldingSmoothBoundary
+import ANNSUedaBridge.SingularCircle
+import ANNSUedaBridge.SingularObstruction
+import ANNSUedaBridge.CircleBrjunoLocal
+import ANNSUedaBridge.HermanRowsUniform
+import ANNSUedaBridge.HermanRowsCriterion
+import ANNSUedaBridge.HermanHierarchy
+import ANNSUedaBridge.HermanStrict
 import ANNSUedaBridge.BrjunoYoccoz
 import ANNSUedaBridge.BrjunoSufficiency
 import ANNSUedaBridge.BrjunoDiophantine
@@ -1001,6 +1029,9 @@ import ANNSUedaBridge.HermanIdentification
 import ANNSUedaBridge.HermanTheorem
 import ANNSUedaBridge.HermanIteration
 import ANNSUedaBridge.HermanNormalized
+import ANNSUedaBridge.NewtonSiegel
+import ANNSUedaBridge.NewtonCorrection
+import ANNSUedaBridge.NewtonStep
 import ANNSUedaBridge.SmallCyclesCremer
 import ANNSUedaBridge.SmallCyclesRoot
 import ANNSUedaBridge.SmallCyclesSequence
@@ -2817,6 +2848,8 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.first_vanishing
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.flat_implies_zero
 #check ANNS.ChapterIII.ComplexGeometry.HolBundle.Presentation.Dolbeault.ScalarForms.Smooth.Flatness.zero_implies_flat
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_integral_zero
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.traceMap
 
 -- ANNS III.2.132
 #check ANNS.ChapterIII.SupportDuality.theorem_2_132_manifold
@@ -2859,6 +2892,8 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.evaluation_kernel
 #check ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.independent_of_basis
 #check ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.VeryAmple
+#check ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.RootForms.exact_converse
+#check ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.algebraic_systems_with_forms
 
 -- ANNS III.2.137
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Picard.definition_2_137
@@ -3087,11 +3122,14 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.independent
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.quotient
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentSections.compact_restriction
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.nilpotent_invisible
+#check ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.topology_eq
 
 -- ANNS III.2.167
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.normalization
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.third_coherence
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.direct_ring_compatible
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.via_grauert
 
 -- ANNS III.2.168
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CuspNormalization.intrinsic
@@ -3107,11 +3145,14 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.ringed
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.lift
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.ThickModel.direct_eq
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.finite_direct_coherent
 
 -- ANNS III.2.170
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.factorization
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.IsFactorization
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.structureMap
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.factorization_with_algebra
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.DiskExample.example_2_170
 
 -- ANNS III.2.171
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SingularLocus.coherent_support
@@ -3122,6 +3163,9 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.Chow.chow
 #check ANNS.ChapterIII.ComplexGeometry.Chow.coordinates
 #check ANNS.ChapterIII.ComplexGeometry.Chow.ringed
+#check ANNS.ChapterIII.ComplexGeometry.Chow.projective_iff_algebraic
+#check ANNS.ChapterIII.ComplexGeometry.Chow.positive_iff_algebraic
+#check ANNS.ChapterIII.ComplexGeometry.Chow.kahler_form
 
 -- ANNS III.2.173
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CoherentCech.shrinking
@@ -3159,6 +3203,17 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.interpolation_high
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.projective_equations
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.CurveIndex.embedding_dimension
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.projective_and_positive
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_degree_zero
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.comparison_by_degree
+#check ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.elliptic_case
+#check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.positive_original
+#check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference
+#check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_genus
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.sphere_prescribed
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.elliptic_prescribed
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.disk_prescribed
+#check ANNS.ChapterIII.ComplexGeometry.CurveIntegration.degree_iff_system
 
 -- ANNS III.2.178
 #check ANNS.ChapterIII.Uniformization.lemma_2_178_disk
@@ -3425,6 +3480,7 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIV.Suspension.Koenigs.hyperbolic
 
 -- ANNS III.3.11
+#check ANNS.ChapterIII.Dynamics.remark_3_11_global
 #check ANNS.ChapterIII.Dynamics.remark_3_11_smooth
 #check ANNS.ChapterIII.Dynamics.Welding.JordanDisk.exterior_chart
 #check ANNS.ChapterIII.Dynamics.Welding.boundary_of_extends
@@ -3434,6 +3490,14 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.remark_3_11
 #check ANNS.ChapterIII.Dynamics.Stability.perturbation
 #check ANNS.ChapterIII.Dynamics.Welding.exterior_uniformization
+#check ANNS.ChapterIII.Dynamics.remark_3_11_singular
+#check ANNS.ChapterIII.Dynamics.remark_3_11_no_ac
+#check ANNS.ChapterIII.Dynamics.remark_3_11_local
+#check ANNS.ChapterIII.Dynamics.remark_3_11_uniform
+#check ANNS.ChapterIII.Dynamics.remark_3_11_threshold
+#check ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic
+#check ANNS.ChapterIII.Dynamics.remark_3_11_brjuno_not_herman
+#check ANNS.ChapterIII.Dynamics.remark_3_11_herman_not_diophantine
 
 -- ANNS III.3.12
 #check ANNS.ChapterIII.Dynamics.remark_3_12_unconditional
@@ -3471,6 +3535,10 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Schwarzian.Space.iteration
 #check ANNS.ChapterIII.Dynamics.Schwarzian.Space.contraction
 #check ANNS.ChapterIII.Dynamics.remark_3_13_ii
+#check ANNS.ChapterIII.Dynamics.remark_3_13_i
+#check ANNS.ChapterIII.Dynamics.Newton.Arithmetic.correction
+#check ANNS.ChapterIII.Dynamics.Newton.Arithmetic.step
+#check ANNS.ChapterIII.Dynamics.Newton.Arithmetic.linearize
 
 -- ANNS III.3.14
 #check ANNS.ChapterIII.SmallCycles.proposition_3_14

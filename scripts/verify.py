@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release81BatchAudit.lean': ('RELEASE81_INPUT_FREE', 3058, 3),
     'Release80BatchAudit.lean': ('RELEASE80_INPUT_FREE', 616, 3),
     'Release79BatchAudit.lean': ('RELEASE79_INPUT_FREE', 369, 3),
     'Release78GlobalAudit.lean': ('GLOBAL_PROOF_OK', 8, 3),
@@ -29,6 +30,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release81BatchAudit.lean': 'a2dcadc8f200f2d2cb886c33ae2740086fd551f3c329640b05c80e932625bf48',
     'Release80BatchAudit.lean': '567ddeb5c661543556dff5cf6f02b6591d3898adeeb724f3dcf0fc85f4061f29',
     'Release79BatchAudit.lean': 'ed49dd4fe4ea2aeb89d738cb3d17d70ddc35f76d75a1903b0241e41edd7c1bf4',
     'Release78GlobalAudit.lean': 'f9ce35449fbd1aff7584f38d27015a5bf6c4551c52b682c8940d9c12456ad890',
@@ -37,7 +39,7 @@ PINNED_CHECKS = {
     'Release77InputAudit.lean': 'c3d8f18844822b25ad437fc707d909dab50b747cdbf28856c6e72b817e9d7e04',
     'CupInputsAudit.lean': 'a4ad425f978202d37194d9f649a1d85af644a17b110d19ad83347f485d3b2963',
     'CellsAudit.lean': 'e1a2c28c7a4144f9fb5dbf464bfbc089f8a452660dcf734823f905daeecbb11e',
-    'Catalog.lean': 'a361bd07317ee1c8bbc2904c69ef00820dc0f868017c13530a92b16357fef8d2',
+    'Catalog.lean': 'b4456939e73ef9d7f22cc918dbe2ae52c1ec5b5ae3a5aeef4c886d1ae8c6b501',
 }
 
 
@@ -94,6 +96,12 @@ def metadata_checks():
     questions = {'III.2.92': 451, 'III.2.180': 519}
     problems = {'V.3.7': 725, 'V.4.11': 740}
     notes = {**questions, **problems}
+    # Keep research questions out of the declaration list, including indirect lookup.
+    for ref in refs:
+        if ref.get('kind') in {'Question', 'Problem', 'Conjecture'}:
+            item = ref['id']
+            if ref.get('status') != 'notes' or item in entries or rows.get(item, {}).get('lean_declarations'):
+                raise ValueError(f'Expected a lecture reference only for {item}')
     for item, page in notes.items():
         links = [r for r in refs if r['id'] == item]
         if (len(links) != 1 or links[0]['status'] != 'notes'
@@ -126,9 +134,9 @@ def metadata_checks():
         if not hits or hits[0]['id'] != item:
             raise ValueError(f'Unexpected lecture reference for {term}')
     dynamics = {
-        **{f'III.3.{n}': 'proved' for n in (1, 2, 3, 4, 8, 9, 10, 12, 14, 15, 16, 19, 20, 21, 22, 26, 28)},
+        **{f'III.3.{n}': 'proved' for n in (1, 2, 3, 4, 8, 9, 10, 12, 13, 14, 15, 16, 19, 20, 21, 22, 26, 28)},
         **{f'III.3.{n}': 'definition' for n in (7, 17, 29)},
-        **{f'III.3.{n}': 'partial' for n in (6, 11, 13, 18, 23, 30)},
+        **{f'III.3.{n}': 'partial' for n in (6, 11, 18, 23, 30)},
     }
     pending = {f'III.3.{n}' for n in (5, 24, 25, 27)}
     if ({row['id'] for row in refs if row['id'].startswith('III.3.')} != pending
@@ -264,6 +272,21 @@ def metadata_checks():
     # Check the import and the first declaration for release examples.
     # Keyword searches can lead directly to a companion theorem.
     for terms, item, module, declaration in (
+        (('Herman 数', 'Herman condition', 'III.3.11'), 'III.3.11',
+         'ANNSUedaBridge.HermanGlobal',
+         'ANNS.ChapterIII.Dynamics.remark_3_11_global'),
+        (('KAM 法', 'Newton corrections'), 'III.3.13',
+         'ANNSUedaBridge.NewtonSiegel',
+         'ANNS.ChapterIII.Dynamics.remark_3_13_i'),
+        (('円板被覆', 'degree of the canonical bundle'), 'III.2.177',
+         'ANNS.ChapterIII.PoincareCurveDegree',
+         'ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference'),
+        (('正準束の正値性', 'Poincaré metric'), 'III.2.177',
+         'ANNS.ChapterIII.PoincareOriginalCanonical',
+         'ANNS.ChapterIII.ComplexGeometry.PoincareDescent.positive_original'),
+        (('楕円曲線の平面三次曲線', 'Weierstrass cubic'), 'III.2.177',
+         'ANNS.ChapterIII.WeierstrassFubiniStudy',
+         'ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.elliptic_case'),
         (('式 (264)', 'III.3.22'), 'III.3.22',
          'ANNS.ChapterIII.PerezAreaTheorem',
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22'),
@@ -387,7 +410,7 @@ def metadata_checks():
         (('整数係数特異ホモロジー',), 'III.2.56',
          'ANNS.ChapterIII.AnalyticNeighborhoodGlobal',
          'ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.compact_homology_global'),
-        (('滑らかな円周共役の反例', 'III.3.11'), 'III.3.11',
+        (('滑らかな円周共役の反例',), 'III.3.11',
          'ANNSUedaBridge.SmoothCounterexample',
          'ANNS.ChapterIII.Dynamics.remark_3_11_smooth'),
         (('円周微分同相の摂動',), 'III.3.11',
@@ -484,9 +507,9 @@ def metadata_checks():
     # Chapter III depends on a fixed subset of the independently importable Oka library.
     provenance = json.loads((ROOT/'docs/CHAPTER_III_SOURCES.json').read_text(encoding='utf-8'))
     extensions = provenance['extension_sources']
-    if (len(extensions) != 1191
+    if (len(extensions) != 1277
             or provenance['chapter_iii_root_sha256'] !=
-                '045c6ca88f0656a93b1a43b48651a4b1a7885e401a89a3700e959fb4687e37ff'):
+                '43f2ceeacd7d1811a24d995875dad9029afa3e3410ac02a646cf8fa978230cb5'):
         raise ValueError('Unexpected size of the Chapter III extension')
     for path, sha in {**extensions, 'ANNS/ChapterIII.lean': provenance['chapter_iii_root_sha256']}.items():
         if hashlib.sha256((ROOT/path).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != sha:
@@ -544,10 +567,10 @@ def metadata_checks():
     older = re.findall(r'^#check (\S+)', compatibility, re.M)
     if (len(older) != 382 or len(set(older)) != len(older)
             or not set(older).isdisjoint(extra + declared)
-            or len(declared) != 29584 or len(set(declared)) != 28798
+            or len(declared) != 31531 or len(set(declared)) != 30745
             or len(extra) != 1969 or len(legacy) != 2
             or not legacy.issubset(rows['III.1.18']['lean_declarations'])
-            or len(set(extra + declared)) != 30351
+            or len(set(extra + declared)) != 32298
             or sorted(set(extra + declared) - legacy) != sorted(re.findall(r'^#check (\S+)', main_sample, re.M))):
         raise ValueError('Chapter III declaration check is out of sync')
     partial_formulas = []
@@ -606,12 +629,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 2222:
+    if len(ueda['release_hashes']) != 2603:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 3413 or digest != '69d47a24c37b1921de90392e1e73f79b4f2a0fdfb02663143b613e1b2557979b':
+    if len(pinned) != 3880 or digest != '674c946e230f1c955dec82aea0c20ddb485f1e87069cbf84b89e7db5c45d650b':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:
@@ -763,6 +786,7 @@ def main():
                 orientation = 'SurfaceDegree.Orientation'
                 monomial = 'ComplexGeometry.AnalyticGeometry.Resolution.Monomial.'
                 known = {
+                    'ComplexGeometry.CurveReference.branch._proof_1': '[]',
                     'ComplexGeometry.PointBlowup.Points.outside': '[]',
                     **{orientation + s: '[]' for s in ('', '.ctorIdx', '.dim')},
                     **{orientation + s: '[propext]' for s in ('.nonempty', '.sign', '.square', '.unit')},

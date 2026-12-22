@@ -275,5 +275,15 @@ public import ANNS.ChapterIII.PerezAreaTheorem
 public import ANNSUedaBridge.CylinderKernel
 public import ANNS.ChapterIII.PerezInverseUniform
 public import ANNSUedaBridge.BrjunoYoccoz
+public import ANNS.ChapterIII.CurveKodairaSystems
+public import ANNS.ChapterIII.DoubleSectionTopology
+public import ANNS.ChapterIII.GrauertNormalizationCorollary
+public import ANNS.ChapterIII.SteinFactorizationAlgebra
+public import ANNS.ChapterIII.SteinFactorizationExample
+public import ANNS.ChapterIII.WeierstrassCompleteSystem
+public import ANNSUedaBridge.ExteriorOptimality
+public import ANNSUedaBridge.HermanGlobal
+public import ANNSUedaBridge.NewtonSiegel
+public import ANNSUedaBridge.RationalTurns
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/

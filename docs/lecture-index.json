@@ -3703,7 +3703,11 @@
       "小平の埋込定理",
       "小平埋込定理",
       "Kodairaの埋め込み定理",
-      "Kodaira's embedding theorem"
+      "Kodaira's embedding theorem",
+      "正の計量の冪根",
+      "metric root for Kodaira embedding",
+      "小平埋め込みと計量",
+      "Kodaira embedding with metric"
     ],
     "III.2.137": [
       "第一チャーン類",
@@ -3851,7 +3855,10 @@
     ],
     "III.2.166": [
       "フレシェ位相",
-      "Frechet topology"
+      "Frechet topology",
+      "二重点の係数位相",
+      "二重点の切断",
+      "double point topology"
     ],
     "III.2.167": [
       "四つの連接性定理",
@@ -3868,7 +3875,9 @@
       "岡潔",
       "Oka third coherence theorem",
       "Oka's third coherence theorem",
-      "正規化層の連接性"
+      "正規化層の連接性",
+      "正規化と Grauert 直像",
+      "normalization via Grauert"
     ],
     "III.2.169": [
       "四つの連接性定理",
@@ -3883,13 +3892,19 @@
       "Grauert's direct image theorem",
       "Grauertの直像定理",
       "Grauertの固有直像定理",
-      "高次直像層の連接性"
+      "高次直像層の連接性",
+      "有限直像の連接性",
+      "coherent finite direct image"
     ],
     "III.2.170": [
       "シュタイン分解",
       "スタイン分解",
       "Stein分解",
-      "Stein factorisation"
+      "Stein factorisation",
+      "Stein 分解の代数同型",
+      "Stein factorization with algebra",
+      "Stein 分解の例",
+      "Stein factorization example"
     ],
     "III.2.171": [
       "レンメルトの固有写像定理",
@@ -3903,7 +3918,9 @@
       "チョウの定理",
       "Chowの定理",
       "Chow theorem",
-      "Chow's theorem"
+      "Chow's theorem",
+      "正の直線束と代数性",
+      "positive line bundle and algebraicity"
     ],
     "III.2.173": [
       "チェックコホモロジー",
@@ -3930,7 +3947,32 @@
     "III.2.177": [
       "コンパクトリーマン面の射影性",
       "超豊富性",
-      "very ample line bundle"
+      "very ample line bundle",
+      "曲率による射影性",
+      "projectivity by metrics",
+      "次数ゼロのユニタリ平坦性",
+      "unitary flatness in degree zero",
+      "次数による曲率の比較",
+      "comparison of curvature by degree",
+      "楕円曲線の平面三次曲線",
+      "楕円曲線の射影埋め込み",
+      "Weierstrass cubic",
+      "Weierstrass ℘",
+      "ワイエルシュトラスのペー関数",
+      "plane cubic embedding",
+      "円板被覆",
+      "disk covering",
+      "disc covering",
+      "正準束の次数",
+      "degree of the canonical bundle",
+      "2g−2",
+      "正準束の正値性",
+      "Poincaré metric",
+      "ポアンカレ計量",
+      "Poincaré 計量",
+      "positivity of the canonical bundle",
+      "円板被覆と曲率",
+      "disk covering curvature"
     ],
     "III.2.178": [
       "コンパクトリーマン面",
@@ -4206,7 +4248,28 @@
       "円周微分同相の摂動",
       "perturbation of circle diffeomorphisms",
       "外部一様化の境界正則性",
-      "smooth exterior uniformization"
+      "smooth exterior uniformization",
+      "Herman 数",
+      "Herman 条件",
+      "Herman condition",
+      "Herman number",
+      "Herman numbers",
+      "Herman’s condition",
+      "Herman condition for circle diffeomorphisms",
+      "円周微分同相の大域線形化",
+      "エルマン数",
+      "エルマン条件",
+      "global analytic circle conjugacy",
+      "非絶対連続な共役",
+      "共役の絶対連続性",
+      "failure of absolute continuity",
+      "non-absolutely continuous conjugacy",
+      "共通の帯幅",
+      "uniform strip width",
+      "Herman 数と Brjuno 数",
+      "Herman and Brjuno numbers",
+      "Brjuno 条件による局所共役",
+      "local Brjuno linearization on a strip"
     ],
     "III.3.12": [
       "Bruno condition",
@@ -4298,7 +4361,19 @@
       "Hardy–Sobolev",
       "III.3.13(ii)",
       "二次式と一般の芽",
-      "linearization from the quadratic polynomial"
+      "linearization from the quadratic polynomial",
+      "KAM",
+      "KAM method",
+      "KAM 法",
+      "KAM 理論",
+      "III.3.13(i)",
+      "Newton 補正",
+      "Newton corrections",
+      "Newton 法による線形化",
+      "Newton linearization",
+      "Newton method",
+      "ニュートン法",
+      "Kolmogorov–Arnold–Moser"
     ],
     "III.3.14": [
       "クレメール条件",
@@ -6773,6 +6848,11 @@
     "III.2.92": [
       "多重調和延長",
       "pluriharmonic extension"
+    ],
+    "III.2.131": [
+      "曲率積分ゼロ",
+      "曲率積分とユニタリ平坦性",
+      "zero curvature integral"
     ]
   },
   "words": {
@@ -161127,6 +161207,238 @@
       "queries": [
         "逆写像の共通定義域",
         "common neighborhood for inverse maps"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_global",
+      "import_module": "ANNSUedaBridge.HermanGlobal",
+      "queries": [
+        "Herman 数",
+        "Herman 条件",
+        "Herman condition",
+        "Herman number",
+        "Herman numbers",
+        "Herman’s condition",
+        "Herman condition for circle diffeomorphisms",
+        "円周微分同相の大域線形化",
+        "エルマン数",
+        "エルマン条件",
+        "global analytic circle conjugacy"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_no_ac",
+      "import_module": "ANNSUedaBridge.SingularObstruction",
+      "queries": [
+        "非絶対連続な共役",
+        "共役の絶対連続性",
+        "failure of absolute continuity",
+        "non-absolutely continuous conjugacy"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_uniform",
+      "import_module": "ANNSUedaBridge.HermanRowsUniform",
+      "queries": [
+        "共通の帯幅",
+        "uniform strip width"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_arithmetic",
+      "import_module": "ANNSUedaBridge.HermanHierarchy",
+      "queries": [
+        "Herman 数と Brjuno 数",
+        "Herman and Brjuno numbers"
+      ]
+    },
+    {
+      "id": "III.3.11",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_11_local",
+      "import_module": "ANNSUedaBridge.CircleBrjunoLocal",
+      "queries": [
+        "Brjuno 条件による局所共役",
+        "local Brjuno linearization on a strip"
+      ]
+    },
+    {
+      "id": "III.3.13",
+      "declaration": "ANNS.ChapterIII.Dynamics.remark_3_13_i",
+      "import_module": "ANNSUedaBridge.NewtonSiegel",
+      "queries": [
+        "KAM",
+        "KAM method",
+        "KAM 法",
+        "KAM 理論",
+        "III.3.13(i)",
+        "Newton 補正",
+        "Newton corrections",
+        "Newton 法による線形化",
+        "Newton linearization",
+        "Newton method",
+        "ニュートン法",
+        "Kolmogorov–Arnold–Moser"
+      ]
+    },
+    {
+      "id": "III.2.131",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_integral_zero",
+      "import_module": "ANNS.ChapterIII.CurveUnitaryCriterion",
+      "queries": [
+        "曲率積分ゼロ",
+        "曲率積分とユニタリ平坦性",
+        "zero curvature integral"
+      ]
+    },
+    {
+      "id": "III.2.136",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.RootForms.exact_converse",
+      "import_module": "ANNS.ChapterIII.KodairaExactConverse",
+      "queries": [
+        "正の計量の冪根",
+        "metric root for Kodaira embedding"
+      ]
+    },
+    {
+      "id": "III.2.136",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.KodairaEmbedding.algebraic_systems_with_forms",
+      "import_module": "ANNS.ChapterIII.KodairaProjectiveForms",
+      "queries": [
+        "小平埋め込みと計量",
+        "Kodaira embedding with metric"
+      ]
+    },
+    {
+      "id": "III.2.166",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.Atlas.DoublePoint.nilpotent_invisible",
+      "import_module": "ANNS.ChapterIII.DoubleSectionTopology",
+      "queries": [
+        "二重点の係数位相",
+        "二重点の切断",
+        "double point topology"
+      ]
+    },
+    {
+      "id": "III.2.167",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Normalization.via_grauert",
+      "import_module": "ANNS.ChapterIII.GrauertNormalizationCorollary",
+      "queries": [
+        "正規化と Grauert 直像",
+        "normalization via Grauert"
+      ]
+    },
+    {
+      "id": "III.2.169",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.finite_direct_coherent",
+      "import_module": "ANNS.ChapterIII.GrauertNormalizationCorollary",
+      "queries": [
+        "有限直像の連接性",
+        "coherent finite direct image"
+      ]
+    },
+    {
+      "id": "III.2.170",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.factorization_with_algebra",
+      "import_module": "ANNS.ChapterIII.SteinFactorizationAlgebra",
+      "queries": [
+        "Stein 分解の代数同型",
+        "Stein factorization with algebra"
+      ]
+    },
+    {
+      "id": "III.2.170",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.SteinFactorization.DiskExample.example_2_170",
+      "import_module": "ANNS.ChapterIII.SteinFactorizationExample",
+      "queries": [
+        "Stein 分解の例",
+        "Stein factorization example"
+      ]
+    },
+    {
+      "id": "III.2.172",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.Chow.positive_iff_algebraic",
+      "import_module": "ANNS.ChapterIII.ChowKodairaCriterion",
+      "queries": [
+        "正の直線束と代数性",
+        "positive line bundle and algebraicity"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.projective_and_positive",
+      "import_module": "ANNS.ChapterIII.CurveProjectivityByMetrics",
+      "queries": [
+        "曲率による射影性",
+        "projectivity by metrics"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.unitary_iff_degree_zero",
+      "import_module": "ANNS.ChapterIII.CurveDegreeComparison",
+      "queries": [
+        "次数ゼロのユニタリ平坦性",
+        "unitary flatness in degree zero"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.comparison_by_degree",
+      "import_module": "ANNS.ChapterIII.CurveReferenceFormula",
+      "queries": [
+        "次数による曲率の比較",
+        "comparison of curvature by degree"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.WeierstrassPlane.elliptic_case",
+      "import_module": "ANNS.ChapterIII.WeierstrassFubiniStudy",
+      "queries": [
+        "楕円曲線の平面三次曲線",
+        "楕円曲線の射影埋め込み",
+        "Weierstrass cubic",
+        "Weierstrass ℘",
+        "ワイエルシュトラスのペー関数",
+        "plane cubic embedding"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference",
+      "import_module": "ANNS.ChapterIII.PoincareCurveDegree",
+      "queries": [
+        "円板被覆",
+        "disk covering",
+        "disc covering",
+        "正準束の次数",
+        "degree of the canonical bundle",
+        "2g−2"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.PoincareDescent.positive_original",
+      "import_module": "ANNS.ChapterIII.PoincareOriginalCanonical",
+      "queries": [
+        "正準束の正値性",
+        "Poincaré metric",
+        "ポアンカレ計量",
+        "Poincaré 計量",
+        "positivity of the canonical bundle"
+      ]
+    },
+    {
+      "id": "III.2.177",
+      "declaration": "ANNS.ChapterIII.ComplexGeometry.CurveIntegration.disk_prescribed",
+      "import_module": "ANNS.ChapterIII.PoincareModelForms",
+      "queries": [
+        "円板被覆と曲率",
+        "disk covering curvature"
       ]
     }
   ]

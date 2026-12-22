@@ -20,10 +20,11 @@ This count concerns the main statements. A partial entry may still offer a stron
 
 ### Scope of the dynamics and Ueda results
 
-The finder marks 27 ANNS entries as partial. Six are in Chapter III, namely [III.3.6, 11, 13, 18, 23 and 30](CHAPTER_III.md#local-dynamics).
+The finder marks 26 ANNS entries as partial. Five are in Chapter III, namely [III.3.6, 11, 18, 23 and 30](CHAPTER_III.md#local-dynamics).
 
 - For irrational θ, [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) proves both directions of the Brjuno–Yoccoz criterion in [III.3.12](CHAPTER_III.md#brjuno-yoccoz). The earlier [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) takes `Quadratic.FiniteEstimate θ` as a hypothesis. The new proof is independent of this estimate.
 - [III.3.23](CHAPTER_III.md#exterior-convergence) takes a sequence of exterior maps and extracts a subsequence. It identifies the image of the limit and proves convergence of the inverses at finite points. Convergence of the whole sequence and the common annulus are still outside this result.
+- [III.3.11](CHAPTER_III.md#herman-global) proves global sufficiency under Herman’s arithmetic condition. Global necessity is not included. The separate local converse for non-Brjuno angles takes `QuadraticCompacta` as an input.
 - III.3.18 takes the boundary contact result for real quadratic irrational angles as input. III.3.30 still needs the rotation number comparison (266) in general.
 
 [Finite jets and stalks](JET_LIMIT.md) treats IV.2.1 and IV.2.21 for a fixed ambient space and ideal. IV.2.4 gives the closed embeddings between finite thickenings. In IV.2.20, both rings are computed from the model of the line `w = 0` in ℂ². At the origin the map from the stalk of the completed sheaf to the completed local ring is injective and fails to be surjective. It is an isomorphism at an isolated point of the center.

@@ -1,0 +1,87 @@
+{
+  "version": "v0.81.0",
+  "parent": "d8cacb35c3b4b3baa07f65975d23bbd40ec992d6",
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "method": "Incremental build with matching baseline objects. Recompiled and replayed all new proof modules, compiled both library roots and checked the examples and catalogs.",
+  "modules": 467,
+  "public_declarations": 1947,
+  "example_files": 40,
+  "examples": 367,
+  "kernel_constants": 3056,
+  "closure_differences": 14,
+  "checks": {
+    "Catalog": 32678,
+    "CatalogCheck": 73487,
+    "ChapterIIICheck": 2044,
+    "Integration": 329
+  },
+  "proof_audits": {
+    "Release81BatchAudit.lean": {
+      "roots": 3058,
+      "reachable": 157339,
+      "excluded": 3
+    },
+    "Release80BatchAudit.lean": {
+      "roots": 616,
+      "reachable": 74214,
+      "excluded": 3
+    },
+    "Release79BatchAudit.lean": {
+      "roots": 369,
+      "reachable": 69740,
+      "excluded": 3
+    },
+    "Release78GlobalAudit.lean": {
+      "roots": 8,
+      "reachable": 79985,
+      "excluded": 3
+    },
+    "Release78InputAudit.lean": {
+      "roots": 25,
+      "reachable": 96103,
+      "excluded": 4
+    },
+    "Release78BatchAudit.lean": {
+      "roots": 1566,
+      "reachable": 121530,
+      "excluded": 2
+    },
+    "Release77InputAudit.lean": {
+      "roots": 2373,
+      "reachable": 119483,
+      "excluded": 3
+    },
+    "CupInputsAudit.lean": {
+      "roots": 9,
+      "reachable": 106737,
+      "excluded": 3
+    },
+    "CellsAudit.lean": {
+      "roots": 6,
+      "reachable": 110272,
+      "excluded": 2
+    }
+  },
+  "axiom_counts": {
+    "AUDIT_OK": 153003,
+    "UEDA_AUDIT_OK": 28092,
+    "OKA_AUDIT_OK": 32709,
+    "SIEGEL_AUDIT_OK": 566
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "finder": {
+    "ids": 901,
+    "aliases": 834,
+    "links": 55108,
+    "verifications": 1947,
+    "formulas": 80,
+    "stamp": "07cc586aec3ece083e307a7be3a94217792b599860905402969f54298efa2443"
+  },
+  "example_manifest": "08d7a3d6ea557efc3189d6db81cc150484c4448018f58f739764a6acccac97b7",
+  "module_manifest": "2692a22ef22b130e6a29e33265ce8c75c1be15ee23f33c1e80de5bf328e6a44e",
+  "notes_only_check": "passed"
+}

@@ -171,11 +171,24 @@ S の全連結成分が各々コンパクトで `Marked.LocallyHypersurface R` �
 - **III.2.178**　コンパクト Riemann 面の種数が 0、1、1 より大きい場合を、それぞれ普遍被覆が射影直線、複素平面、単位円板と双正則であることによって特徴付けます。円板の場合の両方向には `Uniformization.lemma_2_178_disk` を使えます。
 - **III.2.176–179 周辺**　[普遍被覆による分類と開 Riemann 面の関数論](OPEN_RIEMANN_SURFACES.ja.md)では、普遍被覆が複素平面の場合の分類、開 Riemann 面上の正則直線束と整数係数の第2コホモロジーの対応、Mittag–Leffler の定理を扱います。平面上での Weierstrass の零点定理と Runge の近似定理も使えます。
 
+<a id="curve-metrics"></a>
+## III.2.177　曲線上の正準束と正の計量
+
+コンパクト連結 Riemann 面 $X$ の被覆と、その被覆空間から単位円板への双正則同型を与えます。[`positive_original`](../ANNS/ChapterIII/PoincareOriginalCanonical.lean) は円板の Poincaré 計量から、元の座標系で定義した正準束 $K_X$ に正の計量を構成します。[`disk_reference`](../ANNS/ChapterIII/PoincareCurveDegree.lean) はこの正値性と $\deg K_X=2g-2>0$ を一緒に返します。[用例](../Examples/PoincareCurvePositivity.lean)
+
+射影直線、楕円曲線の平面三次曲線モデル、円板被覆の各場合に、次数 $d>0$ の直線束の曲率を基準の曲率の $d$ 倍、$d/3$ 倍、$d/(2g-2)$ 倍にする[用例](../Examples/CurveKodairaSystems.lean)があります。これらの計算には各モデルの同定を与えます。[正次数の判定と射影性](../ANNS/ChapterIII/CurveKodairaSystems.lean)の一般形には一意化の入力は不要です。
+
+```lean
+import ANNS.ChapterIII.PoincareCurveDegree
+
+#check ANNS.ChapterIII.ComplexGeometry.PoincareDescent.disk_reference
+```
+
 <a id="local-dynamics"></a>
 
 ## §3 の抜粋　正則写像の局所力学系
 
-30項目のうち、Lean 検証済み17件、定義3件、部分形式化6件です。検索画面では III.3.5、24、25、27 の4件を原典参照としています。特に III.3.5 の Herman の円周線形化定理と III.3.13 の Schwarz 微分を使う議論は別です。
+30項目のうち、Lean 検証済み18件、定義3件、部分形式化5件です。検索画面では III.3.5、24、25、27 の4件を原典参照としています。特に III.3.5 の Herman の円周線形化定理と III.3.13 の Schwarz 微分を使う議論は別です。
 
 | 番号 | 形式化の範囲 |
 |---|---|
@@ -185,9 +198,9 @@ S の全連結成分が各々コンパクトで `Marked.LocallyHypersurface R` �
 | [III.3.7](../ANNSUedaBridge/DynamicsMultiplier.lean)–[8](../ANNSUedaBridge/DynamicsBoettcher.lean) | 固定点の分類と超吸引固定点の Böttcher 座標を扱います。許される微分係数を一つ指定するごとに座標の芽が一意に決まります。 |
 | [III.3.9](../ANNSUeda/Suspension/Koenigs.lean#L36) | $h(w)=\sin w$ により $3w-4w^3$ と3倍写像は原点の近くで共役です。関数等式は複素平面全体で成り立ちます。 |
 | [III.3.10(i)](../ANNSUeda/Suspension/Koenigs.lean#L26)・[(ii)](../ANNSUedaBridge/DynamicsSiegel.lean) | 乗数が零でなく単位円周上にない場合の Kœnigs の線形化と、Diophantine 条件を満たす回転の場合の Siegel の線形化です。(ii) には [II.1.1 の優収束定理](../Examples/Siegel.lean)を使います。 |
-| [III.3.11](../ANNSUedaBridge/SmoothCounterexample.lean)（部分） | `remark_3_11_smooth` が無理回転と滑らかに共役な実解析的円周微分同相を構成します。その回転からの実解析的な半共役も存在しません。本文が言及する別の例や条件の最適性はこの証明の対象外です。 |
+| [III.3.11](#herman-global)（部分） | Herman 条件から大域的な実解析的共役を得ます。絶対連続な共役を持たない例と、滑らかに共役でも解析的に共役ではない例も扱います。 |
 | [III.3.12](#brjuno-yoccoz) | 無理数 $\theta$ に対し、Brjuno 条件 (255) は二次式の線形化可能性と同値で、同じ乗数をもつすべての正則な芽の線形化可能性とも同値です。 |
-| [III.3.13](../ANNSUedaBridge/HermanIdentification.lean)（部分） | (ii) の [`remark_3_13_ii`](../ANNSUedaBridge/QuadraticTransfer.lean) は二次式の線形化から指定した芽の線形化を導きます。(iii) の $\lvert 1-\mu^n\rvert\ge c n^{-2}$（$c>0$）のもとで、縮小写像を用いた Herman の証明を扱います。 |
+| [III.3.13](../ANNSUedaBridge/HermanIdentification.lean) | [(i) Newton 法](#newton-siegel)で III.3.10(ii) を示します。(ii) の [`remark_3_13_ii`](../ANNSUedaBridge/QuadraticTransfer.lean) は二次式の線形化から指定した芽の線形化を導きます。(iii) の $\lvert 1-\mu^n\rvert\ge c n^{-2}$（$c>0$）のもとで、縮小写像を用いた Herman の証明を扱います。 |
 | [III.3.14](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) | 原点を固定する次数 $d\ge2$ のモニック多項式で、乗数が無理回転であり、ある $A>1$ で (256) を満たすとします。最小周期が無限大に発散し、軌道全体が原点に近づく周期軌道列が存在し、芽は正則に線形化できません。 |
 | [III.3.15](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) | 上記の $d,A$ を固定すると、(256) を満たす無理回転角は残余集合をなし、稠密で非可算です。 |
 | [III.3.16](../ANNS/ChapterIII/MobiusInvolution.lean)–[17](../ANNS/ChapterIII/PerezCompactum.lean) | 位数2の Möbius 変換の線形化、許容領域と Siegel コンパクト集合の定義です。 |
@@ -215,6 +228,26 @@ open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 ```
 
 $|z|>1$ のとき、`laurent_remainder` は $|h(z)-az-b_0|\le M\sqrt{-\log(1-|z|^{-2})}$ を与えます。この評価を III.3.23(i) の証明に使います。
+
+<a id="herman-global"></a>
+### III.3.11　Herman 条件から円周上の解析的共役へ
+
+単位円上の向きを保つ実解析的微分同相の回転数が Herman 条件を満たすとき、[`remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean) は指定した回転との実解析的共役を与えます。共役写像とその逆の両方に正則延長があり、写像の摂動の小ささや、あらかじめ指定した帯の幅は仮定しません。[円周上の用例](../Examples/HermanQuotient.lean)で結論を確認できます。大域定理の算術条件の必要性は未収録です。別の[局所的な逆向きの結果](../ANNSUedaBridge/ExteriorOptimality.lean)は非 Brjuno 角に対して `QuadraticCompacta` を仮定します。
+
+[絶対連続な共役を持たない例](../ANNSUedaBridge/SingularObstruction.lean)と[滑らかな共役を持つ例](../ANNSUedaBridge/SmoothCounterexample.lean)は異なる構成です。
+
+<a id="newton-siegel"></a>
+### III.3.13(i)　Newton 法による線形化
+
+原点を固定する正則な芽の乗数が $e^{2\pi i\theta}$ で、$\theta$ が Diophantine 条件を満たすとき、[`remark_3_13_i`](../ANNSUedaBridge/NewtonSiegel.lean) は規格化された線形化の存在と芽としての一意性を与えます。座標を縮小して初期条件を満たし、各補正で定義域の縮小と誤差の二次評価を追います。[用例](../Examples/NewtonDisk.lean)
+
+```lean
+import ANNSUedaBridge.HermanGlobal
+import ANNSUedaBridge.NewtonSiegel
+
+#check ANNS.ChapterIII.Dynamics.remark_3_11_global
+#check ANNS.ChapterIII.Dynamics.remark_3_13_i
+```
 
 <a id="exterior-convergence"></a>
 

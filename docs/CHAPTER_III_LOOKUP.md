@@ -287,9 +287,9 @@ III.2.55 の適合三角形分割は実解析的三角形分割の構成を含�
 | [III.3.8](THEOREM_INDEX.md#iii-3-8) | 超吸引不動点の Böttcher 座標 | 563 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_8`](../ANNSUedaBridge/DynamicsBoettcher.lean#L27) |
 | [III.3.9](THEOREM_INDEX.md#iii-3-9) | 三次多項式 3w − 4w³ の線形化 | 564 | 905 | [`ANNS.ChapterIV.Suspension.Koenigs.mini_3_9`](../ANNSUeda/Suspension/Koenigs.lean#L36) |
 | [III.3.10](THEOREM_INDEX.md#iii-3-10) | Kœnigs と Siegel の線形化定理 | 564 | — | [`ANNS.ChapterIII.Dynamics.theorem_3_10`](../ANNSUedaBridge/DynamicsSiegel.lean#L39) |
-| [III.3.11](THEOREM_INDEX.md#iii-3-11) | 部分形式化　滑らかに共役で解析的に共役でない円周微分同相 | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_smooth`](../ANNSUedaBridge/SmoothCounterexample.lean#L53) |
+| [III.3.11](THEOREM_INDEX.md#iii-3-11) | 部分形式化　Herman 条件による円周の解析的共役と共役の正則性が失われる例 | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_11_global`](../ANNSUedaBridge/HermanGlobal.lean#L24) |
 | [III.3.12](THEOREM_INDEX.md#iii-3-12) | Brjuno–Yoccoz の線形化判定 | 566 | — | [`ANNS.ChapterIII.Dynamics.remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean#L53) |
-| [III.3.13](THEOREM_INDEX.md#iii-3-13) | 部分形式化　二次式からの移行と Herman のシュワルツ微分による線形化 | 567 | — | [`ANNS.ChapterIII.Dynamics.herman`](../ANNSUedaBridge/HermanIdentification.lean#L61) |
+| [III.3.13](THEOREM_INDEX.md#iii-3-13) | Newton 補正、二次式からの移行、シュワルツ微分による Siegel の線形化 | 567 | — | [`ANNS.ChapterIII.Dynamics.herman`](../ANNSUedaBridge/HermanIdentification.lean#L61) |
 | [III.3.14](THEOREM_INDEX.md#iii-3-14) | 強い Cremer 条件の下での小周期軌道 | 568 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_14`](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) |
 | [III.3.15](THEOREM_INDEX.md#iii-3-15) | 強い Cremer 条件を満たす非可算個の角度 | 569 | — | [`ANNS.ChapterIII.SmallCycles.proposition_3_15`](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) |
 | [III.3.16](THEOREM_INDEX.md#iii-3-16) | 乗数 −1 の一次分数変換の線形化 | 570 | — | [`ANNS.ChapterIII.Dynamics.example_3_16`](../ANNS/ChapterIII/MobiusInvolution.lean#L89) |
