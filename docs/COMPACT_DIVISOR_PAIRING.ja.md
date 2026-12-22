@@ -29,4 +29,4 @@ open DivisorMetric DivisorMetric.CompactSupport
 
 `ChernProduct` は異なる束の曲率を同じ複体へ移し、`divisor_symmetry` で両方の台がコンパクトな場合の積分値の対称性を与えます。接触や共通成分を排除しません。`topNumber` は複素 n 次元で n 個の因子を受け取り、`divisorNumber` は第一因子 D のみコンパクト台として残り n−1 個の直線束を受け取ります。計量の選択による不変性と各変数でのテンソル積の法則は `Trace.metric_slot` と `Trace.tensor_slot` です。
 
-式 (202) と (203) で得たのは曲率積分の表示です。一般の整数係数カップ積と基本類の評価への同定、(199) の次数による交点数との数値の照合は残っています。これらの一致を仮定する公理は追加していません。
+(199) との照合は [曲線上の幾何学的交点数](CURVE_GEOMETRIC_INTERSECTION.ja.md)、(202)・(203) の整数係数カップ積と基本サイクルでの評価は [Picard 群の交点数](INTEGRAL_INTERSECTION_NUMBERS.ja.md) を参照してください。後者では十分細かい滑らかな向き付き三角形分割の存在を明示条件にしています。

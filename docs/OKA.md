@@ -10,7 +10,7 @@ Use [Lean 4.37.0-rc1](../lean-toolchain). In your project's `lakefile.toml`, add
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.66.0"
+rev = "v0.67.0"
 ```
 
 Save this as `Quick.lean` in the project root.
@@ -142,6 +142,6 @@ The [Chapter III guide](CHAPTER_III.md) explains how to use [Oka’s second cohe
 
 ## Scope and verification
 
-ANNS Lean v0.66.0 retains [all 4,276 Oka 0.1135.0 modules](OKA_SOURCES.json) from v0.65.0. [Chapter III](CHAPTER_III.md) uses 147 direct imports and 2,760 modules including their dependencies. The [root module](../Oka.lean) imports 1,211 modules directly. See the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
+ANNS Lean v0.67.0 retains [all 4,276 Oka 0.1135.0 modules](OKA_SOURCES.json) from v0.66.0. [Chapter III](CHAPTER_III.md) uses 147 direct imports and 2,760 modules including their dependencies. The [root module](../Oka.lean) imports 1,211 modules directly. See the [list of sources used by Chapter III](CHAPTER_III_SOURCES.json). Each declaration has its own hypotheses. Correspondence with the notes requires separate review.
 
 See the [verification record](VERIFICATION.md) for checks on the combined libraries in this release.

@@ -23,8 +23,8 @@ open AnalyticGeometry.CurveIndex TranslationCurve
 
 `IsElliptic A` は複素平面の実 2 次元を張る離散格子 Λ に対し、既存の `FiberExpansion.Elliptic.model Λ` と A が双正則同型を持つことです。一般の平面被覆について、持ち上げの一意性と自己双正則写像のアフィン性から被覆変換が平行移動になることを証明します。商のコンパクト性から `IsZLattice ℝ` が従います。`period_iso` は各複素数の剰余類の像が元の射影と一致することも返します。種数の計算では既存の格子モデルの標準束と第一 Betti 数を利用します。ここでは任意の格子を許し、周期の基底 1, τ をデータに要求しません。
 
-## 円板型と外部入力の範囲
+## 円板型と一意化定理
 
 ANNS v1.2, pp. 515–517 の III.2.176、III.2.178 と式 (219) に対応します。コンパクトな場合の一意化、球面型・平面型の必要十分条件、円板型なら種数 > 1 という向きに一意化定理の仮定はありません。最後の向きは複素平面から円板への正則写像の定数性を使います。
 
-`lemma_2_178_disk` の種数 > 1 から円板型を得る向きだけに `OpenUniformization` が必要です。これは当該被覆面が非コンパクトなら平面型または円板型という仮定で、[De4, VIII (11.12)–(11.13), pp. 401–402] の非コンパクトな場合です。Lean の公理の追加はありません。
+`CurveIndex.lemma_2_178_disk` は `OpenUniformization` を引数として残す中間結果です。[一意化定理](UNIFORMIZATION.ja.md) でこの命題を証明しました。`import ANNS.ChapterIII.Uniformization` で `ANNS.ChapterIII.Uniformization.lemma_2_178_disk b hp` を使えば、種数 > 1 と円板被覆の同値が一意化の追加仮定なしで得られます。

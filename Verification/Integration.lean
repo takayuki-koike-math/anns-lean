@@ -249,3 +249,22 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.Kazama.Toroidal.remark_2_202
 #check ANNS.ChapterIII.Kazama.Toroidal.theta_H1
 #check ANNS.ChapterIII.Kazama.Toroidal.theta_iff_TT
+
+-- Chapter III in v0.67.0
+#check ANNS.ChapterIII.GradientGraph.theorem_2_57
+#check ANNS.ChapterIII.GradientGraph.formula_164
+#check ANNS.ChapterIII.GradientGraph.holomorphic_squares
+#check ANNS.ChapterIII.DiskExtension.theorem_2_88
+#check ANNS.ChapterIII.DiskExtension.disks_iff
+#check ANNS.ChapterIII.DiskExtension.singular_disk_input
+#check ANNS.ChapterIII.DiskExtension.local_extension
+#check ANNS.ChapterIII.RegularIntegration.Param.current
+#check ANNS.ChapterIII.RegularIntegration.Param.computes
+#check ANNS.ChapterIII.RegularIntegration.Param.current_type
+#check ANNS.ChapterIII.RegularIntegration.Param.current_positive
+#check ANNS.ChapterIII.Uniformization.theorem_2_176
+#check ANNS.ChapterIII.Uniformization.open_uniformization
+#check ANNS.ChapterIII.Uniformization.riemann_mapping_at
+#check ANNS.ChapterIII.Uniformization.lemma_2_178_disk
+#check ANNS.ChapterIII.IntersectionCup.formula_202_ordinary
+#check ANNS.ChapterIII.IntersectionCup.formula_203_ordinary

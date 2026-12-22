@@ -1,5 +1,7 @@
 # III.2.96–97　解析的部分集合上の積分
 
+以下では滑らかなモデルを経由して閉性まで示す証明を扱います。式 (172) の積分を直接定義し、連続性や半正値性を解消の仮定なしで示すには、[正則部分上の積分](REGULAR_INTEGRATION.ja.md)を参照してください。
+
 `import ANNS.ChapterIII.AnalyticIntegrationCurrents` で利用できる。主な名前空間は `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration`。
 原文は ANNS v1.2 pp.453–454。利用例は `Examples/AnalyticIntegrationCurrents.lean`。
 
@@ -8,7 +10,7 @@
 - `standard_current` は周囲の複素多様体の純次元、閉解析的部分集合、その被約構造の各点での次元、p ≤ n と、III.2.72 の `Resolution.DesingularizationInput` を取る。第 I 章のテスト空間に必要な座標被覆とコンパクト消耗列は構成する。
 - `theorem_2_96` は同じ主張を任意の被覆と消耗列で与える。結論は `∃! T, IsIntegral … T`。最初の引数群には周囲のアトラスの純次元証明を渡す。`Source.exhaustions` は消耗列の交換を扱う。
 - `of_source` には固有改変のデータだけを渡せる。滑らかな場合の `theorem_2_96_smooth`、零次元の `theorem_2_96_zero` は特異点解消の存在を仮定しない。空集合でも点ごとの次元条件を使える。
-- 一般の存在には III.2.72 で明示した [BM1, Theorem 1.6]、[BM2]、[Wl, Theorem 2.0.1] による解消の存在を `source_of_resolution` だけで使う。この入力自体は未証明。原文の有限射影による質量評価と [De3, §1.C] の延長定理の経路は採用していない。
+- この方法による一般の閉積分カレントの構成には III.2.72 で明示した [BM1, Theorem 1.6]、[BM2]、[Wl, Theorem 2.0.1] による解消の存在を `source_of_resolution` だけで使う。この入力自体は未証明。原文の有限射影による質量評価と [De3, §1.C] の延長定理の経路は採用していない。
 
 ## 公式 (172)
 

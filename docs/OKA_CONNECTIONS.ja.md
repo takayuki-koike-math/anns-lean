@@ -2,7 +2,7 @@
 
 ## 公開版での利用
 
-`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが含まれます。分冊や追加の ZIP は不要です。第III章はこのうち 147 本を直接 import し、依存先を含めて 2,760 本を使います。
+`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが入っています。分冊や追加の ZIP は不要です。第III章はこのうち 147 本を直接 import し、依存先を含めて 2,760 本を使います。
 
 第III章の検証時には、第I・II章の ANNS v0.52.0、Oka 0.64.0 と Oka 0.1135.0 を使いました。旧版の `Oka/` 以下の全1,660本は両版で一致します。新しい版のみに含まれる [追加の 1,381 本](oka-extension.json) と合わせ、[利用したファイルと出典](CHAPTER_III_SOURCES.json)を確認できます。公開版では [Oka の集約ファイル](../Oka.lean) も 0.1135.0 のものです。
 
@@ -35,10 +35,13 @@
 | 132 | [選択独立性と第二可算な場合](SERRE_DUALITY_NONCOMPACT.ja.md) | 第160分冊。計量、被覆、コンパクト排出によらないことと第二可算な多様体での入口。 |
 | 113・135 | [特異計量の正則化](METRIC_SMOOTH_APPROXIMATION.ja.md) | 第161–165分冊。大域増大近似と曲率誤差の構成、式 (187)、Nadel 消滅。 |
 | 103 | [Siu の解析性と分解](SIU_ANALYTICITY.ja.md) | 第166–170分冊。全正次元で上位集合の解析性・一般係数、次元 2 以下で式 (175) を追加仮定なしに証明。 |
+| 57・(164) | [Łojasiewicz の勾配不等式](GRADIENT_WITHOUT_RESOLUTION.ja.md) | 第171・172分冊。任意次元の実解析関数で主化・解消の入力を除いた。 |
+| 88 | [Fornæss–Narasimhan の円板判定](FORNAESS_NARASIMHAN.ja.md) | 第173～179分冊の40本。局所射影と比較原理、連続多重劣調和補間、特異点での局所延長、非被約を含む円板判定 |
+| 96・(172) | [正則部分上の積分](REGULAR_INTEGRATION.ja.md) | 第180–186分冊。局所射影、体積評価、分割に依存しない絶対収束、カレントの連続性、双次数、半正値性、測度係数。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第170分冊までの受け渡しのうち統合した 927 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
+[対応表](oka-connections.json) に第186分冊までの受け渡しのうち統合した 1014 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。
