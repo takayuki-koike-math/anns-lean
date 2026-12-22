@@ -25,6 +25,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial
 
 まず `finite_schedule` で指数と交わりのデータから有限な手順を得ます。中心は常にイデアルの台に含まれます。`Boundary.next` は滑らかな中心のブローアップを行い、例外因子と狭義変換の族を更新します。`Presented.up` は重複度を含む各単項式の引き戻しを計算します。`Schedule.execute` がこれを反復し、最後は各点で最小の単項式を取ります。
 
-一般の連接イデアルをこの表示に帰着する部分は未解決です。[滑らかな中心に関する結果](SMOOTH_CENTER_GEOMETRY.ja.md) と [曲面の主化](SURFACE_RESOLUTION.ja.md) も参照してください。
+一般の連接イデアルで、どの連結成分でも恒等的に零でなければ、[`Marked.theorem_2_71`](LOG_RESOLUTIONS.ja.md) がコンパクト集合の近傍で主化を与えます。全点で共通の単項式表示は要求しません。[滑らかな中心](SMOOTH_CENTER_GEOMETRY.ja.md)と[曲面](SURFACE_RESOLUTION.ja.md)の場合も参照してください。
 
-Oka 第250–253分冊の51本を収録。[利用例26件](../Examples/MonomialPrincipalization.lean) と [公理・依存検査](../Verification/MonomialPrincipalizationAudit.lean)。
+[利用例26件](../Examples/MonomialPrincipalization.lean)と[公理・依存検査](../Verification/MonomialPrincipalizationAudit.lean)を参照してください。

@@ -1,8 +1,32 @@
 # III.2.72　抽象的な被約複素空間の特異点解消
 
-ANNS v1.2 p.442。入口は `import ANNS.ChapterIII.Desingularization`。
-[利用例](../Examples/Desingularization.lean) と [依存検査](../Verification/DesingularizationAudit.lean)。
-以下では `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution` を省略する。
+ANNS v1.2 p.442。[一般形](../Examples/Desingularization.lean)は `import ANNS.ChapterIII.Desingularization` で使えます。[依存検査](../Verification/DesingularizationAudit.lean)も参照してください。以下では `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution` を省略します。
+
+## 解消の存在を仮定せずに使える場合
+
+```lean
+import ANNS.ChapterIII.TowerLocallyHypersurface
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check Marked.hypersurface_near_2_72
+#check IdentityGluing.Neighbourhoods.isolated_hypersurfaces
+#check IdentityGluing.Neighbourhoods.locally_hypersurface_components
+#check IdentityGluing.Neighbourhoods.mixed_components
+#check IdentityGluing.Neighbourhoods.by_components
+#check IdentityGluing.Neighbourhoods.connected_test
+#check IdentityGluing.Neighbourhoods.compact_connected_test
+```
+
+- [`Marked.hypersurface_near_2_72`](../ANNS/ChapterIII/MarkedHypersurfaceDropResolution.lean) は、被約複素空間の特異集合 S がコンパクトで、S を含む一つの開近傍が複素多様体の超曲面として閉埋め込みできるときに、有限列で解消を与えます。
+- [`isolated_hypersurfaces`](../ANNS/ChapterIII/TowerMixedResolution.lean) は S が離散で、各特異点の近傍がそれぞれ超曲面として表示できる場合を扱います。S のコンパクト性は不要です。
+- [`locally_hypersurface_components`](../ANNS/ChapterIII/TowerLocallyHypersurface.lean) は、S の各連結成分がコンパクトで、`Marked.LocallyHypersurface R` が成り立つ場合です。各特異点の近傍と周囲の複素多様体は点ごとに選べ、S 全体がコンパクトでなくても構いません。
+- [`mixed_components`](../ANNS/ChapterIII/TowerMixedComponents.lean) では S の各点 x で、局所次元が1以下、局所正規交差、または「S のうち x を含む連結成分がコンパクトで、かつ x の近くで超曲面表示をもつ」のいずれかを示します。点ごとに場合が異なってもよく、最初の2条件では成分のコンパクト性は要りません。従来の `mixed_2_72` の孤立超曲面特異点も含みます。
+
+得られる固有改変は正則部分上で同型で、特異集合の被約逆像は単純正規交差です。各相対コンパクトな開集合の上では非自明な段は有限個です。
+
+[`by_components`](../ANNS/ChapterIII/TowerComponentResolution.lean) は一般の被約複素空間での解消を、S の各連結成分全体のある開近傍での解消に帰着します。成分のコンパクト性や解消同士の整合性は不要ですが、各近傍での解消は必要です。
+
+[`connected_test`](../ANNS/ChapterIII/TowerConnectedTest.lean) では、R の開部分空間のうち特異集合が空でなく連結なものについて解消を示せば十分です。S の各連結成分がコンパクトなら [`compact_connected_test`](../ANNS/ChapterIII/TowerOpenCoverTest.lean) により、さらに特異集合がコンパクトな場合に絞れます。[利用例](../Examples/LocalHypersurfaces.lean)には `connected_test` による帰着と III.2.71 を III.2.57 の別証明に渡す例があります。
 
 ## 引用と結論
 
@@ -17,12 +41,12 @@ III.2.52 から特異集合の解析性、III.2.163 から被約な定義イデ�
 `conditions_after` はその拡大イデアルが連接で各連結成分上恒等的に零でなく、台がコンパクトで、逆像の外では単位イデアルになることを保証する。
 `resolve_through` は追加した主化の列とその前の列を合成する。
 
-* `compact_space` は空間全体がコンパクトな場合。先の空間も固有性でコンパクトになり、[III.2.71](LOG_RESOLUTIONS.ja.md) の局所入力だけで追加主化できる。
-* `resolve_singular` と `remark_2_72_compact` は S だけがコンパクトな場合。追加主化については恒等写像と貼り合わせた構成 `PrincipalizationWithGluing` を受け取る。
+* `compact_space` は空間全体がコンパクトな場合です。解消後の空間も固有性からコンパクトになり、[III.2.71](LOG_RESOLUTIONS.ja.md) を適用できます。
+* `resolve_singular` と `remark_2_72_compact` は S だけがコンパクトな場合にも使えます。追加主化の引数 `PrincipalizationWithGluing` には `Marked.principalization_with_gluing` を渡せます。一般形では最初に滑らかにする塔の入力が残ります。
 * `resolve_smooth` は既に多様体の場合を恒等写像で解決する。外部の解消入力は一つも要らない。
 
 
-[局所解消の大域化](LOCAL_RESOLUTION_DESCENT.ja.md) の `PrincipalizationInput.remark_2_72_compact` で、S のみがコンパクトな場合にも、追加主化は通常の局所入力から適用できます。恒等写像との貼り合わせを利用者が与える必要はありません。特異点が有限なら各点の近傍に与えた SNC 付き解消塔から全体の解消塔を得る `IdentityGluing.Prefix.finite_tower_2_72` も使えます。
+[局所解消の大域化](LOCAL_RESOLUTION_DESCENT.ja.md) の `PrincipalizationInput.remark_2_72_compact` には `Marked.principalization_input` を渡せます。特異集合が離散な場合、`IdentityGluing.Neighbourhoods.isolated_germs` は各特異点の近傍で滑らかな空間に至る有限列があれば十分であることを示します。
 
 
 局所次元 1 以下の被約複素空間では、[正規化写像を点ブローアップの塔に分解する定理](CURVE_RESOLUTION_TOWER.ja.md) を使えます。無限個の特異点があっても一般の解消の存在を仮定しません。

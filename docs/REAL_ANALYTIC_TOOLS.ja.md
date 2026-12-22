@@ -8,16 +8,27 @@ ANNS v1.2 pp.431–432 に対応する。入口は `import ANNS.ChapterIII.RealA
 | 番号 | 外部入力 | 使う箇所 |
 |---|---|---|
 | III.2.55 | `RealTriangulation`。本文 [Lo1, §3, Theorem 2, p.464] の実解析的方程式に関する部分 | `ambient_triangulation` で有限個の零点集合と両立する開単体を取る |
-| III.2.56 | `remark_2_56` は与えられた分割のみ | `analytic_pair` と `compact_homology` は上の III.2.55 の入力から分割を作る |
+| III.2.56 | `remark_2_56` は与えられた分割のみ。`compact_homology_2_56` は分割不要 | `analytic_pair` と従来の `compact_homology` は上の III.2.55 の入力から分割を作る |
 | III.2.57 と (164) | [一般の証明](GRADIENT_WITHOUT_RESOLUTION.ja.md) には外部入力なし | 以下の `Gradient` は [III.2.71 からの別導出](GRADIENT_RESOLUTION.ja.md)。入力不要の宣言は `GradientGraph.theorem_2_57` |
 
-III.2.55 は実解析的な三角形分割の存在を引数に取る。III.2.57 で局所主化を仮定するのは別導出に限る。[Lo2] の勾配不等式を別に入力する必要はない。`Gradient.noncritical` と `Gradient.small_dimension` は分解の入力を必要としない。後者では実次元 0 と 1 の場合に恒等写像を使い、1 変数での零点の位数分解を mathlib から取る。
+III.2.55 の一般形は実解析的な三角形分割の存在を引数に取ります。次の[曲線の場合](../Examples/CurveTriangulations.lean)は `import ANNS.ChapterIII.CurveNeighborhoods` で分割の存在から使えます。コンパクト性・連結性・被約性の仮定は不要です。
+
+* [`theorem_2_55_curves`](../ANNS/ChapterIII/CurveTriangulations.lean) は、周囲の複素空間 R の局所次元が各点で1以下なら、解析的部分集合 A と A 上の有限個の解析的部分集合に同時に適合する R の分割を与えます。
+* [`remark_2_56_curves`](../ANNS/ChapterIII/CurveNeighborhoods.lean) は、周囲の次元を問わず A の局所次元が各点で1以下なら、A の分割と III.2.56 の全結論を与えます。各解析的部分集合 C について得るのは **C の A 内での近傍**です。A がコンパクトなら全次数で整係数特異ホモロジーが有限生成となります。
+
+`import ANNS.ChapterIII.CurveProducts` では、局所次元1以下の複素空間の有限積に三角形分割を与えます。同じ曲線の有限直積では、座標どうしの一致と各座標が局所有限な解析的部分集合族のどの集合に属するかで決まる閉集合に同時に適合する分割を構成します。`theorem_2_55_curve_power` はこの範囲で周囲の積空間も含む III.2.55 を与えます。[積の用例](../Examples/CurveProducts.lean)には「少なくとも2成分が一致する」集合や、対角集合と座標条件の和があります。
+
+`import ANNS.ChapterIII.SmoothNeighborhoods` を使う[滑らかな対の用例](../Examples/SmoothNeighborhoods.lean)もあります。A と C がともに滑らかでそれぞれ純次元なら `analytic_pair_smooth` が C の A 内での近傍を与えます。
+
+**一般の有限生成**　`import ANNS.ChapterIII.CompactHomologyGeneral` で [`compact_homology_2_56`](../Examples/ExampleCompactHomology.lean) が使えます。任意の複素空間 R の任意のコンパクトな解析的部分集合 A に対して、各 H_q(A, ℤ) は有限生成です。III.2.57 を用いた勾配降下による局所レトラクションから局所可縮性を得て、Mayer–Vietoris 完全列により有限生成を導きます。局所可縮性はコンパクト性を使いません。ここで得た小さい近傍から大きい近傍への包含写像の可縮性と、同じ近傍内での強変形収縮やその近傍への平坦直線束の延長は区別が必要です。[定理別の案内](CHAPTER_III.ja.md#triangulations)を参照してください。
+
+III.2.57 は [主化による別証明の入力](../Examples/LocalHypersurfaces.lean)も `GradientBridge.principal_resolution Marked.principalization_input n` で得られます。[Lo2] の勾配不等式を別に入力する必要はありません。`Gradient.noncritical` と `Gradient.small_dimension` は分解の入力を必要としません。後者では実次元 0 と 1 の場合に恒等写像を使い、1変数での零点の位数分解を mathlib から取ります。
 
 ## III.2.55 と III.2.56
 
 `ComplexGeometry.AnalyticGeometry.theorem_2_55` の部分集合 `B j` は消滅イデアルで定める被約空間上の解析的部分集合である。周囲の複素多様体で解析的であること、正則な座標変換が実解析的であること、有限個の方程式を絶対値の二乗和一つで表せることを証明してから [Lo1] を使う。空集合も扱える。
 
-`Triangulations.Compatible` では元の位相を使い、mathlib の `CWComplex.Subcomplex` を X 上と A 上で作る。閉集合であることから面を含むことを導き、コンパクトなら選んだ胞体が有限個であることを示す。A に誘導された単体分割の座標は X の座標と一致する。B の強変形収縮近傍は指定された任意の近傍の内側に取れ、II.3.117 の平坦直線束の一意性も従う。コンパクトな場合、有限良被覆からの Mayer–Vietoris 完全列で整係数特異ホモロジーの有限生成を全次数について示した。
+`Triangulations.Compatible` では元の位相を使い、mathlib の `CWComplex.Subcomplex` を X 上と A 上で作る。閉集合であることから面を含むことを導き、コンパクトなら選んだ胞体が有限個であることを示す。A に誘導された単体分割の座標は X の座標と一致する。B の強変形収縮近傍は A 内で指定された任意の近傍の内側に取れ、同じ近傍に II.3.117 の平坦直線束の延長が平坦同型を除いて一意に存在する。A がコンパクトな場合、有限良被覆からの Mayer–Vietoris 完全列で整係数特異ホモロジーの有限生成を全次数について示した。
 
 ## III.2.57
 

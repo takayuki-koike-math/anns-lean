@@ -8,7 +8,7 @@ ANNS v1.2 p.432、pp.441–442。入口は `import ANNS.ChapterIII.GradientFromR
 
 `theorem_2_57` は実ユークリッド空間上で原文の開近傍、正の定数、0 と 1 の間の指数を返す。
 `gradient_inequality` は有限次元実ノルム空間向け。
-どちらも [III.2.71](LOG_RESOLUTIONS.ja.md) の `PrincipalizationInput` だけを解消の仮定として使う。
+いずれも [III.2.71](LOG_RESOLUTIONS.ja.md) の引数 `PrincipalizationInput` に、`import ANNS.ChapterIII.MarkedPrincipalizationInput` で使える `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.principalization_input` を渡せます。[用例](../Examples/LocalHypersurfaces.lean)では `GradientBridge.principal_resolution Marked.principalization_input n` で任意の n に対して `ANNS.ChapterIII.Gradient.PrincipalResolution n` を得ています。
 
 1. `principal_resolution` で零点のまわりの連結な球に正則関数を制限する。零関数の芽は既存の `Gradient.holomorphic` が処理する。ほかの場合、関数 1 個が生成するイデアルは連接で成分上恒等的に零ではない。
 2. 球の中の一点集合に局所主化を適用する。`resolved_at` は開制限を周囲のベクトル空間の開集合に移し、固有性と全射性を保持する。

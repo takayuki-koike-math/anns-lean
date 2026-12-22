@@ -1,6 +1,6 @@
 # Ueda theory for smooth curves in complex surfaces
 
-[日本語](UEDA.ja.md) · [Theorem index](THEOREM_INDEX.md) · [Verification](VERIFICATION.md)
+[日本語](UEDA.ja.md) · [Theorem index](THEOREM_INDEX.md) · [Verification](VERIFICATION.md) · [Elliptic suspensions and Ueda type](SUSPENSION.md)
 
 Let $C$ be a smooth compact connected complex curve in a Hausdorff complex surface $X$.
 Use [IV.8.13](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=698) for linearization
@@ -10,11 +10,23 @@ for plurisubharmonic functions at positive finite type.
 ```lean
 import ANNS.Ueda
 
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
 #check ANNS.ChapterIV.SmoothCurve.theorem_8_13
 #check ANNS.ChapterV.theorem_4_6
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
 ```
+
+## IV.3 and IV.6 · The formal principle for line bundles
+
+Consider the zero section $Z$ in the total space of a unitary flat holomorphic line bundle $F$. The **formal principle for line bundles** (FPLB) says that a holomorphic line bundle near $Z$ that is formally trivial along $Z$ becomes holomorphically trivial on a smaller neighborhood.
+
+- [IV.6.14](ELLIPTIC_LINE.md) gives the criterion over an elliptic curve. FPLB holds for $F$ of finite order. For infinite order it holds exactly when $\alpha(F)>0$, where $\alpha$ measures how closely powers of $F$ approach the trivial bundle.
+- [IV.3.4 and (288)](JET_SERIES.md) compare the $H^1$ of analytic germs with formal $H^1$. For finite order the restriction is injective with dense proper image. Thus FPLB can hold even when some formal classes have no analytic lift.
+- [IV.3.5–6, IV.3.8–9 and (289)](FLAT_BOUNDS.md) use the growth of the best constants in Čech equations to test FPLB over compact connected Riemann surfaces of any genus.
+
+Supply a presentation of $F$ on a finite good cover by planar charts. The elliptic results also take triviality of the canonical bundle as a hypothesis. The index marks these six entries as partial and the guides specify the assumptions on the base, bundle and cover.
 
 ## IV.8.13 · Linearization
 

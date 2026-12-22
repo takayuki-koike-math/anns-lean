@@ -6,7 +6,7 @@
 
 ## Chapter II §1 in ANNS Lean
 
-ANNS Lean v0.72.0 includes the [proofs of II.1.1–7](SIEGEL.md). Use `import ANNS.ChapterII.Siegel` with the original `SiegelMajorant` namespace. No separate dependency is needed. See the [file hashes](SIEGEL_SOURCES.json) for the sources used in this integration and the [verification record](VERIFICATION.md) for the checks.
+ANNS Lean includes the [proofs of II.1.1–7](SIEGEL.md). Use `import ANNS.ChapterII.Siegel` with the original `SiegelMajorant` namespace. No separate dependency is needed. See the [file hashes](SIEGEL_SOURCES.json) for the sources used in this integration and the [verification record](VERIFICATION.md) for the checks.
 
 ## Ueda/Siegel Round84
 

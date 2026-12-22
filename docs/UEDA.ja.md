@@ -1,6 +1,6 @@
 # 複素曲面内の滑らかな曲線に対する上田理論
 
-[English](UEDA.md) · [定理索引](THEOREM_INDEX.md) · [検証記録](VERIFICATION.md)
+[English](UEDA.md) · [定理索引](THEOREM_INDEX.md) · [検証記録](VERIFICATION.md) · [楕円曲線の懸垂と上田型](SUSPENSION.ja.md)
 
 $X$ を Hausdorff な複素曲面、$C$ をその中の滑らかなコンパクト連結複素曲線とします。
 無限型の線形化には [IV.8.13](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=698)、
@@ -10,11 +10,23 @@ $X$ を Hausdorff な複素曲面、$C$ をその中の滑らかなコンパク�
 ```lean
 import ANNS.Ueda
 
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
 #check ANNS.ChapterIV.SmoothCurve.theorem_8_13
 #check ANNS.ChapterV.theorem_4_6
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
 ```
+
+## IV.3・IV.6　直線束の形式原理
+
+ユニタリ平坦正則直線束 $F$ の全空間で、零切断 $Z$ に沿って考えます。**直線束の形式原理**（FPLB）とは、$Z$ の近傍上の正則直線束が $Z$ に沿って形式的に自明ならば、近傍を縮めて正則に自明になることです。
+
+- [IV.6.14 の判定表](ELLIPTIC_LINE.ja.md)では底空間を楕円曲線とします。$F$ が有限位数なら FPLB が成立します。無限位数なら、$F$ のべきが自明な束に近づく速さを測る量 $\alpha(F)$ が正のとき、かつそのときに限り成立します。
+- [IV.3.4 と式 (288)](JET_SERIES.ja.md)では、解析的な芽の $H^1$ から形式的な $H^1$ への制限を調べます。有限位数の場合、この写像は単射で、像は稠密な真部分空間です。したがって FPLB が成立しても、すべての形式的な類が解析的な芽から来るとは限りません。
+- [IV.3.5–6、IV.3.8–9 と式 (289)](FLAT_BOUNDS.ja.md)では、任意の種数のコンパクト連結 Riemann 面上で、Čech 方程式の最良定数の増大から FPLB を判定します。
+
+いずれも平面領域を座標とする有限な良い被覆に関して $F$ の表示を与えます。楕円曲線についての定理では標準束の自明性も仮定します。これら6項目は、底空間、束の階数、被覆などの仮定を明示した部分形式化です。
 
 ## IV.8.13　線形化
 

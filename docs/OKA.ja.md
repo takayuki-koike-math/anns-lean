@@ -10,7 +10,7 @@
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.72.0"
+rev = "v0.73.0"
 ```
 
 次をプロジェクト直下の `Quick.lean` に保存します。
@@ -142,6 +142,6 @@ import Oka.RingedAnalyticTheorem
 
 ## 収録範囲と検証
 
-ANNS Lean v0.72.0 では v0.71.0 の [Oka 0.1135.0 全4,276モジュール](OKA_SOURCES.json)をそのまま利用できます。[第III章](CHAPTER_III.ja.md)は150本を直接 import し、依存先を含む2,760本を使います。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
+ANNS Lean v0.73.0 では v0.72.0 の [Oka 0.1135.0 全4,276モジュール](OKA_SOURCES.json)をそのまま利用できます。[第III章](CHAPTER_III.ja.md)は151本を直接 import し、依存先を含む2,760本を使います。[集約ファイル](../Oka.lean)は1,211本を直接 import します。第III章で使うモジュールは[対応表](CHAPTER_III_SOURCES.json)を参照してください。各宣言と講義ノートとの対応には、仮定も含めた個別の確認が必要です。
 
 ANNS と組み合わせた検査については[本版の検証記録](VERIFICATION.md)を参照してください。

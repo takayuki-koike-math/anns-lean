@@ -179,5 +179,29 @@ public import ANNS.ChapterIII.LocalBranchResolution
 public import ANNS.ChapterIII.ParallelResolution
 public import ANNS.ChapterIII.MarkedTransform
 public import ANNS.ChapterIII.MarkedContactTheorem
+public import ANNS.ChapterIII.MarkedReductionTheorem
+public import ANNS.ChapterIII.MarkedSurfaceThreshold
+public import ANNS.ChapterIII.MarkedCleanTheorem
+public import ANNS.ChapterIII.MarkedRankTheorem
+public import ANNS.ChapterIII.MarkedAdaptedTheorem
+public import ANNS.ChapterIII.ContactFlagTheorem
+public import ANNS.ChapterIII.ContactTransportTheorem
+public import ANNS.ChapterIII.ContactSequenceTheorem
+public import ANNS.ChapterIII.InvariantCenterTheorem
+public import ANNS.ChapterIII.EquivariantSurfaceTheorem
+public import ANNS.ChapterIII.LogResolutionTheorem
+public import ANNS.ChapterIII.HypersurfaceResolution
+public import ANNS.ChapterIII.LocalHypersurfaceResolution
+
+public import ANNS.ChapterIII.TowerIsolatedFinite
+public import ANNS.ChapterIII.TowerLocallyHypersurface
+public import ANNS.ChapterIII.CompactCurveNeighborhood
+public import ANNS.ChapterIII.CurveNeighborhoods
+public import ANNS.ChapterIII.SmoothNeighborhoods
+public import ANNS.ChapterIII.CurveProducts
+public import ANNS.ChapterIII.CompactHomologyGeneral
+public import ANNS.ChapterIII.AffineDomains
+public import ANNS.ChapterIII.OpenConfigurations
+public import ANNS.ChapterIII.StableStrategy
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

@@ -24,6 +24,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup
 
 被約空間どうしの解析的な積を作り、積への射の一意性を非被約な試験空間に対しても示します。各近傍の生成元が与えるグラフを使って点のブローアップに帰着し、異なる選択を普遍性から得られる同型で比較します。局所構成の重なりと三重交差で構造層を含めて照合し、mathlib の局所環付き空間の貼り合わせを使います。得られた全空間の Hausdorff 性、第二可算性、被約性、射の固有性、可逆性と普遍性を順に確認します。
 
-一般次元の主化・解消で、中心を選びながら必要なところで列を停止させる部分には [文献の入力](DESINGULARIZATION.ja.md) が残ります。[滑らかな曲面上の主化](SURFACE_RESOLUTION.ja.md) と [被約曲線の解消塔](CURVE_RESOLUTION_TOWER.ja.md) は存在も含めて証明済みです。
+複素多様体上でどの連結成分でも恒等的に零でない連接イデアルには、[コンパクト集合の近傍での主化](LOG_RESOLUTIONS.ja.md)があります。一般の被約複素空間を滑らかにする局所有限な列の存在には[外部入力](DESINGULARIZATION.ja.md)が残ります。[滑らかな曲面上の主化](SURFACE_RESOLUTION.ja.md)と[被約曲線の解消塔](CURVE_RESOLUTION_TOWER.ja.md)では点ブローアップによる構成も使えます。
 
-Oka 第243–245分冊の24本を取り込みました。[利用例14件](../Examples/UniversalBlowup.lean) と [公理および依存検査](../Verification/UniversalBlowupAudit.lean) を参照してください。
+[利用例14件](../Examples/UniversalBlowup.lean)と[公理および依存検査](../Verification/UniversalBlowupAudit.lean)を参照してください。
