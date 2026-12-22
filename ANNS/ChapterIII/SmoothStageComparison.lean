@@ -1,0 +1,77 @@
+module
+
+public import ANNS.ChapterIII.SmoothStagePoint
+
+/-! # ANNS III.2.71–72. Comparison on common open charts of the base -/
+
+@[expose] public section
+noncomputable section
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+set_option maxHeartbeats 1930000
+set_option synthInstance.maxHeartbeats 246000
+
+namespace ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter
+
+open CategoryTheory CategoryTheory.Limits TopologicalSpace Opposite AlgebraicGeometry
+open ANNS.ChapterII ANNS.ChapterII.Ringed LocRingSpC Filter Set
+open scoped Topology Classical
+set_option backward.defeqAttrib.useBackward true
+set_option maxRecDepth 7400
+variable {R T S L : LocRingSpC} {n m : ℕ}
+open Modification IdentityGluing Cartier Cartier.Pullback LocalEquation
+open PointBlowup ANNS.ChapterIII.ComplexTangent
+open QuotientCoherence (germAt germAt_res)
+open LocalCoordinates IsLocalRing
+open scoped nonZeroDivisors
+attribute [local instance] OpenLift.incl_open
+variable {Ω : Opens (H m)} {D : Opens (H (n+1))} {p : D}
+    {x : R.space} {y : T.space} {U V : Opens R.space}
+
+open ANNS.ChapterIII.Coherence
+variable {I : DefiningIdeal R}
+
+open Atlas ChartModel
+variable {Z : Set R.space} {r : ℕ}
+
+open AnalyticGeometry.Codimension Crossings
+
+open Adapted OpenRestriction
+open StrictBlowup.Product
+attribute [local instance] Form.immersion IdentityGluing.Square.immersion
+variable {π : T ⟶ R} {ρ : S ⟶ L}
+
+/-- Any realization of the restricted ideal's blow-up is the entire
+inverse image of the chosen open part. -/
+theorem comparison (d : BlowsUp I π) (i : L ⟶ R)
+    [LocallyRingedSpace.IsOpenImmersion i.val] (f : BlowsUp (extendIdeal i I) ρ) :
+    Nonempty (IdentityGluing.Square i ρ π) := by
+  obtain ⟨C,u,⟨B⟩⟩ := inverse_image i π
+  obtain ⟨e,he,_⟩ := f.unique (blows_up B d)
+  let _ := iso_open e
+  refine ⟨e.hom ≫ B.lift,comp_open _ _,?_,?_⟩
+  · rw [Category.assoc,B.comm,← Category.assoc,he]
+  rw [← B.full]
+  ext x
+  constructor
+  · rintro ⟨p,rfl⟩
+    exact ⟨e.hom.val.base p,rfl⟩
+  rintro ⟨p,rfl⟩
+  exact ⟨e.inv.val.base p,congrArg B.lift.val.base
+    (congrArg (fun f : C ⟶ C => f.val.base p) e.inv_hom_id)⟩
+
+theorem common {G : LocRingSpC} {J : DefiningIdeal L}
+    (d : BlowsUp I π) (d' : BlowsUp J ρ)
+    (i : G ⟶ R) (j : G ⟶ L)
+    [LocallyRingedSpace.IsOpenImmersion i.val]
+    [LocallyRingedSpace.IsOpenImmersion j.val]
+    (he : extendIdeal i I = extendIdeal j J) :
+    ∃ (C : LocRingSpC) (q : C ⟶ G),
+      Nonempty (IdentityGluing.Square i q π) ∧ Nonempty (IdentityGluing.Square j q ρ) := by
+  obtain ⟨C,q,⟨B⟩⟩ := inverse_image i π
+  have e := blows_up B d
+  rw [he] at e
+  exact ⟨C,q,⟨B⟩,comparison d' j e⟩
+
+end ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter

@@ -8,7 +8,7 @@ The headings summarize each topic. The Appendix column points to solutions.
 Lean checked the proofs for 100 entries. The other 27 record definitions or conventions.
 Check the match with the original statement separately.
 
-This table covers §§2–3 and the end exercises. §1 on Siegel belongs to a separate project.
+This table covers §§2–3 and the end exercises. To find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207, search the lecture notes for `Siegel` or `優収束`. A separate project covers II.1.1–7, so importing ANNS does not load these results.
 In the repository root, run `python3 scripts/lookup.py II.3.65 --lean --limit 3` for a short example.
 
 

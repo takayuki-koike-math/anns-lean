@@ -2,7 +2,7 @@
 
 ## 公開版での利用
 
-`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが入っています。分冊や追加の ZIP は不要です。第III章はこのうち 149 本を直接 import し、依存先を含めて 2,760 本を使います。
+`import ANNS.ChapterIII` で、番号別の宣言とその依存先を読み込めます。このリポジトリには [Oka 0.1135.0](OKA.ja.md) の全4,276モジュールが入っています。分冊や追加の ZIP は不要です。第III章はこのうち 150 本を直接 import し、依存先を含めて 2,760 本を使います。
 
 第III章の検証時には、第I・II章の ANNS v0.52.0、Oka 0.64.0 と Oka 0.1135.0 を使いました。旧版の `Oka/` 以下の全1,660本は両版で一致します。新しい版のみに含まれる [追加の 1,381 本](oka-extension.json) と合わせ、[利用したファイルと出典](CHAPTER_III_SOURCES.json)を確認できます。公開版では [Oka の集約ファイル](../Oka.lean) も 0.1135.0 のものです。
 
@@ -44,10 +44,13 @@
 | 71・72 | [局所解消の大域化](LOCAL_RESOLUTION_DESCENT.ja.md) | 第205–220分冊。局所主化と解消塔を台の外へ延長し、孤立した点の主化を扱う。 |
 | 71・(168) | [曲面での対数解消](SURFACE_RESOLUTION.ja.md) | 第221–234分冊。曲面上の主化から例外集合を含む単純正規交叉まで。 |
 | 72 | [正規化の点ブローアップへの分解](CURVE_RESOLUTION_TOWER.ja.md) | 第235–242分冊。局所次元1以下の被約空間で、特異点が無限個の場合を含む。 |
+| 71・72 | [普遍ブローアップ](UNIVERSAL_BLOWUP.ja.md) | 第243–245分冊。被約複素空間上で局所有限生成イデアルが稠密な開集合上で単位イデアルなら、普遍性をもつ固有改変を構成する。 |
+| 71・72・(168) | [滑らかな中心のブローアップ](SMOOTH_CENTER_GEOMETRY.ja.md) | 第246–249分冊。任意次元で、台が滑らかで重複度が局所条件を満たす場合の一段主化と有効 Cartier 因子を構成する。 |
+| 71・(168) | [単項式イデアルの主化](MONOMIAL_PRINCIPALIZATION.ja.md) | 第250–253分冊。有限個の標識をもつ単純正規交差の族に沿って全点で共通の有限な単項式表示があるとき、任意次元で大域的な対数解消を構成する。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–242分冊については上表の各解説から利用例と検査箇所を確認できます。
+[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–253分冊については上表の各解説から利用例と検査箇所を確認できます。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。

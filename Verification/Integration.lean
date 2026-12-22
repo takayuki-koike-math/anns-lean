@@ -315,3 +315,10 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.Exhaustion.desingularization_input
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.CurveBlowup.compact_singular_2_72
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LogResolution.formula_168
+
+-- Chapter III in v0.70.0
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter.smooth_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.monomial_2_71
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.Gluing.existence
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter.step
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.StrictBlowup.RegularCenter.manifold

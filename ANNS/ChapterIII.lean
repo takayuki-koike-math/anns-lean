@@ -170,5 +170,8 @@ public import ANNS.ChapterIII.InducedRestriction
 public import ANNS.ChapterIII.LocalResolutionDescent
 public import ANNS.ChapterIII.SurfaceResolution
 public import ANNS.ChapterIII.CurveResolutionTower
+public import ANNS.ChapterIII.GluedBlowupIdeal
+public import ANNS.ChapterIII.SmoothCenterGeometry
+public import ANNS.ChapterIII.MonomialPrincipalization
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

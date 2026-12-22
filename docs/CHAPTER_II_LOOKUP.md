@@ -6,7 +6,7 @@
 
 [使い方と適用範囲](CHAPTER_II_052.md) ・ [全章の索引](THEOREM_INDEX.md)
 
-§1 の Siegel は別プロジェクトです。ここには §2、§3 と章末問題を掲載しています。
+この表は §2、§3 と章末問題を扱います。講義ノートの [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` や `優収束` で検索できます。§1 の7項目は別プロジェクトで扱うため、ANNS の import には含まれません。
 宣言が多いときは `--limit 3` で先頭の 3 件を、`--match formula73` で関連する宣言を選べます。
 
 [English](CHAPTER_II_LOOKUP.en.md)
