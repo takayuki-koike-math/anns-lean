@@ -1,0 +1,351 @@
+import ANNS
+import Lean
+
+set_option maxRecDepth 4096
+
+/- Independent audit of the statements and proof terms for the additional entry points. -/
+namespace DeltaAudit
+open Lean Elab Command
+
+private def dependencies (v : ConstantInfo) : Array Name :=
+  let t := v.type.getUsedConstants
+  match v with
+  | .defnInfo a => t ++ a.value.getUsedConstants
+  | .thmInfo a => t ++ a.value.getUsedConstants
+  | .opaqueInfo a => t ++ a.value.getUsedConstants
+  | .inductInfo a => t ++ a.ctors.toArray
+  | .recInfo a => a.rules.foldl (fun deps rule => deps ++ rule.rhs.getUsedConstants) t
+  | _ => t
+
+set_option maxHeartbeats 0 in
+run_cmd do
+  let env ← getEnv
+  let kernel := env.toKernelEnv
+  let banned : Array Name := #[
+    `ANNS.ChapterIII.IntersectionCup.Triangulable,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.DesingularizationInput]
+  for n in banned do
+    if (kernel.find? n).isNone then throwError m!"missing negative control {n}"
+  let names : Std.HashSet Name := Id.run do
+    let mut a : Std.HashSet Name := {}
+    a := a.insert `ANNS.ChapterIII.WeierstrassRule
+    a := a.insert `ANNS.ChapterIII.WeierstrassPatchRules
+    a := a.insert `ANNS.ChapterIII.WeierstrassPatchTests
+    a := a.insert `ANNS.ChapterIII.WeierstrassPatchedProduct
+    a := a.insert `ANNS.ChapterIII.WeierstrassWalls
+    a := a.insert `ANNS.ChapterIII.WeierstrassShiftedNorm
+    a := a.insert `ANNS.ChapterIII.WeierstrassPatchExtension
+    a := a.insert `ANNS.ChapterIII.WeierstrassGate
+    a := a.insert `ANNS.ChapterIII.WeierstrassFiniteSamples
+    a := a.insert `ANNS.ChapterIII.WeierstrassRationalPath
+    a := a.insert `ANNS.ChapterIII.WeierstrassShearLine
+    a := a.insert `ANNS.ChapterIII.WeierstrassSampleCurve
+    a := a.insert `ANNS.ChapterIII.WeierstrassRegularRules
+    a := a.insert `ANNS.ChapterIII.WeierstrassWallBox
+    a := a.insert `ANNS.ChapterIII.WeierstrassRelativeSigns
+    a := a.insert `ANNS.ChapterIII.WeierstrassCompactStep
+    a := a.insert `ANNS.ChapterIII.WeierstrassCompactModels
+    a := a.insert `ANNS.ChapterIII.WeierstrassAnalyticGraph
+    a := a.insert `ANNS.ChapterIII.WeierstrassBallBump
+    a := a.insert `ANNS.ChapterIII.WeierstrassAtlasComponent
+    a := a.insert `ANNS.ChapterIII.WeierstrassRecovered
+    a := a.insert `ANNS.ChapterIII.WeierstrassFiniteCoordinates
+    a := a.insert `ANNS.ChapterIII.WeierstrassCompactAtlas
+    a := a.insert `ANNS.ChapterIII.WeierstrassCompactAround
+    a := a.insert `ANNS.ChapterIII.WeierstrassCompactComplex
+    a := a.insert `ANNS.ChapterIII.WeierstrassFlagOrder
+    a := a.insert `ANNS.ChapterIII.WeierstrassOrderTests
+    a := a.insert `ANNS.ChapterIII.WeierstrassOrderTransfer
+    a := a.insert `ANNS.ChapterIII.WeierstrassControl
+    a := a.insert `ANNS.ChapterIII.WeierstrassAlgebraicSigns
+    a := a.insert `ANNS.ChapterIII.WeierstrassAlgebraicOrder
+    a := a.insert `ANNS.ChapterIII.WeierstrassBands
+    a := a.insert `ANNS.ChapterIII.WeierstrassSeparated
+    a := a.insert `ANNS.ChapterIII.WeierstrassTraceRules
+    a := a.insert `ANNS.ChapterIII.WeierstrassBandGluing
+    a := a.insert `ANNS.ChapterIII.WeierstrassBandReduction
+    a := a.insert `ANNS.ChapterIII.WeierstrassBandOrder
+    a := a.insert `ANNS.ChapterIII.WeierstrassRootJunction
+    a := a.insert `ANNS.ChapterIII.WeierstrassPresentation
+    a := a.insert `ANNS.ChapterIII.WeierstrassAugment
+    a := a.insert `ANNS.ChapterIII.WeierstrassHeightModel
+    a := a.insert `ANNS.ChapterIII.WeierstrassJointModel
+    a := a.insert `ANNS.ChapterIII.WeierstrassKnown
+    a := a.insert `ANNS.ChapterIII.WeierstrassKnownOps
+    a := a.insert `ANNS.ChapterIII.WeierstrassRootPersistence
+    a := a.insert `ANNS.ChapterIII.CircleMirrorIdentity
+    a := a.insert `ANNSUedaBridge.QuadraticMarmi
+    a := a.insert `ANNSUedaBridge.QuadraticExclusion
+    a := a.insert `ANNSUedaBridge.QuadraticBound
+    a := a.insert `ANNSUedaBridge.QuadraticObstruction
+    a := a.insert `ANNSUedaBridge.BrjunoConvergentReturn
+    a := a.insert `ANNSUedaBridge.QuadraticLogarithm
+    a := a.insert `ANNSUedaBridge.QuadraticGrowth
+    a := a.insert `ANNSUedaBridge.QuadraticCriterion
+    a := a.insert `ANNSUedaBridge.ParabolicOrder
+    a := a.insert `ANNSUedaBridge.ParabolicFactor
+    a := a.insert `ANNSUedaBridge.ParabolicInverse
+    a := a.insert `ANNSUedaBridge.ParabolicChange
+    a := a.insert `ANNSUedaBridge.ParabolicTranslation
+    a := a.insert `ANNSUedaBridge.FatouPetal
+    a := a.insert `ANNSUedaBridge.FatouInfinity
+    a := a.insert `ANNSUedaBridge.FatouBranch
+    a := a.insert `ANNSUedaBridge.FatouOrbit
+    a := a.insert `ANNSUedaBridge.FatouTransport
+    a := a.insert `ANNSUedaBridge.FatouReciprocal
+    a := a.insert `ANNSUedaBridge.FatouExactModel
+    a := a.insert `ANNSUedaBridge.FatouDirections
+    a := a.insert `ANNSUedaBridge.FatouRootCount
+    a := a.insert `ANNSUedaBridge.FatouDecay
+    a := a.insert `ANNSUedaBridge.FatouRays
+    a := a.insert `ANNSUedaBridge.FatouLogChange
+    a := a.insert `ANNSUedaBridge.FatouBranchRatio
+    a := a.insert `ANNSUedaBridge.FatouBranchLift
+    a := a.insert `ANNSUedaBridge.FatouShift
+    a := a.insert `ANNSUedaBridge.FatouRestriction
+    a := a.insert `ANNSUedaBridge.FatouSectors
+    a := a.insert `ANNSUedaBridge.AbelDifference
+    a := a.insert `ANNSUedaBridge.AbelDistortion
+    a := a.insert `ANNSUedaBridge.AbelLimit
+    a := a.insert `ANNSUedaBridge.AbelEquation
+    a := a.insert `ANNSUedaBridge.AbelHolomorphic
+    a := a.insert `ANNSUedaBridge.AbelSummability
+    a := a.insert `ANNSUedaBridge.AbelDecay
+    a := a.insert `ANNSUedaBridge.AbelDerivative
+    a := a.insert `ANNSUedaBridge.AbelRay
+    a := a.insert `ANNSUedaBridge.AbelFlower
+    a := a.insert `ANNSUedaBridge.AbelRepelling
+    a := a.insert `ANNSUedaBridge.AbelDirection
+    a := a.insert `ANNSUedaBridge.AbelScale
+    a := a.insert `ANNSUedaBridge.AbelAsymptotic
+    a := a.insert `ANNSUedaBridge.AbelDynamics
+    a := a.insert `ANNSUedaBridge.AbelResonance
+    a := a.insert `ANNSUedaBridge.AbelEntry
+    a := a.insert `ANNSUedaBridge.AbelBasin
+    a := a.insert `ANNSUedaBridge.WeldingKernelPair
+    a := a.insert `ANNSUedaBridge.WeldingTranspose
+    a := a.insert `ANNSUedaBridge.WeldingTransformTest
+    a := a.insert `ANNSUedaBridge.WeldingWeakCauchy
+    a := a.insert `ANNSUedaBridge.WeldingWeakDifference
+    a := a.insert `ANNSUedaBridge.WeldingWeakRegularity
+    a := a.insert `ANNSUedaBridge.WeldingFiniteCutoff
+    a := a.insert `ANNSUedaBridge.WeldingBoundaryWeyl
+    a := a.insert `ANNSUedaBridge.WeldingAreaBox
+    a := a.insert `ANNSUedaBridge.WeldingGreenBox
+    a := a.insert `ANNSUedaBridge.WeldingTwoBoxes
+    a := a.insert `ANNSUedaBridge.WeldingSeamLimit
+    a := a.insert `ANNSUedaBridge.WeldingLineLimit
+    a := a.insert `ANNSUedaBridge.WeldingGreenJump
+    a := a.insert `ANNSUedaBridge.WeldingJumpProduct
+    a := a.insert `ANNSUedaBridge.WeldingTestSupport
+    a := a.insert `ANNSUedaBridge.WeldingTestEquation
+    a := a.insert `ANNSUedaBridge.WeldingWeakJump
+    a := a.insert `ANNSUedaBridge.WeldingSeamIntegrable
+    a := a.insert `ANNSUedaBridge.WeldingSeamExtension
+    a := a.insert `ANNSUedaBridge.WeldingReflectNorm
+    a := a.insert `ANNSUedaBridge.WeldingAxisMirror
+    a := a.insert `ANNSUedaBridge.WeldingSeamError
+    a := a.insert `ANNSUedaBridge.WeldingReflectionControl
+    a := a.insert `ANNSUedaBridge.WeldingReflectionTrace
+    a := a.insert `ANNSUedaBridge.WeldingLocalControl
+    a := a.insert `ANNSUedaBridge.WeldingWeightedJet
+    a := a.insert `ANNSUedaBridge.WeldingWeightedAxis
+    a := a.insert `ANNSUedaBridge.WeldingWeightedRule
+    a := a.insert `ANNSUedaBridge.WeldingWeightedSmooth
+    a := a.insert `ANNSUedaBridge.WeldingErrorSmooth
+    a := a.insert `ANNSUedaBridge.WeldingBoundaryTheorem
+    a := a.insert `ANNSUedaBridge.WeldingTranslation
+    a := a.insert `ANNSUedaBridge.WeldingSmoothBoundary
+    a := a.insert `ANNSUedaBridge.StabilityDyadic
+    a := a.insert `ANNSUedaBridge.StabilityWeight
+    a := a.insert `ANNSUedaBridge.StabilityReserve
+    a := a.insert `ANNSUedaBridge.StabilityLoss
+    a := a.insert `ANNSUedaBridge.StabilityProduct
+    a := a.insert `ANNSUedaBridge.StabilityComparison
+    a := a.insert `ANNSUedaBridge.StabilityMass
+    a := a.insert `ANNSUedaBridge.StabilitySummable
+    a := a.insert `ANNSUedaBridge.StabilitySeries
+    a := a.insert `ANNSUedaBridge.StabilityRotation
+    a := a.insert `ANNSUedaBridge.StabilityTheorem
+    a := a.insert `ANNSUedaBridge.StabilityQuadratic
+    a := a.insert `ANNSUedaBridge.StabilityRight
+    a := a.insert `ANNSUedaBridge.StabilityHarmonics
+    a := a.insert `ANNSUedaBridge.StabilityReturns
+    a := a.insert `ANNSUedaBridge.StabilitySequence
+    a := a.insert `ANNSUedaBridge.StabilityDisc
+    a := a.insert `ANNSUedaBridge.StabilityIrrational
+    a := a.insert `ANNSUedaBridge.StabilityBound
+    a := a.insert `ANNSUedaBridge.StabilityUnivalent
+    a := a.insert `ANNSUedaBridge.StabilityInverse
+    a := a.insert `ANNSUedaBridge.StabilityCauchy
+    a := a.insert `ANNSUedaBridge.StabilityFamily
+    a := a.insert `ANNSUedaBridge.StabilityTube
+    a := a.insert `ANNSUedaBridge.StabilityLift
+    a := a.insert `ANNSUedaBridge.StabilityMultiplier
+    a := a.insert `ANNSUedaBridge.StabilitySchwarz
+    a := a.insert `ANNSUedaBridge.StabilityWindow
+    a := a.insert `ANNSUedaBridge.StabilityReturnMap
+    a := a.insert `ANNSUedaBridge.StabilityTransport
+    a := a.insert `ANNSUedaBridge.StabilityApproach
+    a := a.insert `ANNSUedaBridge.RadiusSeries
+    a := a.insert `ANNSUedaBridge.RadiusGraph
+    a := a.insert `ANNSUedaBridge.RadiusBox
+    a := a.insert `ANNSUedaBridge.RadiusProjection
+    a := a.insert `ANNSUedaBridge.RadiusExact
+    a := a.insert `ANNSUedaBridge.RadiusCoefficients
+    a := a.insert `ANNSUedaBridge.RadiusIdentity
+    a := a.insert `ANNSUedaBridge.RadiusContinuity
+    a := a.insert `ANNSUedaBridge.RadiusWeights
+    a := a.insert `ANNSUedaBridge.RadiusRows
+    a := a.insert `ANNSUedaBridge.RadiusCompletion
+    a := a.insert `ANNSUedaBridge.RadiusNearby
+    a := a.insert `ANNSUedaBridge.RadiusBaire
+    a := a.insert `ANNSUedaBridge.RadiusStrong
+    a := a.insert `ANNSUedaBridge.RadiusMoments
+    a := a.insert `ANNSUedaBridge.SmoothRadius
+    a := a.insert `ANNSUedaBridge.SmoothDistance
+    a := a.insert `ANNSUedaBridge.SmoothHarmonic
+    a := a.insert `ANNSUedaBridge.SmoothTraceSeries
+    a := a.insert `ANNSUedaBridge.SmoothApproximation
+    a := a.insert `ANNSUedaBridge.SmoothCounterexample
+    a := a.insert `ANNSUedaBridge.TransferRegular
+    a := a.insert `ANNSUedaBridge.TransferCover
+    a := a.insert `ANNSUedaBridge.TransferBranch
+    a := a.insert `ANNSUedaBridge.TransferLogarithm
+    a := a.insert `ANNSUedaBridge.TransferHarnack
+    a := a.insert `ANNSUedaBridge.TransferMotion
+    a := a.insert `ANNSUedaBridge.TransferDisk
+    a := a.insert `ANNSUedaBridge.TransferAvoid
+    a := a.insert `ANNSUedaBridge.TransferInverse
+    a := a.insert `ANNSUedaBridge.TransferAttracting
+    a := a.insert `ANNSUedaBridge.TransferDilation
+    a := a.insert `ANNSUedaBridge.TransferCritical
+    a := a.insert `ANNSUedaBridge.TransferLanding
+    a := a.insert `ANNSUedaBridge.TransferContinuation
+    a := a.insert `ANNSUedaBridge.TransferStart
+    a := a.insert `ANNSUedaBridge.TransferUniform
+    a := a.insert `ANNSUedaBridge.TransferStability
+    a := a.insert `ANNSUedaBridge.TransferFamily
+    a := a.insert `ANNSUedaBridge.TransferRescale
+    a := a.insert `ANNSUedaBridge.TransferScale
+    a := a.insert `ANNSUedaBridge.TransferLocal
+    a := a.insert `ANNSUedaBridge.TransferDerivative
+    a := a.insert `ANNSUedaBridge.TransferPencil
+    a := a.insert `ANNSUedaBridge.TransferMaximum
+    a := a.insert `ANNSUedaBridge.TransferQuantitative
+    a := a.insert `ANNSUedaBridge.QuadraticTransfer
+    a := a.insert `ANNSUedaBridge.TransferCauchy
+    a := a.insert `ANNSUedaBridge.TransferUnit
+    a := a.insert `ANNSUedaBridge.TransferMonomial
+    a := a.insert `ANNSUedaBridge.TransferGeometric
+    a := a.insert `ANNSUedaBridge.TransferPowerGap
+    a := a.insert `ANNSUedaBridge.QuadraticTerms
+    a := a.insert `ANNS.ChapterIII.GlobalResolution
+    a := a.insert `ANNS.ChapterIII.OrderedResolution
+    a := a.insert `ANNS.ChapterIII.SyncTrivialBlowup
+    a := a.insert `ANNS.ChapterIII.SyncProjectedBad
+    a := a.insert `ANNS.ChapterIII.SyncMinimalChange
+    a := a.insert `ANNS.ChapterIII.SyncActualInterval
+    a := a.insert `ANNS.ChapterIII.SyncIntervalChanges
+    a := a.insert `ANNS.ChapterIII.SyncStableOutside
+    a := a.insert `ANNS.ChapterIII.SyncIntervalBound
+    a := a.insert `ANNS.ChapterIII.SyncSubintervalIso
+    a := a.insert `ANNS.ChapterIII.SyncIntervalIso
+    a := a.insert `ANNS.ChapterIII.SyncSkipTrivial
+    a := a.insert `ANNS.ChapterIII.SyncRetainChanges
+    a := a.insert `ANNS.ChapterIII.SyncFiniteChanges
+    a := a.insert `ANNS.ChapterIII.SyncFiniteIfEssential
+    a := a.insert `ANNS.ChapterIII.ResolutionApplications
+    a := a.insert `ANNS.ChapterIII.ResolutionDescent
+    a := a.insert `ANNS.ChapterIII.ResolutionFamilies
+    a := a.insert `ANNS.ChapterIII.ResolutionMethods
+    a := a.insert `ANNS.ChapterIII.SyncLimitWindows
+    a := a.insert `ANNS.ChapterIII.SyncLocalInverse
+    a := a.insert `ANNS.ChapterIII.SyncLocalLegs
+    a := a.insert `ANNS.ChapterIII.SyncUpperTest
+    a := a.insert `ANNS.ChapterIII.SyncUpperLift
+    a := a.insert `ANNS.ChapterIII.SyncUpperCone
+    a := a.insert `ANNS.ChapterIII.SyncLowerTest
+    a := a.insert `ANNS.ChapterIII.SyncLowerLocal
+    a := a.insert `ANNS.ChapterIII.SyncLowerLift
+    a := a.insert `ANNS.ChapterIII.SyncLowerCocone
+    a := a.insert `ANNS.ChapterIII.SyncEffectiveBounds
+    a := a.insert `ANNS.ChapterIII.SyncUpperCriterion
+    a := a.insert `ANNS.ChapterIII.SyncLowerCriterion
+    a := a.insert `ANNS.ChapterIII.SyncEndpointMaps
+    a := a.insert `ANNS.ChapterIII.SyncEndpointCones
+    a := a.insert `ANNS.ChapterIII.SyncEndpointCriterion
+    a := a.insert `ANNS.ChapterIII.SyncEndpointUniversal
+    a := a.insert `ANNS.ChapterIII.SyncReducedProduct
+    a := a.insert `ANNS.ChapterIII.SyncCoordinatePrimes
+    a := a.insert `ANNS.ChapterIII.SyncCoordinateProduct
+    a := a.insert `ANNS.ChapterIII.SyncCoordinateRadical
+    a := a.insert `ANNS.ChapterIII.SyncThroughAxes
+    a := a.insert `ANNS.ChapterIII.SyncThroughExponent
+    a := a.insert `ANNS.ChapterIII.SyncSectionExponent
+    a := a.insert `ANNS.ChapterIII.SyncRadicalRestriction
+    a := a.insert `ANNS.ChapterIII.SyncExceptionalCoordinates
+    a := a.insert `ANNS.ChapterIII.SyncExceptionalSections
+    a := a.insert `ANNS.ChapterIII.SyncReducedExceptional
+    a := a.insert `ANNS.ChapterIII.SyncIntrinsicExponent
+    a := a.insert `ANNS.ChapterIII.SyncMembershipTest
+    a := a.insert `ANNS.ChapterIII.SyncMembershipGerm
+    a := a.insert `ANNS.ChapterIII.SyncContainmentLocus
+    a := a.insert `ANNS.ChapterIII.SyncExponentLocus
+    a := a.insert `ANNS.ChapterIII.SyncNilIndex
+    a := a.insert `ANNS.ChapterIII.SyncCompactExponent
+    a := a.insert `ANNS.ChapterIII.SyncRadicalOfSections
+    a := a.insert `ANNS.ChapterIII.SyncAttainedExponent
+    a := a.insert `ANNS.ChapterIII.SyncFiberExponent
+    a := a.insert `ANNS.ChapterIII.SyncFiberBounds
+    a := a.insert `ANNS.ChapterIII.SyncSingularMultiplicity
+    a := a.insert `ANNS.ChapterIII.SyncMultiplicityTest
+    a := a.insert `ANNS.ChapterIII.ResolutionMultiplicity
+    a := a.insert `ANNS.ChapterIII.ResolutionSynchronization
+    a := a.insert `ANNS.ChapterIII.PerezRegularPart
+    a := a.insert `ANNS.ChapterIII.PerezOmitted
+    a := a.insert `ANNS.ChapterIII.WeierstrassTracked
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedLinear
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedShear
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedMove
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedRestriction
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedCore
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedStack
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedWalls
+    a := a.insert `ANNS.ChapterIII.WeierstrassClosedBox
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedVertical
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedBuild
+    a := a.insert `ANNS.ChapterIII.WeierstrassTrackedModel
+    a := a.insert `ANNS.ChapterIII.WeierstrassRecoveredPair
+    a := a.insert `ANNS.ChapterIII.WeierstrassCommonWeights
+    a := a.insert `ANNS.ChapterIII.WeierstrassGlobal
+    a := a.insert `ANNS.ChapterIII.WeierstrassComplexGlobal
+    a := a.insert `ANNS.ChapterIII.WeierstrassClosedGlobal
+    a := a.insert `ANNS.ChapterIII.AnalyticNeighborhoodGlobal
+    return a
+  let actual := env.header.moduleNames.filter (fun m => names.contains m)
+  unless actual.size == names.size do throwError m!"Some modules missing {actual.size} / {names.size}"
+  let goals : Array Name := env.constants.fold (init := #[]) fun acc k _ =>
+    match env.getModuleIdxFor? k with
+    | none => acc
+    | some i => if names.contains env.header.moduleNames[i.toNat]! then acc.push k else acc
+  if goals.isEmpty then throwError "empty list"
+  let mut pending := goals
+  let mut seen : Std.HashSet Name := {}
+  for root in goals do seen := seen.insert root
+  let mut i := 0
+  while i < pending.size do
+    let k := pending[i]!
+    i := i + 1
+    let some v := kernel.find? k | throwError m!"missing declaration {k}"
+    if banned.contains k then throwError m!"banned dependency {k}"
+    if let .axiomInfo _ := v then
+      unless #[`propext,`Classical.choice,`Quot.sound].contains k do
+        throwError m!"axiom {k}"
+    for dep in dependencies v do
+      unless seen.contains dep do
+        pending := pending.push dep
+        seen := seen.insert dep
+  logInfo m!"BATCH_INPUT_FREE roots={goals.size} reachable={seen.size} excluded={banned.size}"
+
+end DeltaAudit

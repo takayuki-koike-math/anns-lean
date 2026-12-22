@@ -30,7 +30,7 @@ lake env lean Examples/RiemannFinite.lean
 - `RiemannExamples.finite_triangulation` uses compactness to show that the actual vertex set and the set of faces are both finite.
 - `RiemannExamples.finite_good_cover` uses the open stars of the vertices. They cover the surface, and every nonempty intersection of one or more of them is contractible.
 
-The theorem leaves the [input to III.2.55](ASSUMPTIONS.md#real-analytic-triangulation) open. It gives no compatibility guarantee with a prescribed family of analytic subsets. It also leaves open the general triangulation problem for smooth manifolds.
+This construction gives a finite triangulation without prescribing subcomplexes. For compatibility with a finite family of analytic subsets in a pure-dimensional complex manifold, see the [separate proof of III.2.55](ASSUMPTIONS.md#real-analytic-triangulation). Triangulation of arbitrary smooth manifolds lies outside the scope of this result.
 
 ## Proof outline
 

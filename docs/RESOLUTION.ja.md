@@ -38,6 +38,8 @@ example {R : LocRingSpC} (h : IsComplexSpace R) (hr : Reduced R) :
 
 例えば Cartier 因子のブローアップは中心が空でなくても同型になり得ます。したがって、中心が現れる段の数と非同型の段の数は区別します。
 
+**点ごとの重複度**　順序付き解消を一つ固定します。[`ResolvedFamily.maxMultiplicity`](../ANNS/ChapterIII/SyncSingularMultiplicity.lean) は、特異集合のイデアルを引き戻し、正規交差の局所成分に沿う重複度の最大値を各ファイバー上で取ります。最大値は実現され、正則点であることと最大値が零であることが同値です。この関数は上半連続で、各自然数 m に対して値が m を超える点は解析的部分集合をなします。[`ResolvedFamily.max_in_charts`](../ANNS/ChapterIII/SyncMultiplicityTest.lean) により適合座標で上界を判定できます。これらは `import ANNS.ChapterIII.ResolutionMultiplicity` で使えます。
+
 **v0.73.0 以前の利用者へ**　証明の引数に `Resolution.DesingularizationInput` が入っていないか確認してください。この命題の否定は v0.74.0 で証明済みです。この引数を取る補題は含意としては正しくても、前提を満たせないため、そこから目的の結論を得ることはできません。定理の引数は `#print axioms` に出ないので、`#check` で型を確認してください。
 
 ## 特異集合の各連結成分がコンパクトな場合

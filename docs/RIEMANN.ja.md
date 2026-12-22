@@ -30,7 +30,7 @@ lake env lean Examples/RiemannFinite.lean
 - `RiemannExamples.finite_triangulation` はコンパクト性を使い、実際に現れる頂点の集合と単体の集合がともに有限であることを示します。
 - `RiemannExamples.finite_good_cover` は頂点の開星状近傍による有限被覆を与えます。一つ以上の被覆要素の共通部分が空でなければ、その共通部分は可縮です。
 
-指定された解析的部分集合族との両立性は保証していません。[III.2.55 の実解析的な三角形分割の仮定](ASSUMPTIONS.md#real-analytic-triangulation)は残ります。一般の滑らかな多様体の三角形分割も今回の対象外です。
+ここでの構成では、指定された解析的部分集合族との両立性は保証していません。純次元複素多様体で有限個の解析的部分集合に適合する分割は、[III.2.55 の別証明](ASSUMPTIONS.ja.md#real-analytic-triangulation)を参照してください。任意の滑らかな多様体の三角形分割はこの結果の対象外です。
 
 ## 証明の概略
 

@@ -253,5 +253,23 @@ public import ANNS.ChapterIII.WeierstrassMixedPieces
 public import ANNS.ChapterIII.WeierstrassMixedSystem
 public import ANNSUedaBridge.HermanIdentification
 public import ANNSUedaBridge.WeldingFlatReduction
+public import ANNS.ChapterIII.AnalyticNeighborhoodGlobal
+public import ANNS.ChapterIII.CircleMirrorIdentity
+public import ANNS.ChapterIII.GlobalResolution
+public import ANNS.ChapterIII.OrderedResolution
+public import ANNS.ChapterIII.PerezOmitted
+public import ANNS.ChapterIII.ResolutionApplications
+public import ANNS.ChapterIII.ResolutionDescent
+public import ANNS.ChapterIII.ResolutionFamilies
+public import ANNS.ChapterIII.ResolutionMethods
+public import ANNS.ChapterIII.ResolutionMultiplicity
+public import ANNS.ChapterIII.ResolutionSynchronization
+public import ANNS.ChapterIII.WeierstrassClosedGlobal
+public import ANNS.ChapterIII.WeierstrassCompactComplex
+public import ANNS.ChapterIII.WeierstrassRootJunction
+public import ANNS.ChapterIII.WeierstrassRootPersistence
+public import ANNSUedaBridge.AbelBasin
+public import ANNSUedaBridge.QuadraticCriterion
+public import ANNSUedaBridge.QuadraticTerms
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2, selected results of Section 3 and end exercises. -/
