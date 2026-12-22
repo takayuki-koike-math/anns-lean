@@ -38,6 +38,10 @@ For a smooth compact connected curve in a complex surface, [Ueda theory](UEDA.md
 
 The [guide to pluriharmonic primitives](FORMAL_SPACES.md#primitives) connects V.4.7–8 to the existing proofs in Chapter III modules. The [examples](../Examples/UedaPrimitives.lean) extract the coboundary identity and the uniform error bound with a prescribed constant term.
 
+[Extending conjugacy jets](JETS_AND_AFFINE.md#obstruction) treats the next coefficient in Schröder’s equation for a prescribed jet (IV.8.11). The [degree-two examples](../Examples/SchroederJets.lean) distinguish a unique correction, an obstruction and a free coefficient. The result for all nonresonant degrees concerns formal series.
+
+[Koike–Ueda’s theorem](JETS_AND_AFFINE.md#affine) covers V.4.10(i)–(iii) for holomorphic affine line bundles. The [bundle coordinates](../Examples/Koike410Applications.lean) and the [norm of the divisor at infinity](../Examples/Koike410Scale.lean) give two ways to state the growth conditions.
+
 For a unitary flat holomorphic line bundle over a compact connected Riemann surface, see [best constants and the formal principle](FLAT_BOUNDS.md) (IV.3.5–6, IV.3.8–9). Over an elliptic curve the library also describes [restriction from analytic germs to formal cohomology](JET_SERIES.md) (IV.3.4) and the [three cases in IV.6.14](ELLIPTIC_LINE.md). These results use a presentation on a finite good cover by planar charts. The general vector bundle case over a compact reduced complex space remains outside this selection.
 
 The [suspension guide](SUSPENSION.md) explains the holonomies in (309), the normal bundle, how to compute the type from an iterate, and the connection with formal neighborhoods, jets and metrics. Check the scope of each statement before applying a result beyond the suspension example or to singular curves.

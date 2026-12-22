@@ -1275,19 +1275,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.8.11",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 696,
-      "page": 678,
-      "title": "",
-      "en": "One-step obstruction to linearizing a holomorphic germ",
-      "ja": "正則写像の芽の線形化の一段の障害類",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.8.12",
       "chapter": "IV",
       "kind": "Remark",
@@ -1855,19 +1842,6 @@
       "title": "",
       "en": "Complex tori of finite Ueda type and Levi positivity",
       "ja": "有限上田型の複素トーラスと Levi 形式の正固有値",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "V.4.10",
-      "chapter": "V",
-      "kind": "Theorem",
-      "pdf": 755,
-      "page": 737,
-      "title": "Koike–Ueda, [KUed1, Theorems 1.1–1.3]",
-      "en": "Koike–Ueda on affine line bundles at the critical exponent",
-      "ja": "アフィン直線束と臨界指数1に関する小池・上田の定理",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -6390,7 +6364,65 @@
       "linearization",
       "linearisation",
       "線型化",
-      "共役方程式"
+      "共役方程式",
+      "共役ジェット",
+      "共役のジェット",
+      "固定した共役ジェットの障害類",
+      "共役ジェットの障害類",
+      "共役ジェットの延長",
+      "共役の障害類",
+      "線形化の障害類",
+      "線型化の障害類",
+      "共役方程式の障害類",
+      "共鳴",
+      "共鳴の場合",
+      "conjugacy jet",
+      "conjugacy jets",
+      "obstruction to extending a conjugacy jet",
+      "jet obstruction",
+      "conjugacy obstruction",
+      "linearization obstruction",
+      "obstruction to linearization",
+      "resonance",
+      "resonant case",
+      "proposition_8_11_germ",
+      "固定ジェット",
+      "固定したジェット",
+      "fixed jet",
+      "fixed conjugacy jet",
+      "proposition_8_11",
+      "式 (318)",
+      "式(318)",
+      "式318",
+      "(318)",
+      "equation (318)",
+      "formula (318)",
+      "equation 318",
+      "formula 318",
+      "式 (319)",
+      "式(319)",
+      "式319",
+      "(319)",
+      "equation (319)",
+      "formula (319)",
+      "equation 319",
+      "formula 319",
+      "式 (320)",
+      "式(320)",
+      "式320",
+      "(320)",
+      "equation (320)",
+      "formula (320)",
+      "equation 320",
+      "formula 320",
+      "補正による変化",
+      "change of lift",
+      "共鳴時の係数",
+      "resonant coefficient",
+      "非共鳴時の係数",
+      "nonresonant coefficient",
+      "形式共役の一意性",
+      "uniqueness of formal conjugacy"
     ],
     "IV.8.12": [
       "Kœnigs",
@@ -7093,7 +7125,64 @@
       "スタイン",
       "spsh exhaustion",
       "plurisubharmonic exhaustion",
-      "定数性定理"
+      "定数性定理",
+      "アフィン直線束",
+      "正則アフィン直線束",
+      "アフィン直線束の定理",
+      "アフィン直線束の増大度",
+      "アフィン直線束と無限遠",
+      "小池上田",
+      "小池・上田の定理",
+      "無限遠の切断",
+      "Koike Ueda",
+      "Koike–Ueda theorem",
+      "affine line bundles",
+      "holomorphic affine line bundle",
+      "affine bundle",
+      "section at infinity",
+      "V.4.10 (i)–(iii)",
+      "V.4.10(iii)",
+      "V.4.10 (iii)",
+      "theorem_4_10",
+      "アフィン直線束の計量版",
+      "無限遠因子",
+      "無限遠因子のノルム",
+      "無限遠切断のノルム",
+      "V.4.10 計量版",
+      "V.4.10 divisor",
+      "divisor at infinity",
+      "norm of the infinity divisor",
+      "theorem_4_10_divisor",
+      "V.4.10(i)",
+      "V.4.10 (i)",
+      "アフィン直線束の尽きる関数",
+      "affine bundle exhaustion",
+      "V.4.10(ii)",
+      "V.4.10 (ii)",
+      "アフィン直線束の定数性",
+      "affine bundle rigidity",
+      "V.4.10(iii) 曲線",
+      "アフィン直線束の Stein 性",
+      "affine line bundle over a curve",
+      "V.4.10(iii) 高次元",
+      "高次元のアフィン直線束",
+      "affine line bundle in higher dimension",
+      "式 (379)",
+      "式(379)",
+      "式379",
+      "(379)",
+      "equation (379)",
+      "formula (379)",
+      "equation 379",
+      "formula 379",
+      "式 (380)",
+      "式(380)",
+      "式380",
+      "(380)",
+      "equation (380)",
+      "formula (380)",
+      "equation 380",
+      "formula 380"
     ],
     "V.4.11": [
       "Ueda theory",
@@ -162998,6 +163087,246 @@
       "queries": [
         "近似原始コチェインの誤差評価",
         "error bound for approximate primitives"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.proposition_8_11_germ",
+      "import_module": "ANNSUedaBridge.SchroederLiftingCriterion",
+      "queries": [
+        "共役ジェット",
+        "共役のジェット",
+        "固定した共役ジェットの障害類",
+        "共役ジェットの障害類",
+        "共役ジェットの延長",
+        "共役の障害類",
+        "線形化の障害類",
+        "線型化の障害類",
+        "共役方程式の障害類",
+        "共鳴",
+        "共鳴の場合",
+        "conjugacy jet",
+        "conjugacy jets",
+        "obstruction to extending a conjugacy jet",
+        "jet obstruction",
+        "conjugacy obstruction",
+        "linearization obstruction",
+        "obstruction to linearization",
+        "resonance",
+        "resonant case",
+        "proposition_8_11_germ"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.proposition_8_11",
+      "import_module": "ANNSUedaBridge.SchroederProposition",
+      "queries": [
+        "固定ジェット",
+        "固定したジェット",
+        "fixed jet",
+        "fixed conjugacy jet",
+        "proposition_8_11"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.represents_318",
+      "import_module": "ANNSUedaBridge.SchroederLifting",
+      "queries": [
+        "式 (318)",
+        "式(318)",
+        "式318",
+        "(318)",
+        "equation (318)",
+        "formula (318)",
+        "equation 318",
+        "formula 318"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.equation_319",
+      "import_module": "ANNSUedaBridge.SchroederLifting",
+      "queries": [
+        "式 (319)",
+        "式(319)",
+        "式319",
+        "(319)",
+        "equation (319)",
+        "formula (319)",
+        "equation 319",
+        "formula 319"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.H1",
+      "import_module": "ANNSUedaBridge.SchroederCorrection",
+      "queries": [
+        "式 (320)",
+        "式(320)",
+        "式320",
+        "(320)",
+        "equation (320)",
+        "formula (320)",
+        "equation 320",
+        "formula 320"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.change_318",
+      "import_module": "ANNSUedaBridge.SchroederLifting",
+      "queries": [
+        "補正による変化",
+        "change of lift"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.free_coefficient",
+      "import_module": "ANNSUedaBridge.SchroederJetCases",
+      "queries": [
+        "共鳴時の係数",
+        "resonant coefficient"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.unique_coefficient",
+      "import_module": "ANNSUedaBridge.SchroederJetCases",
+      "queries": [
+        "非共鳴時の係数",
+        "nonresonant coefficient"
+      ]
+    },
+    {
+      "id": "IV.8.11",
+      "declaration": "ANNS.ChapterIV.Conjugacy.Fixed.unique_formal",
+      "import_module": "ANNSUedaBridge.SchroederJetCompatible",
+      "queries": [
+        "形式共役の一意性",
+        "uniqueness of formal conjugacy"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.theorem_4_10",
+      "import_module": "ANNSUedaBridge.AffineTheorem",
+      "queries": [
+        "アフィン直線束",
+        "正則アフィン直線束",
+        "アフィン束",
+        "アフィン直線束の定理",
+        "アフィン直線束の増大度",
+        "アフィン直線束と無限遠",
+        "小池・上田",
+        "小池上田",
+        "小池・上田の定理",
+        "無限遠切断",
+        "無限遠の切断",
+        "Koike–Ueda",
+        "Koike Ueda",
+        "Koike–Ueda theorem",
+        "KUed1",
+        "affine line bundle",
+        "affine line bundles",
+        "holomorphic affine line bundle",
+        "affine bundle",
+        "section at infinity",
+        "V.4.10 (i)–(iii)",
+        "V.4.10(iii)",
+        "V.4.10 (iii)",
+        "theorem_4_10"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.theorem_4_10_divisor",
+      "import_module": "ANNSUedaBridge.Koike410Divisor",
+      "queries": [
+        "アフィン直線束の計量版",
+        "無限遠因子",
+        "無限遠因子のノルム",
+        "無限遠切断のノルム",
+        "V.4.10 計量版",
+        "V.4.10 divisor",
+        "divisor at infinity",
+        "norm of the infinity divisor",
+        "theorem_4_10_divisor"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Presentation.exhaustion",
+      "import_module": "ANNSUedaBridge.AffineTheorem",
+      "queries": [
+        "V.4.10(i)",
+        "V.4.10 (i)",
+        "アフィン直線束の尽きる関数",
+        "affine bundle exhaustion"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Presentation.rigidity",
+      "import_module": "ANNSUedaBridge.AffineTheorem",
+      "queries": [
+        "V.4.10(ii)",
+        "V.4.10 (ii)",
+        "アフィン直線束の定数性",
+        "affine bundle rigidity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Presentation.curve",
+      "import_module": "ANNSUedaBridge.AffineTheorem",
+      "queries": [
+        "V.4.10(iii) 曲線",
+        "アフィン直線束の Stein 性",
+        "affine line bundle over a curve"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Presentation.high",
+      "import_module": "ANNSUedaBridge.AffineTheorem",
+      "queries": [
+        "V.4.10(iii) 高次元",
+        "高次元のアフィン直線束",
+        "affine line bundle in higher dimension"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Calculus.formula_379",
+      "import_module": "ANNSUedaBridge.AffineLevi",
+      "queries": [
+        "式 (379)",
+        "式(379)",
+        "式379",
+        "(379)",
+        "equation (379)",
+        "formula (379)",
+        "equation 379",
+        "formula 379"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Calculus.formula_380",
+      "import_module": "ANNSUedaBridge.AffineLevi",
+      "queries": [
+        "式 (380)",
+        "式(380)",
+        "式380",
+        "(380)",
+        "equation (380)",
+        "formula (380)",
+        "equation 380",
+        "formula 380"
       ]
     }
   ]

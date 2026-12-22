@@ -45,6 +45,10 @@ Other partial entries include IV.6.6–8, IV.8.3, IV.8.5, IV.8.7, IV.8.13 and V.
 
 [V.4.7 and V.4.8](FORMAL_SPACES.md#primitives) use a compact Kähler center and chosen flat frames. For the normal jet in V.4.8, the caller supplies adapted patches, a defining system of order $\mu$ and a holomorphic 1-cochain with coboundary vanishing to order at least $k+1$, where $k\le\mu$. The prescribed version also takes a pluriharmonic primitive on the center. The basic version constructs one.
 
+[IV.8.11](JETS_AND_AFFINE.md#obstruction) fixes a conjugacy through degree $n-1$ with derivative one for a germ of nonzero multiplier. The criterion for the next coefficient includes resonance. Nonresonance in every degree gives a unique formal conjugacy with the prescribed jet. This statement gives no convergence estimate.
+
+[Koike–Ueda, V.4.10](JETS_AND_AFFINE.md#affine) takes holomorphic affine bundle charts over a compact connected Kähler base, a torsion integral first Chern class for the associated line bundle and absence of a holomorphic section. The proof constructs unitary frames. The [divisor norm version](../Examples/Koike410Scale.lean) also takes an embedding in a compact Hausdorff space and the local expression of the norm at infinity (`InfinityCharts`). The two-sided growth bounds follow from these data.
+
 For example, IV.7.4 assumes a monic polynomial of degree $d\ge 2$ fixing zero, with irrational unit multiplier satisfying (256) for a specified $A>1$. These are hypotheses on the example. V.3.4 treats a smooth compact connected curve with a specified order-one system. In its conclusion about holomorphic triviality on a neighborhood, the formal principle for line bundles is an explicit hypothesis. The conclusion of formal triviality uses no such principle.
 
 <a id="real-analytic-triangulation"></a>

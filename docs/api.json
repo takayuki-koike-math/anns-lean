@@ -462987,6 +462987,1910 @@
     "line": 43
   },
   {
+    "name": "ANNS.ChapterV.Affine.average",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineAverage",
+    "file": "ANNSUedaBridge/AffineAverage.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.bound_preserves",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineAverage",
+    "file": "ANNSUedaBridge/AffineAverage.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.band",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBand",
+    "file": "ANNSUedaBridge/AffineBand.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.w",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.put",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.covers",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.member",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.proj",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.coord",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.recover",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.surj",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.transition",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 84
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.translation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.cocycle",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 100
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.primitive",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineBundle",
+    "file": "ANNSUedaBridge/AffineBundle.lean",
+    "line": 108
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.act",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineChern",
+    "file": "ANNSUedaBridge/AffineChern.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.real_free",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineChern",
+    "file": "ANNSUedaBridge/AffineChern.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.Torsion",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineChern",
+    "file": "ANNSUedaBridge/AffineChern.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.Torsion.vanish",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineChern",
+    "file": "ANNSUedaBridge/AffineChern.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Panels",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.panels",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.bounded",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.chart_compact",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.compact",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.compact_level",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.compact_band",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompact",
+    "file": "ANNSUedaBridge/AffineCompact.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.BelowFirst",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineCompare",
+    "file": "ANNSUedaBridge/AffineCompare.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.estimates",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompare",
+    "file": "ANNSUedaBridge/AffineCompare.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCompare",
+    "file": "ANNSUedaBridge/AffineCompare.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.outside_connected",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConnected",
+    "file": "ANNSUedaBridge/AffineConnected.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.open_projection",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConnected",
+    "file": "ANNSUedaBridge/AffineConnected.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.exterior_fiber",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConnected",
+    "file": "ANNSUedaBridge/AffineConnected.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.open_end",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConnected",
+    "file": "ANNSUedaBridge/AffineConnected.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.tilt",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineContact",
+    "file": "ANNSUedaBridge/AffineContact.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.upper",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineContact",
+    "file": "ANNSUedaBridge/AffineContact.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.radial_psh",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineContact",
+    "file": "ANNSUedaBridge/AffineContact.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.contact",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineContact",
+    "file": "ANNSUedaBridge/AffineContact.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.cut_slope",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConvex",
+    "file": "ANNSUedaBridge/AffineConvex.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.cut_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConvex",
+    "file": "ANNSUedaBridge/AffineConvex.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.blend",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineConvex",
+    "file": "ANNSUedaBridge/AffineConvex.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.blend_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConvex",
+    "file": "ANNSUedaBridge/AffineConvex.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.blend_sign",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineConvex",
+    "file": "ANNSUedaBridge/AffineConvex.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.pack",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineCoordinates",
+    "file": "ANNSUedaBridge/AffineCoordinates.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.pack_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCoordinates",
+    "file": "ANNSUedaBridge/AffineCoordinates.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.projection_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCoordinates",
+    "file": "ANNSUedaBridge/AffineCoordinates.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.plainD",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineCoordinates",
+    "file": "ANNSUedaBridge/AffineCoordinates.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.detect",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCoordinates",
+    "file": "ANNSUedaBridge/AffineCoordinates.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.cost",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.step",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.step_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.absorption",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.Test",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weighted_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.compensated",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCost",
+    "file": "ANNSUedaBridge/AffineCost.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.StrictExhaustion",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineCurve",
+    "file": "ANNSUedaBridge/AffineCurve.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.curve",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineCurve",
+    "file": "ANNSUedaBridge/AffineCurve.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.FirstOrder",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineExhaustion",
+    "file": "ANNSUedaBridge/AffineExhaustion.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Exhausts",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineExhaustion",
+    "file": "ANNSUedaBridge/AffineExhaustion.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.exhausts",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineExhaustion",
+    "file": "ANNSUedaBridge/AffineExhaustion.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10_i",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineExhaustion",
+    "file": "ANNSUedaBridge/AffineExhaustion.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.tangent_estimate",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineExterior",
+    "file": "ANNSUedaBridge/AffineExterior.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.exterior",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineExterior",
+    "file": "ANNSUedaBridge/AffineExterior.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.frame",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.F",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.c",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.W",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.restore",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.here",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.good_F",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.good_c",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.good_W",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.split",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineFrame",
+    "file": "ANNSUedaBridge/AffineFrame.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.gauge",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.q",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.ψ",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.overlap",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.local_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.coord_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.local_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.pluri",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.continuous",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.nonneg",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.onto",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.unique",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.center",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.proj",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 94
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.center_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 97
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.graph",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGauge",
+    "file": "ANNSUedaBridge/AffineGauge.lean",
+    "line": 101
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.liftGraph",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.hit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.regular",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.formula",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.wave",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.wave_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.wave_zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.graphs",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineGraphs",
+    "file": "ANNSUedaBridge/AffineGraphs.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.BelowFirst",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineInfinity",
+    "file": "ANNSUedaBridge/AffineInfinity.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.BelowFirst.sublinear",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineInfinity",
+    "file": "ANNSUedaBridge/AffineInfinity.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10_ii",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineInfinity",
+    "file": "ANNSUedaBridge/AffineInfinity.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.root",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.root_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.root_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.regularized",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formula_379",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formula_380",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLevi",
+    "file": "ANNSUedaBridge/AffineLevi.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.gap",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.localSum",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.gap_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.gap_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.local_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.local_positive",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineLocal",
+    "file": "ANNSUedaBridge/AffineLocal.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.test",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineModel",
+    "file": "ANNSUedaBridge/AffineModel.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.model",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineModel",
+    "file": "ANNSUedaBridge/AffineModel.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.continuous_test",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineModel",
+    "file": "ANNSUedaBridge/AffineModel.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.test_center",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineModel",
+    "file": "ANNSUedaBridge/AffineModel.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.on_chart",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineModel",
+    "file": "ANNSUedaBridge/AffineModel.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.norm_support",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineNorm",
+    "file": "ANNSUedaBridge/AffineNorm.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.norm_psh",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineNorm",
+    "file": "ANNSUedaBridge/AffineNorm.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.psh",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineNorm",
+    "file": "ANNSUedaBridge/AffineNorm.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.slice",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineObstruction",
+    "file": "ANNSUedaBridge/AffineObstruction.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.max_dimension",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineObstruction",
+    "file": "ANNSUedaBridge/AffineObstruction.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.all_bottom",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineObstruction",
+    "file": "ANNSUedaBridge/AffineObstruction.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10_iii_high",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineObstruction",
+    "file": "ANNSUedaBridge/AffineObstruction.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.single_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineOneEquation",
+    "file": "ANNSUedaBridge/AffineOneEquation.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Panels",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.AffineOrder",
+    "file": "ANNSUedaBridge/AffineOrder.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.FirstOrder",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineOrder",
+    "file": "ANNSUedaBridge/AffineOrder.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.panels",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineOrder",
+    "file": "ANNSUedaBridge/AffineOrder.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.compact_bounds",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineOrder",
+    "file": "ANNSUedaBridge/AffineOrder.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.first",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineOrder",
+    "file": "ANNSUedaBridge/AffineOrder.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.piece",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.formula",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.flat",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.interior_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.outside",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.mild",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.active",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePasting",
+    "file": "ANNSUedaBridge/AffinePasting.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.patches",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.center_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.propagate",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.section_of_germ",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.active",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePatch",
+    "file": "ANNSUedaBridge/AffinePatch.lean",
+    "line": 96
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Φ",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.lower",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.upper_phi",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.local_phi",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.smooth_q",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.mild",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePhi",
+    "file": "ANNSUedaBridge/AffinePhi.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.herm",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePositive",
+    "file": "ANNSUedaBridge/AffinePositive.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.real_line",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePositive",
+    "file": "ANNSUedaBridge/AffinePositive.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.nonnegative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePositive",
+    "file": "ANNSUedaBridge/AffinePositive.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.positive",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePositive",
+    "file": "ANNSUedaBridge/AffinePositive.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.root_nonneg",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePositive",
+    "file": "ANNSUedaBridge/AffinePositive.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.power",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.power_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.power_derivative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.power_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.cross",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.parallelogram",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePowers",
+    "file": "ANNSUedaBridge/AffinePowers.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffinePresentation",
+    "file": "ANNSUedaBridge/AffinePresentation.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.HasSection",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffinePresentation",
+    "file": "ANNSUedaBridge/AffinePresentation.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.covers",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePresentation",
+    "file": "ANNSUedaBridge/AffinePresentation.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.translation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePresentation",
+    "file": "ANNSUedaBridge/AffinePresentation.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.mixed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffinePresentation",
+    "file": "ANNSUedaBridge/AffinePresentation.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.plus",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineProduct",
+    "file": "ANNSUedaBridge/AffineProduct.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.scaled",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineProduct",
+    "file": "ANNSUedaBridge/AffineProduct.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formD_plus",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineProduct",
+    "file": "ANNSUedaBridge/AffineProduct.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formD_scaled",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineProduct",
+    "file": "ANNSUedaBridge/AffineProduct.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.product_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineProduct",
+    "file": "ANNSUedaBridge/AffineProduct.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.sq",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.energy",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.value",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formD",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.sq_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.rc_sq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.d_sq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.l_sq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.sq_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.sq_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.energy_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineQuadratic",
+    "file": "ANNSUedaBridge/AffineQuadratic.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.packed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRecovery",
+    "file": "ANNSUedaBridge/AffineRecovery.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.restore_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRecovery",
+    "file": "ANNSUedaBridge/AffineRecovery.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.coordinates",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRecovery",
+    "file": "ANNSUedaBridge/AffineRecovery.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.zero_F",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRecovery",
+    "file": "ANNSUedaBridge/AffineRecovery.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.isolated",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRecovery",
+    "file": "ANNSUedaBridge/AffineRecovery.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.reduce",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.unit",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.section_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.read",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.write",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReduction",
+    "file": "ANNSUedaBridge/AffineReduction.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.radius",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.forward",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.inverse",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.forward_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.inverse_good",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.chart",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineReframe",
+    "file": "ANNSUedaBridge/AffineReframe.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.into_interior",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRigidity",
+    "file": "ANNSUedaBridge/AffineRigidity.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.rigidity",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRigidity",
+    "file": "ANNSUedaBridge/AffineRigidity.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.infinity",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineRigidity",
+    "file": "ANNSUedaBridge/AffineRigidity.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineScale",
+    "file": "ANNSUedaBridge/AffineScale.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.distance",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineScale",
+    "file": "ANNSUedaBridge/AffineScale.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.scale",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineScale",
+    "file": "ANNSUedaBridge/AffineScale.lean",
+    "line": 54
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.HasSection",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineSection",
+    "file": "ANNSUedaBridge/AffineSection.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.section_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSection",
+    "file": "ANNSUedaBridge/AffineSection.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.section_at",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSection",
+    "file": "ANNSUedaBridge/AffineSection.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.continuous_center",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSection",
+    "file": "ANNSUedaBridge/AffineSection.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.read",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.read_congr",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.congr",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.c2",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.strict",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.read_add",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.add",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Mild.sum",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.strict_sum",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSigns",
+    "file": "ANNSUedaBridge/AffineSigns.lean",
+    "line": 77
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window.size",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSize",
+    "file": "ANNSUedaBridge/AffineSize.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.hausdorff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStein",
+    "file": "ANNSUedaBridge/AffineStein.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Bundle.countable",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStein",
+    "file": "ANNSUedaBridge/AffineStein.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.StrictExhaustion.stein",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStein",
+    "file": "ANNSUedaBridge/AffineStein.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10_iii_curve",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStein",
+    "file": "ANNSUedaBridge/AffineStein.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.strict_fiber_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStrictFiber",
+    "file": "ANNSUedaBridge/AffineStrictFiber.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.strict_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineStrictFiber",
+    "file": "ANNSUedaBridge/AffineStrictFiber.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Sublinear",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineSublinear",
+    "file": "ANNSUedaBridge/AffineSublinear.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.boundary_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineSublinear",
+    "file": "ANNSUedaBridge/AffineSublinear.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.base",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.base_smooth",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.d_anti",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.modulus_value",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formD_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.co_d",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.d_split",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.base_test",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTest",
+    "file": "ANNSUedaBridge/AffineTest.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Exhaustion",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Rigidity",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Conclusion",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.exhaustion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.rigidity",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.curve",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 75
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.high",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 83
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineTheorem",
+    "file": "ANNSUedaBridge/AffineTheorem.lean",
+    "line": 93
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.PairBound",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineUniform",
+    "file": "ANNSUedaBridge/AffineUniform.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.PairBound.mono",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUniform",
+    "file": "ANNSUedaBridge/AffineUniform.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.pair_of_shift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUniform",
+    "file": "ANNSUedaBridge/AffineUniform.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.PairBound.pole",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUniform",
+    "file": "ANNSUedaBridge/AffineUniform.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Presentation.Reduction.near",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUniform",
+    "file": "ANNSUedaBridge/AffineUniform.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.coeff",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.AffineUnitary",
+    "file": "ANNSUedaBridge/AffineUnitary.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.multiply",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUnitary",
+    "file": "ANNSUedaBridge/AffineUnitary.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.invert",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUnitary",
+    "file": "ANNSUedaBridge/AffineUnitary.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LinearPart.frames",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineUnitary",
+    "file": "ANNSUedaBridge/AffineUnitary.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.re_psh",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWave",
+    "file": "ANNSUedaBridge/AffineWave.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.re_max",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWave",
+    "file": "ANNSUedaBridge/AffineWave.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.wave_active",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWave",
+    "file": "ANNSUedaBridge/AffineWave.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.normalize",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWave",
+    "file": "ANNSUedaBridge/AffineWave.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Patch.radial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWave",
+    "file": "ANNSUedaBridge/AffineWave.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight_le",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.lower",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight_lower",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.formD_size",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Calculus.weight_size",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWeight",
+    "file": "ANNSUedaBridge/AffineWeight.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.Window",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AffineWindow",
+    "file": "ANNSUedaBridge/AffineWindow.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.Gauge.Frame.window",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AffineWindow",
+    "file": "ANNSUedaBridge/AffineWindow.lean",
+    "line": 41
+  },
+  {
     "name": "ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.formal_iff_all",
     "kind": "theorem",
     "module": "ANNSUedaBridge.AllModes",
@@ -494788,6 +496692,69 @@
     "line": 45
   },
   {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.Koike410Chart",
+    "file": "ANNSUedaBridge/Koike410Chart.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.ReciprocalOrder",
+    "kind": "def",
+    "module": "ANNSUedaBridge.Koike410Chart",
+    "file": "ANNSUedaBridge/Koike410Chart.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.LittleOAtInfinity",
+    "kind": "def",
+    "module": "ANNSUedaBridge.Koike410Chart",
+    "file": "ANNSUedaBridge/Koike410Chart.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts.estimates",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Chart",
+    "file": "ANNSUedaBridge/Koike410Chart.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.theorem_4_10_divisor",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Divisor",
+    "file": "ANNSUedaBridge/Koike410Divisor.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts.below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Little",
+    "file": "ANNSUedaBridge/Koike410Little.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts.constant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Little",
+    "file": "ANNSUedaBridge/Koike410Little.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts.at_point",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Order",
+    "file": "ANNSUedaBridge/Koike410Order.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterV.Affine.InfinityCharts.order",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.Koike410Order",
+    "file": "ANNSUedaBridge/Koike410Order.lean",
+    "line": 60
+  },
+  {
     "name": "ANNS.ChapterIV.SmoothCurve.Center.Layer.basis",
     "kind": "def",
     "module": "ANNSUedaBridge.LayerCoherent",
@@ -503622,6 +505589,104 @@
     "line": 60
   },
   {
+    "name": "ANNS.ChapterIV.Conjugacy.transport",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.delta",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.transport_apply",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.delta_apply",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.H1",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.obstruction",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.factor",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.normalized_change",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.obstruction_change",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.correction_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.obstruction_zero_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.correction_iff_sub_mem",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.correction_iff_nonresonant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.correction_iff_resonant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederCorrection",
+    "file": "ANNSUedaBridge/SchroederCorrection.lean",
+    "line": 81
+  },
+  {
     "name": "ANNS.ChapterIII.Dynamics.Schroeder.gap_lower",
     "kind": "theorem",
     "module": "ANNSUedaBridge.SchroederDiophantine",
@@ -503662,6 +505727,125 @@
     "module": "ANNSUedaBridge.SchroederDivisors",
     "file": "ANNSUedaBridge/SchroederDivisors.lean",
     "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Jet",
+    "kind": "abbrev",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.jet",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_lt",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_at",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_gt",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.jet_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.of_jet_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.jet_succ_eq_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.jet_succ_eq_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Conjugates",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.defect",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 70
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.conjugates_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.defect_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.defect_below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 85
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Conjugates.of_jet",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Conjugates.succ_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederFixedJet",
+    "file": "ANNSUedaBridge/SchroederFixedJet.lean",
+    "line": 100
   },
   {
     "name": "ANNS.ChapterIII.Dynamics.Schroeder.inverse_exists",
@@ -503832,6 +506016,776 @@
     "line": 60
   },
   {
+    "name": "ANNS.ChapterIV.Conjugacy.series",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.has_series",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.series_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.series_congr",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Solves",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.solves_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.fixed_of_analytic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_representative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.coefficient",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.coefficient_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 65
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.equation_318",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.coefficient_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetAnalytic",
+    "file": "ANNSUedaBridge/SchroederJetAnalytic.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.unique_coefficient",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.exists_unique",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.free_coefficient",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.resonant_obstruction",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.initial",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.polynomial_initial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.corrected_initial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.initial_fixed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.second",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.second_equation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.second_coefficient",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.second_remainder",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCases",
+    "file": "ANNSUedaBridge/SchroederJetCases.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.FormalExtension",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.agrees_with_recursion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.compatible",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.unique_formal",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.formal_with_inverse",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.all_degrees",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetCompatible",
+    "file": "ANNSUedaBridge/SchroederJetCompatible.lean",
+    "line": 74
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.discrepancy",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.transport_jet",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.discrepancy_294",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.comparison",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 69
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.comparison_class",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.inverse_sign",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetDiscrepancy",
+    "file": "ANNSUedaBridge/SchroederJetDiscrepancy.lean",
+    "line": 95
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_analytic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_tangent",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_invertible",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_leading",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_jet",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.unique_shear",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_add",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_act",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.shear_action_on_fixed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetKernel",
+    "file": "ANNSUedaBridge/SchroederJetKernel.lean",
+    "line": 73
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.same",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.add",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.mul",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.scale",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.power",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.power_order",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.first_order",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.linear_part",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.power_linear_part",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.congr",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 77
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.pre",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 82
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.pre_one",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetLeading",
+    "file": "ANNSUedaBridge/SchroederJetLeading.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.taylor",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.sub",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Order.lower",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.monomial_zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.leading_unique",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.partial_zero",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.leading",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.order_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.jet_eq_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetOrder",
+    "file": "ANNSUedaBridge/SchroederJetOrder.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_truncated",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_converges",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.eval_coeff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.polynomial",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.corrected",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.sum_eq_corrected",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.corrected_expansion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.polynomial_expansion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.corrected_diff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.sum_below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.sum_through",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPolynomial",
+    "file": "ANNSUedaBridge/SchroederJetPolynomial.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.leading_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.post_jet",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.post",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.post_one",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.reverse",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.InverseAt",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.inverse_at",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 78
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Leading.inverse",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederJetPost",
+    "file": "ANNSUedaBridge/SchroederJetPost.lean",
+    "line": 87
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Represents",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Represents.jet_eq",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.represents_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.represents_corrected",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.represents_polynomial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Represents.unique_next",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.tangent",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.solves_below",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.coefficient_change",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 57
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.represents_318",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.change_318",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.extension_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 75
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.equation_319",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 79
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.vanishes",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 84
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.differences_analytic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLifting",
+    "file": "ANNSUedaBridge/SchroederLifting.lean",
+    "line": 93
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.LiftOf",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederLiftingCriterion",
+    "file": "ANNSUedaBridge/SchroederLiftingCriterion.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.liftOf_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLiftingCriterion",
+    "file": "ANNSUedaBridge/SchroederLiftingCriterion.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.lift_self",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLiftingCriterion",
+    "file": "ANNSUedaBridge/SchroederLiftingCriterion.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.change_of_representative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLiftingCriterion",
+    "file": "ANNSUedaBridge/SchroederLiftingCriterion.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.proposition_8_11_germ",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederLiftingCriterion",
+    "file": "ANNSUedaBridge/SchroederLiftingCriterion.lean",
+    "line": 54
+  },
+  {
     "name": "ANNS.ChapterIII.Dynamics.Schroeder.majorant",
     "kind": "theorem",
     "module": "ANNSUedaBridge.SchroederMajorant",
@@ -503858,6 +506812,146 @@
     "module": "ANNSUedaBridge.SchroederMajorant",
     "file": "ANNSUedaBridge/SchroederMajorant.lean",
     "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.remainder",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.obs",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.ExtendsBy",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.fixed_of_representative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.lower",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.normalized",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.change",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.canonical",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 68
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.normalized_change_of_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 72
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.class_of_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 76
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.independent",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 80
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.lift_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 84
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.equation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 89
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.zero_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.zero_iff_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 96
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.difference_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 102
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.differences",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 106
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.nonresonant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 116
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.resonant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederObstruction",
+    "file": "ANNSUedaBridge/SchroederObstruction.lean",
+    "line": 120
   },
   {
     "name": "ANNS.ChapterIV.Suspension.Germ.compatible",
@@ -503984,6 +507078,55 @@
     "module": "ANNSUedaBridge.SchroederPicard",
     "file": "ANNSUedaBridge/SchroederPicard.lean",
     "line": 63
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Obs",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.fixed_polynomial",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.obs_lift",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.obs_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.prescribed",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.Fixed.differences_of_lifts",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIV.Conjugacy.proposition_8_11",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SchroederProposition",
+    "file": "ANNSUedaBridge/SchroederProposition.lean",
+    "line": 73
   },
   {
     "name": "ANNS.ChapterIV.Suspension.Data.coeff",

@@ -67,7 +67,9 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | Germs and line bundles | [Finite jets and formal units](Examples/HolomorphicJets.lean) · [Ueda’s invertible sheaf](Examples/UedaComparison.lean) |
 | Formal neighborhoods | [Strong 1-convexity](Examples/FormalLine.lean) · [Surfaces](Examples/RossiPrinciple.lean) · [Changing ideals](Examples/AdicInvariance.lean) · [Degree zero](Examples/GlobalSections.lean) · [Degree one](Examples/PowerClasses.lean) |
 | Formal principle for line bundles | [Criterion](Examples/EllipticLine.lean) · [Kernel example](Examples/EllipticLineWitness.lean) · [Formal series](Examples/JetSeries.lean) · [Best constants](Examples/FlatBounds.lean) |
+| Conjugacy of holomorphic germs | [Obstruction to extending a fixed jet, IV.8.11](docs/JETS_AND_AFFINE.md#obstruction) · [Resonant and nonresonant examples](Examples/SchroederJets.lean) |
 | Ueda theory | [Linearization](Examples/UedaLinearization.lean) · [Finite type and growth](Examples/UedaFiniteType.lean) |
+| Affine line bundles | [Koike–Ueda, V.4.10](docs/JETS_AND_AFFINE.md#affine) · [Exhaustion, constancy and Steinness](Examples/Koike410Applications.lean) · [Divisor norm at infinity](Examples/Koike410Scale.lean) |
 | Elliptic suspensions | [Holonomy and type](Examples/UedaSuspension.lean) · [Small cycles](Examples/UedaSmallCycles.lean) · [Jets and metrics](Examples/UedaJetMetric.lean) |
 | [Oka library](docs/OKA.md) | [Cartan A and B](Examples/OkaCartan.lean) · [Grauert](Examples/OkaGrauert.lean) · [Generic base change](Examples/OkaGeneric.lean) · [Hypercohomology](Examples/OkaHyper.lean) |
 
@@ -85,9 +87,9 @@ Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Ch
 | [Chapter III, §2](docs/CHAPTER_III.md) | 168 | 0 | 0 | 39 | 207 |
 | [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [Exercises III.1–3](docs/CHAPTER_III.md) | 3 | 0 | 0 | 0 | 3 |
-| [Selected results in Chapter IV](docs/UEDA.md) | 10 | 0 | 21 | 8 | 39 |
-| [Selected results in Chapter V](docs/UEDA.md) | 7 | 0 | 1 | 0 | 8 |
-| **Total** | **591** | **0** | **23** | **94** | **708** |
+| [Selected results in Chapter IV](docs/UEDA.md) | 11 | 0 | 21 | 8 | 40 |
+| [Selected results in Chapter V](docs/UEDA.md) | 8 | 0 | 1 | 0 | 9 |
+| **Total** | **593** | **0** | **23** | **94** | **710** |
 
 **Lean-checked** means Lean verified the proof under the stated hypotheses. For III.1.37 this covers the mathematical content. **Conditional** counts main statements that take an [external theorem](docs/ASSUMPTIONS.md) as a hypothesis. **Partial** means only part of the original item has been formalized. Stronger variants may still need extra inputs.
 
@@ -97,11 +99,11 @@ All 12 indexed items labelled *Question*, *Problem* or *Conjecture* remain refer
 
 The table covers 29 of the 30 items in III §3. The [numbered index](docs/THEOREM_INDEX.md) also links to the lecture notes.
 
-The finder has 732 Lean entries, including these 708 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 169 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
+The finder has 734 Lean entries, including these 710 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 167 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
 
 ## Search
 
-[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.86.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
+[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.87.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
 
 [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
 
@@ -113,15 +115,17 @@ Try `Siegel` or `優収束` to find [Siegel’s majorant theorem, II.1.1](https:
 
 Search for `III.2.72` for resolution, `IV.2.9` for complex spaces as formal spaces, `IV.2.20` for germs and formal series, `IV.2.21` for inverse limits of jets, `IV.6.5` for Ueda’s invertible sheaf, `IV.6.15` for the formal principle, `(309)` for suspensions or `V.4.6` for finite type.
 
+Search for `IV.8.11` to check whether a given conjugacy jet extends by one degree. For the Koike–Ueda theorem on holomorphic affine line bundles, search for `V.4.10`.
+
 ## Build and reuse
 
-Use the [v0.86.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.86.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
+Use the [v0.87.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.87.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.86.0"
+rev = "v0.87.0"
 ```
 
 Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
@@ -224,6 +228,10 @@ A formal unit can lift to a holomorphic unit at every finite order without comin
 
 Use [IV.8.13](Examples/UedaLinearization.lean) for linearization at infinite type under the stated normal bundle hypotheses. At positive finite type $m$, [V.4.6](Examples/UedaFiniteType.lean) gives a strictly plurisubharmonic function of growth $r^{-a}$ for each $a>m$ and a constancy theorem for plurisubharmonic germs of growth $o(r^{-b})$ for some $0<b<m$. For [elliptic suspensions](docs/SUSPENSION.md), see how to read the type from the return map.
 
+[IV.8.11](docs/JETS_AND_AFFINE.md#obstruction) computes the obstruction to extending a fixed jet in Schröder’s equation. The all-orders nonresonant construction gives a formal conjugacy. Convergence requires a separate argument.
+
+[Koike–Ueda’s theorem V.4.10](docs/JETS_AND_AFFINE.md#affine) applies to a holomorphic affine line bundle over a compact connected Kähler manifold when the linear part has torsion first Chern class and the bundle has no holomorphic section. Over a curve, the total space admits a smooth strictly plurisubharmonic exhaustion and is Stein. In base dimension at least two, no strictly plurisubharmonic function exists on the whole space.
+
 For Ueda theory, run `lake build ANNS.Ueda`. The package [includes the dependencies](docs/UEDA_SOURCES.md).
 
 ```lean
@@ -244,6 +252,10 @@ import ANNS.Ueda
 #check ANNS.ChapterV.theorem_4_6
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
+#check ANNS.ChapterV.Affine.theorem_4_10
+#check ANNS.ChapterV.Affine.theorem_4_10_divisor
 ```
 
 </details>
@@ -286,7 +298,7 @@ The [roadmap](docs/ROADMAP.md) lists remaining work. Please report discrepancies
 
 ## Migration notes
 
-The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.86.0 and check the declarations and hypotheses used in your project.
+The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.87.0 and check the declarations and hypotheses used in your project.
 
 **[Migrating applications of III.2.72](docs/RESOLUTION.md#migrating-earlier-applications).** Replace uses of `DesingularizationInput` with `theorem_2_72_ordered`. The old premise required a single tower indexed by the natural numbers for every space. It has a counterexample. The new theorem uses the local finiteness condition on p. 442 of the notes.
 
@@ -294,6 +306,6 @@ The history was revised and the tags and releases from v0.61.0 through v0.80.0 h
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, 0.86.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, 0.87.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

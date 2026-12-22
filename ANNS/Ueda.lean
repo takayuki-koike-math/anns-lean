@@ -20,3 +20,5 @@ public import ANNSUedaBridge.FiniteJetPlaneExample
 public import ANNSUedaBridge.FormalSpaceCofinal
 public import ANNS.ChapterIII.FlatLinePrimitive
 public import ANNS.ChapterIII.JetPrimitive
+public import ANNSUedaBridge.Koike410Divisor
+public import ANNSUedaBridge.SchroederLiftingCriterion

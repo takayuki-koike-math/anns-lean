@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release87BatchAudit.lean': ('RELEASE87_INPUT_FREE', 813, 3),
     'Release86BatchAudit.lean': ('RELEASE86_INPUT_FREE', 180, 3),
     'Release85BatchAudit.lean': ('RELEASE85_INPUT_FREE', 120, 3),
     'Release84BatchAudit.lean': ('RELEASE84_INPUT_FREE', 337, 3),
@@ -35,6 +36,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release87BatchAudit.lean': 'a219ac832d935b9a98b217ccacd3d9edb9b1c9a8fbb3121509db8d1c18c76d71',
     'Release86BatchAudit.lean': 'e0aefee69020a10e6b8678e3e0249a0e4446ba9a50fedf69fabc2dc906be9df7',
     'Release85BatchAudit.lean': '022ca6ce34d3db4ebf6eeb19ef54d821ffdf0444f5ff602fde0a334e0e4e06df',
     'Release84BatchAudit.lean': '0eb350e3ca10e9e08dcb22296da52cead091e8c6d52e519f7f48d38e33a83830',
@@ -204,6 +206,7 @@ def metadata_checks():
         'IV.8.4': 'definition',
         'IV.8.5': 'partial',
         'IV.8.7': 'partial',
+        'IV.8.11': 'proved',
         'IV.8.13': 'partial',
         'V.2.1': 'proved',
         'V.3.4': 'partial',
@@ -213,6 +216,7 @@ def metadata_checks():
         'V.4.6': 'proved',
         'V.4.7': 'proved',
         'V.4.8': 'proved',
+        'V.4.10': 'proved',
     }
     for item, status in {**ueda_results, **dynamics}.items():
         row = rows[item]
@@ -326,6 +330,8 @@ def metadata_checks():
         (('IV.2.18', '連接イデアルに沿う完備化', 'formal completion'), 'IV.2.18', 'ANNSUedaBridge.FormalSpaceResidue', 'ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.FormalSpace.inclusion_injective'),
         (('V.4.7', '多重調和', 'pluriharmonic'), 'V.4.7', 'ANNS.ChapterIII.FlatLinePrimitive', 'ANNS.ChapterIII.FlatPrimitive.lemma_4_7'),
         (('V.4.8', '近似原始コチェイン', '(366)'), 'V.4.8', 'ANNS.ChapterIII.JetPrimitive', 'ANNS.ChapterIII.NormalJet.Patches.lemma_4_8'),
+        (('IV.8.11', '共役ジェット', 'conjugacy jet'), 'IV.8.11', 'ANNSUedaBridge.SchroederLiftingCriterion', 'ANNS.ChapterIV.Conjugacy.proposition_8_11_germ'),
+        (('V.4.10', 'アフィン直線束', 'Koike Ueda'), 'V.4.10', 'ANNSUedaBridge.AffineTheorem', 'ANNS.ChapterV.Affine.theorem_4_10'),
         (('III.3.23(ii)', '回転数の連続性', 'common annulus'), 'III.3.23',
          'ANNSUedaBridge.PerezCommonContinuity',
          'ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii'),
@@ -699,12 +705,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 2912:
+    if len(ueda['release_hashes']) != 2982:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 4305 or digest != '1601e5fef6de07579ac88241f295d0f5265d52c4730f281897bab31abee865f9':
+    if len(pinned) != 4375 or digest != '906baa846667cc1f7048fdd15221bf3902b51b07768b12ae141c26b0e9f36b5e':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:

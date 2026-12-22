@@ -81,7 +81,7 @@
     "ANNS/ChapterIII/UedaTangentOrder.lean": "68760df2d47bea7119d595306fb3e8e7a271a9a311375db45cd36eec9126931b",
     "ANNS/ChapterIII/UedaTangentialJet.lean": "819f44173675f993fa60135b3020ef37e4d0391286d016e89c5acd3f882a59f1",
     "ANNS/ChapterIII/UedaUniformSign.lean": "68b714f999b0579055bddfc257b56f1fae6a189cd7d9ac050f9459f6751d2084",
-    "ANNS/Ueda.lean": "55a8528913072ade6200fefac86d00c3e2f919d2a5430200f2b62dbba65c6e5d",
+    "ANNS/Ueda.lean": "27a037f7f90889d7572b5234dcd519c1c6e5451ebd626de9f94a833570d1b76d",
     "Examples/AdicInvariance.lean": "dcdce0462984ebb49195d875a7c4584239226c6f6992564a8e3df2fcbeb6b675",
     "Examples/EllipticLine.lean": "e9aac3d20139367a275461b3484754ebf231c87676822893b36ee1e40b38c2b7",
     "Examples/EllipticLineWitness.lean": "bae5293e25ea5fc5b8e1b7d772f33c9d0488e6e9dcb51e963b4c643831609006",

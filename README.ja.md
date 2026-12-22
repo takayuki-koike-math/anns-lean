@@ -67,7 +67,9 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | 芽と直線束 | [有限次近傍と形式単元](Examples/HolomorphicJets.lean) · [上田の可逆層](Examples/UedaComparison.lean) |
 | 形式近傍 | [強 1 凸](Examples/FormalLine.lean) · [曲面](Examples/RossiPrinciple.lean) · [定義イデアルの変更](Examples/AdicInvariance.lean) · [次数0](Examples/GlobalSections.lean) · [次数1](Examples/PowerClasses.lean) |
 | 直線束の形式原理 | [判定](Examples/EllipticLine.lean) · [核の例](Examples/EllipticLineWitness.lean) · [形式級数](Examples/JetSeries.lean) · [最良定数](Examples/FlatBounds.lean) |
+| 正則写像の芽の共役 | [固定したジェットの延長障害 IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) · [共鳴と非共鳴の例](Examples/SchroederJets.lean) |
 | 上田理論 | [線形化](Examples/UedaLinearization.lean) · [有限型と増大度](Examples/UedaFiniteType.lean) |
+| アフィン直線束 | [小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) · [尽きる関数・定数性・Stein 性](Examples/Koike410Applications.lean) · [無限遠の因子のノルム](Examples/Koike410Scale.lean) |
 | 楕円曲線の懸垂 | [ホロノミーと型](Examples/UedaSuspension.lean) · [周期軌道](Examples/UedaSmallCycles.lean) · [ジェットと計量](Examples/UedaJetMetric.lean) |
 | [Oka ライブラリ](docs/OKA.ja.md) | [Cartan の定理 A・B](Examples/OkaCartan.lean) · [Grauert](Examples/OkaGrauert.lean) · [一般点での底変換](Examples/OkaGeneric.lean) · [超コホモロジー](Examples/OkaHyper.lean) |
 
@@ -85,9 +87,9 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | [第III章 §2](docs/CHAPTER_III.ja.md) | 168 | 0 | 0 | 39 | 207 |
 | [第III章 §3 抜粋](docs/CHAPTER_III.ja.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [第III章 章末問題 III.1–3](docs/CHAPTER_III.ja.md) | 3 | 0 | 0 | 0 | 3 |
-| [第IV章 抜粋](docs/UEDA.ja.md) | 10 | 0 | 21 | 8 | 39 |
-| [第V章 抜粋](docs/UEDA.ja.md) | 7 | 0 | 1 | 0 | 8 |
-| **計** | **591** | **0** | **23** | **94** | **708** |
+| [第IV章 抜粋](docs/UEDA.ja.md) | 11 | 0 | 21 | 8 | 40 |
+| [第V章 抜粋](docs/UEDA.ja.md) | 8 | 0 | 1 | 0 | 9 |
+| **計** | **593** | **0** | **23** | **94** | **710** |
 
 **Lean 検証済み** は記載の仮定のもとで Lean が形式証明を検査した項目です。III.1.37 は数学的内容を対象にしています。**仮定付き** は主要な結論に[外部定理](docs/ASSUMPTIONS.ja.md)の入力が必要な項目、**部分形式化** は原文の一部を扱う項目です。より強い形には追加の仮定が必要なことがあります。
 
@@ -97,11 +99,11 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 
 第III章 §3 は30項目中29項目を収録しています。[番号別索引](docs/THEOREM_INDEX.md)から原典も参照できます。
 
-Lean の検索対象は ANNS の708項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計732件です。講義ノートのみの169件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
+Lean の検索対象は ANNS の710項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計734件です。講義ノートのみの167件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
 
 ## 検索
 
-[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.86.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
+[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.87.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
 
 [第I章](docs/CHAPTER_I_LOOKUP.md) · [第II章](docs/CHAPTER_II_LOOKUP.md) · [第III章](docs/CHAPTER_III_LOOKUP.md)
 
@@ -113,15 +115,17 @@ Lean の検索対象は ANNS の708項目、[Riemann 面に関する補足](docs
 
 特異点解消は `III.2.72`、複素空間が形式複素空間になる例は `IV.2.9`、正則関数の芽と形式級数の比較は `IV.2.20`、有限ジェット層の逆極限は `IV.2.21`、上田の可逆層は `IV.6.5`、直線束の形式原理は `IV.6.15` で探せます。懸垂の構成は `式 (309)`、有限型の存在・定数性定理は `V.4.6` です。
 
+固定した共役ジェットを次の次数へ延長できるかを判定するには `IV.8.11`、正則アフィン直線束に関する小池・上田の定理には `V.4.10` を使います。
+
 ## ビルドと利用
 
-以下の用例は [v0.86.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.86.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
+以下の用例は [v0.87.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.87.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.86.0"
+rev = "v0.87.0"
 ```
 
 更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[ホモロジーの例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、例のコードを新しい Lean ファイルに貼り付けてください。
@@ -224,6 +228,10 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 
 無限型の場合は、法束が所定の条件を満たせば [IV.8.13](Examples/UedaLinearization.lean) で線形化できます。正の有限型 $m$ では [V.4.6](Examples/UedaFiniteType.lean) が、各 $a>m$ に対して増大度 $r^{-a}$ の強多重劣調和関数の存在と、ある $0<b<m$ で増大度が $o(r^{-b})$ となる多重劣調和関数の定数性を与えます。[楕円曲線の懸垂](docs/SUSPENSION.ja.md)では帰還写像から型を調べられます。
 
+[IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) では Schröder 方程式で固定した共役ジェットの延長障害を計算します。全次数で非共鳴なら形式共役が得られます。収束には別の議論が必要です。
+
+[小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) は、コンパクト連結 Kähler 多様体上の正則アフィン直線束で、線形部の第一 Chern 類が捩れで正則切断がない場合を扱います。底が曲線なら全空間は滑らかな強多重劣調和な尽きる関数をもち、Stein です。底の複素次元が 2 以上なら全空間上の強多重劣調和関数は存在しません。
+
 上田理論には `lake build ANNS.Ueda` を使います。[別パッケージの追加は不要です](docs/UEDA_SOURCES.md)。
 
 ```lean
@@ -244,6 +252,10 @@ import ANNS.Ueda
 #check ANNS.ChapterV.theorem_4_6
 #check ANNS.ChapterV.theorem_4_6_normalized
 #check ANNS.ChapterV.theorem_4_6_little_o
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
+#check ANNS.ChapterV.Affine.theorem_4_10
+#check ANNS.ChapterV.Affine.theorem_4_10_divisor
 ```
 
 </details>
@@ -286,7 +298,7 @@ python3 scripts/verify.py
 
 ## 旧版からの移行
 
-公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.86.0 を指定し、利用する宣言と仮定を確認してください。
+公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.87.0 を指定し、利用する宣言と仮定を確認してください。
 
 **[III.2.72 の旧入力をお使いの方へ](docs/RESOLUTION.ja.md#以前の利用箇所の移行)**　すべての被約複素空間で自然数順の塔が一つ取れると仮定した旧入力 `DesingularizationInput` には反例があります。原文442頁の局所有限性に対応する `theorem_2_72_ordered` に移行してください。
 
@@ -294,6 +306,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, 0.86.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, 0.87.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。
