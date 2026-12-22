@@ -5,10 +5,10 @@
 Select a number for the scope and a declaration for its source. Pages refer to the printed notes.
 The headings summarize each topic. The Appendix column points to solutions.
 
-232 entries have Lean-checked proofs, 0 require additional inputs, 4 entries cover part of the statement and 46 record definitions or notation.
+235 entries have Lean-checked proofs, 0 require additional inputs, 2 entries cover part of the statement and 46 record definitions or notation.
 Check the match with the original statement separately.
 
-This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–23, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
+This index lists III.1.1–45, III.2.1–209 (except the two Questions), III.3.1–24, III.3.26, III.3.28–30 and Exercises III.1–3. Check the status of each entry for partial results and additional hypotheses. See also the [formulas and text passages](CHAPTER_III_SUPPLEMENT.md). For III.1.37 only the mathematical content is included.
 III.2.55 includes the construction of a compatible real analytic triangulation. III.2.72 gives one global resolution with a finite factorization on each relatively compact open subset. The ordered centers restrict to each open set. A [counterexample](RESOLUTION.md) refutes the old global sequence requirement. III.2.71 proves principalization in any dimension near a compact set. Reduced curves and reduced spaces with normal crossing hypersurface models at their singular points admit resolutions directly. For restriction in III.2.100, local integrability with respect to the induced volume on the regular locus suffices. In the supplement, (202) and (203) now use integral fundamental cycles. The [assumption registry](ASSUMPTIONS.md) lists these hypotheses.
 See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Oka.
 
@@ -296,12 +296,13 @@ See the [guide to Chapter III](CHAPTER_III.md) for the assumptions and use of Ok
 | [III.3.15](THEOREM_INDEX.md#iii-3-15) | Angles satisfying the strong Cremer condition form a dense Gδ set of Haar measure zero | 569 | — | [`ANNS.ChapterIII.Dynamics.CremerMeasure.proposition_3_15_measure`](../ANNSUedaBridge/CremerMeasure.lean#L22) |
 | [III.3.16](THEOREM_INDEX.md#iii-3-16) | A linearizable Möbius involution with multiplier −1 | 570 | — | [`ANNS.ChapterIII.Dynamics.example_3_16`](../ANNS/ChapterIII/MobiusInvolution.lean#L89) |
 | [III.3.17](THEOREM_INDEX.md#iii-3-17) | Definition · Admissible domains, filling and Siegel compacta | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.SiegelCompactum`](../ANNS/ChapterIII/PerezCompactum.lean#L49) |
-| [III.3.18](THEOREM_INDEX.md#iii-3-18) | Partially formalized · Pérez-Marco’s existence theorem for Siegel compacta | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic`](../ANNS/ChapterIII/PerezApproximation.lean#L75) |
+| [III.3.18](THEOREM_INDEX.md#iii-3-18) | Pérez-Marco’s existence theorem for invariant Siegel compacta | 571 | — | [`ANNS.ChapterIII.Dynamics.Perez.theorem_3_18`](../ANNSUedaBridge/PerezInvariantCompactum.lean#L27) |
 | [III.3.19](THEOREM_INDEX.md#iii-3-19) | Hausdorff limits and invariant fillings | 572 | — | [`ANNS.ChapterIII.Dynamics.Perez.limit_contact`](../ANNS/ChapterIII/PerezHausdorff.lean#L22) |
 | [III.3.20](THEOREM_INDEX.md#iii-3-20) | Analytic continuation of the external circle map | 573 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_20`](../ANNS/ChapterIII/PerezRotationDynamics.lean#L51) |
 | [III.3.21](THEOREM_INDEX.md#iii-3-21) | Three uniform estimates in an exterior collar | 574 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_21`](../ANNS/ChapterIII/PerezExteriorEstimates.lean#L37) |
 | [III.3.22](THEOREM_INDEX.md#iii-3-22) | The area theorem and Laurent coefficient estimates for the exterior map | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_22`](../ANNS/ChapterIII/PerezAreaTheorem.lean#L84) |
-| [III.3.23](THEOREM_INDEX.md#iii-3-23) | Partially formalized · Convergence of normalized exterior maps and their inverses, and a common outer annulus | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
+| [III.3.23](THEOREM_INDEX.md#iii-3-23) | Convergence of exterior maps, analytic continuation across the circle and continuity of rotation numbers | 577 | — | [`ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean#L23) |
+| [III.3.24](THEOREM_INDEX.md#iii-3-24) | Boundary contact of Siegel disks for real quadratic irrational rotation numbers | 579 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_24`](../ANNSUedaBridge/PerezBoundaryContact.lean#L23) |
 | [III.3.26](THEOREM_INDEX.md#iii-3-26) | Linearization and the interior of a Siegel compactum | 581 | — | [`ANNS.ChapterIII.Dynamics.Perez.proposition_3_26`](../ANNS/ChapterIII/PerezLinearization.lean#L56) |
 | [III.3.28](THEOREM_INDEX.md#iii-3-28) | Almost everywhere angular limits of the exterior map | 583 | — | [`ANNS.ChapterIII.Dynamics.Perez.lemma_3_28_angles`](../ANNS/ChapterIII/PerezAngleLimits.lean#L18) |
 | [III.3.29](THEOREM_INDEX.md#iii-3-29) | Definition · Exterior harmonic measure and its support | 584 | — | [`ANNS.ChapterIII.Dynamics.Perez.harmonic_measure_full`](../ANNS/ChapterIII/PerezRotationLimits.lean#L25) |

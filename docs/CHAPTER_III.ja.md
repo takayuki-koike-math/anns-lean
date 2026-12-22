@@ -2,7 +2,7 @@
 
 [English](CHAPTER_III.md) · [番号別早見表](CHAPTER_III_LOOKUP.md) · [全体の使い方](../README.ja.md)
 
-[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の27項目](#local-dynamics)、章末演習 III.1–3 の計282項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
+[番号別早見表](CHAPTER_III_LOOKUP.md)から、§1 の45項目、§2 の207項目、[§3 の28項目](#local-dynamics)、章末演習 III.1–3 の計283項目の Lean 宣言を探せます。式番号は[補足表](CHAPTER_III_SUPPLEMENT.md)で区別しています。
 
 ## 宣言と用例の探し方
 
@@ -225,7 +225,7 @@ open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
 
 ## §3 の抜粋　正則写像の局所力学系
 
-30項目のうち、Lean 検証済み20件、定義3件、部分形式化4件です。III.3.24、25、27 は原典参照のみです。
+30項目のうち、Lean 検証済み23件、定義3件、部分形式化2件です。III.3.25 と III.3.27 は原典参照のみです。
 
 | 番号 | 形式化の範囲 |
 |---|---|
@@ -242,13 +242,38 @@ open ANNS.ChapterIII.ComplexGeometry.CurveMetricDual
 | [III.3.14](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) | 原点を固定する次数 $d\ge2$ のモニック多項式で、乗数が無理回転であり、ある $A>1$ で (256) を満たすとします。最小周期が無限大に発散し、軌道全体が原点に近づく周期軌道列が存在し、芽は正則に線形化できません。[正規化した形式的線形化](#cremer-series)の収束半径は零です。 |
 | [III.3.15](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) | 上記の $d,A$ を固定すると、(256) を満たす無理回転角は非可算な稠密 $G_\delta$ 集合をなし、[測度は零](#cremer-series)です。 |
 | [III.3.16](../ANNS/ChapterIII/MobiusInvolution.lean)–[17](../ANNS/ChapterIII/PerezCompactum.lean) | 位数2の Möbius 変換の線形化、許容領域と Siegel コンパクト集合の定義です。 |
-| [III.3.18](../ANNS/ChapterIII/PerezApproximation.lean)（部分） | 存在を、実二次無理数の回転角に対する III.3.24 の境界接触に帰着します。この境界接触を仮定します。 |
+| [III.3.18](#siegel-compacta) | Pérez-Marco の定理により、任意の回転角と許容領域に対し、その境界に接する不変な Siegel コンパクト集合を得ます。 |
 | [III.3.19](../ANNS/ChapterIII/PerezHausdorff.lean)–[21](../ANNS/ChapterIII/PerezExteriorEstimates.lean) | Hausdorff 極限と穴を埋める操作での不変性を扱います。外部一様化を与えると、[外部円周写像](../ANNS/ChapterIII/PerezRotationDynamics.lean)は円周を越えて正則に延長でき、外側の円環で三つの評価が得られます。 |
 | [III.3.22](../ANNS/ChapterIII/PerezAreaTheorem.lean) | (263) の外部写像について (264) の評価をすべて得ます。Grönwall の面積定理の証明と[奇単葉関数の構成](../ANNS/ChapterIII/PerezOddBounds.lean)を含みます。[外部写像の上界](../ANNS/ChapterIII/PerezLaurentUpper.lean)と[正規化した円板上の単射正則写像](../ANNS/ChapterIII/PerezOmitted.lean)も参照できます。 |
-| [III.3.23](#exterior-convergence)（部分） | (i) で正規化した外部写像の全列の収束と、無限遠を含む逆写像の収束を示します。(ii) は単位円の外側の共通円環までです。 |
+| [III.3.23](#exterior-convergence) | 正規化した外部写像と逆写像の局所一様収束を無限遠まで示します。外部座標に移した写像は単位円をまたいで正則に延長でき、そこでの局所一様収束と回転数の収束が得られます。 |
+| [III.3.24](#siegel-compacta) | 回転数が実二次無理数のとき、許容領域内の Siegel 円板で、その閉包が領域の境界に接するものを構成します。 |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | 無理回転の芽と Siegel コンパクト集合を与えると、線形化可能性と原点がその内点であることが同値です。 |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | ほとんどすべての角度で角極限が存在します。境界値で定めた外部調和測度の台が境界全体に一致します。 |
-| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean)（部分） | Siegel コンパクト集合、外部写像と回転数の比較式 (266) を与えると、両側軌道が稠密な点は稠密 Gδ 集合をなし、その補集合の調和測度は零です。一般の場合の近似列の構成と収束証明が残ります。 |
+| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean)（部分） | 無理回転角に対し、Siegel コンパクト集合、外部写像とその動径境界値、回転数の比較式 (266) を与えると、両側軌道が稠密な点は境界で稠密な Gδ 集合をなし、その補集合の調和測度は零です。任意に与えたコンパクト集合での比較は未収録です。 |
+
+<a id="siegel-compacta"></a>
+
+### III.3.18 と III.3.24　不変な Siegel コンパクト集合
+
+$f$ は原点を固定し、$f'(0)=e^{2\pi i\theta}$ とします。[許容領域](../ANNS/ChapterIII/PerezCompactum.lean) $U$ は原点を含む有界 Jordan 領域で、その閉包の近傍で $f$ と指定した逆写像の枝がともに正則なものです。[III.3.18](../ANNSUedaBridge/PerezInvariantCompactum.lean) により、補集合が連結な連結コンパクト集合 $K$ で、次を満たすものが存在します。
+
+$$
+0\in K\subseteq\overline U,\qquad K\cap\partial U\ne\varnothing,\qquad f(K)=K=f^{-1}(K).
+$$
+
+ここで $f^{-1}$ は指定した逆写像の枝です。$\theta$ は有理数でもかまいません。[Lean の用例](../Examples/PerezContact.lean)では、境界接触の定理を利用者が別途与えずに適用できます。
+
+$\theta$ が実二次無理数のとき、[III.3.24](../ANNSUedaBridge/PerezBoundaryContact.lean) は $U$ 内の Siegel 円板で、その閉包が $\partial U$ に接するものを与えます。この閉包の有界な穴を埋めると Siegel コンパクト集合が得られます。式 (265) で外部回転数を $\theta$ と比較するには、線形化座標で半径の小さい閉円板を取り、[III.3.23(ii)](#exterior-convergence) で極限に移ります。
+
+III.3.18 は[実二次無理数による近似](../ANNS/ChapterIII/PerezApproximation.lean)で任意の角度について一つのコンパクト集合を構成します。III.3.30 では対象のコンパクト集合があらかじめ指定されるので、この存在定理だけではその集合についての比較式 (266) は得られません。
+
+```lean
+import ANNSUedaBridge.PerezInvariantCompactum
+import ANNSUedaBridge.PerezBoundaryContact
+
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+```
 
 **外部写像にどの評価を使えるか**　(263) の外部写像 $h$ について $0\in K\subseteq\overline{B}(0,M)$ とします。首項の係数を $a$、その絶対値を $c=|a|$、[$z^{-m}$ の係数](../ANNS/ChapterIII/PerezOddLaurent.lean)を $b_m$ と書くと、`lemma_3_22` により次の級数の収束と各評価が得られます。
 
@@ -329,15 +354,18 @@ import ANNSUedaBridge.NewtonSiegel
 
 [`lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean) は $\lvert z\rvert>1$ での全列の局所一様収束を示します。逆写像も、$L$ の穴を埋めた集合の補集合で局所一様収束します。無限遠では[逆数座標](../Examples/PerezNormalizedExterior.lean)で半径 $1/(M+1)$ の円板を共通に取れ、中心を含めて収束します。正規化を仮定しないときは、[`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) と [`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) を使って部分列を選び、その極限の像と有限点での逆写像の収束を確認できます。
 
-**(ii)（部分）**　外部写像 $h_n$ とその逆写像の収束に加え、力学系 $f_n$ が各 $K_n$ を保ち、指定した近傍で局所一様収束し、極限写像が穴を埋めた極限集合を保つとします。[正則性と定義域の仮定](../ANNS/ChapterIII/PerezCommonComposition.lean)のもとで、十分大きな $n$ に共通の円環 $1<\lvert z\rvert<r$ 上で合成写像 $h_n^{-1}\circ f_n\circ h_n$ の正則性と局所一様収束が得られます。単位円をまたぐ正則延長と収束、回転数の連続性は未収録です。
+**(ii)**　(i) の仮定のもと、穴を埋めた極限集合の共通の開近傍で、正則写像 $f_n$ が $f$ に局所一様収束するとします。$f$ は穴を埋めた極限集合をそれ自身の上に写し、十分大きい $n$ については $K_n$ がその近傍に含まれ、$f_n(K_n)=K_n$ とします。このとき、ある $r>1$ が取れ、十分大きい $n$ について外部座標での共役写像 $h_n^{-1}\circ f_n\circ h_n$ は単位円をまたぐ共通円環 $r^{-1}<\lvert z\rvert<r$ に正則に延長でき、その上で局所一様収束します。円周写像は一様収束し、回転数は $\mathbb R/\mathbb Z$ で収束します。
+
+円周写像も併せて得るには [`common_annulus_exists`](../ANNSUedaBridge/PerezCommonContinuity.lean) を使います。円周上の力学系を表す写像をすでに与えている場合は、その写像に `lemma_3_23_ii` を適用できます。
 
 ```lean
-import ANNS.ChapterIII.PerezCommonComposition
+import ANNSUedaBridge.PerezCommonContinuity
 
 open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
 #check lemma_3_23_i
-#check common_outer_composition
+#check lemma_3_23_ii
+#check common_annulus_exists
 ```
 
 <a id="brjuno-yoccoz"></a>

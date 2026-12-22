@@ -37,6 +37,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | Find the sum of the indices of the real vector field associated to a nonzero holomorphic one-form on a compact connected Riemann surface of genus $g$. The sum is $2-2g$. | [Index formula, III.2.178](docs/CHAPTER_III.md#curve-index) |
 | Conjugate an orientation-preserving real analytic circle diffeomorphism to a rotation. | [Quadratic irrational or Diophantine rotation number, III.3.5–6](docs/CHAPTER_III.md#circle-conjugacy) |
 | Find the rotation numbers that guarantee analytic conjugacy for all maps close to the rotation or for all real analytic circle diffeomorphisms preserving orientation. | [Brjuno and Herman criteria, III.3.11](docs/CHAPTER_III.md#herman-global) · [Lean examples](Examples/HermanCriteria.lean) |
+| For a germ fixing zero with multiplier of modulus one, find an invariant compact connected set that contains zero and meets the boundary of a prescribed admissible domain. | [Pérez-Marco’s theorem, III.3.18](docs/CHAPTER_III.md#siegel-compacta) · [Lean examples](Examples/PerezContact.lean) |
 | Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
 | Bound the Laurent coefficients of a univalent exterior map and the diameter of the compact set it omits. | [Area theorem and III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
 | Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
@@ -52,7 +53,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | Sheaf cohomology | [Resolutions with flat coefficients](Examples/FlatSheafResolutions.lean) · [Compact supports](Examples/CompactIntegrationFormula.lean) |
 | Several complex variables | [Hartogs’ theorem](Examples/SeparateAnalyticity.lean) · [Oka’s first coherence theorem](Examples/FirstCoherence.lean) |
 | Riemann surfaces | [Uniformization and universal covers](Examples/Uniformization.lean) · [Riemann mapping theorem](Examples/RiemannMapping.lean) |
-| Exterior conformal maps | [Convergence of normalized maps and their inverses, including at infinity](Examples/PerezNormalizedExterior.lean) · [Scope of III.3.23(ii)](docs/CHAPTER_III.md#exterior-convergence) |
+| Exterior conformal maps | [Convergence of normalized maps and their inverses, including at infinity](Examples/PerezNormalizedExterior.lean) · [Convergence across the circle and continuity of the rotation number, III.3.23(ii)](docs/CHAPTER_III.md#exterior-convergence) |
 | Integration currents | [Closedness and uniqueness](Examples/RegularStokesTheorem.lean) · [Weil divisors](Examples/RegularWeilCurrent.lean) · [Restriction](Examples/InducedRestriction.lean) · [Applications without resolution](docs/CHAPTER_III.md#integration-current) |
 | Complex geometry | [Line bundles on the projective line](Examples/ProjectiveDegrees.lean) · [Smooth plane curves](Examples/SmoothPlaneCurves.lean) · [Serre duality](Examples/SerreDualityNoncompact.lean) |
 | Triangulations and homology | [Curves](Examples/CurveTriangulations.lean) · [Products and diagonals](Examples/CurveProducts.lean) · [Smooth pairs](Examples/SmoothNeighborhoods.lean) · [Local contractibility and finite generation](Examples/ExampleCompactHomology.lean) |
@@ -79,11 +80,11 @@ Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Ch
 | [Chapter II and exercises](docs/CHAPTER_II_LOOKUP.en.md) | 107 | 0 | 0 | 27 | 134 |
 | [Chapter III, §1](docs/CHAPTER_III.md) | 41 | 0 | 0 | 4 | 45 |
 | [Chapter III, §2](docs/CHAPTER_III.md) | 168 | 0 | 0 | 39 | 207 |
-| [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 20 | 0 | 4 | 3 | 27 |
+| [Selected results in III §3](docs/CHAPTER_III.md#local-dynamics) | 23 | 0 | 2 | 3 | 28 |
 | [Exercises III.1–3](docs/CHAPTER_III.md) | 3 | 0 | 0 | 0 | 3 |
 | [Selected results in Chapter IV](docs/UEDA.md) | 9 | 0 | 20 | 5 | 34 |
 | [Selected results in Chapter V](docs/UEDA.md) | 5 | 0 | 1 | 0 | 6 |
-| **Total** | **583** | **0** | **25** | **91** | **699** |
+| **Total** | **586** | **0** | **23** | **91** | **700** |
 
 **Lean-checked** means Lean verified the proof under the stated hypotheses. For III.1.37 this covers the mathematical content. **Conditional** counts main statements that take an [external theorem](docs/ASSUMPTIONS.md) as a hypothesis. **Partial** means only part of the original item has been formalized. Stronger variants may still need extra inputs.
 
@@ -91,19 +92,19 @@ Of the 209 numbered items in Chapter III §2, 168 have Lean-checked proofs and 3
 
 All 12 indexed items labelled *Question*, *Problem* or *Conjecture* remain references to the original text only. We claim no research priority on these questions and intend no restriction on independent research or publication by others.
 
-The table covers 27 of the 30 items in III §3. The [numbered index](docs/THEOREM_INDEX.md) lists III.3.24, 25 and 27 as lecture references. The [chapter guide](docs/CHAPTER_III.md#local-dynamics) explains which parts of III.3.6, 18, 23 and 30 are available.
+The table covers 28 of the 30 items in III §3. The [chapter guide](docs/CHAPTER_III.md#local-dynamics) explains which parts of III.3.6 and III.3.30 are available. The [numbered index](docs/THEOREM_INDEX.md) lists III.3.25 and III.3.27 as references to the notes.
 
-The finder has 723 Lean entries, including these 699 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 178 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
+The finder has 724 Lean entries, including these 700 ANNS items, one [Riemann surface supplement](docs/RIEMANN.md) and [23 Oka results](docs/OKA_INDEX.md). The 177 lecture-only references and the [formula index](docs/CHAPTER_III_SUPPLEMENT.md) are counted separately. For instance, `III.2.202` concerns toroidal groups and `III.2.(202)` concerns intersection numbers.
 
 ## Search
 
-[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.83.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
+[Search online](https://tkoike.com/lecture/komaba2026/?lang=en#lean) · [Download the offline finder](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.84.0/docs/search.html) · [Browse the numbered index](docs/THEOREM_INDEX.md)
 
 [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
 
 Search by number (`III.2.55`), topic (`compatible triangulation`) or Lean name (`analytic_pair_global`). Choose a declaration to see its source, import and `#check` command. You can search the downloaded HTML offline.
 
-Try `III.3.11` for the local and global criteria for analytic circle conjugacy, `lemma_3_23_i` for exterior maps or `canonical_index_formula` for the index sum on a curve.
+Try `III.3.11` for the local and global criteria for analytic circle conjugacy, `Pérez-Marco` for invariant compacta, `common annulus` for convergence across the unit circle or `canonical_index_formula` for the index sum on a curve.
 
 Try `Siegel` or `優収束` to find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207. Entries available only in the lecture notes link to the PDF. The lecture page may run an earlier version.
 
@@ -111,13 +112,13 @@ Search for `III.2.72` for resolution, `IV.2.20` for germs and formal series, `IV
 
 ## Build and reuse
 
-Use the [v0.83.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.83.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
+Use the [v0.84.0 release](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.84.0) to reproduce these examples. Match the [Lean toolchain](lean-toolchain) in your Lake project and add this dependency to `lakefile.toml`.
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.83.0"
+rev = "v0.84.0"
 ```
 
 Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
@@ -280,7 +281,7 @@ The [roadmap](docs/ROADMAP.md) lists remaining work. Please report discrepancies
 
 ## Migration notes
 
-The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.83.0 and check the declarations and hypotheses used in your project.
+The history was revised and the tags and releases from v0.61.0 through v0.80.0 have been withdrawn. If you used one of those versions, start from a fresh checkout of v0.84.0 and check the declarations and hypotheses used in your project.
 
 **[Migrating applications of III.2.72](docs/RESOLUTION.md#migrating-earlier-applications).** Replace uses of `DesingularizationInput` with `theorem_2_72_ordered`. The old premise required a single tower indexed by the natural numbers for every space. It has a counterexample. The new theorem uses the local finiteness condition on p. 442 of the notes.
 
@@ -288,6 +289,6 @@ The history was revised and the tags and releases from v0.61.0 through v0.80.0 h
 
 ## Citation and license
 
-Takayuki Koike, *ANNS Lean*, 0.83.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
+Takayuki Koike, *ANNS Lean*, 0.84.0 (2026). Please include the commit ID, full Lean declaration name and ANNS v1.2 item number where applicable. See [citation metadata](CITATION.cff) and [contributing](CONTRIBUTING.md).
 
 Copyright © 2026 Takayuki Koike. The software is licensed under the [Apache License 2.0](LICENSE). See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for adapted code. The license does not cover the lecture notes or reference PDFs.

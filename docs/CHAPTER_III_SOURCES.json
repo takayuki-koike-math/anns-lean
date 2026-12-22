@@ -1,5 +1,5 @@
 {
-  "version": "0.83.0",
+  "version": "0.84.0",
   "entries": {
     "III.1.1": {
       "source": "III.1 pp.332–334、mathlib ContinuousLinearEquiv"
@@ -837,8 +837,8 @@
       "entrypoint": "ANNS.ChapterIII.Dynamics.remark_3_6_analytic"
     },
     "III.3.18": {
-      "source": "ANNS v1.2, p. 571.",
-      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic"
+      "source": "ANNS v1.2, pp. 571, 580–581. Approximation by real quadratic irrationals and filling a Hausdorff limit.",
+      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18"
     },
     "III.3.20": {
       "source": "ANNS v1.2, p. 573.",
@@ -877,8 +877,12 @@
       "entrypoint": "ANNS.ChapterIII.Dynamics.remark_3_12_unconditional"
     },
     "III.3.23": {
-      "source": "ANNS v1.2, pp. 577–579, Lemma III.3.23(i) including the inverse chart at infinity, and the exterior annulus in (ii).",
+      "source": "ANNS v1.2, pp. 577–579. Convergence of the normalized exterior maps and inverses, extension to a common annulus and continuity of the rotation number.",
       "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i"
+    },
+    "III.3.24": {
+      "entrypoint": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_24",
+      "source": "ANNS v1.2, pp. 579–580. External rotation comparison (265), boundary contact and the filled closure of a Siegel disc."
     }
   },
   "supplemental_ids": [
@@ -4413,6 +4417,23 @@
     "ANNS/ChapterIII/PerezCommonComposition.lean",
     "ANNS/ChapterIII/PerezCommonOuter.lean",
     "ANNS/ChapterIII/PerezCompactum.lean",
+    "ANNS/ChapterIII/PerezContactAlgebra.lean",
+    "ANNS/ChapterIII/PerezContactCap.lean",
+    "ANNS/ChapterIII/PerezContactClosure.lean",
+    "ANNS/ChapterIII/PerezContactCollar.lean",
+    "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "ANNS/ChapterIII/PerezContactContraction.lean",
+    "ANNS/ChapterIII/PerezContactData.lean",
+    "ANNS/ChapterIII/PerezContactDomain.lean",
+    "ANNS/ChapterIII/PerezContactInterior.lean",
+    "ANNS/ChapterIII/PerezContactInverse.lean",
+    "ANNS/ChapterIII/PerezContactLimit.lean",
+    "ANNS/ChapterIII/PerezContactMaximality.lean",
+    "ANNS/ChapterIII/PerezContactNest.lean",
+    "ANNS/ChapterIII/PerezContactRadius.lean",
+    "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
+    "ANNS/ChapterIII/PerezContactTransport.lean",
+    "ANNS/ChapterIII/PerezContactUniform.lean",
     "ANNS/ChapterIII/PerezCoordinateDisc.lean",
     "ANNS/ChapterIII/PerezDenseOrbits.lean",
     "ANNS/ChapterIII/PerezDiskUniqueness.lean",
@@ -4458,6 +4479,7 @@
     "ANNS/ChapterIII/PerezPolarBase.lean",
     "ANNS/ChapterIII/PerezPolarIntegral.lean",
     "ANNS/ChapterIII/PerezQuadratic.lean",
+    "ANNS/ChapterIII/PerezQuadraticDisc.lean",
     "ANNS/ChapterIII/PerezRadialLimits.lean",
     "ANNS/ChapterIII/PerezRadialMeasure.lean",
     "ANNS/ChapterIII/PerezRadialPath.lean",

@@ -2,7 +2,7 @@
 
 [日本語](CHAPTER_III.ja.md) · [Numbered lookup](CHAPTER_III_LOOKUP.en.md) · [All chapters](../README.md)
 
-The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **282 entries**. These cover the 45 items of §1, 207 items of §2, [27 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
+The [numbered index](CHAPTER_III_LOOKUP.en.md) links to Lean declarations for **283 entries**. These cover the 45 items of §1, 207 items of §2, [28 of the 30 items of §3](#local-dynamics) and Exercises III.1–3. The [formula index](CHAPTER_III_SUPPLEMENT.md) distinguishes printed equations from numbered results.
 
 ## Inspect the hypotheses
 
@@ -225,7 +225,7 @@ For explicit models, see [the descent of $dz$ on a complex torus](../Examples/El
 
 ## Selected results in §3 · Local dynamics
 
-Of 30 entries, 20 have Lean-checked proofs, three record definitions and four cover part of the statement. III.3.24, 25 and 27 link only to the notes.
+Of 30 entries, 23 have Lean-checked proofs, three record definitions and two cover part of the statement. III.3.25 and III.3.27 link only to the notes.
 
 | ANNS | Scope |
 |---|---|
@@ -242,13 +242,38 @@ Of 30 entries, 20 have Lean-checked proofs, three record definitions and four co
 | [III.3.14](../ANNSUedaBridge/SmallCyclesCremer.lean#L59) | A monic polynomial of degree $d\ge2$ fixing zero with irrational unit multiplier satisfying (256) for some $A>1$ has periodic orbits shrinking to zero with least periods tending to infinity. Its germ is not analytically linearizable. Its [normalized formal linearization](#cremer-series) has radius zero. |
 | [III.3.15](../ANNSUedaBridge/SmallCyclesBaire.lean#L63) | For fixed $d,A$ as above, the irrational angles satisfying (256) form an uncountable dense $G_\delta$ set of [measure zero](#cremer-series). |
 | [III.3.16](../ANNS/ChapterIII/MobiusInvolution.lean)–[17](../ANNS/ChapterIII/PerezCompactum.lean) | Linearization of a Möbius involution and definitions of admissible domains and Siegel compacta. |
-| [III.3.18](../ANNS/ChapterIII/PerezApproximation.lean) · Partial | Existence reduces to boundary contact for real quadratic irrational angles in III.3.24. That step is an input. |
+| [III.3.18](#siegel-compacta) | Pérez-Marco’s theorem gives an invariant Siegel compactum meeting the boundary of any admissible domain, for every rotation angle. |
 | [III.3.19](../ANNS/ChapterIII/PerezHausdorff.lean)–[21](../ANNS/ChapterIII/PerezExteriorEstimates.lean) | Hausdorff limits and invariant fillings. Given the exterior uniformization, the [external circle map](../ANNS/ChapterIII/PerezRotationDynamics.lean) extends holomorphically across the circle. Three estimates hold in the exterior annulus. |
 | [III.3.22](../ANNS/ChapterIII/PerezAreaTheorem.lean) | All estimates in (264) for the exterior map in (263). The proof includes Grönwall’s area theorem and the [odd univalent map construction](../ANNS/ChapterIII/PerezOddBounds.lean). See also the [upper bound on the exterior map](../ANNS/ChapterIII/PerezLaurentUpper.lean) and the [normalized disk maps](../ANNS/ChapterIII/PerezOmitted.lean). |
-| [III.3.23](#exterior-convergence) · Partial | Part (i) gives convergence for the entire normalized sequence and for the inverses, including at infinity. Part (ii) covers a common annulus outside the unit circle. |
+| [III.3.23](#exterior-convergence) | The normalized exterior maps and their inverses converge locally uniformly, including at infinity in reciprocal coordinates. The conjugated maps extend and converge across the unit circle, and their rotation numbers converge modulo one. |
+| [III.3.24](#siegel-compacta) | For a real quadratic irrational rotation number, the closure of a Siegel disk in the domain meets its boundary. |
 | [III.3.26](../ANNS/ChapterIII/PerezLinearization.lean) | Given a Siegel compactum and an irrational rotation angle, linearizability is equivalent to the origin being in its interior. |
 | [III.3.28](../ANNS/ChapterIII/PerezAngleLimits.lean)–[29](../ANNS/ChapterIII/PerezRotationLimits.lean) | Angular limits almost everywhere. The exterior harmonic measure defined by these boundary values has full support. |
-| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean) · Partial | Given the compactum, exterior map and rotation comparison (266), points with dense two-sided orbit form a dense Gδ of full harmonic measure. Constructing the approximations and proving convergence in general remain open here. |
+| [III.3.30](../ANNS/ChapterIII/PerezRotationLimits.lean) · Partial | For an irrational angle, given a Siegel compactum, an exterior map with radial boundary values and the rotation comparison (266), the points with dense two-sided orbit form a dense Gδ of full harmonic measure in the boundary. The comparison for an arbitrary given compactum is still needed. |
+
+<a id="siegel-compacta"></a>
+
+### III.3.18 and III.3.24 · Invariant Siegel compacta
+
+Let $f$ fix zero with $f'(0)=e^{2\pi i\theta}$. An [admissible domain](../ANNS/ChapterIII/PerezCompactum.lean) $U$ is a bounded Jordan domain containing zero on whose closure both $f$ and its inverse branch are holomorphic. The [theorem in III.3.18](../ANNSUedaBridge/PerezInvariantCompactum.lean) produces a compact connected set $K$ with connected complement such that
+
+$$
+0\in K\subseteq\overline U,\qquad K\cap\partial U\ne\varnothing,\qquad f(K)=K=f^{-1}(K).
+$$
+
+Here $f^{-1}$ denotes the specified inverse branch. The angle $\theta$ may be rational. The [Lean examples](../Examples/PerezContact.lean) show how to use the theorem without supplying a boundary contact result.
+
+For a real quadratic irrational $\theta$, [III.3.24](../ANNSUedaBridge/PerezBoundaryContact.lean) gives a Siegel disk inside $U$ whose closure meets $\partial U$. Filling the bounded holes of the closure gives a Siegel compactum. To compare its external rotation number with $\theta$ in (265), one first works on smaller closed disks in the linearizing coordinate and then passes to the limit by [III.3.23(ii)](#exterior-convergence).
+
+The [approximation argument](../ANNS/ChapterIII/PerezApproximation.lean) for III.3.18 passes from quadratic irrational angles to any angle. It constructs a compactum. In III.3.30 the compactum is specified in advance, so the existence theorem alone does not give (266) for that set.
+
+```lean
+import ANNSUedaBridge.PerezInvariantCompactum
+import ANNSUedaBridge.PerezBoundaryContact
+
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+```
 
 **Which bounds can I use for an exterior map?** Let $h$ be as in (263), with $0\in K\subseteq\overline{B}(0,M)$. Write $a$ for the leading coefficient, $c=|a|$ and $b_m$ for the [coefficient of $z^{-m}$](../ANNS/ChapterIII/PerezOddLaurent.lean). The theorem `lemma_3_22` proves convergence of the series below and gives
 
@@ -329,15 +354,18 @@ import ANNSUedaBridge.NewtonSiegel
 
 [`lemma_3_23_i`](../ANNS/ChapterIII/PerezNormalizedExterior.lean) gives locally uniform convergence of the entire sequence on $\lvert z\rvert>1$. The inverses converge locally uniformly on the complement of the filled limit. At infinity the [reciprocal coordinates](../Examples/PerezNormalizedExterior.lean) give a common disk of radius $1/(M+1)$, with convergence at the center as well. Without the normalization, [`exterior_subsequence_onto`](../ANNS/ChapterIII/PerezExteriorOnto.lean) and [`exterior_inverse_locally_uniform`](../ANNS/ChapterIII/PerezInverseUniform.lean) give the corresponding subsequence results at finite points.
 
-**Part (ii) · Partial.** Given the convergence of the exterior maps $h_n$ and their inverses, suppose the dynamics $f_n$ preserve the corresponding compact sets and converge locally uniformly on the specified neighborhood, with the limit preserving the filled limit set. Under the [holomorphicity and domain hypotheses](../ANNS/ChapterIII/PerezCommonComposition.lean), the compositions $h_n^{-1}\circ f_n\circ h_n$ are holomorphic and converge locally uniformly on one annulus $1<\lvert z\rvert<r$ for all sufficiently large $n$. Extension and convergence across the unit circle and continuity of the rotation number remain to be formalized.
+**Part (ii).** Keep the hypotheses of (i). Suppose the holomorphic maps $f_n$ converge locally uniformly to $f$ on a common open neighborhood of the filled limit. Assume that $f$ maps the filled limit onto itself and that, for all sufficiently large $n$, $K_n$ lies in that neighborhood and $f_n(K_n)=K_n$. Then the conjugates $h_n^{-1}\circ f_n\circ h_n$ in the exterior coordinates extend holomorphically across the unit circle to a common annulus $r^{-1}<\lvert z\rvert<r$, for some $r>1$ and all sufficiently large $n$. They converge locally uniformly there. On the circle this gives uniform convergence of the circle maps and convergence of their rotation numbers in $\mathbb R/\mathbb Z$.
+
+Use [`common_annulus_exists`](../ANNSUedaBridge/PerezCommonContinuity.lean) to obtain the circle maps as well. If you already have representatives of the circle dynamics, use `lemma_3_23_ii` with those representatives.
 
 ```lean
-import ANNS.ChapterIII.PerezCommonComposition
+import ANNSUedaBridge.PerezCommonContinuity
 
 open ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic
 
 #check lemma_3_23_i
-#check common_outer_composition
+#check lemma_3_23_ii
+#check common_annulus_exists
 ```
 
 <a id="brjuno-yoccoz"></a>

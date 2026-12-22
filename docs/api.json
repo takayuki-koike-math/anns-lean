@@ -347109,6 +347109,503 @@
     "line": 84
   },
   {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RealQuadratic.polynomial",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactAlgebra",
+    "file": "ANNS/ChapterIII/PerezContactAlgebra.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RealQuadratic.diophantine",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactAlgebra",
+    "file": "ANNS/ChapterIII/PerezContactAlgebra.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_norm",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_ring",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_below",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_fixed",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_image",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_id",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_self",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_into",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCap",
+    "file": "ANNS/ChapterIII/PerezContactCap.lean",
+    "line": 66
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.image_zero",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.image_nontrivial",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.invariant",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.compact",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.closure_invariant",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.filled",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactClosure",
+    "file": "ANNS/ChapterIII/PerezContactClosure.lean",
+    "line": 60
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ringSet",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.domain",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.open_ring",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ring_mono",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.domain_mono",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param",
+    "kind": "structure",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.open_domain",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.outside",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.exterior_param",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.exterior_domains",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactCollar",
+    "file": "ANNS/ChapterIII/PerezContactCollar.lean",
+    "line": 75
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_cont",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContinuity",
+    "file": "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_cont",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContinuity",
+    "file": "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_mem",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContinuity",
+    "file": "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_cont",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContinuity",
+    "file": "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "line": 63
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_into",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContinuity",
+    "file": "ANNS/ChapterIII/PerezContactContinuity.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.level",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactContraction",
+    "file": "ANNS/ChapterIII/PerezContactContraction.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.level_pos",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContraction",
+    "file": "ANNS/ChapterIII/PerezContactContraction.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.motion_cont",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContraction",
+    "file": "ANNS/ChapterIII/PerezContactContraction.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.contractible_of_fixed",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactContraction",
+    "file": "ANNS/ChapterIII/PerezContactContraction.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc",
+    "kind": "structure",
+    "module": "ANNS.ChapterIII.PerezContactData",
+    "file": "ANNS/ChapterIII/PerezContactData.lean",
+    "line": 16
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactData",
+    "file": "ANNS/ChapterIII/PerezContactData.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.Comparison265",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactData",
+    "file": "ANNS/ChapterIII/PerezContactData.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.larger_domain",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactDomain",
+    "file": "ANNS/ChapterIII/PerezContactDomain.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.Admissible.fill_inside",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactInterior",
+    "file": "ANNS/ChapterIII/PerezContactInterior.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.inverse_extension",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactInverse",
+    "file": "ANNS/ChapterIII/PerezContactInverse.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.disc_sequence_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactLimit",
+    "file": "ANNS/ChapterIII/PerezContactLimit.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.disc_subsequence",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactLimit",
+    "file": "ANNS/ChapterIII/PerezContactLimit.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.disc_limit_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactLimit",
+    "file": "ANNS/ChapterIII/PerezContactLimit.lean",
+    "line": 58
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactLimit",
+    "file": "ANNS/ChapterIII/PerezContactLimit.lean",
+    "line": 71
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.larger",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactMaximality",
+    "file": "ANNS/ChapterIII/PerezContactMaximality.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.maximal_contains",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactMaximality",
+    "file": "ANNS/ChapterIII/PerezContactMaximality.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.contact",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactMaximality",
+    "file": "ANNS/ChapterIII/PerezContactMaximality.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.round_inside",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactNest",
+    "file": "ANNS/ChapterIII/PerezContactNest.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.reparam_inside",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactNest",
+    "file": "ANNS/ChapterIII/PerezContactNest.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.approaches",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactNest",
+    "file": "ANNS/ChapterIII/PerezContactNest.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.compact_inside",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactNest",
+    "file": "ANNS/ChapterIII/PerezContactNest.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.multiplier_norm",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactRadius",
+    "file": "ANNS/ChapterIII/PerezContactRadius.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.Admissible.ambient",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactRadius",
+    "file": "ANNS/ChapterIII/PerezContactRadius.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.chart_radius_le",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactRadius",
+    "file": "ANNS/ChapterIII/PerezContactRadius.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.maximal_contact_disc",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactRadius",
+    "file": "ANNS/ChapterIII/PerezContactRadius.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Approaches",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactSimplyConnected",
+    "file": "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.contractible",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactSimplyConnected",
+    "file": "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.simply_connected",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactSimplyConnected",
+    "file": "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
+    "line": 47
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.larger",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactSimplyConnected",
+    "file": "ANNS/ChapterIII/PerezContactSimplyConnected.lean",
+    "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.conjugacy",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactTransport",
+    "file": "ANNS/ChapterIII/PerezContactTransport.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.transport",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactTransport",
+    "file": "ANNS/ChapterIII/PerezContactTransport.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.outside",
+    "kind": "def",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.extract",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.radial",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.around",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ring_eventually",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.upper",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.DiscCollar.maps_ring",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezContactUniform",
+    "file": "ANNS/ChapterIII/PerezContactUniform.lean",
+    "line": 60
+  },
+  {
     "name": "ANNS.ChapterIII.Dynamics.Perez.hit_rim",
     "kind": "theorem",
     "module": "ANNS.ChapterIII.PerezCoordinateDisc",
@@ -348241,6 +348738,34 @@
     "module": "ANNS.ChapterIII.PerezQuadratic",
     "file": "ANNS/ChapterIII/PerezQuadratic.lean",
     "line": 52
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.QuadraticDisc",
+    "kind": "structure",
+    "module": "ANNS.ChapterIII.PerezQuadraticDisc",
+    "file": "ANNS/ChapterIII/PerezQuadraticDisc.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.quadratic_disc_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezQuadraticDisc",
+    "file": "ANNS/ChapterIII/PerezQuadraticDisc.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_24_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezQuadraticDisc",
+    "file": "ANNS/ChapterIII/PerezQuadraticDisc.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.quadratic_contact_of_comparison265",
+    "kind": "theorem",
+    "module": "ANNS.ChapterIII.PerezQuadraticDisc",
+    "file": "ANNS/ChapterIII/PerezQuadraticDisc.lean",
+    "line": 67
   },
   {
     "name": "ANNS.ChapterIII.Dynamics.Perez.Rays.annulus",
@@ -461888,6 +462413,293 @@
     "line": 105
   },
   {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.radii",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientDiskAdmissible",
+    "file": "ANNSUedaBridge/AmbientDiskAdmissible.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.extent",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientDiskAdmissible",
+    "file": "ANNSUedaBridge/AmbientDiskAdmissible.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.le",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskAdmissible",
+    "file": "ANNSUedaBridge/AmbientDiskAdmissible.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.some",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskAdmissible",
+    "file": "ANNSUedaBridge/AmbientDiskAdmissible.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.positive",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskAdmissible",
+    "file": "ANNSUedaBridge/AmbientDiskAdmissible.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.bijective",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskAutomorphism",
+    "file": "ANNSUedaBridge/AmbientDiskAutomorphism.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.automorphism",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskAutomorphism",
+    "file": "ANNSUedaBridge/AmbientDiskAutomorphism.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.mem_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskBounds",
+    "file": "ANNSUedaBridge/AmbientDiskBounds.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.mul_mem",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskBounds",
+    "file": "ANNSUedaBridge/AmbientDiskBounds.lean",
+    "line": 30
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.inner_ball",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskBounds",
+    "file": "ANNSUedaBridge/AmbientDiskBounds.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.closed_subset",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskBounds",
+    "file": "ANNSUedaBridge/AmbientDiskBounds.lean",
+    "line": 41
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.eqOn",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskBounds",
+    "file": "ANNSUedaBridge/AmbientDiskBounds.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.le_radius",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskCauchy",
+    "file": "ANNSUedaBridge/AmbientDiskCauchy.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.has_series",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskCauchy",
+    "file": "ANNSUedaBridge/AmbientDiskCauchy.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AmbientDiskChart",
+    "file": "ANNSUedaBridge/AmbientDiskChart.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AmbientDiskChart",
+    "file": "ANNSUedaBridge/AmbientDiskChart.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.shrink",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskChart",
+    "file": "ANNSUedaBridge/AmbientDiskChart.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.nonresonant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskChart",
+    "file": "ANNSUedaBridge/AmbientDiskChart.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.rotate",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskChart",
+    "file": "ANNSUedaBridge/AmbientDiskChart.lean",
+    "line": 46
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.agrees",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskCoherence",
+    "file": "ANNSUedaBridge/AmbientDiskCoherence.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.canonical",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskCoherence",
+    "file": "ANNSUedaBridge/AmbientDiskCoherence.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.equation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskEquation",
+    "file": "ANNSUedaBridge/AmbientDiskEquation.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.orbit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskEquation",
+    "file": "ANNSUedaBridge/AmbientDiskEquation.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.series",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskEquation",
+    "file": "ANNSUedaBridge/AmbientDiskEquation.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.region",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientDiskImage",
+    "file": "ANNSUedaBridge/AmbientDiskImage.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.inverse",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientDiskImage",
+    "file": "ANNSUedaBridge/AmbientDiskImage.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.open_image",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskImage",
+    "file": "ANNSUedaBridge/AmbientDiskImage.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.left",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskImage",
+    "file": "ANNSUedaBridge/AmbientDiskImage.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.on_region",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskImage",
+    "file": "ANNSUedaBridge/AmbientDiskImage.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Largest",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AmbientDiskLargest",
+    "file": "ANNSUedaBridge/AmbientDiskLargest.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.inclusion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskLargest",
+    "file": "ANNSUedaBridge/AmbientDiskLargest.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Largest.unique",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskLargest",
+    "file": "ANNSUedaBridge/AmbientDiskLargest.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.nonempty_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskLargest",
+    "file": "ANNSUedaBridge/AmbientDiskLargest.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.overlap",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskOrder",
+    "file": "ANNSUedaBridge/AmbientDiskOrder.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.subset_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskOrder",
+    "file": "ANNSUedaBridge/AmbientDiskOrder.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.largest_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskOrder",
+    "file": "ANNSUedaBridge/AmbientDiskOrder.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.le_radius",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskSupremum",
+    "file": "ANNSUedaBridge/AmbientDiskSupremum.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.smaller_chart",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskSupremum",
+    "file": "ANNSUedaBridge/AmbientDiskSupremum.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.largest",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskSupremum",
+    "file": "ANNSUedaBridge/AmbientDiskSupremum.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.ray",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskUnivalent",
+    "file": "ANNSUedaBridge/AmbientDiskUnivalent.lean",
+    "line": 25
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.inj",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientDiskUnivalent",
+    "file": "ANNSUedaBridge/AmbientDiskUnivalent.lean",
+    "line": 32
+  },
+  {
     "name": "ANNS.ChapterIV.SmoothCurve.AnalyticGerm.Regular",
     "kind": "def",
     "module": "ANNSUedaBridge.AmbientFunctions",
@@ -462040,6 +462852,104 @@
     "module": "ANNSUedaBridge.AmbientScalar",
     "file": "ANNSUedaBridge/AmbientScalar.lean",
     "line": 67
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.AmbientScaleChart",
+    "file": "ANNSUedaBridge/AmbientScaleChart.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.coordinate",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleChart",
+    "file": "ANNSUedaBridge/AmbientScaleChart.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.normalize",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleChart",
+    "file": "ANNSUedaBridge/AmbientScaleChart.lean",
+    "line": 35
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.same_image",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleChart",
+    "file": "ANNSUedaBridge/AmbientScaleChart.lean",
+    "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.normalizedRadius",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientScaleOrder",
+    "file": "ANNSUedaBridge/AmbientScaleOrder.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.subset_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleOrder",
+    "file": "ANNSUedaBridge/AmbientScaleOrder.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.equal_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleOrder",
+    "file": "ANNSUedaBridge/AmbientScaleOrder.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Largest.arbitrary",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleOrder",
+    "file": "ANNSUedaBridge/AmbientScaleOrder.lean",
+    "line": 40
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleOrder",
+    "file": "ANNSUedaBridge/AmbientScaleOrder.lean",
+    "line": 44
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.scaledRadius",
+    "kind": "def",
+    "module": "ANNSUedaBridge.AmbientScaleRadius",
+    "file": "ANNSUedaBridge/AmbientScaleRadius.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.scaled_pos",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleRadius",
+    "file": "ANNSUedaBridge/AmbientScaleRadius.lean",
+    "line": 28
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.mem_scaled",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleRadius",
+    "file": "ANNSUedaBridge/AmbientScaleRadius.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.div_mem",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleRadius",
+    "file": "ANNSUedaBridge/AmbientScaleRadius.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.image_scaled",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.AmbientScaleRadius",
+    "file": "ANNSUedaBridge/AmbientScaleRadius.lean",
+    "line": 41
   },
   {
     "name": "ANNS.ChapterIV.SmoothCurve.AnalyticGerm.holomorphic",
@@ -492968,6 +493878,48 @@
     "line": 96
   },
   {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.normalize",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.LinearGermNormalize",
+    "file": "ANNSUedaBridge/LinearGermNormalize.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.prescribed_iff",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.LinearGermNormalize",
+    "file": "ANNSUedaBridge/LinearGermNormalize.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.asGerm",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.LinearGermNormalize",
+    "file": "ANNSUedaBridge/LinearGermNormalize.lean",
+    "line": 37
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.LinearGermScale",
+    "file": "ANNSUedaBridge/LinearGermScale.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.withDerivative_one",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.LinearGermScale",
+    "file": "ANNSUedaBridge/LinearGermScale.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.scale",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.LinearGermScale",
+    "file": "ANNSUedaBridge/LinearGermScale.lean",
+    "line": 33
+  },
+  {
     "name": "ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.truncate",
     "kind": "def",
     "module": "ANNSUedaBridge.LinearTruncation",
@@ -496424,6 +497376,349 @@
     "module": "ANNSUedaBridge.Patches",
     "file": "ANNSUedaBridge/Patches.lean",
     "line": 87
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.external_angle_limit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezAngleLimit",
+    "file": "ANNSUedaBridge/PerezAngleLimit.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.quadratic_disc",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezBoundaryContact",
+    "file": "ANNSUedaBridge/PerezBoundaryContact.lean",
+    "line": 17
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.proposition_3_24",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezBoundaryContact",
+    "file": "ANNSUedaBridge/PerezBoundaryContact.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.CommonAnnulus",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezCommonAnnulus",
+    "file": "ANNSUedaBridge/PerezCommonAnnulus.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_of_charts",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezCommonAnnulus",
+    "file": "ANNSUedaBridge/PerezCommonAnnulus.lean",
+    "line": 29
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.transport_injective",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezCommonBranch",
+    "file": "ANNSUedaBridge/PerezCommonBranch.lean",
+    "line": 18
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_branches",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezCommonBranch",
+    "file": "ANNSUedaBridge/PerezCommonBranch.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezCommonContinuity",
+    "file": "ANNSUedaBridge/PerezCommonContinuity.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_exists",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezCommonContinuity",
+    "file": "ANNSUedaBridge/PerezCommonContinuity.lean",
+    "line": 42
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.external_angle",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezComparison265",
+    "file": "ANNSUedaBridge/PerezComparison265.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.comparison_265",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezComparison265",
+    "file": "ANNSUedaBridge/PerezComparison265.lean",
+    "line": 56
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 21
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.Represents",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.number",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.of_exterior",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.Continues",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 53
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.reflection",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 59
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.CirclePair.continues",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezExternalTrace",
+    "file": "ANNSUedaBridge/PerezExternalTrace.lean",
+    "line": 62
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_conjugacy",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInner",
+    "file": "ANNSUedaBridge/PerezInner.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_rotation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInner",
+    "file": "ANNSUedaBridge/PerezInner.lean",
+    "line": 55
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.disk_boundary",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerBoundary",
+    "file": "ANNSUedaBridge/PerezInnerBoundary.lean",
+    "line": 23
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.boundary_action",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerBoundary",
+    "file": "ANNSUedaBridge/PerezInnerBoundary.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RimChange",
+    "kind": "structure",
+    "module": "ANNSUedaBridge.PerezInnerChange",
+    "file": "ANNSUedaBridge/PerezInnerChange.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.change_collar",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerChange",
+    "file": "ANNSUedaBridge/PerezInnerChange.lean",
+    "line": 32
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.extend_change",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerChange",
+    "file": "ANNSUedaBridge/PerezInnerChange.lean",
+    "line": 61
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RimChange.map",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 17
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RimChange.continuous",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 20
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RimChange.left_inverse",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.RimChange.orientation_side",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 50
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.change_homeomorph",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 64
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.diskExteriorChart",
+    "kind": "def",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 96
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.diskExteriorChart_holomorphic",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerRim",
+    "file": "ANNSUedaBridge/PerezInnerRim.lean",
+    "line": 99
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_invariant",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerSubdisc",
+    "file": "ANNSUedaBridge/PerezInnerSubdisc.lean",
+    "line": 17
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_rotation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInnerSubdisc",
+    "file": "ANNSUedaBridge/PerezInnerSubdisc.lean",
+    "line": 38
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.disc_limit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInvariantCompactum",
+    "file": "ANNSUedaBridge/PerezInvariantCompactum.lean",
+    "line": 17
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezInvariantCompactum",
+    "file": "ANNSUedaBridge/PerezInvariantCompactum.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_chart_limit",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezLimitChart",
+    "file": "ANNSUedaBridge/PerezLimitChart.lean",
+    "line": 51
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.CircleKAM.ring_extension_of_join",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezReflected",
+    "file": "ANNSUedaBridge/PerezReflected.lean",
+    "line": 24
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.CircleKAM.reflected_distance",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezReflected",
+    "file": "ANNSUedaBridge/PerezReflected.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.CircleKAM.reflected_annulus_bound",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezReflected",
+    "file": "ANNSUedaBridge/PerezReflected.lean",
+    "line": 45
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.CircleKAM.reflected_convergence",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezReflected",
+    "file": "ANNSUedaBridge/PerezReflected.lean",
+    "line": 92
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.hausdorff_of_eventually_mem",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscs",
+    "file": "ANNSUedaBridge/PerezSubdiscs.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_tendsto",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscs",
+    "file": "ANNSUedaBridge/PerezSubdiscs.lean",
+    "line": 49
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_exhaustion",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscs",
+    "file": "ANNSUedaBridge/PerezSubdiscs.lean",
+    "line": 81
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_rescale",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscsChart",
+    "file": "ANNSUedaBridge/PerezSubdiscsChart.lean",
+    "line": 19
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_chart",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscsChart",
+    "file": "ANNSUedaBridge/PerezSubdiscsChart.lean",
+    "line": 34
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_jordan",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscsExterior",
+    "file": "ANNSUedaBridge/PerezSubdiscsExterior.lean",
+    "line": 22
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_exterior",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscsExterior",
+    "file": "ANNSUedaBridge/PerezSubdiscsExterior.lean",
+    "line": 48
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.Perez.subdisc_exterior_of_univalent",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.PerezSubdiscsExterior",
+    "file": "ANNSUedaBridge/PerezSubdiscsExterior.lean",
+    "line": 81
   },
   {
     "name": "ANNS.ChapterIV.JetTopology.LinearTube.PowerGerm.Block",
@@ -502486,6 +503781,76 @@
     "module": "ANNSUedaBridge.ShrinkingDiscs",
     "file": "ANNSUedaBridge/ShrinkingDiscs.lean",
     "line": 43
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_center",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingMultiplier",
+    "file": "ANNSUedaBridge/SiegelEnclosingMultiplier.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_derivative",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingMultiplier",
+    "file": "ANNSUedaBridge/SiegelEnclosingMultiplier.lean",
+    "line": 31
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_multiplier",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingMultiplier",
+    "file": "ANNSUedaBridge/SiegelEnclosingMultiplier.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.riemann",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingRiemann",
+    "file": "ANNSUedaBridge/SiegelEnclosingRiemann.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.invariant_auto",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingRiemann",
+    "file": "ANNSUedaBridge/SiegelEnclosingRiemann.lean",
+    "line": 33
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_conjugacy",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingRotation",
+    "file": "ANNSUedaBridge/SiegelEnclosingRotation.lean",
+    "line": 26
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_coordinate",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingRotation",
+    "file": "ANNSUedaBridge/SiegelEnclosingRotation.lean",
+    "line": 36
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_rotation",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingSchwarz",
+    "file": "ANNSUedaBridge/SiegelEnclosingSchwarz.lean",
+    "line": 27
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.onDisk",
+    "kind": "def",
+    "module": "ANNSUedaBridge.SiegelEnclosingSchwarz",
+    "file": "ANNSUedaBridge/SiegelEnclosingSchwarz.lean",
+    "line": 39
+  },
+  {
+    "name": "ANNS.ChapterIII.Dynamics.SiegelDisc.disk_model",
+    "kind": "theorem",
+    "module": "ANNSUedaBridge.SiegelEnclosingSchwarz",
+    "file": "ANNSUedaBridge/SiegelEnclosingSchwarz.lean",
+    "line": 41
   },
   {
     "name": "ANNS.ChapterIII.Dynamics.SingularAngle.Singular",

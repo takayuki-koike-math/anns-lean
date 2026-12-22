@@ -1079,6 +1079,7 @@ import ANNSUedaBridge.FatouExactModel
 import ANNSUedaBridge.AbelRepelling
 import ANNSUedaBridge.AbelBasin
 import ANNS.ChapterIII.PerezCompactum
+import ANNSUedaBridge.PerezInvariantCompactum
 import ANNS.ChapterIII.PerezApproximation
 import ANNS.ChapterIII.PerezQuadratic
 import ANNS.ChapterIII.PerezHausdorff
@@ -1100,6 +1101,7 @@ import ANNS.ChapterIII.PerezPolar
 import ANNS.ChapterIII.PerezOddBounds
 import ANNS.ChapterIII.PerezOddBase
 import ANNS.ChapterIII.PerezNormalizedExterior
+import ANNSUedaBridge.PerezCommonContinuity
 import ANNS.ChapterIII.PerezCommonComposition
 import ANNS.ChapterIII.PerezExteriorUniqueness
 import ANNS.ChapterIII.PerezFullSequence
@@ -1112,6 +1114,18 @@ import ANNS.ChapterIII.PerezOddAvoid
 import ANNS.ChapterIII.PerezExteriorLimit
 import ANNS.ChapterIII.PerezInverseDisk
 import ANNS.ChapterIII.PerezExteriorRecover
+import ANNSUedaBridge.PerezCommonAnnulus
+import ANNSUedaBridge.PerezCommonBranch
+import ANNSUedaBridge.PerezBoundaryContact
+import ANNSUedaBridge.PerezComparison265
+import ANNSUedaBridge.PerezInnerSubdisc
+import ANNSUedaBridge.PerezInner
+import ANNSUedaBridge.PerezInnerBoundary
+import ANNSUedaBridge.PerezSubdiscs
+import ANNSUedaBridge.PerezSubdiscsChart
+import ANNSUedaBridge.PerezSubdiscsExterior
+import ANNSUedaBridge.PerezAngleLimit
+import ANNSUedaBridge.PerezLimitChart
 import ANNS.ChapterIII.PerezLinearization
 import ANNS.ChapterIII.SiegelInterior
 import ANNS.ChapterIII.PerezAngleLimits
@@ -3661,6 +3675,7 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.SiegelCompactum.inverse_invariant
 
 -- ANNS III.3.18
+#check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
 #check ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic
 #check ANNS.ChapterIII.Dynamics.Perez.limit_of_quadratic_approximation
 #check ANNS.ChapterIII.Dynamics.Perez.quadratic_angles
@@ -3720,6 +3735,8 @@ import ANNS.ChapterIII.AdjunctionCech
 
 -- ANNS III.3.23
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_exists
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_unique
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_convergence
@@ -3739,6 +3756,22 @@ import ANNS.ChapterIII.AdjunctionCech
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_nonconstant
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_disk_montel
 #check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.recover_preimage
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_of_charts
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_branches
+
+-- ANNS III.3.24
+#check ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+#check ANNS.ChapterIII.Dynamics.Perez.comparison_265
+#check ANNS.ChapterIII.Dynamics.Perez.ContactDisc.external_angle
+#check ANNS.ChapterIII.Dynamics.Perez.subdisc_rotation
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_conjugacy
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_rotation
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.disk_boundary
+#check ANNS.ChapterIII.Dynamics.Perez.subdisc_exhaustion
+#check ANNS.ChapterIII.Dynamics.Perez.subdisc_chart
+#check ANNS.ChapterIII.Dynamics.Perez.subdisc_exterior_of_univalent
+#check ANNS.ChapterIII.Dynamics.Perez.external_angle_limit
+#check ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_chart_limit
 
 -- ANNS III.3.26
 #check ANNS.ChapterIII.Dynamics.Perez.proposition_3_26

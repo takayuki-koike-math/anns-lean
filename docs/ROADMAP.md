@@ -9,7 +9,7 @@ The [numbered catalog](THEOREM_INDEX.md) tracks Chapters I–III and selected en
 
 ## Chapter III
 
-The [Chapter III index](CHAPTER_III_LOOKUP.en.md) links to declarations for all 45 items of §1, 207 of 209 items in §2, 27 of 30 items in §3 and all three exercises. The two questions in §2 link only to the notes. For Exercise III.3 see the [adjunction formula](../Examples/SurfaceAdjunction.lean).
+The [Chapter III index](CHAPTER_III_LOOKUP.en.md) links to declarations for all 45 items of §1, 207 of 209 items in §2, 28 of 30 items in §3 and all three exercises. The two questions in §2 link only to the notes. For Exercise III.3 see the [adjunction formula](../Examples/SurfaceAdjunction.lean).
 
 ### Results and remaining work
 
@@ -18,8 +18,9 @@ The [Chapter III index](CHAPTER_III_LOOKUP.en.md) links to declarations for all 
 - **III.2.72.** Every reduced complex space admits an [ordered, locally finite resolution](RESOLUTION.md). The same map has a finite factorization over any relatively compact open set, and globally when the singular locus is compact. Earlier results give [finite log resolutions near compact sets](../Examples/CompactPartResolution.lean) and [gluing with compatible final maps](../Examples/LocalResolutionSNC.lean). If each connected component of the singular locus is compact, a [single tower indexed by the natural numbers](../Examples/LocalResolutionSeries.lean) suffices. Requiring this ordering for all spaces has a counterexample.
 - **Riemann surfaces.** The [index sum in III.2.178](CHAPTER_III.md#curve-index) uses the zero divisor of a holomorphic one-form and the canonical degree formula (219). Examples also compute the degrees of the canonical bundle on a complex torus and on the projective line.
 - **Local dynamics.** [III §3](CHAPTER_III.md#local-dynamics) includes Denjoy’s theorem, [analytic circle conjugacy in III.3.5–6](CHAPTER_III.md#circle-conjugacy), [the local Brjuno and global Herman criteria in III.3.11](CHAPTER_III.md#herman-global), the [Brjuno–Yoccoz criterion](CHAPTER_III.md#brjuno-yoccoz), [Newton iteration](CHAPTER_III.md#newton-siegel), small cycles and [convergence of normalized exterior maps and their inverses](CHAPTER_III.md#exterior-convergence).
-- **Partial entries in §3.** The library still needs the smooth case of III.3.6. For III.3.23(ii), the next steps are extension and convergence across the unit circle, followed by continuity of the rotation number. III.3.18 uses the boundary contact result of III.3.24, and III.3.30 still needs the approximations and rotation comparison (266).
-- **Lecture references in §3.** III.3.24 (boundary contact), III.3.25 (smooth approximation with prescribed conformal radius) and III.3.27 (periodic points) link only to the notes.
+- **Siegel compacta.** [III.3.18](CHAPTER_III.md#siegel-compacta) constructs a Siegel compactum meeting the boundary of an admissible domain for any rotation angle. [III.3.24](CHAPTER_III.md#siegel-compacta) treats boundary contact for real quadratic irrational angles. In (265), [III.3.23(ii)](CHAPTER_III.md#exterior-convergence) gives convergence on an annulus across the circle and convergence of the rotation numbers.
+- **Partial entries in §3.** III.3.6 still needs the smooth case. III.3.30 uses the rotation comparison (266) for a specified compactum. The comparison remains to be proved for an arbitrary such compactum.
+- **Lecture references in §3.** III.3.25 (smooth approximation with prescribed conformal radius) and III.3.27 (periodic points) link only to the notes.
 
 ### Explicit assumptions
 

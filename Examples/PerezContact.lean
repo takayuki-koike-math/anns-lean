@@ -1,0 +1,169 @@
+import ANNSUedaBridge.PerezInvariantCompactum
+
+open Set Metric
+open ANNS.ChapterIII.Dynamics ANNS.ChapterIII.Dynamics.Perez
+
+variable {f : OpenPartialHomeomorph ℂ ℂ} {U : Set ℂ} {θ : ℝ}
+
+-- III.3.24. Contact is visible before filling the holes.
+example (a : Admissible f U) (q : RealQuadratic θ) (d : deriv f 0 = multiplier θ) :
+    ∃ φ R, ContactDisc f θ U φ R ∧ (closure (φ '' ball 0 R) ∩ frontier U).Nonempty := by
+  obtain ⟨φ, R, disc, _, hits, _⟩ := proposition_3_24 a q d
+  exact ⟨φ, R, disc, hits⟩
+
+-- III.3.18. The angle can now be any real number.
+example (a : Admissible f U) (d : deriv f 0 = multiplier θ) :
+    ∃ K, SiegelCompactum f K ∧ (0 : ℂ) ∈ K ∧ K ⊆ closure U ∧
+      (K ∩ frontier U).Nonempty ∧ f '' K = K ∧ f.symm '' K = K :=
+  theorem_3_18 a d
+
+#print axioms ANNS.ChapterIII.Dynamics.Perez.RealQuadratic.polynomial
+#print axioms ANNS.ChapterIII.Dynamics.Perez.RealQuadratic.diophantine
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_norm
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_ring
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_below
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_fixed
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_image
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_id
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_self
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_into
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.image_zero
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.image_nontrivial
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.invariant
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.compact
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.closure_invariant
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.filled
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ringSet
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.domain
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.open_ring
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ring_mono
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.domain_mono
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.open_domain
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.outside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.exterior_param
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.exterior_domains
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.cap_cont
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.trim_cont
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_mem
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_cont
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.global_into
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.level
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.level_pos
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.motion_cont
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.contractible_of_fixed
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ExternalAngle
+#print axioms ANNS.ChapterIII.Dynamics.Perez.Comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.larger_domain
+#print axioms ANNS.ChapterIII.Dynamics.Perez.Admissible.fill_inside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.inverse_extension
+#print axioms ANNS.ChapterIII.Dynamics.Perez.disc_sequence_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.disc_subsequence
+#print axioms ANNS.ChapterIII.Dynamics.Perez.disc_limit_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ExternalAngle.larger
+#print axioms ANNS.ChapterIII.Dynamics.Perez.maximal_contains
+#print axioms ANNS.ChapterIII.Dynamics.Perez.ContactDisc.contact
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.round_inside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.reparam_inside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.approaches
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.compact_inside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.multiplier_norm
+#print axioms ANNS.ChapterIII.Dynamics.Perez.Admissible.ambient
+#print axioms ANNS.ChapterIII.Dynamics.Perez.chart_radius_le
+#print axioms ANNS.ChapterIII.Dynamics.Perez.maximal_contact_disc
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Approaches
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.contractible
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.simply_connected
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.Param.larger
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.conjugacy
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.transport
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.outside
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.extract
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.radial
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.around
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.ring_eventually
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.upper
+#print axioms ANNS.ChapterIII.Dynamics.Perez.DiscCollar.maps_ring
+#print axioms ANNS.ChapterIII.Dynamics.Perez.QuadraticDisc
+#print axioms ANNS.ChapterIII.Dynamics.Perez.quadratic_disc_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.proposition_3_24_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.Perez.quadratic_contact_of_comparison265
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.radii
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.extent
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.le
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.some
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.positive
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.bijective
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.automorphism
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.mem_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.mul_mem
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.inner_ball
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.closed_subset
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.eqOn
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.le_radius
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.has_series
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.shrink
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.nonresonant
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.rotate
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.agrees
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.canonical
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.equation
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.orbit
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.series
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.region
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.inverse
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.open_image
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.left
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.on_region
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Largest
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.inclusion
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Largest.unique
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.nonempty_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.overlap
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.subset_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.largest_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.le_radius
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.smaller_chart
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.largest
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.ray
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.inj
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Chart.coordinate
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.normalize
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.same_image
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.normalizedRadius
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.subset_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.equal_iff
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Largest.arbitrary
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Coordinate.bound
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.scaledRadius
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.scaled_pos
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.mem_scaled
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.div_mem
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.image_scaled
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.normalize
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.prescribed_iff
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.asGerm
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.withDerivative_one
+#print axioms ANNS.ChapterIII.Dynamics.Schroeder.WithDerivative.scale
+#print axioms ANNS.ChapterIII.Dynamics.Perez.quadratic_disc
+#print axioms ANNS.ChapterIII.Dynamics.Perez.proposition_3_24
+#print axioms ANNS.ChapterIII.Dynamics.Perez.disc_limit
+#print axioms ANNS.ChapterIII.Dynamics.Perez.theorem_3_18
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_center
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_derivative
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_multiplier
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.riemann
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.Ambient.invariant_auto
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_conjugacy
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_coordinate
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_rotation
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.onDisk
+#print axioms ANNS.ChapterIII.Dynamics.SiegelDisc.disk_model

@@ -7428,6 +7428,7 @@
     "ANNS.ChapterIII.Dynamics.Collar.RealAnalytic.univalent_extension"
   ],
   "III.3.18": [
+    "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18",
     "ANNS.ChapterIII.Dynamics.Perez.theorem_3_18_of_quadratic",
     "ANNS.ChapterIII.Dynamics.Perez.limit_of_quadratic_approximation",
     "ANNS.ChapterIII.Dynamics.Perez.quadratic_angles"
@@ -7590,6 +7591,8 @@
   ],
   "III.3.23": [
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_i",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.lemma_3_23_ii",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_exists",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_composition",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_unique",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.normalized_exterior_convergence",
@@ -7608,9 +7611,25 @@
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_convergence",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_nonconstant",
     "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inverse_disk_montel",
-    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.recover_preimage"
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.recover_preimage",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_annulus_of_charts",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.common_outer_branches"
   ],
   "III.3.5": [
     "ANNS.ChapterIII.Dynamics.theorem_3_5"
+  ],
+  "III.3.24": [
+    "ANNS.ChapterIII.Dynamics.Perez.proposition_3_24",
+    "ANNS.ChapterIII.Dynamics.Perez.comparison_265",
+    "ANNS.ChapterIII.Dynamics.Perez.ContactDisc.external_angle",
+    "ANNS.ChapterIII.Dynamics.Perez.subdisc_rotation",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_conjugacy",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.inner_rotation",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.disk_boundary",
+    "ANNS.ChapterIII.Dynamics.Perez.subdisc_exhaustion",
+    "ANNS.ChapterIII.Dynamics.Perez.subdisc_chart",
+    "ANNS.ChapterIII.Dynamics.Perez.subdisc_exterior_of_univalent",
+    "ANNS.ChapterIII.Dynamics.Perez.external_angle_limit",
+    "ANNS.ChapterIII.Dynamics.Perez.ExteriorHolomorphic.exterior_chart_limit"
   ]
 }
