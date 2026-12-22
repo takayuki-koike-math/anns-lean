@@ -336,3 +336,27 @@ example (Ω : Opens (Fin 0 → ℂ)) : CoherentRing (holomorphicSheaf Ω) :=
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Monomial.LocalCrossing.singular_compact
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.normal_crossing
 #check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Parallel.remark_2_72
+
+-- III.2.71. Controlled transforms and maximal contact.
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.maximum_near
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.FiniteIdeal.locus_mix
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.FiniteIdeal.up_mix
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.AlongCenter.giraud
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.MaximalOrder.transform
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.transformed_order
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Route.Follow.giraud
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Route.Follow.steps
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.maximal_contact
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Route.Follow.hypersurface
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.strict_equation
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.centre_iff
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.derivative_coherent
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.analytic_locus
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.linear_member
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.derivative_open
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.derivative_along
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.AlongCenter.factors
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.AlongCenter.square
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.FiniteIdeal.up_mul
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.FiniteIdeal.up_sup
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.FiniteIdeal.up_pow

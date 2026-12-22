@@ -50,10 +50,12 @@
 | 71・72 | [単項式イデアルと枝の分離](MONOMIAL_SEPARATION.ja.md)・[集合の近傍での解消](NEIGHBORHOOD_RESOLUTION.ja.md) | 第254–257分冊。共通の座標系で与えた単項式族の主化と、正規交差の枝の分離を扱う。 |
 | 72 | [局所的な枝数による解消](LOCAL_BRANCH_RESOLUTION.ja.md) | 第258–261分冊。枝の大域標識は不要で、枝数または次元の上界から有限段の解消を得る。 |
 | 72 | [局所有限な解消](PARALLEL_RESOLUTION.ja.md) | 第262–266分冊。特異点だけに局所正規交差超曲面表示を仮定して、次元や枝数の一様上界を使わずに解消する。 |
+| 71 | [制御変換](MARKED_TRANSFORM.ja.md) | 第267–270分冊。微分イデアルを用いて滑らかな閉中心の許容性を判定する。 |
+| 71 | [局所最大接触超曲面](MARKED_CONTACT_THEOREM.ja.md) | 第271–274分冊。Giraud の補題と許容列に沿う最大接触条件の保存を扱う。 |
 
 ## 分冊からの受け入れ
 
-[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–266分冊については上表の各解説から利用例と検査箇所を確認できます。
+[対応表](oka-connections.json) に第198分冊までの受け渡しのうち統合した 1100 本を収めました。`inputs` は受け渡しごとの SHA256SUMS のハッシュです。`ANNS` のキーは本体内のファイル名から拡張子を除いたものです。`batch` と `path` が受領元、`original` と `local` が変更前後の SHA-256 です。元の分冊をビルド時に読み込む必要はありません。 第205–274分冊については上表の各解説から利用例と検査箇所を確認できます。
 
 * III.2.104 の `SectionSystem` と名前が重なる III.2.166 のファイルは `CoherentSectionSystem` とし、`CoherentSectionTopology` と `WeakSectionEvaluation` から import します。Lean 内の宣言名は保持します。
 * `StrongExhaustion`、`CompactQComplete`、`OpenManifoldComplete`、`GrauertWeakComplete` は先に本体で利用した共通部分を各 `Core` から読み込みます。境界距離の議論でも `BoundaryHullCore`、`DistanceContact` などの共通部分を再利用します。

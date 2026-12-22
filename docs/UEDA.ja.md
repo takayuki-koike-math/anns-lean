@@ -1,0 +1,89 @@
+# 複素曲面内の滑らかな曲線に対する上田理論
+
+[English](UEDA.md) · [定理索引](THEOREM_INDEX.md) · [検証記録](VERIFICATION.md)
+
+$X$ を Hausdorff な複素曲面、$C$ をその中の滑らかなコンパクト連結複素曲線とします。
+無限型の線形化には [IV.8.13](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=698)、
+正の有限型における多重劣調和関数の存在と定数性には
+[V.4.6](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=746) を使います。
+
+```lean
+import ANNS.Ueda
+
+#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
+#check ANNS.ChapterV.theorem_4_6
+#check ANNS.ChapterV.theorem_4_6_normalized
+#check ANNS.ChapterV.theorem_4_6_little_o
+```
+
+## IV.8.13　線形化
+
+**形式化した範囲は、曲面内の曲線の場合です。** 講義ノートの一般の定理には、
+中心の次元や余次元が 2 以上の場合も含まれています。
+
+局所定数のユニタリな遷移係数を指定した[局所定義関数系](../ANNSUeda/Order.lean) `A` をとります。
+位数 $m$ とは、重なりの各点で遷移係数をかけて比べた定義関数の差が $I_C^{m+1}$ に入ることです。
+`A.Order 1` と `A.Infinite` を仮定します。後者では、一次部分と遷移係数を保ちつつ、
+位数ごとに別の細分をとれます。位数 1 の系を固定すると、
+[`System.infinite_iff`](../ANNSUeda/GaugeSystem.lean) により `InfiniteType C` からこの条件が従います。
+
+[`theorem_8_13`](../ANNSUeda/Theorem813.lean) は、さらに `Criterion` を使います。
+[モノドロミー](../ANNSUeda/Monodromy.lean) の像が有限であるか、
+法束の類が [Picard 群のユークリッド型距離](../ANNSUeda/PicardMetric.lean) に関する
+[ディオファントス条件](../ANNSUeda/Diophantine.lean) を満たすという仮定です。
+結論は、細分上の線形な定義関数系の存在と $C$ を一枚の葉とする[葉層](../ANNSUeda/Foliation.lean)の存在です。
+法束が有限位数のときは、次のように `torsion_criterion` を使えます。
+
+```lean
+import ANNSUeda.Theorem813
+
+open ANNS.ChapterIV.SmoothCurve
+open scoped Topology Manifold ContDiff
+
+example {X : Type} [TopologicalSpace X] [ChartedSpace (ℂ × ℂ) X]
+    [IsManifold 𝓘(ℂ, ℂ × ℂ) ∞ X] [T2Space X] {C : Set X}
+    (hs : Smooth C) (hc : IsCompact C) (hk : IsConnected C)
+    {J : Type} {Ω : Set X} {A : System C J Ω}
+    (ha : A.Order 1) (hi : A.Infinite) (ht : Torsion hs hc) :
+    A.Linearizes :=
+  (theorem_8_13 hs hc hk ha hi (torsion_criterion hs hc hk ha ht)).1
+```
+
+## V.4.6　存在と定数性
+
+[`FiniteType C m`](../ANNSUeda/Order.lean) は、$m>0$ で、位数 $m$ の系が存在し、位数 $m+1$ の系が
+存在しないことを表します。[`theorem_4_6`](../ANNSUedaBridge/Theorem46.lean) は、
+局所的に定義関数の絶対値と滑らかな正の関数の積で表せる[半径](../ANNSUeda/ChapterV/MetricRadius.lean)
+$r$ も与えます。
+
+* 各 $a>m$ に対し、$C$ の穿孔近傍で滑らかかつ強多重劣調和で、$r^{-a}$ の正定数倍で
+  上下から評価できる関数が存在します。増大度の評価は $C$ に近づくときのもので、
+  近傍の外側の境界における挙動は指定していません。
+* ある $0<b<m$ に対して、$C$ に近づくときに多重劣調和関数 $u$ が $u=o(r^{-b})$ を満たすとします。
+  このとき穿孔近傍を縮めると $u$ は全体で一つの定数になります。
+  [`theorem_4_6_little_o`](../ANNSUedaBridge/LittleO.lean) には mathlib の `=o` を直接渡せます。
+  `theorem_4_6_extended` では両側からの評価のもとで `WithBot ℝ` 値も扱います。
+
+$a=2m$ では、[`theorem_4_6_normalized`](../ANNSUedaBridge/Theorem46.lean) が
+**同一の関数** $\varphi$ について Levi 形式の正定値性と局所表示 $\varphi=|w|^{-2m}h$ を与えます。
+ここで $w$ は選んだ局所定義関数で、$h$ は $C$ を越えて滑らかで正に延び、$h|_C=1$ を満たします。
+[`Strong` と `NormalizedAt` の定義](../ANNSUeda/ChapterV/SurfaceGrowth.lean)も参照してください。
+
+```lean
+import ANNSUedaBridge.LittleO
+
+open ANNS.ChapterIV.SmoothCurve ANNS.ChapterV
+open scoped Topology Manifold ContDiff
+
+example {X : Type} [TopologicalSpace X] [T2Space X] [ChartedSpace (ℂ × ℂ) X]
+    [IsManifold 𝓘(ℂ, ℂ × ℂ) ∞ X] {C : Set X} {m : ℕ}
+    (hs : Smooth C) (hc : IsCompact C) (hk : IsConnected C) (hf : FiniteType C m) :
+    ∃ (V : Set X) (φ : X → ℝ), IsOpen V ∧ C ⊆ V ∧ Strong (V \ C) φ ∧ NormalizedAt C m φ :=
+  theorem_4_6_normalized hs hc hk hf
+```
+
+両定理とも、明記した幾何学的・解析的仮定のもとで、外部定理を別途引数として渡す必要はありません。
+プロジェクトのほかの箇所に残る入力は[仮定一覧](ASSUMPTIONS.md)にあります。
+Lean が検査するのは形式化した命題の証明で、講義ノートの記述との対応は別途吟味が必要です。
+
+[出典と依存関係](UEDA_SOURCES.md)

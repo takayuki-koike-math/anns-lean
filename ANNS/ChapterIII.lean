@@ -177,5 +177,7 @@ public import ANNS.ChapterIII.MonomialSeparation
 public import ANNS.ChapterIII.NeighborhoodResolution
 public import ANNS.ChapterIII.LocalBranchResolution
 public import ANNS.ChapterIII.ParallelResolution
+public import ANNS.ChapterIII.MarkedTransform
+public import ANNS.ChapterIII.MarkedContactTheorem
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

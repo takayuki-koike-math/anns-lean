@@ -1,8 +1,12 @@
 # Preserved external-project handoffs
 
+## Ueda theory for smooth curves
+
+[IV.8.13 and V.4.6](UEDA.md) use a [pinned source subset](UEDA_SOURCES.md) from the public supplement on singular curves. The build uses one copy of Siegel’s theorem in ANNS Chapter II.
+
 ## Chapter II §1 in ANNS Lean
 
-ANNS Lean v0.71.0 includes the [proofs of II.1.1–7](SIEGEL.md). Use `import ANNS.ChapterII.Siegel` with the original `SiegelMajorant` namespace. No separate dependency is needed. See the [file hashes](SIEGEL_SOURCES.json) for the sources used in this integration and the [verification record](VERIFICATION.md) for the checks.
+ANNS Lean v0.72.0 includes the [proofs of II.1.1–7](SIEGEL.md). Use `import ANNS.ChapterII.Siegel` with the original `SiegelMajorant` namespace. No separate dependency is needed. See the [file hashes](SIEGEL_SOURCES.json) for the sources used in this integration and the [verification record](VERIFICATION.md) for the checks.
 
 ## Ueda/Siegel Round84
 

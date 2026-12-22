@@ -1,5 +1,5 @@
 name = "anns"
-version = "0.71.0"
+version = "0.72.0"
 defaultTargets = ["ANNS", "Oka"]
 
 [leanOptions]
@@ -15,3 +15,16 @@ name = "ANNS"
 
 [[lean_lib]]
 name = "Oka"
+
+[[lean_lib]]
+name = "UedaTypeLinearization"
+globs = ["UedaTypeLinearization.+"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = false, maxSynthPendingDepth = 3, pp.unicode.fun = true }
+
+[[lean_lib]]
+name = "ANNSUeda"
+globs = ["ANNSUeda.+"]
+
+[[lean_lib]]
+name = "ANNSUedaBridge"
+globs = ["ANNSUedaBridge.+"]
