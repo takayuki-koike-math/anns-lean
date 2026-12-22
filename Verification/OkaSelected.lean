@@ -16,6 +16,11 @@ import Oka.GenericCohomologyPieces
 import Oka.GenericCohomologyLayers
 import Oka.RelativeFlatnessTheorem
 import Oka.SmoothLocusSingular
+import Oka.HyperGrauert
+import Oka.HyperFlatBaseChange
+import Oka.HyperSemicontinuity
+import Oka.HyperDiscSample
+import Oka.HyperArrowOpen
 
 #check Oka.Grauert.Ringed.IsComplexSpace.grauert_dimension
 #check Oka.Grauert.Ringed.IsComplexSpace.cartan_serre_compact
@@ -35,3 +40,8 @@ import Oka.SmoothLocusSingular
 #check Oka.Grauert.AnalyticSpace.Cohomology.Generic.on_base
 #check Oka.Grauert.AnalyticSpace.RelativeFlatness.analytic
 #check Oka.Grauert.AnalyticSpace.SmoothLocus.analytic
+#check Oka.Grauert.Ringed.IsComplexSpace.hyper_grauert
+#check Oka.Grauert.AnalyticSpace.Cohomology.flat_hyperChange
+#check Oka.Grauert.AnalyticSpace.Cohomology.fibre_jump
+#check Oka.Grauert.AnalyticSpace.Cohomology.finite_disc_test
+#check Oka.Grauert.AnalyticSpace.Cohomology.derived_failure

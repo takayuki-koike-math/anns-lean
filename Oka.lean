@@ -968,6 +968,249 @@ public import Oka.CohomologyDoubleRowSums
 public import Oka.CohomologyDoubleTotal
 public import Oka.CohomologyDoubleCharacteristic
 public import Oka.CohomologyDoubleFlat
+public import Oka.HyperModels
+public import Oka.HyperShift
+public import Oka.HyperLayer
+public import Oka.HyperSequence
+public import Oka.HyperInduction
+public import Oka.HyperGrauert
+public import Oka.HyperSupport
+public import Oka.HyperStalk
+public import Oka.HyperJump
+public import Oka.HyperBounds
+public import Oka.HyperLast
+public import Oka.HyperEnds
+public import Oka.HyperTermSupport
+public import Oka.HyperTermwise
+public import Oka.HyperIsolate
+public import Oka.HyperFinite
+public import Oka.HyperSections
+public import Oka.HyperCartanSerre
+public import Oka.HyperCompact
+public import Oka.HyperFiniteDegrees
+public import Oka.HyperStein
+public import Oka.HyperReflect
+public import Oka.HyperSteinReflect
+public import Oka.HyperSteinSupport
+public import Oka.HyperRestriction
+public import Oka.HyperDerivedPush
+public import Oka.HyperBoundedPush
+public import Oka.HyperLocalTriangles
+public import Oka.HyperImageSupport
+public import Oka.HyperLocalPush
+public import Oka.HyperLocalCompact
+public import Oka.HyperSupportFamily
+public import Oka.HyperProperNear
+public import Oka.HyperProperLocal
+public import Oka.HyperSupportedPush
+public import Oka.HyperRelativePush
+public import Oka.HyperCompositeIso
+public import Oka.HyperComputes
+public import Oka.HyperCycleMap
+public import Oka.HyperCompositeCriterion
+public import Oka.HyperFlasqueExact
+public import Oka.HyperDirectEvaluation
+public import Oka.HyperExactComposite
+public import Oka.HyperLerayLinear
+public import Oka.HyperLerayAmplitude
+public import Oka.HyperSpectralPage
+public import Oka.HyperFiltrationLimit
+public import Oka.HyperSpectralConvergence
+public import Oka.HyperGrothendieck
+public import Oka.HyperProperDegree
+public import Oka.HyperDirectCoherence
+public import Oka.HyperOrdinaryLeray
+public import Oka.HyperFiveSequence
+public import Oka.HyperDirectFive
+public import Oka.HyperSectionsFive
+public import Oka.HyperSparse
+public import Oka.HyperTwoColumns
+public import Oka.HyperCompositeDimension
+public import Oka.HyperLerayExtension
+public import Oka.HyperLongTransport
+public import Oka.HyperCompositeLong
+public import Oka.HyperDirectLong
+public import Oka.HyperSectionsLong
+public import Oka.HyperLimitDimension
+public import Oka.HyperLerayJump
+public import Oka.HyperSurvival
+public import Oka.HyperLerayDisjoint
+public import Oka.HyperLerayMaximum
+public import Oka.HyperRankBalance
+public import Oka.HyperPageSize
+public import Oka.HyperRankIdentity
+public import Oka.HyperNaturalMorse
+public import Oka.HyperSpectralMorse
+public import Oka.HyperCohomologyMorse
+public import Oka.HyperCharacteristic
+public import Oka.HyperPushCharacteristic
+public import Oka.HyperQuadrantEuler
+public import Oka.HyperQuadrantMorse
+public import Oka.HyperLerayEuler
+public import Oka.HyperAnalyticEuler
+public import Oka.HyperExactMorse
+public import Oka.HyperSheafAdditive
+public import Oka.HyperTermsEuler
+public import Oka.HyperTotalInvariant
+public import Oka.HyperTotalEuler
+public import Oka.HyperFibreCharacteristic
+public import Oka.HyperIntervalMap
+public import Oka.HyperIntervalDerived
+public import Oka.HyperIntervalTower
+public import Oka.HyperTermPage
+public import Oka.HyperTermTails
+public import Oka.HyperTermConvergence
+public import Oka.HyperTermGrauert
+public import Oka.HyperTermSingleMap
+public import Oka.HyperTermJump
+public import Oka.HyperTermDiskDelta
+public import Oka.HyperTermDifferential
+public import Oka.HyperTermRow
+public import Oka.HyperComplexNatural
+public import Oka.HyperExtendNatural
+public import Oka.HyperSingleNatural
+public import Oka.HyperTermSecond
+public import Oka.HyperChangedObject
+public import Oka.HyperChangedFibre
+public import Oka.HyperFreeDiagonal
+public import Oka.HyperPageIsolate
+public import Oka.HyperProfileLimit
+public import Oka.HyperChangedDiagonal
+public import Oka.HyperChangedSurvivor
+public import Oka.HyperExactRow
+public import Oka.HyperClassicalSequence
+public import Oka.HyperFibreSequence
+public import Oka.HyperFibreMorse
+public import Oka.HyperFibreSurvivor
+public import Oka.HyperFibreComparison
+public import Oka.HyperFibreRange
+public import Oka.HyperEqualityCriterion
+public import Oka.HyperFibreEquality
+public import Oka.HyperUniversalRange
+public import Oka.HyperLeftHomology
+public import Oka.HyperDerivedEdge
+public import Oka.HyperShiftedCohomology
+public import Oka.HyperModelEdge
+public import Oka.HyperEdgeBoundary
+public import Oka.HyperDerivedSquare
+public import Oka.HyperDerivedIso
+public import Oka.HyperExchangeIso
+public import Oka.HyperStrictNaturality
+public import Oka.HyperRingedExchange
+public import Oka.HyperRingedChange
+public import Oka.HyperAnalyticChange
+public import Oka.HyperCochainBoundary
+public import Oka.HyperDiagramBoundary
+public import Oka.HyperComparisonSequence
+public import Oka.HyperComparisonLadder
+public import Oka.HyperRingedLadder
+public import Oka.HyperRowRightExact
+public import Oka.HyperFlatQuotient
+public import Oka.HyperFlatSequencePull
+public import Oka.HyperChangeSequence
+public import Oka.HyperBottomEdge
+public import Oka.HyperFocalMap
+public import Oka.HyperFocalAction
+public import Oka.HyperPlacedExact
+public import Oka.HyperPlacedZero
+public import Oka.HyperPlacedAction
+public import Oka.HyperPlacedNaturality
+public import Oka.HyperGodementBoundary
+public import Oka.HyperQuotientCompare
+public import Oka.HyperGodementComparison
+public import Oka.HyperPlacedAdjoint
+public import Oka.HyperPlacedCriterion
+public import Oka.HyperChangeShift
+public import Oka.HyperAnalyticPlaced
+public import Oka.HyperMixedSequence
+public import Oka.HyperWindowPrefix
+public import Oka.HyperPrefixMap
+public import Oka.HyperMixedComparison
+public import Oka.HyperPrefixDescent
+public import Oka.HyperFlatBaseChange
+public import Oka.HyperPrefixSupport
+public import Oka.HyperPrefixFamily
+public import Oka.HyperPrefixRange
+public import Oka.HyperComplexException
+public import Oka.HyperComplexRegular
+public import Oka.HyperComplexGeneric
+public import Oka.HyperWindowIso
+public import Oka.HyperComplexStable
+public import Oka.HyperComplexRestriction
+public import Oka.HyperComplexStrata
+public import Oka.HyperJointStrata
+public import Oka.HyperPointPush
+public import Oka.HyperFibreSpecialization
+public import Oka.HyperPushChoice
+public import Oka.HyperFibreIsomorphism
+public import Oka.HyperStratumFibre
+public import Oka.HyperFibreConstructible
+public import Oka.HyperFibreFinite
+public import Oka.HyperFibrePrefix
+public import Oka.HyperBoundedChange
+public import Oka.HyperDegreeResidue
+public import Oka.HyperDegreeStrata
+public import Oka.HyperFibreDegrees
+public import Oka.HyperFibreMapNumbers
+public import Oka.HyperCorankSequence
+public import Oka.HyperMapProfiles
+public import Oka.HyperDegreeMapStrata
+public import Oka.HyperPushTransition
+public import Oka.HyperMapRanks
+public import Oka.HyperMapDetection
+public import Oka.HyperEdgeComposite
+public import Oka.HyperPostExt
+public import Oka.HyperEdgeTransitivity
+public import Oka.HyperComparisonExt
+public import Oka.HyperPastedSquare
+public import Oka.HyperExchangePasting
+public import Oka.HyperActionCongruence
+public import Oka.HyperComposedUnit
+public import Oka.HyperFactoredChange
+public import Oka.HyperReselectedChange
+public import Oka.HyperReselectionTests
+public import Oka.HyperDefectChange
+public import Oka.HyperSpecialSequence
+public import Oka.HyperSpecialLoci
+public import Oka.HyperSpecialTransition
+public import Oka.HyperSpecialBundleRanks
+public import Oka.HyperSpecialOnePoint
+public import Oka.HyperSpecialAllDegrees
+public import Oka.CurveSelectSlice
+public import Oka.CurveSelectPunctured
+public import Oka.CurveSelectRegular
+public import Oka.CurveSelectParam
+public import Oka.CurveSelectImage
+public import Oka.CurveSelectUpper
+public import Oka.HyperFiniteExchange
+public import Oka.HyperAnalyticScalar
+public import Oka.AnalyticSpaceImmersionUnitPull
+public import Oka.HyperCurveWindow
+public import Oka.HyperCurveStalkSequence
+public import Oka.HyperCurveSpecial
+public import Oka.HyperCurveFlat
+public import Oka.HyperCurveBound
+public import Oka.HyperSemicontinuity
+public import Oka.HyperSimultaneousJump
+public import Oka.HyperFlatJumpClosure
+public import Oka.HyperCurveRanks
+public import Oka.HyperDiscMorse
+public import Oka.HyperIntervalJump
+public import Oka.HyperPartialConstancy
+public import Oka.HyperEulerVariation
+public import Oka.HyperGenericMorse
+public import Oka.HyperDiscDrop
+public import Oka.HyperDiscCriterion
+public import Oka.HyperDiscSize
+public import Oka.HyperDiscProfiles
+public import Oka.HyperDiscSample
+public import Oka.HyperConeBalance
+public import Oka.HyperArrowFlat
+public import Oka.HyperArrowTest
+public import Oka.HyperArrowOpen
+public import Oka.HyperArrowIndex
+public import Oka.HyperArrowBounds
+public import Oka.HyperArrowLocus
 
 /-!
 # Oka coherence, finite maps, Stein embeddings, Cartan A and B, and proper direct images
@@ -1959,4 +2202,239 @@ public import Oka.CohomologyDoubleFlat
 * Locally uniform finite formulas for the threefold alternating sum
 * A constructible Euler characteristic independent of the two differentials
 * Local constancy of the iterated Euler characteristic for termwise flat families
+* Bounded-below right derived functor computed by injective complexes
+* Comparison with classical right derived functors in all shifts
+* First possible cohomology as a layer of a truncation triangle
+* Long exact cohomology sequence and kernel-cokernel short exact sequence
+* Degreewise transfer of stability from ordinary right derived functors
+* Grauert coherence of the actual derived direct image of a bounded-below complex
+* Diagonal detection for hypercohomology and the support of the result
+* Simultaneous support and local dimension bounds from one point over a stalk
+* A closed analytic envelope with coherent ideal for each hypercohomology support
+* Global and locally uniform cohomological amplitude of derived proper direct image
+* Edge isomorphisms via the lowest and highest truncation layers
+* Identification of the extreme cohomology sheaves of the derived direct image
+* Transfer of stable properties and closed supports from terms to cohomology
+* Grauert for bounded-below cochain complexes with proper termwise support
+* Computing a single surviving entry of a cohomology diagonal
+* Cohomology of finite direct images and the vanishing criterion on lower layers
+* Derived global sections as complex vector spaces and comparison with ordinary cohomology
+* Cartan–Serre finiteness in one degree for complexes bounded below
+* Upper bounds for hypercohomology from the dimensions of compact cohomology supports
+* A finite range of finite-dimensional hypercohomology groups
+* Computation and zero detection for hypercohomology on Stein spaces
+* Triangulated full subcategories defined by conditions on all cohomology objects
+* Conservativity of derived global sections on Stein spaces with coherent cohomology
+* Vanishing and finite-dimensionality tests from the cohomology supports over Stein spaces
+* Bounded and bounded-below full subcategories, with a triangulated restriction principle
+* Proper holomorphic direct image as a triangulated functor on bounded-below coherent cohomology
+* Restriction to bounded coherent cohomology and control of both ends
+* Local boundedness above in the bounded-below category is a triangulated condition
+* Total support under direct image and the closure bound without properness
+* Fibrewise upper bounds and local boundedness of proper derived direct images
+* Proper derived direct image on locally bounded coherent cohomology
+* Triangulated full subcategories from families of allowed total supports
+* Properness on total support and local bounds over compact subsets
+* Locally bounded derived direct image under properness on the total support
+* Derived direct image of compactly supported complexes along any holomorphic map
+* Preservation of proper support over an arbitrary auxiliary base
+* Comparison of composite right derived functors, including shifts
+* The cone criterion for computing right derived functors
+* Cycle sequences in bounded-below resolutions
+* Adapted classes and composition of derived functors
+* Flasque resolutions for direct image and sections
+* Composition of derived direct images for arbitrary morphisms of ringed spaces
+* Natural cohomology comparisons for exact functors
+* The derived Leray formula over each open set with scalar restriction
+* Proper direct image on a Stein base detected by hypercohomology
+* The E2 page of a right derived functor on a bounded-below complex
+* The total term and its increasing filtration for a spectral object
+* Finite exhaustive filtration and explicit stabilization on every diagonal
+* A convergent Grothendieck spectral sequence for a composite functor
+* Leray for two morphisms of ringed spaces and properness in each degree
+* Coherence of all Leray pages and the filtration on the higher direct image
+* Leray for sections over an open set and comparison with ordinary sheaf cohomology
+* Five exact terms with the actual second differential
+* The transgression and five-term sequences of direct images and sections
+* Degeneration by degree and support constraints on the second page
+* Recovering extensions and isolated terms from a convergent spectral sequence
+* Fibre and stalk dimensions through two successive direct images
+* Degeneration by relative dimension and the two-column short exact sequence
+* Long exact sequences from cokernels and kernels of consecutive maps
+* A long exact sequence from two rows and its application to composite functors
+* Leray in all positive degrees for support fibres of dimension at most one
+* Supports and local dimensions of a convergent spectral sequence.
+* Simultaneous dimension bounds at a surviving Leray term.
+* Isolation on the second page and survival of the support germ.
+* Degeneration with different fibre bounds over different points.
+* Pointwise support criterion and maximum formula for the composite direct image.
+* Finite dimensions, short exact sequences and homology under exact realization.
+* Diagonal counts on all pages and equality at the limit.
+* An exact formula for the dimension loss from the second page to the abutment.
+* Morse inequalities and Euler equality for a convergent spectral sequence.
+* Strong Morse inequalities from the cohomology of cohomology sheaves.
+* The Euler characteristic of a compactly supported bounded coherent complex.
+* Morse inequalities and Euler characteristic through a derived direct image.
+* First quadrant Morse inequalities and Euler sums over a bounded rectangle.
+* The Leray triangle, Morse inequalities, and Euler characteristic for a compactly supported coherent sheaf.
+* Euler and Leray identities in the bundled analytic space interface.
+* Morse inequalities for a short exact sequence after a right derived functor.
+* Additivity of the Euler characteristic of coherent sheaves with compact support.
+* Euler characteristic in terms of the sheaves in a finite cochain complex.
+* Additive invariants on the terms of a total complex.
+* Actual hypercohomology of the total complex of a finite coherent bicomplex.
+* The triple alternating sum equals the Euler characteristic of the actual fibre total complex.
+* cochain intervals and their transition maps
+* degreewise split short exact sequences and triangles
+* functorial interval triangles as a spectral object
+* the first page of the termwise spectral sequence
+* the two endpoint vanishings in cochain degree
+* strong convergence and explicit page bounds for the first spectral sequence
+* coherence on every page from the termwise Grauert theorem
+* morphisms between cochain filtrations
+* functoriality of the connecting map between adjacent windows
+* acyclicity and invertibility for the identity disk
+* first-page differential computed via the identity disk
+* coherent normalization of complete rows and their homology
+* comparison maps on complexes of injectives
+* the derived comparison as an isomorphism of functors
+* first differential and row-cohomology formula for the second page
+* the termwise spectral sequence after ordinary analytic base change
+* universal second-page comparison over an adapted base
+* finite locally free filtrations and rank formulas on stable diagonals
+* vanishing criteria and a single surviving term on a diagonal
+* bundle ranks and stable components detected by a numerical second page
+* a one-fibre criterion for locally free derived direct images
+* base change of graded pieces and the comparison through a single entry
+* the term spectral sequence under an exact functor and a replacement of the row functor
+* a complex-linear spectral sequence for sheaf hypercohomology
+* the abutment on the actual analytic fibre and the second-page row description
+* finite-dimensional fibre hypercohomology and exact losses to higher differentials
+* fibre hypercohomology on a diagonal with no possible higher differentials
+* comparison with the actual fibre over all later analytic base changes on an isolated diagonal
+* a finite support bound for the degrees, uniform on compact subsets
+* a numerical test for the vanishing of all higher differentials incident to a diagonal
+* a finite test for degeneration of the actual fibre spectral sequence
+* a common finite range for all base changes over an adapted piece and its fibres
+* the natural comparison with a left exact functor on homology
+* the natural edge from derived cohomology to a left exact functor applied to cohomology
+* shifted morphisms under localization and additive functors
+* shift compatibility on cochain complexes and injective models
+* shift compatibility of the derived edge on all morphisms
+* cohomology comparison across a square, preserving maps of every degree
+* lifting a strict cochain diagram and transporting isomorphisms to the derived level
+* exchanging two derived composites including the unit formula
+* the cohomology exchange map on diagrams of complexes and its computation
+* exchange on an arbitrary commuting square of ringed spaces
+* the natural base change transformation for cohomology of derived direct images on ringed spaces
+* the base change map for the actual hyperdirect image on an analytic pullback square
+* the canonical connecting map of a short exact sequence in the bounded below derived category
+* compatibility with connecting maps under a strict diagram across an additive functor
+* two out of three for comparison of long exact sequences
+* the derived long exact sequence and its comparison after transposition by adjunction
+* base change for the middle complex in a short exact sequence on a ringed square
+* right exact functors and the consecutive cokernels of an exact pair
+* flat quotients, exactness of pullback and descent of flatness
+* pullback of a long exact sequence flat on stalks with cofinal vanishing
+* stalkwise conditions for comparison of analytic base change along a short exact sequence
+* the bottom edge for a single object of a left exact functor
+* natural evaluation of cohomology at a term with zero adjacent differentials
+* the derived unit and a square of functors at an isolated term
+* single terms and exact sequences of coefficients as bounded below complexes
+* canonical identification from the unit of right derivation
+* the degree zero comparison recovers the original square
+* exact pairs for the connecting map of a sequence placed in degree zero
+* dimension shift through two exact pairs from a Godement row
+* a natural identification of the two higher direct images normalized by dimension shifting
+* agreement of the derived comparison with the higher direct image comparison
+* the actual base change map in degree zero placement and a criterion in all degrees
+* transport of the base change comparison across shifted cochain isomorphisms
+* analytic base change for a coefficient placed in an arbitrary integer degree
+* exactness from a pointwise alternative on the new base
+* the split coefficient sequences of brutal truncations, before localization
+* the projection to a finite prefix after an arbitrary additive functor
+* a finite criterion for the base change morphism in degree n
+* finite induction reducing comparison to ordinary sheaf base change
+* flat analytic base change for the actual derived direct image of a bounded below complex
+* a termwise support bound for all total degrees of the hyperdirect image
+* local finiteness of the family of prefixes up to the degree where cohomology stabilizes
+* Grauert coherence for every prefix and a finite range over each compact set
+* a single analytic exceptional locus for the complex and all its prefixes
+* local frames and base change on the complement of the common exception
+* generic base change of complexes on a reduced analytic space for arbitrary analytic pullbacks
+* transport of brutal windows under additive functors and complex isomorphisms
+* freeness of the pulled groups and preservation of good loci after every further base change
+* iteration of ordinary pullback and invariance of complex regularity under choice of fibre product
+* regular connected strata with universal cohomology and base change for all prefixes and the abutment
+* one adapted stratification for a finite set of source spaces, maps and complexes over one base
+* natural identification of derived pushforward to the analytic point with the actual hypercohomology groups
+* natural specialization from residues of the derived pushforward to the true cohomology of ordinary fibre restrictions
+* natural comparison of ordinary pullback pushforwards for two choices of the same Cartesian square
+* transport of actual fibre hypercohomology including all induced maps under arbitrary analytic change of base
+* residue comparison and the full dimension sequence on each connected adapted base without assumptions on higher differentials
+* constructibility of the entire fibre hypercohomology profile on a possibly nonreduced analytic base
+* finite fibre groups in every degree with only termwise proper support and coherence
+* finite prefix projections on derived direct images and fibre groups after arbitrary change of base
+* generic base change and constructible fibre profiles in a range with no upper bound on the complex
+* degreewise universal comparison, specialization and detection of vanishing by a single fibre
+* one compatible filtration for the full complex in every prescribed bounded-above range
+* one fibre and finitely many degrees detect the zero derived direct image after every nonempty base change
+* natural comparison of maps on the actual fibre and the rank and nullity identities
+* constructible cokernel dimensions with local finiteness required only on the target complex
+* joint constructibility of the dimensions of both groups, the image, kernel and cokernel of each fibre map
+* one compatible filtration for the induced maps on all rows and the maps on actual derived direct images
+* one-fibre isomorphism test and natural comparison after further base change
+* universal kernel, image and cokernel bundles with ranks computed by the original fibre map
+* constructible isomorphism locus and a finite test for isomorphisms of derived direct images by one derived fibre
+* composition of the comparison on homology of short complexes
+* transitivity of the edge transformation on the bounded below derived category
+* pasting an ordinary diagram at the level of complexes
+* pasting of the exchange isomorphisms for derived functors
+* transitivity of the comparison defined from a pair of cochain maps
+* pasting of two analytic squares and composition of the termwise adjunction units
+* canonical transitivity for hypercohomology base change as a natural transformation
+* compatibility of the canonical change with replacement of a pullback
+* cokernel dimensions and isomorphism tests under pasting and replacement
+* constructibility of the defect of specialization in each degree
+* rank, nullity, and simultaneous control of the defects of specialization
+* the constructible specialization profile and the loci of injectivity, surjectivity and bijectivity
+* constant rank and natural transition for the arrow from the original base
+* kernel, image and cokernel bundles under arbitrary further analytic base change
+* one-point detection of injectivity, surjectivity, vanishing and invertibility after any nonempty further base change
+* simultaneous stratification of comparisons in every degree, with a uniform finite range on compacts
+* slicing a difference of analytic sets down to a curve
+* a one-dimensional normal branch through a boundary point
+* selection of a regular curve germ in any complex space
+* rescaling a scalar coordinate to the pointed unit disc
+* analytic disc selection inside a prescribed neighbourhood
+* disc tests for analyticity, local inequalities and upper semicontinuity
+* finite exchange and the base change map induced by the cochain restriction unit
+* global scalar endomorphisms on derived cohomology of cochain complexes
+* the restriction unit for arbitrary coefficients and the defining ideal after base change
+* the short exact sheaf sequence for a regular parameter on a curve
+* restriction and comparison on stalks over a curve
+* the exact specialization sequence for hypercohomology over a curve
+* the dimension formula assuming flatness only along the given fibre
+* frequent fibre bounds over reduced bases and at flat fibres over a curve
+* upper semicontinuity and analytic jumping of fibre hypercohomology on arbitrary complex bases
+* simultaneous inequalities and monotone profile tests
+* the analytic closure of a jump locus is exact at every flat fibre
+* the two adjacent defects and exact partial Euler sum over a complex curve
+* simultaneous Morse inequalities for all integer degrees under specialization
+* coherence, proper support and flatness needed only on a finite interval
+* semicontinuity and analytic jumping loci of signed partial Euler sums
+* Euler characteristic of the fibre complex and its local constancy
+* specialization from a generic fibre profile on an irreducible analytic subset
+* defect and the partial Euler sum along an arbitrary analytic disc
+* testing bounds for partial Euler drops and constancy by specialization on every disc
+* local constancy of one fibre dimension and local freeness in two degrees on all pointed discs
+* realizing all neighbouring hypercohomology profiles by small discs
+* a common finite family of discs for specialization in all degrees
+* mapping cone and the rank identity on a distinguished triangle after exact realization
+* coherence, proper supports and relative flatness for mapping cones
+* cokernel and next kernel of the actual map on fibre hypercohomology
+* analytic failure locus of the derived fibre isomorphism and its pointwise persistence
+* expressing a single rank by three signed partial Euler sums
+* bounding loss of rank by dimension losses without a constant dimension assumption
+* persistence of epimorphisms and monomorphisms and analytic determinantal loci on subsets
 -/

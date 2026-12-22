@@ -2,7 +2,7 @@
 
 [日本語](RIEMANN.ja.md) · [Source](../ANNS/Riemann/Triangulation.lean#L73) · [Examples](../Examples/RiemannFinite.lean)
 
-Every compact Hausdorff Riemann surface admits a finite topological triangulation. Connectedness is unnecessary. This supplement first appeared in v0.57.0. In the [bilingual index](search.html), search for `compact_riemann_triangulable`. The count of 490 numbered entries stays unchanged.
+Every compact Hausdorff Riemann surface admits a finite topological triangulation. Connectedness is unnecessary. This supplement first appeared in v0.57.0. In the [bilingual index](search.html), search for `compact_riemann_triangulable`. The count of 513 numbered entries stays unchanged.
 
 ```lean
 import ANNS.Riemann.Triangulation
