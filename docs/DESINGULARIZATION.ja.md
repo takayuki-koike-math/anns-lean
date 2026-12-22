@@ -2,6 +2,23 @@
 
 ANNS v1.2 p.442。[利用できる定理と旧版からの移行](RESOLUTION.ja.md) · [追加仮定](ASSUMPTIONS.ja.md#desingularization-tower)
 
+被約複素空間で**特異集合の各連結成分がコンパクト**なら、[`IdentityGluing.Neighbourhoods.resolve_compact_components`](../Examples/LocalResolutionSeries.lean) により、自然数順の一つの塔から非特異空間を始域とする固有改変を構成できます。正則部分上では同型で、特異集合の全逆像は単純正規交差です。特異集合全体のコンパクト性も、次元や各成分での解消の長さの一様な上限も要りません。相対コンパクト開集合上での有限分解には `desingularize_compact_components` を使います。
+
+一方、[旧入力への反例となった被約曲面](../Examples/LocalResolutionDifference.lean)では、特異集合は連結かつ非コンパクトです。`LocalBlowups.strict_difference` は、相対コンパクト開集合上で有限分解をもつ一つの固有改変によってこの曲面を非特異化します。[`two_not_one` と `essential_limit`](../Examples/LocalResolutionSeries.lean) により、二つの塔を合成すれば非特異化でき、自然数順の一つの塔では足りず、最初の塔の極限段階が必要と分かります。
+
+[各連結成分と複数の塔](LOCAL_RESOLUTION_SERIES.ja.md) · [局所有限な非特異化と自然数順の塔の差](LOCAL_RESOLUTION_DIFFERENCE.ja.md)
+
+```lean
+import ANNS.ChapterIII.LocalResolutionSeries
+import ANNS.ChapterIII.LocalResolutionDifference
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check IdentityGluing.Neighbourhoods.resolve_compact_components
+#check LocalBlowups.strict_difference
+#check LocalBlowups.essential_limit
+#check LocalBlowups.two_not_one
+```
+
 [`Marked.CompactPart.finite_near`](../Examples/CompactPartResolution.lean) は、被約複素空間の任意のコンパクト集合を一つの開近傍に収め、その上で有限対数的解消を構成します。空間もその特異集合もコンパクトとは限りません。[局所有限分解](../Examples/LocalResolutionFactors.lean)では、**同じ固有改変**を固定し、各相対コンパクト開集合への制限の有限分解を考えます。
 
 [`LocalBlowups.Compatible.log_singular`](../Examples/LocalResolutionSNC.lean) による貼り合わせには **有向な開被覆と、そこで両立する最終射** が必要です。各開集合での有限解消の存在だけでは両立性は得られません。一般にこれらのデータを構成する問題は未解決です。

@@ -217,5 +217,7 @@ public import ANNS.ChapterIII.NaturalTowerCounterexample
 public import ANNS.ChapterIII.CompactPartResolution
 public import ANNS.ChapterIII.LocalResolutionFactors
 public import ANNS.ChapterIII.LocalResolutionSNC
+public import ANNS.ChapterIII.LocalResolutionDifference
+public import ANNS.ChapterIII.LocalResolutionSeries
 
 /-! # ANNS v1.2, Chapter III. Sections 1 and 2 with end exercises. See docs/CHAPTER_III.md. -/

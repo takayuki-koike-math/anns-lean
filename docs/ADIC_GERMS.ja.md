@@ -12,9 +12,12 @@ $$
 \sum_{k\ge 1} \frac{w^k}{1-kz}.
 $$
 
-有限個の係数ごとに共通の近傍を取れますが、極 $1/k$ が原点に近づくため、全係数に共通の近傍はありません。したがって[この写像](../ANNSUedaBridge/AdicHolCounterexample.lean)は全射ではありません。一方、[茎を $w$ 進完備化](../ANNSUedaBridge/AdicHolCompletion.lean)すれば、芽を係数とする形式級数環全体を得ます。ここでは原文の二つの表示から出発しています。二変数の正則局所環から表示を導く部分は未収録です。
+有限個の係数ごとに共通の近傍を取れますが、極 $1/k$ が原点に近づくため、全係数に共通の近傍はありません。したがって[この写像](../ANNSUedaBridge/AdicHolCounterexample.lean)は全射ではありません。一方、[茎を $w$ 進完備化](../ANNSUedaBridge/AdicHolCompletion.lean)すれば、芽を係数とする形式級数環全体を得ます。
+
+[$\mathbb C^2$ の直線 $w=0$ に沿う完備化](JET_LIMIT.ja.md)では、この二つの環を二変数の正則関数から導きます。係数の比較には `CommonDomain.remark_2_20`、完備化層の茎から局所環の完備化への自然な写像には `Cylinder.Plane.remark_2_20` が使えます。
 
 ```lean
+import ANNSUedaBridge.FiniteJetPlaneExample
 import ANNSUedaBridge.AdicCoordinate
 import ANNSUedaBridge.AdicHolCompletion
 import ANNSUedaBridge.AdicStalkPoint
@@ -22,6 +25,7 @@ import ANNSUedaBridge.AdicStalkPoint
 open ANNS.ChapterIV.JetTopology
 
 #check CommonDomain.remark_2_20
+#check Cylinder.Plane.remark_2_20
 #check CommonDomain.common_iff
 #check CommonDomain.completion
 #check FormalPrinciple.Change.Model.isolatedEquiv

@@ -16,3 +16,4 @@ public import ANNSUedaBridge.AdicHolCompletion
 public import ANNSUedaBridge.AdicStalkPoint
 public import ANNSUedaBridge.UedaReducedDivisor
 public import ANNSUedaBridge.UedaUnitaryCriterion
+public import ANNSUedaBridge.FiniteJetPlaneExample

@@ -12,9 +12,12 @@ $$
 \sum_{k\ge 1} \frac{w^k}{1-kz}.
 $$
 
-Each finite list of coefficients has a common domain. The poles $1/k$ approach zero, so the full list has none. The [comparison](../ANNSUedaBridge/AdicHolCounterexample.lean) is injective and fails to be surjective. [Completing the stalk](../ANNSUedaBridge/AdicHolCompletion.lean) in the $w$-adic topology gives the full series ring. This formalization starts with the displayed rings in the notes. Deriving those descriptions from a two-variable holomorphic local ring remains outside its scope.
+Each finite list of coefficients has a common domain. The poles $1/k$ approach zero, so the full list has none. The [comparison](../ANNSUedaBridge/AdicHolCounterexample.lean) is injective and fails to be surjective. [Completing the stalk](../ANNSUedaBridge/AdicHolCompletion.lean) in the $w$-adic topology gives the full series ring.
+
+For the [line $w=0$ in $\mathbb C^2$](JET_LIMIT.md), the library derives both rings from holomorphic functions of two variables. Use `CommonDomain.remark_2_20` for the coefficient comparison and `Cylinder.Plane.remark_2_20` for the natural map from the stalk of the completed sheaf to the completed local ring.
 
 ```lean
+import ANNSUedaBridge.FiniteJetPlaneExample
 import ANNSUedaBridge.AdicCoordinate
 import ANNSUedaBridge.AdicHolCompletion
 import ANNSUedaBridge.AdicStalkPoint
@@ -22,6 +25,7 @@ import ANNSUedaBridge.AdicStalkPoint
 open ANNS.ChapterIV.JetTopology
 
 #check CommonDomain.remark_2_20
+#check Cylinder.Plane.remark_2_20
 #check CommonDomain.common_iff
 #check CommonDomain.completion
 #check FormalPrinciple.Change.Model.isolatedEquiv

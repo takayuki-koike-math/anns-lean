@@ -1,8 +1,37 @@
-# III.2.72 · Finite resolution near compact sets and gluing
+# III.2.72 · Resolution towers and local factorizations
 
 [日本語](RESOLUTION.ja.md) · [Chapter III](CHAPTER_III.md) · [Assumptions](ASSUMPTIONS.md) · [ANNS v1.2, p. 442](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
 **If you used v0.73.0 or earlier**, check whether your proof takes `Resolution.DesingularizationInput` as an argument. Version 0.74.0 proved its negation. A lemma taking this argument remains a valid implication in Lean, but its premise is impossible. Such a lemma cannot establish the claimed application. Its list of axioms alone will not reveal the problem. Read the hypotheses with `#check`.
+
+## When each connected component of the singular locus is compact
+
+Let $R$ be a reduced complex space with singular locus $S$. If every connected component of $S$ is compact, [`resolve_compact_components`](../ANNS/ChapterIII/LocalBlowCompactComponents.lean) gives a **single tower** of blowups with smooth centers indexed by the natural numbers. The resulting modification is an isomorphism over the regular locus. Its source is smooth and the inverse image of $S$ has simple normal crossings.
+
+The theorem needs no bound on the dimension of $R$ or on the lengths of the finite sequences used near individual components. The entire locus $S$ may be noncompact. Only finitely many stages act nontrivially over any relatively compact open set.
+
+```lean
+import ANNS.ChapterIII.LocalResolutionSeries
+import ANNS.ChapterIII.LocalResolutionDifference
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check IdentityGluing.Neighbourhoods.resolve_compact_components
+#check IdentityGluing.Neighbourhoods.desingularize_compact_components
+#check LocalBlowups.tower_iff_compact_components
+#check LocalBlowups.strict_difference
+#check LocalBlowups.two_not_one
+#check LocalBlowups.essential_limit
+#check LocalBlowups.crossings_dimension
+```
+
+Fix a proper modification $\pi$ satisfying `Over π W`, which includes being an isomorphism off $W$. If each connected component of $W$ is compact, [`tower_iff_compact_components`](../Examples/LocalResolutionDifference.lean) compares two descriptions of the same map. A single such tower exists exactly when the map factors into finitely many blowups over each relatively compact open subset. The factorization may depend on the open set.
+
+## When two towers are needed
+
+The [counterexample to the old input](../Examples/NaturalTowerCounterexample.lean) has a connected noncompact singular locus. [`strict_difference`](../ANNS/ChapterIII/LocalBlowDifference.lean) gives a proper modification with smooth source and local finite factorizations, although no single tower of the required type can have smooth source. [`two_not_one` and `essential_limit`](../ANNS/ChapterIII/LocalBlowLimit.lean) show how to obtain such a modification using two towers in succession. The second starts at the limit of the first. In this example the first cannot be replaced by a finite sequence.
+
+More generally, let $W$ be an analytic subset of $S$ with compact connected components. Suppose each point of $S$ outside $W$ has a normal crossings presentation and local dimension at most $n$. Then [`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) gives a smooth source using $n+1$ successive towers. The [examples](../Examples/LocalResolutionSeries.lean) include local finiteness and the isomorphism over the regular locus. The successive-tower results make no claim of simple normal crossings for the full inverse image. The general case of III.2.72 remains open here.
 
 ## Finite resolution near any compact set
 
@@ -82,7 +111,7 @@ $$
 z=0, \qquad z=y^2-x\varphi(x)^2 .
 $$
 
-The entire function $\varphi$ has order $n$ at each nonnegative integer $n$. The growing orders of contact give an obstruction to resolving this space by a tower of the specified form. [`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) rules out such a tower with smooth source. The existence of a proper smooth model and constructions allowing other orders remain separate questions. The counterexample alone does not settle the general statement of III.2.72.
+The entire function $\varphi$ has order $n$ at each nonnegative integer $n$. The growing orders of contact give an obstruction to resolving this space by a tower of the specified form. [`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) rules out such a tower with smooth source. The [two-tower construction](../Examples/LocalResolutionSeries.lean) supplies a smooth source for this same surface. The counterexample alone does not settle the general statement of III.2.72.
 
 ## Migrating earlier applications
 

@@ -91,6 +91,13 @@ run_cmd do
     count := count + 1
   unless unresolved.isEmpty do throwError "Undeclared global-input dependencies: {unresolved}"
   let safe : Array Name := #[
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.essential_limit,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.crossings_dimension,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.IdentityGluing.Neighbourhoods.resolve_compact_components,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.IdentityGluing.Neighbourhoods.desingularize_compact_components,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.strict_difference,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.locally_finite_not_tower,
+    `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.LocalBlowups.tower_iff_compact_components,
     `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.Marked.Samuel.compact_singular_resolution,
     `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution.NaturalTower.Sheets.counterexample,
     `ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Integration.theorem_2_96_direct,

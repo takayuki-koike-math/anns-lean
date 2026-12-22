@@ -23,6 +23,8 @@ import ANNS.Ueda
 
 ## IV.6.4–5 · Formal units and Ueda’s invertible sheaf
 
+[IV.2.1, IV.2.4 and IV.2.20–21](JET_LIMIT.md) construct the inverse limit of finite jet sheaves. The example of a line in the plane shows that taking a stalk can fail to preserve it.
+
 [IV.6.4 and IV.2.22](ADIC_GERMS.md) exhibit a formal unit with holomorphic lifts at every finite order that no single germ realizes. [IV.6.5](../Examples/UedaComparison.lean) starts with a line bundle whose restriction to a compact center is unitary flat. Tensoring with the dual of a flat extension gives Ueda’s invertible sheaf. Its class vanishes exactly when the original bundle becomes unitary flat on a smaller neighborhood.
 
 ## IV.6.15 · Exceptional sets of strongly 1-convex manifolds

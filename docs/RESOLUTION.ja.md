@@ -1,8 +1,37 @@
-# III.2.72　コンパクト集合の近傍での有限解消と貼り合わせ
+# III.2.72　特異点解消の塔と局所的な分解
 
 [English](RESOLUTION.md) · [第III章](CHAPTER_III.ja.md) · [仮定一覧](ASSUMPTIONS.ja.md) · [ANNS v1.2 本文442頁](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=460)
 
 **v0.73.0 以前の利用者へ**　証明の引数に `Resolution.DesingularizationInput` が入っていないか確認してください。この命題の否定は v0.74.0 で証明済みです。この引数を取る補題は含意としては正しくても、前提を満たせないため、そこから目的の結論を得ることはできません。定理の引数は `#print axioms` に出ないので、`#check` で型を確認してください。
+
+## 特異集合の各連結成分がコンパクトな場合
+
+被約複素空間 $R$ の特異集合を $S$ とします。$S$ の各連結成分がコンパクトなら、[`resolve_compact_components`](../ANNS/ChapterIII/LocalBlowCompactComponents.lean) により、滑らかな中心のブローアップを自然数順に並べた**一つの塔**で全体を解消できます。得られる固有改変の始域は非特異で、正則部分上では同型となり、$S$ の逆像は単純正規交差です。
+
+$S$ 全体は非コンパクトでも構いません。$R$ の次元にも、各成分の近くで使う有限列の長さにも一様な上界は不要です。どの相対コンパクトな開集合の上でも非自明な段は有限個です。
+
+```lean
+import ANNS.ChapterIII.LocalResolutionSeries
+import ANNS.ChapterIII.LocalResolutionDifference
+
+open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
+
+#check IdentityGluing.Neighbourhoods.resolve_compact_components
+#check IdentityGluing.Neighbourhoods.desingularize_compact_components
+#check LocalBlowups.tower_iff_compact_components
+#check LocalBlowups.strict_difference
+#check LocalBlowups.two_not_one
+#check LocalBlowups.essential_limit
+#check LocalBlowups.crossings_dimension
+```
+
+[すでに与えられた固有改変](LOCAL_RESOLUTION_DIFFERENCE.ja.md) $\pi$ については `tower_iff_compact_components` が使えます。$W$ の外で同型であることなどを含む `Over π W` と、$W$ の各連結成分のコンパクト性を仮定します。このとき、$\pi$ が自然数順の一つの塔で表せることと、各相対コンパクト開集合上で有限列に分解できることは同値です。分解は開集合ごとに異なっても構いません。
+
+## 二つの塔が必要な例
+
+[旧入力への反例の曲面](NATURAL_TOWER_COUNTEREXAMPLE.ja.md)の特異集合は連結かつ非コンパクトです。[`strict_difference`](../ANNS/ChapterIII/LocalBlowDifference.lean) は、自然数順の一つの塔では非特異化できないこの曲面にも、局所的に有限列に分解できる非特異空間からの固有改変を与えます。[`two_not_one` と `essential_limit`](../ANNS/ChapterIII/LocalBlowLimit.lean) は、第一の塔の極限から第二の塔を始めれば非特異化できることを示します。この例では第一の塔を有限列に置き換えることはできません。
+
+さらに $S$ に含まれる解析的部分集合 $W$ の各連結成分がコンパクトで、$S$ のうち $W$ の外の各点で正規交差表示があり、局所次元が $n$ 以下とします。[`crossings_dimension`](../ANNS/ChapterIII/LocalBlowBounded.lean) により、$n+1$ 個の塔で非特異化できます。[複数の塔の用例](../Examples/LocalResolutionSeries.lean)では正則部分上の同型と局所有限性も扱います。複数の塔による結果では全逆像の単純正規交差性は主張していません。一般の被約複素空間に対する III.2.72 は引き続き部分形式化です。
 
 ## 任意のコンパクト集合の近傍での有限解消
 
@@ -82,7 +111,7 @@ $$
 z=0, \qquad z=y^2-x\varphi(x)^2
 $$
 
-の和に被約構造を入れた空間です。各非負整数 $n$ で位数が $n$ となる整関数 $\varphi$ を選ぶと、接触次数が増大します。[`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) は、この空間には旧入力の形の塔で非特異な空間から来るものが存在しないことを示します。非特異な空間からの固有改変そのものや、ほかの順序を許す局所有限な構成の存在は別の問題です。この反例だけで原文の III.2.72 の一般形の成否は判断できません。
+の和に被約構造を入れた空間です。各非負整数 $n$ で位数が $n$ となる整関数 $\varphi$ を選ぶと、接触次数が増大します。[`NaturalTower.Sheets.counterexample`](../Examples/NaturalTowerCounterexample.lean) は、この空間には旧入力の形の塔で非特異な空間から来るものが存在しないことを示します。この曲面を[二つの塔で非特異化する構成](LOCAL_RESOLUTION_SERIES.ja.md)も収録しています。この反例だけで原文の III.2.72 の一般形の成否は判断できません。
 
 ## 以前の利用箇所の移行
 
