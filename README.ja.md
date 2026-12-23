@@ -4,48 +4,47 @@
 
 ## このプロジェクトについて
 
-ANNS Lean は、複素解析・複素幾何・局所力学系の既知の結果を講義ノートに沿って形式化する Lean 4 ライブラリです。小池貴之の[講義ノート ANNS v1.2](https://tkoike.com/lecture/komaba2026/?lang=ja#notes) の番号や定理名で検索し、仮定や証明を確認して、ご自身のプロジェクトに取り込めます。
+ANNS Lean は、複素解析幾何・上田理論・1変数複素力学系の既知の結果を収めた Lean 4 ライブラリです。小池貴之の[講義ノート ANNS v1.2](https://tkoike.com/lecture/komaba2026/?lang=ja#notes) の番号や定理名から仮定と証明を調べ、ご自身のプロジェクトで利用できます。
 
-**第III章 §2 で収録した主要な結論に必要な[外部定理の入力](docs/ASSUMPTIONS.ja.md)は0件です。** それぞれの幾何学的な仮定のもとで、[適合三角形分割](docs/CHAPTER_III.ja.md#triangulations)と[順序付きの局所有限な特異点解消](docs/RESOLUTION.ja.md)を構成しています。
+[岡–Cartan の定理](docs/OKA_CARTAN_SPACES.ja.md)や [Grauert の順像定理](ANNS/ChapterIII/ProperDirectImage.lean#L43)から、[正則写像の芽の線形化](docs/CHAPTER_III.ja.md#brjuno-yoccoz)、[複素曲面内の曲線に関する上田の定理](docs/UEDA.ja.md)まで検索できます。**第III章 §2 で収録した主要な結論に必要な[外部定理の入力](docs/ASSUMPTIONS.ja.md)は0件です。**
 
 ## 使用例
 
-**コンパクトな解析的集合のホモロジー（[III.2.56](https://tkoike.com/lecture/komaba2026/?lang=ja&anns=compact_homology_2_56#lean)）**　複素空間のコンパクトな解析的部分集合 $A$ について、どの次数 $q$ でも $H_q(A, \mathbb{Z})$ は有限生成です。周囲の複素空間に特異点があっても使えます。最後の一行で定理に渡すのは、空間と集合に関する3つの仮定と次数 $q$ だけです。
+**Stein 空間上の高次コホモロジーの消滅（[岡–Cartan の定理 B、III.2.165](https://tkoike.com/lecture/komaba2026/?lang=ja&anns=III.2.165#lean)）**
+
+Stein 空間 $X$ 上の連接解析層 $\mathcal{F}$ について、すべての $q \ge 1$ で $H^q(X,\mathcal{F})=0$ となります。$X$ に特異点があっても使えます。
 
 ```lean
-import ANNS.ChapterIII.CompactHomologyGeneral
+import ANNS.ChapterIII.OkaCartanSpaces
 
-noncomputable section
-
-open Set
-open ANNS.ChapterII.Ringed ANNS.ChapterIII ANNS.AlgebraicTopology
-open ComplexGeometry ComplexGeometry.AnalyticGeometry
-
-variable {R : LocRingSpC} {A : Set R.space}
-
-example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
-    (hc : IsCompact A) (q : ℕ) : Module.Finite ℤ (IntegralSingularHomology A q) :=
-  compact_homology_2_56 h ha hc q
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165_B
 ```
 
-[手元の Lean で試す](#ビルドと利用) · [用例の全文](Examples/ExampleCompactHomology.lean) · [証明を読む](ANNS/ChapterIII/CompactHomologyGeneral.lean)
+[用例](Examples/OkaCartanSpaces.lean)では、`c` が複素空間の条件、`p` が Stein 性、`h` が層の連接性、`e` が $1 \le q$ の証明です。最後の一行で定理 B を適用します。
+
+```lean
+example (q : ℕ) (e : 1 ≤ q) :
+    IsZero ((sheafCohomology (TopCat.of R.space) (structureSheaf R) ⊤ q).obj M) :=
+  theorem_2_165_B c p h q e
+```
+
+[手元で試す](#ビルドと利用) · [定理の宣言](ANNS/ChapterIII/SteinSpaceNumbers.lean#L56) · [定理 A・B の使用例](Examples/OkaCartanSpaces.lean)
 
 | 示したいこと | Lean での使い方 |
 | --- | --- |
-| Stein 空間上の連接層の高次コホモロジーが消滅する | [Cartan の定理 B](Examples/OkaCartan.lean) |
+| 固有正則写像による連接層の順像・高次順像が連接であることを示す | [Grauert の順像定理、III.2.169](ANNS/ChapterIII/ProperDirectImage.lean#L43) |
+| 複素曲面内の正の有限型の滑らかなコンパクト連結曲線について、その近傍から曲線を除いた領域に強多重劣調和関数が存在する | [上田の定理 V.4.6](Examples/UedaFiniteType.lean) |
+| 無理数 $\theta$ に対し、二次式 $z \mapsto e^{2\pi i\theta}z + z^2$ が原点で線形化可能であるための必要十分条件を求める | [Brjuno–Yoccoz の判定 III.3.12](docs/CHAPTER_III.ja.md#brjuno-yoccoz) |
+| 形式複素空間の第0段が Stein なら、連接加群の茎は大域切断で生成され、正の次数のコホモロジーは消滅する | [Cartan の定理 A・B、IV.2.16](docs/FORMAL_SPACES.ja.md#formal-modules) |
 | 円板被覆を持つコンパクト連結 Riemann 面の正準束に正の計量を構成し、次数 $2g-2>0$ を得る | [III.2.177 の計算](docs/CHAPTER_III.ja.md#curve-metrics) |
 | 種数 $g$ のコンパクト連結 Riemann 面で、非零の正則1形式から作る実ベクトル場の指数和 $2-2g$ を求める | [III.2.178 の指数公式](docs/CHAPTER_III.ja.md#curve-index) |
 | 向きを保つ実解析的な円周微分同相写像と回転との実解析的共役を得る | [回転数が実二次無理数または Diophantine 条件を満たす場合、III.3.5–6](docs/CHAPTER_III.ja.md#circle-conjugacy) |
 | 同じ回転数をもつ円周微分同相写像すべての解析的線形化を、回転に十分近い場合と近さを問わない場合とで判定する | [Brjuno 条件と Herman 条件、III.3.11](docs/CHAPTER_III.ja.md#herman-global) · [用例](Examples/HermanCriteria.lean) |
 | 原点を固定し乗数の絶対値が 1 である正則な芽に対し、原点を含み、指定した許容領域の境界に接する不変な連結コンパクト集合を得る | [Pérez-Marco の定理、III.3.18](docs/CHAPTER_III.ja.md#siegel-compacta) · [用例](Examples/PerezContact.lean) |
 | 回転角が無理数のとき、III.3.18 の証明で構成した各 $K$ の周期点と、境界で両側軌道が稠密な点の外部調和測度を求める | [III.3.27 と III.3.30](docs/CHAPTER_III.ja.md#siegel-compacta) · [用例](Examples/PerezBoundaryDynamics.lean) |
-| 無理数 $\theta$ に対し、二次式 $z \mapsto e^{2\pi i\theta}z + z^2$ が原点で線形化可能であるための必要十分条件を求める | [Brjuno–Yoccoz の判定 III.3.12](docs/CHAPTER_III.ja.md#brjuno-yoccoz) |
 | 外部単葉写像の Laurent 係数と像の補集合の直径を評価する。 | [面積定理と III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
-| 任意の被約複素空間に順序付きの局所有限な特異点解消が存在する | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [自然数順の一つの塔を要求すると生じる反例](Examples/NaturalTowerCounterexample.lean) |
-| 形式複素空間の第0段が Stein なら、連接加群の茎は大域切断で生成され、正の次数のコホモロジーは消滅する | [Cartan の定理 A・B、IV.2.16](docs/FORMAL_SPACES.ja.md#formal-modules) |
 | 複素空間を完備化するとき、中心の各点で元の局所環から完備化した構造層の茎への自然な写像が単射であることを示す | [IV.2.18 の茎の写像](docs/FORMAL_SPACES.ja.md#completion) · [用例](Examples/FormalSpaces.lean) |
 | コンパクト Kähler 多様体上のユニタリ平坦直線束に値をとる正則な Čech 1 コサイクルに対し、多重調和な 0 コチェインで余境界方程式を解く | [V.4.7 と V.4.8 の法方向の有限ジェット](docs/FORMAL_SPACES.ja.md#primitives) · [用例](Examples/UedaPrimitives.lean) |
-| 複素曲面内の正の有限型の滑らかなコンパクト連結曲線について、その近傍から曲線を除いた領域に強多重劣調和関数が存在する | [上田の定理 V.4.6](Examples/UedaFiniteType.lean) |
 
 <details>
 <summary>分野別の用例をもっと見る</summary>
@@ -63,6 +62,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | 三角形分割とホモロジー | [曲線](Examples/CurveTriangulations.lean) · [積と対角集合](Examples/CurveProducts.lean) · [滑らかな対](Examples/SmoothNeighborhoods.lean) · [局所可縮性と有限生成](Examples/ExampleCompactHomology.lean) |
 | ブローアップ | [普遍性](Examples/UniversalBlowup.lean) · [滑らかな中心](Examples/SmoothCenterGeometry.lean) |
 | 主化と特異点解消 | [座標単項式](Examples/MonomialSeparation.lean) · [有限段の解消](Examples/LocalBranchResolution.lean) · [局所有限な解消](Examples/ParallelResolution.lean) · [局所超曲面と勾配不等式](Examples/LocalHypersurfaces.lean) · [有限段階からの構成](Examples/ResolutionStages.lean) |
+| 任意の被約複素空間に順序付きの局所有限な特異点解消が存在する | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [自然数順の一つの塔を要求すると生じる反例](Examples/NaturalTowerCounterexample.lean) |
 | III.2.72 | [特異集合がコンパクトな場合](Examples/SamuelCompactResolution.lean) · [コンパクト集合の近傍](Examples/CompactPartResolution.lean) · [局所的な分解](Examples/LocalResolutionFactors.lean) · [貼り合わせ](Examples/LocalResolutionSNC.lean) · [旧入力への反例](Examples/NaturalTowerCounterexample.lean) · [一つの塔と二つの塔](Examples/LocalResolutionSeries.lean) |
 | [IV.2](docs/JET_LIMIT.ja.md) | [二変数の例](Examples/PlaneCompletion.lean) · [逆極限と茎](Examples/FiniteJetLimit.lean) |
 | 芽と直線束 | [有限次近傍と形式単元](Examples/HolomorphicJets.lean) · [上田の可逆層](Examples/UedaComparison.lean) |
@@ -96,6 +96,8 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 
 第III章 §2 の全209項目のうち、168項目に Lean 検証済みの証明があり、39項目が定義・記法です。残る2項目は原典参照として表の集計から除いています。
 
+幾何学的な仮定と構成の詳細は、[適合三角形分割](docs/CHAPTER_III.ja.md#triangulations)と[被約複素空間の局所有限な特異点解消](docs/RESOLUTION.ja.md)の解説を参照してください。
+
 講義ノートで *Question*、*Problem*、*Conjecture* と記された12件は、今後も原典への案内だけを掲載します。これらについて研究上の先取権を主張しません。他の研究者による独立した研究や発表を制約する意図もありません。
 
 第III章 §3 は30項目中29項目を収録しています。[番号別索引](docs/THEOREM_INDEX.md)から原典も参照できます。
@@ -108,13 +110,13 @@ Lean の検索対象は ANNS の730項目、[Riemann 面に関する補足](docs
 
 [第I章](docs/CHAPTER_I_LOOKUP.md) · [第II章](docs/CHAPTER_II_LOOKUP.md) · [第III章](docs/CHAPTER_III_LOOKUP.md)
 
-番号（`III.2.55`）、用語（`適合三角形分割`）、宣言名（`analytic_pair_global`）で検索できます。宣言を選ぶとソースへのリンクと `import`、`#check` の例が出ます。ダウンロード版はオフラインでも検索でき、**日本語** に切り替えられます。
+番号（`III.2.165`）、用語（`上田理論`）、宣言名（`theorem_2_165_B`）で検索できます。宣言を選ぶとソースへのリンクと `import`、`#check` の例が出ます。ダウンロード版はオフラインでも検索でき、**日本語** に切り替えられます。
 
 たとえば `III.3.11` で円周上の解析的共役の必要十分条件、`Pérez-Marco` で不変コンパクト集合の存在を探せます。`周期点`、`稠密軌道`、`式 (266)` で、III.3.18 の構成で得られる集合上の力学系と外部回転数の比較を検索できます。
 
 [Siegel の優収束定理 II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225)（本文207頁）は `Siegel` または `優収束` で見つかります。講義ノートのみの項目には PDF へのリンクがあります。講義ページは更新時期によって以前の版を表示することがあります。
 
-特異点解消は `III.2.72`、複素空間が形式複素空間になる例は `IV.2.9`、正則関数の芽と形式級数の比較は `IV.2.20`、有限ジェット層の逆極限は `IV.2.21`、上田の可逆層は `IV.6.5`、直線束の形式原理は `IV.6.15` で探せます。懸垂の構成は `式 (309)`、有限型の存在・定数性定理は `V.4.6` です。
+複素空間が形式複素空間になる例は `IV.2.9`、正則関数の芽と形式級数の比較は `IV.2.20`、有限ジェット層の逆極限は `IV.2.21`、上田の可逆層は `IV.6.5`、直線束の形式原理は `IV.6.15` で探せます。懸垂の構成は `式 (309)`、有限型の存在・定数性定理は `V.4.6` です。
 
 固定した共役ジェットを次の次数へ延長できるかを判定するには `IV.8.11`、正則アフィン直線束に関する小池・上田の定理には `V.4.10` を使います。
 
@@ -129,14 +131,55 @@ git = "https://github.com/takayuki-koike-math/anns-lean.git"
 rev = "v0.88.0"
 ```
 
-更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[ホモロジーの例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、例のコードを新しい Lean ファイルに貼り付けてください。
+更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[定理 B の例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、新しい Lean ファイルに最初のコードブロックを貼り付けてください。証明まで試すには、[用例ファイル](Examples/OkaCartanSpaces.lean)を先頭から使ってください。
 
 ```sh
 lake update anns
-lake build ANNS.ChapterIII.CompactHomologyGeneral
+lake build ANNS.ChapterIII.OkaCartanSpaces
 ```
 
 ほかの定理を使うには、[検索](#検索)で調べたモジュール名を `lake build` に指定してください。以下を開くと、主な定理の `import` と `#check` の例を確認できます。
+
+<details>
+<summary>上田理論・形式近傍・懸垂</summary>
+
+[形式複素空間の基礎](docs/FORMAL_SPACES.ja.md#formal-spaces)では、構造層の連接性と局所環のネーター性、有限段のデータからの連接加群の復元を扱います。[IV.2.16](docs/FORMAL_SPACES.ja.md#formal-modules) は第0段が Stein のときの大域生成と高次コホモロジーの消滅を与えます。[IV.2.18–19](docs/FORMAL_SPACES.ja.md#completion) では連接イデアルに沿う完備化と連接加群の完備化の完全性を扱います。
+
+各有限段で正則な単元に持ち上がっても、全段を実現する正則関数の芽があるとは限りません。[IV.2.22 と IV.6.4 の階乗級数](docs/ADIC_GERMS.ja.md)がその例です。[IV.6.5](Examples/UedaComparison.lean) では中心への制限がユニタリ平坦な直線束から上田の可逆層を作ります。
+
+無限型の場合は、法束が所定の条件を満たせば [IV.8.13](Examples/UedaLinearization.lean) で線形化できます。正の有限型 $m$ では [V.4.6](Examples/UedaFiniteType.lean) が、各 $a>m$ に対して増大度 $r^{-a}$ の強多重劣調和関数の存在と、ある $0<b<m$ で増大度が $o(r^{-b})$ となる多重劣調和関数の定数性を与えます。[楕円曲線の懸垂](docs/SUSPENSION.ja.md)では帰還写像から型を調べられます。
+
+[IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) では Schröder 方程式で固定した共役ジェットの延長障害を計算します。全次数で非共鳴なら形式共役が得られます。収束には別の議論が必要です。
+
+[小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) は、コンパクト連結 Kähler 多様体上の正則アフィン直線束で、線形部の第一 Chern 類が捩れで正則切断がない場合を扱います。底が曲線なら全空間は滑らかな強多重劣調和な尽きる関数をもち、Stein です。底の複素次元が 2 以上なら全空間上の強多重劣調和関数は存在しません。
+
+上田理論には `lake build ANNS.Ueda` を使います。[別パッケージの追加は不要です](docs/UEDA_SOURCES.md)。
+
+```lean
+import ANNS.Ueda
+
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.remark_2_20
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.all_finite_not_joint
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso
+#check ANNS.ChapterIV.JetTopology.AnalyticLine.example_2_24
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.definition_6_5
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
+#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
+#check ANNS.ChapterIV.Suspension.suspension_309
+#check ANNS.ChapterIV.Suspension.Data.remark_4_7_4_fixed
+#check ANNS.ChapterV.theorem_4_6
+#check ANNS.ChapterV.theorem_4_6_normalized
+#check ANNS.ChapterV.theorem_4_6_little_o
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
+#check ANNS.ChapterV.Affine.theorem_4_10
+#check ANNS.ChapterV.Affine.theorem_4_10_divisor
+```
+
+</details>
 
 <details>
 <summary>円周上の解析的共役と回転数の条件　III.3.11</summary>
@@ -155,6 +198,26 @@ import ANNSUedaBridge.HermanOptimal
 
 <details>
 <summary>三角形分割・強変形収縮・ホモロジー</summary>
+
+**コンパクトな解析的集合のホモロジー（[III.2.56](https://tkoike.com/lecture/komaba2026/?lang=ja&anns=compact_homology_2_56#lean)）**　複素空間のコンパクトな解析的部分集合 $A$ について、どの次数 $q$ でも $H_q(A, \mathbb{Z})$ は有限生成です。周囲の複素空間に特異点があっても使えます。最後の一行で定理に渡すのは、空間と集合に関する3つの仮定と次数 $q$ だけです。
+
+```lean
+import ANNS.ChapterIII.CompactHomologyGeneral
+
+noncomputable section
+
+open Set
+open ANNS.ChapterII.Ringed ANNS.ChapterIII ANNS.AlgebraicTopology
+open ComplexGeometry ComplexGeometry.AnalyticGeometry
+
+variable {R : LocRingSpC} {A : Set R.space}
+
+example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
+    (hc : IsCompact A) (q : ℕ) : Module.Finite ℤ (IntegralSingularHomology A q) :=
+  compact_homology_2_56 h ha hc q
+```
+
+[用例の全文](Examples/ExampleCompactHomology.lean) · [証明を読む](ANNS/ChapterIII/CompactHomologyGeneral.lean)
 
 **III.2.55–56**　純次元複素多様体の解析的部分集合 A と A 上の解析的部分集合 C に対して、[`theorem_2_55_global`](ANNS/ChapterIII/WeierstrassComplexGlobal.lean) が A と C をともに部分複体とする周囲の三角形分割を与えます。[`analytic_pair_global`](ANNS/ChapterIII/AnalyticNeighborhoodGlobal.lean) では C に強変形収縮する **A 内での C の開近傍** を任意に小さく取れます。A がコンパクトなら `compact_homology_global` が全次数で整係数特異ホモロジーの有限生成を与えます。後者には周囲が任意の複素空間でも成り立つ[別証明](Examples/ExampleCompactHomology.lean)があります。
 
@@ -216,47 +279,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 #check NaturalTower.Sheets.not_desingularizationInput
 #check IdentityGluing.Neighbourhoods.mixed_components
 #check Stationary.resolved_iff_settles
-```
-
-</details>
-
-<details>
-<summary>上田理論・形式近傍・懸垂</summary>
-
-[形式複素空間の基礎](docs/FORMAL_SPACES.ja.md#formal-spaces)では、構造層の連接性と局所環のネーター性、有限段のデータからの連接加群の復元を扱います。[IV.2.16](docs/FORMAL_SPACES.ja.md#formal-modules) は第0段が Stein のときの大域生成と高次コホモロジーの消滅を与えます。[IV.2.18–19](docs/FORMAL_SPACES.ja.md#completion) では連接イデアルに沿う完備化と連接加群の完備化の完全性を扱います。
-
-各有限段で正則な単元に持ち上がっても、全段を実現する正則関数の芽があるとは限りません。[IV.2.22 と IV.6.4 の階乗級数](docs/ADIC_GERMS.ja.md)がその例です。[IV.6.5](Examples/UedaComparison.lean) では中心への制限がユニタリ平坦な直線束から上田の可逆層を作ります。
-
-無限型の場合は、法束が所定の条件を満たせば [IV.8.13](Examples/UedaLinearization.lean) で線形化できます。正の有限型 $m$ では [V.4.6](Examples/UedaFiniteType.lean) が、各 $a>m$ に対して増大度 $r^{-a}$ の強多重劣調和関数の存在と、ある $0<b<m$ で増大度が $o(r^{-b})$ となる多重劣調和関数の定数性を与えます。[楕円曲線の懸垂](docs/SUSPENSION.ja.md)では帰還写像から型を調べられます。
-
-[IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) では Schröder 方程式で固定した共役ジェットの延長障害を計算します。全次数で非共鳴なら形式共役が得られます。収束には別の議論が必要です。
-
-[小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) は、コンパクト連結 Kähler 多様体上の正則アフィン直線束で、線形部の第一 Chern 類が捩れで正則切断がない場合を扱います。底が曲線なら全空間は滑らかな強多重劣調和な尽きる関数をもち、Stein です。底の複素次元が 2 以上なら全空間上の強多重劣調和関数は存在しません。
-
-上田理論には `lake build ANNS.Ueda` を使います。[別パッケージの追加は不要です](docs/UEDA_SOURCES.md)。
-
-```lean
-import ANNS.Ueda
-
-#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.remark_2_20
-#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.all_finite_not_joint
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso
-#check ANNS.ChapterIV.JetTopology.AnalyticLine.example_2_24
-#check ANNS.ChapterIV.JetTopology.ComparisonLine.definition_6_5
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
-#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
-#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
-#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
-#check ANNS.ChapterIV.Suspension.suspension_309
-#check ANNS.ChapterIV.Suspension.Data.remark_4_7_4_fixed
-#check ANNS.ChapterV.theorem_4_6
-#check ANNS.ChapterV.theorem_4_6_normalized
-#check ANNS.ChapterV.theorem_4_6_little_o
-#check ANNS.ChapterIV.Conjugacy.proposition_8_11
-#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
-#check ANNS.ChapterV.Affine.theorem_4_10
-#check ANNS.ChapterV.Affine.theorem_4_10_divisor
 ```
 
 </details>

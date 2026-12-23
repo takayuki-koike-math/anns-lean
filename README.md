@@ -4,48 +4,47 @@
 
 ## About this project
 
-ANNS Lean is a Lean 4 library of established results in complex analysis, complex geometry and local dynamics. Find a theorem by name or by its number in Takayuki Koike’s [*Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces*](https://tkoike.com/lecture/komaba2026/?lang=en#notes) (ANNS, v1.2). Check its hypotheses, read the proof and import it into your own project.
+ANNS Lean is a Lean 4 library of established results in complex analytic geometry, Ueda theory and local dynamics in one complex variable. Look up a theorem by name or by number in Takayuki Koike’s [*Complex Analytic Geometry and Dynamics on Analytic Neighborhood Spaces*](https://tkoike.com/lecture/komaba2026/?lang=en#notes) (ANNS, v1.2). Check the hypotheses, read the proof and import it into your own project.
 
-**The main results included from Chapter III §2 require no [external theorem inputs](docs/ASSUMPTIONS.md).** The library constructs [compatible triangulations](docs/CHAPTER_III.md#triangulations) and [ordered, locally finite resolutions of singularities](docs/RESOLUTION.md) under their respective geometric hypotheses.
+The library covers [Cartan’s theorems A and B on Stein spaces](ANNS/ChapterIII/SteinSpaceNumbers.lean#L45), [Grauert’s direct image theorem](ANNS/ChapterIII/ProperDirectImage.lean#L43), [linearization of holomorphic germs](docs/CHAPTER_III.md#brjuno-yoccoz) and [Ueda’s theorems for curves in complex surfaces](docs/UEDA.md). **The main results included from Chapter III §2 require no [external theorem inputs](docs/ASSUMPTIONS.md).**
 
 ## Examples
 
-**Homology of a compact analytic set ([III.2.56](https://tkoike.com/lecture/komaba2026/?lang=en&anns=compact_homology_2_56#lean)).** If $A$ is a compact analytic subset of a complex space, $H_q(A, \mathbb{Z})$ is finitely generated for every $q$. The ambient space may be singular. The final line uses only the hypotheses on the space and the subset, together with the degree $q$.
+**Vanishing on Stein spaces ([Cartan’s theorem B, III.2.165](https://tkoike.com/lecture/komaba2026/?lang=en&anns=III.2.165#lean))**
+
+For a coherent analytic sheaf $\mathcal{F}$ on a Stein space $X$, we have $H^q(X,\mathcal{F})=0$ for every $q \ge 1$. The space may have singularities.
 
 ```lean
-import ANNS.ChapterIII.CompactHomologyGeneral
+import ANNS.ChapterIII.OkaCartanSpaces
 
-noncomputable section
-
-open Set
-open ANNS.ChapterII.Ringed ANNS.ChapterIII ANNS.AlgebraicTopology
-open ComplexGeometry ComplexGeometry.AnalyticGeometry
-
-variable {R : LocRingSpC} {A : Set R.space}
-
-example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
-    (hc : IsCompact A) (q : ℕ) : Module.Finite ℤ (IntegralSingularHomology A q) :=
-  compact_homology_2_56 h ha hc q
+#check ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.theorem_2_165_B
 ```
 
-[Try this in a Lean project](#build-and-reuse) · [See the full example](Examples/ExampleCompactHomology.lean) · [Read the proof](ANNS/ChapterIII/CompactHomologyGeneral.lean)
+In the [worked example](Examples/OkaCartanSpaces.lean), `c` verifies that $R$ is a complex space, `p` the Stein condition, `h` coherence and `e` the inequality $1 \le q$. With these hypotheses, the proof is one line.
+
+```lean
+example (q : ℕ) (e : 1 ≤ q) :
+    IsZero ((sheafCohomology (TopCat.of R.space) (structureSheaf R) ⊤ q).obj M) :=
+  theorem_2_165_B c p h q e
+```
+
+[Try it in Lean](#build-and-reuse) · [Theorem statement](ANNS/ChapterIII/SteinSpaceNumbers.lean#L56) · [Examples for A and B](Examples/OkaCartanSpaces.lean)
 
 | What you can prove | Lean code |
 | --- | --- |
-| A coherent sheaf on a Stein space has zero cohomology in positive degrees. | [Cartan’s theorem B](Examples/OkaCartan.lean) |
+| The direct image and all higher direct images of a coherent sheaf under a proper holomorphic map are coherent. | [Grauert’s direct image theorem, III.2.169](ANNS/ChapterIII/ProperDirectImage.lean#L43) |
+| A smooth compact connected curve of positive finite type in a complex surface admits a strictly plurisubharmonic function on a punctured neighborhood. | [Ueda’s theorem, V.4.6](Examples/UedaFiniteType.lean) |
+| Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
+| On a formal complex space with Stein zeroth stage, prove global generation and higher cohomology vanishing for coherent modules. | [Cartan’s theorems A and B, IV.2.16](docs/FORMAL_SPACES.md#formal-modules) |
 | Construct a positive metric on the canonical bundle of a connected compact Riemann surface covered by the disk and compute its degree $2g-2>0$. | [Calculation for III.2.177](docs/CHAPTER_III.md#curve-metrics) |
 | Find the sum of the indices of the real vector field associated to a nonzero holomorphic one-form on a compact connected Riemann surface of genus $g$. The sum is $2-2g$. | [Index formula, III.2.178](docs/CHAPTER_III.md#curve-index) |
 | Conjugate an orientation-preserving real analytic circle diffeomorphism to a rotation. | [Quadratic irrational or Diophantine rotation number, III.3.5–6](docs/CHAPTER_III.md#circle-conjugacy) |
 | Find the rotation numbers that guarantee analytic conjugacy for all maps close to the rotation or for all real analytic circle diffeomorphisms preserving orientation. | [Brjuno and Herman criteria, III.3.11](docs/CHAPTER_III.md#herman-global) · [Lean examples](Examples/HermanCriteria.lean) |
 | For a germ fixing zero with multiplier of modulus one, find an invariant compact connected set that contains zero and meets the boundary of a prescribed admissible domain. | [Pérez-Marco’s theorem, III.3.18](docs/CHAPTER_III.md#siegel-compacta) · [Lean examples](Examples/PerezContact.lean) |
 | For an irrational rotation angle, identify the periodic points of each $K$ constructed in III.3.18 and compute the harmonic measure of points with dense two-sided boundary orbit. | [III.3.27 and III.3.30](docs/CHAPTER_III.md#siegel-compacta) · [Lean examples](Examples/PerezBoundaryDynamics.lean) |
-| Characterize linearizability of $z \mapsto e^{2\pi i\theta}z + z^2$ at zero for irrational $\theta$. | [Brjuno–Yoccoz criterion, III.3.12](docs/CHAPTER_III.md#brjuno-yoccoz) |
 | Bound the Laurent coefficients of a univalent exterior map and the diameter of the compact set it omits. | [Area theorem and III.3.22](ANNS/ChapterIII/PerezAreaTheorem.lean) |
-| Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
-| On a formal complex space with Stein zeroth stage, prove global generation and higher cohomology vanishing for coherent modules. | [Cartan’s theorems A and B, IV.2.16](docs/FORMAL_SPACES.md#formal-modules) |
 | Embed the local ring of a complex space at a point of the center into the stalk of the completed structure sheaf. | [Stalk map in IV.2.18](docs/FORMAL_SPACES.md#completion) · [Lean examples](Examples/FormalSpaces.lean) |
 | Write a holomorphic Čech 1-cocycle with values in a unitary flat line bundle on a compact Kähler manifold as the coboundary of a pluriharmonic 0-cochain. | [V.4.7 and the finite normal jet in V.4.8](docs/FORMAL_SPACES.md#primitives) · [Lean examples](Examples/UedaPrimitives.lean) |
-| A smooth compact connected curve of positive finite type in a complex surface admits a strictly plurisubharmonic function on a punctured neighborhood. | [Ueda’s theorem, V.4.6](Examples/UedaFiniteType.lean) |
 
 <details>
 <summary>More Lean examples by topic</summary>
@@ -63,6 +62,7 @@ example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
 | Triangulations and homology | [Curves](Examples/CurveTriangulations.lean) · [Products and diagonals](Examples/CurveProducts.lean) · [Smooth pairs](Examples/SmoothNeighborhoods.lean) · [Local contractibility and finite generation](Examples/ExampleCompactHomology.lean) |
 | Blowups | [Universal property](Examples/UniversalBlowup.lean) · [Smooth centers](Examples/SmoothCenterGeometry.lean) |
 | Principalization and resolution | [Coordinate monomials](Examples/MonomialSeparation.lean) · [Finite sequences](Examples/LocalBranchResolution.lean) · [Locally finite towers](Examples/ParallelResolution.lean) · [Local hypersurfaces and the gradient inequality](Examples/LocalHypersurfaces.lean) · [Finite stages](Examples/ResolutionStages.lean) |
+| Every reduced complex space admits an ordered, locally finite resolution. | [III.2.72](ANNS/ChapterIII/SyncOrderedResolutionTheorem.lean) · [Why a single tower indexed by ℕ can fail](Examples/NaturalTowerCounterexample.lean) |
 | III.2.72 | [Compact singular locus](Examples/SamuelCompactResolution.lean) · [Near compact sets](Examples/CompactPartResolution.lean) · [Local factorizations](Examples/LocalResolutionFactors.lean) · [Gluing](Examples/LocalResolutionSNC.lean) · [Counterexample](Examples/NaturalTowerCounterexample.lean) · [One tower and two towers](Examples/LocalResolutionSeries.lean) |
 | [IV.2](docs/JET_LIMIT.md) | [The plane example](Examples/PlaneCompletion.lean) · [Inverse limits and stalks](Examples/FiniteJetLimit.lean) |
 | Germs and line bundles | [Finite jets and formal units](Examples/HolomorphicJets.lean) · [Ueda’s invertible sheaf](Examples/UedaComparison.lean) |
@@ -96,6 +96,8 @@ Chapters I and II develop tools from analysis, geometry and sheaf cohomology. Ch
 
 Of the 209 numbered items in Chapter III §2, 168 have Lean-checked proofs and 39 are definitions or notation. The table excludes two items that link only to the notes.
 
+For the geometric hypotheses and constructions, see [compatible triangulations](docs/CHAPTER_III.md#triangulations) and [locally finite resolutions of reduced complex spaces](docs/RESOLUTION.md).
+
 All 12 indexed items labelled *Question*, *Problem* or *Conjecture* remain references to the original text only. We claim no research priority on these questions and intend no restriction on independent research or publication by others.
 
 The table covers 29 of the 30 items in III §3. The [numbered index](docs/THEOREM_INDEX.md) also links to the lecture notes.
@@ -108,13 +110,13 @@ The finder has 754 Lean entries, including these 730 ANNS items, one [Riemann su
 
 [Chapter I](docs/CHAPTER_I_LOOKUP.en.md) · [Chapter II](docs/CHAPTER_II_LOOKUP.en.md) · [Chapter III](docs/CHAPTER_III_LOOKUP.en.md)
 
-Search by number (`III.2.55`), topic (`compatible triangulation`) or Lean name (`analytic_pair_global`). Choose a declaration to see its source, import and `#check` command. You can search the downloaded HTML offline.
+Search by number (`III.2.165`), topic (`Ueda theory`) or Lean name (`theorem_2_165_B`). Choose a declaration to see its source, import and `#check` command. You can search the downloaded HTML offline.
 
 Try `III.3.11` for the criteria for analytic circle conjugacy or `Pérez-Marco` for the existence of invariant compacta. Search for `periodic points`, `dense orbits` or `(266)` to study the dynamics on compacta constructed in III.3.18 and the comparison of rotation numbers.
 
 Try `Siegel` or `優収束` to find [Siegel’s majorant theorem, II.1.1](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=225) on p. 207. Entries available only in the lecture notes link to the PDF. The lecture page may run an earlier version.
 
-Search for `III.2.72` for resolution, `IV.2.9` for complex spaces as formal spaces, `IV.2.20` for germs and formal series, `IV.2.21` for inverse limits of jets, `IV.6.5` for Ueda’s invertible sheaf, `IV.6.15` for the formal principle, `(309)` for suspensions or `V.4.6` for finite type.
+Search for `IV.2.9` for complex spaces as formal spaces, `IV.2.20` for germs and formal series, `IV.2.21` for inverse limits of jets, `IV.6.5` for Ueda’s invertible sheaf, `IV.6.15` for the formal principle, `(309)` for suspensions or `V.4.6` for finite type.
 
 Search for `IV.8.11` to check whether a given conjugacy jet extends by one degree. For the Koike–Ueda theorem on holomorphic affine line bundles, search for `V.4.10`.
 
@@ -129,14 +131,55 @@ git = "https://github.com/takayuki-koike-math/anns-lean.git"
 rev = "v0.88.0"
 ```
 
-Keep the resulting `lake-manifest.json` to record the exact commit. For the [homology example](#examples), run these commands in your project, then paste the example into a new Lean file.
+Keep the resulting `lake-manifest.json` to record the exact commit. For the [Cartan B example](#examples), run these commands in your project, then paste the first code block into a new Lean file. To run the proof with its context, use the [complete example file](Examples/OkaCartanSpaces.lean).
 
 ```sh
 lake update anns
-lake build ANNS.ChapterIII.CompactHomologyGeneral
+lake build ANNS.ChapterIII.OkaCartanSpaces
 ```
 
 To use another result, find its module in the [search tool](#search) and run `lake build` with that module name. The sections below give the imports and `#check` commands for several common cases.
+
+<details>
+<summary>Ueda theory, formal neighborhoods and suspensions</summary>
+
+The [formal spaces guide](docs/FORMAL_SPACES.md#formal-spaces) covers coherence of the structure sheaf, Noetherian stalks and recovery of coherent modules from finite stages. [IV.2.16](docs/FORMAL_SPACES.md#formal-modules) gives global generation and higher cohomology vanishing when the zeroth stage is Stein. [IV.2.18–19](docs/FORMAL_SPACES.md#completion) construct the formal completion along a coherent ideal and prove that completion preserves short exact sequences of coherent modules.
+
+A formal unit can lift to a holomorphic unit at every finite order without coming from a single holomorphic germ. See the [factorial series in IV.2.22 and IV.6.4](docs/ADIC_GERMS.md). [IV.6.5](Examples/UedaComparison.lean) constructs Ueda’s invertible sheaf from a line bundle whose restriction to the center is unitary flat.
+
+Use [IV.8.13](Examples/UedaLinearization.lean) for linearization at infinite type under the stated normal bundle hypotheses. At positive finite type $m$, [V.4.6](Examples/UedaFiniteType.lean) gives a strictly plurisubharmonic function of growth $r^{-a}$ for each $a>m$ and a constancy theorem for plurisubharmonic germs of growth $o(r^{-b})$ for some $0<b<m$. For [elliptic suspensions](docs/SUSPENSION.md), see how to read the type from the return map.
+
+[IV.8.11](docs/JETS_AND_AFFINE.md#obstruction) computes the obstruction to extending a fixed jet in Schröder’s equation. The all-orders nonresonant construction gives a formal conjugacy. Convergence requires a separate argument.
+
+[Koike–Ueda’s theorem V.4.10](docs/JETS_AND_AFFINE.md#affine) applies to a holomorphic affine line bundle over a compact connected Kähler manifold when the linear part has torsion first Chern class and the bundle has no holomorphic section. Over a curve, the total space admits a smooth strictly plurisubharmonic exhaustion and is Stein. In base dimension at least two, no strictly plurisubharmonic function exists on the whole space.
+
+For Ueda theory, run `lake build ANNS.Ueda`. The package [includes the dependencies](docs/UEDA_SOURCES.md).
+
+```lean
+import ANNS.Ueda
+
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.remark_2_20
+#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.all_finite_not_joint
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso
+#check ANNS.ChapterIV.JetTopology.AnalyticLine.example_2_24
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.definition_6_5
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
+#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
+#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
+#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
+#check ANNS.ChapterIV.Suspension.suspension_309
+#check ANNS.ChapterIV.Suspension.Data.remark_4_7_4_fixed
+#check ANNS.ChapterV.theorem_4_6
+#check ANNS.ChapterV.theorem_4_6_normalized
+#check ANNS.ChapterV.theorem_4_6_little_o
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11
+#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
+#check ANNS.ChapterV.Affine.theorem_4_10
+#check ANNS.ChapterV.Affine.theorem_4_10_divisor
+```
+
+</details>
 
 <details>
 <summary>Analytic conjugacy on the circle · III.3.11</summary>
@@ -155,6 +198,26 @@ import ANNSUedaBridge.HermanOptimal
 
 <details>
 <summary>Triangulations, deformation retractions and homology</summary>
+
+**Homology of a compact analytic set ([III.2.56](https://tkoike.com/lecture/komaba2026/?lang=en&anns=compact_homology_2_56#lean)).** If $A$ is a compact analytic subset of a complex space, $H_q(A, \mathbb{Z})$ is finitely generated for every $q$. The ambient space may be singular. The final line uses only the hypotheses on the space and the subset, together with the degree $q$.
+
+```lean
+import ANNS.ChapterIII.CompactHomologyGeneral
+
+noncomputable section
+
+open Set
+open ANNS.ChapterII.Ringed ANNS.ChapterIII ANNS.AlgebraicTopology
+open ComplexGeometry ComplexGeometry.AnalyticGeometry
+
+variable {R : LocRingSpC} {A : Set R.space}
+
+example (h : IsComplexSpace R) (ha : AnalyticSubset R A)
+    (hc : IsCompact A) (q : ℕ) : Module.Finite ℤ (IntegralSingularHomology A q) :=
+  compact_homology_2_56 h ha hc q
+```
+
+[See the full example](Examples/ExampleCompactHomology.lean) · [Read the proof](ANNS/ChapterIII/CompactHomologyGeneral.lean)
 
 **III.2.55–56.** Let A be an analytic subset of a pure-dimensional complex manifold and C an analytic subset of A. [`theorem_2_55_global`](ANNS/ChapterIII/WeierstrassComplexGlobal.lean) makes A and C subcomplexes of one ambient triangulation. [`analytic_pair_global`](ANNS/ChapterIII/AnalyticNeighborhoodGlobal.lean) gives arbitrarily small open neighborhoods of C **in A** that strongly deformation retract onto C. If A is compact, `compact_homology_global` proves finite generation of its integral singular homology in every degree. A [separate proof](Examples/ExampleCompactHomology.lean) works in arbitrary ambient complex spaces.
 
@@ -216,47 +279,6 @@ open ANNS.ChapterIII.ComplexGeometry.AnalyticGeometry.Resolution
 #check NaturalTower.Sheets.not_desingularizationInput
 #check IdentityGluing.Neighbourhoods.mixed_components
 #check Stationary.resolved_iff_settles
-```
-
-</details>
-
-<details>
-<summary>Ueda theory, formal neighborhoods and suspensions</summary>
-
-The [formal spaces guide](docs/FORMAL_SPACES.md#formal-spaces) covers coherence of the structure sheaf, Noetherian stalks and recovery of coherent modules from finite stages. [IV.2.16](docs/FORMAL_SPACES.md#formal-modules) gives global generation and higher cohomology vanishing when the zeroth stage is Stein. [IV.2.18–19](docs/FORMAL_SPACES.md#completion) construct the formal completion along a coherent ideal and prove that completion preserves short exact sequences of coherent modules.
-
-A formal unit can lift to a holomorphic unit at every finite order without coming from a single holomorphic germ. See the [factorial series in IV.2.22 and IV.6.4](docs/ADIC_GERMS.md). [IV.6.5](Examples/UedaComparison.lean) constructs Ueda’s invertible sheaf from a line bundle whose restriction to the center is unitary flat.
-
-Use [IV.8.13](Examples/UedaLinearization.lean) for linearization at infinite type under the stated normal bundle hypotheses. At positive finite type $m$, [V.4.6](Examples/UedaFiniteType.lean) gives a strictly plurisubharmonic function of growth $r^{-a}$ for each $a>m$ and a constancy theorem for plurisubharmonic germs of growth $o(r^{-b})$ for some $0<b<m$. For [elliptic suspensions](docs/SUSPENSION.md), see how to read the type from the return map.
-
-[IV.8.11](docs/JETS_AND_AFFINE.md#obstruction) computes the obstruction to extending a fixed jet in Schröder’s equation. The all-orders nonresonant construction gives a formal conjugacy. Convergence requires a separate argument.
-
-[Koike–Ueda’s theorem V.4.10](docs/JETS_AND_AFFINE.md#affine) applies to a holomorphic affine line bundle over a compact connected Kähler manifold when the linear part has torsion first Chern class and the bundle has no holomorphic section. Over a curve, the total space admits a smooth strictly plurisubharmonic exhaustion and is Stein. In base dimension at least two, no strictly plurisubharmonic function exists on the whole space.
-
-For Ueda theory, run `lake build ANNS.Ueda`. The package [includes the dependencies](docs/UEDA_SOURCES.md).
-
-```lean
-import ANNS.Ueda
-
-#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.remark_2_20
-#check ANNS.ChapterIV.JetTopology.Cylinder.Plane.all_finite_not_joint
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.JetStage.completionIso
-#check ANNS.ChapterIV.JetTopology.AnalyticLine.example_2_24
-#check ANNS.ChapterIV.JetTopology.ComparisonLine.definition_6_5
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Bundle.theorem_6_15
-#check ANNS.ChapterIV.JetTopology.FormalPrinciple.Change.Model.proposition_2_23
-#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.corollary_6_14
-#check ANNS.ChapterIV.JetTopology.LinearTube.LinearModel.surface_formal_principle
-#check ANNS.ChapterIV.SmoothCurve.theorem_8_13
-#check ANNS.ChapterIV.Suspension.suspension_309
-#check ANNS.ChapterIV.Suspension.Data.remark_4_7_4_fixed
-#check ANNS.ChapterV.theorem_4_6
-#check ANNS.ChapterV.theorem_4_6_normalized
-#check ANNS.ChapterV.theorem_4_6_little_o
-#check ANNS.ChapterIV.Conjugacy.proposition_8_11
-#check ANNS.ChapterIV.Conjugacy.proposition_8_11_germ
-#check ANNS.ChapterV.Affine.theorem_4_10
-#check ANNS.ChapterV.Affine.theorem_4_10_divisor
 ```
 
 </details>
