@@ -6,11 +6,11 @@
 
 ANNS Lean は、複素解析幾何・上田理論・1変数複素力学系の既知の結果を収めた Lean 4 ライブラリです。小池貴之の[講義ノート ANNS v1.2](https://tkoike.com/lecture/komaba2026/?lang=ja#notes) の番号や定理名から仮定と証明を調べ、ご自身のプロジェクトで利用できます。
 
-[岡–Cartan の定理](docs/OKA_CARTAN_SPACES.ja.md)や [Grauert の順像定理](ANNS/ChapterIII/ProperDirectImage.lean#L43)から、[正則写像の芽の線形化](docs/CHAPTER_III.ja.md#brjuno-yoccoz)、[複素曲面内の曲線に関する上田の定理](docs/UEDA.ja.md)まで検索できます。**第III章 §2 で収録した主要な結論に必要な[外部定理の入力](docs/ASSUMPTIONS.ja.md)は0件です。**
+[Stein 空間上の Cartan の定理 A・B](docs/OKA_CARTAN_SPACES.ja.md)や [Grauert の順像定理](ANNS/ChapterIII/ProperDirectImage.lean#L43)から、[正則写像の芽の線形化](docs/CHAPTER_III.ja.md#brjuno-yoccoz)、[複素曲面内の曲線に関する上田の定理](docs/UEDA.ja.md)まで検索できます。**第III章 §2 で収録した主要な結論に必要な[外部定理の入力](docs/ASSUMPTIONS.ja.md)は0件です。**
 
 ## 使用例
 
-**Stein 空間上の高次コホモロジーの消滅（[岡–Cartan の定理 B、III.2.165](https://tkoike.com/lecture/komaba2026/?lang=ja&anns=III.2.165#lean)）**
+**Stein 空間上の高次コホモロジーの消滅（[Cartan の定理 B、III.2.165](https://tkoike.com/lecture/komaba2026/?lang=ja&anns=theorem_2_165_B#lean)）**
 
 Stein 空間 $X$ 上の連接解析層 $\mathcal{F}$ について、すべての $q \ge 1$ で $H^q(X,\mathcal{F})=0$ となります。$X$ に特異点があっても使えます。
 
