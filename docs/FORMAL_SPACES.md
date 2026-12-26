@@ -1,6 +1,6 @@
 # Formal complex spaces and pluriharmonic primitives
 
-[日本語](FORMAL_SPACES.ja.md) · [Models](#models) · [Formal spaces](#formal-spaces) · [Stein compacta](#stein-compacta) · [Closed subspaces](#closed-formal) · [Completion](#completion) · [Jets](#jets) · [Pluriharmonic primitives](#primitives) · [Build and reuse](../README.md#build-and-reuse)
+[日本語](FORMAL_SPACES.ja.md) · [Models](#models) · [Pointed germs](#pointed-germs) · [Reduced center adjunction](#center-adjunction) · [Compact center](#cofinal-leray) · [Conormal sheaf](#graded-pieces) · [Conormal powers](#hypersurface-powers) · [Formal spaces](#formal-spaces) · [Stein compacta](#stein-compacta) · [Closed subspaces](#closed-formal) · [Completion](#completion) · [Jets](#jets) · [Finite jet topology](#finite-topology) · [Formal cohomology](#formal-cohomology) · [Formal kernel](#formal-kernel) · [Stabilization of kernels](#kernel-stabilization) · [Picard group of a germ](#picard-completion) · [Pluriharmonic primitives](#primitives) · [Build and reuse](../README.md#build-and-reuse)
 
 Every complex space is a formal complex space, including a nonreduced one. To use this result in Lean, pass a proof of `IsComplexSpace R` to `Intrinsic.example_2_9`. For completion along the zero set of a coherent ideal, see [IV.2.18](#completion) and [IV.2.19](#coherent-completion).
 
@@ -30,6 +30,131 @@ open ANNS.ChapterIV
 #check AnalyticNeighborhoodSpace
 #check ANM.proposition_1_10
 #check AnalyticNeighborhoodSpace.center
+```
+
+<a id="cofinal-leray"></a>
+
+## IV.1.22 · Coherent cohomology along a compact center
+
+[ANNS p. 595](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=613) · [`proposition_1_22`](../ANNSUedaBridge/LerayNeighborhood.lean#L39)
+
+Let F be a coherent sheaf represented on a model with compact reduced center Z. Every finite open covering of a neighborhood of Z admits a finite Leray refinement on a possibly smaller neighborhood. For all q ≥ 0, restriction identifies the colimit of the neighborhood cohomology groups with H^q(Z, j⁻¹F), where j is the inclusion.
+
+The first component of `proposition_1_22 A hF` is the condition from II.3.111. For a given covering, `stein_refinement` supplies Stein opens whose union is the smaller neighborhood. The second component at q states that `Along.comparison` is an isomorphism of abelian groups. Use `JetCohomology.germIso` for the bundled isomorphism and `germIso_apply` for its action on a class represented on a neighborhood.
+
+```lean
+import ANNSUedaBridge.LerayNeighborhood
+
+#check ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.proposition_1_22
+#check ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.cofinal_leray
+#check ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.stein_refinement
+```
+
+<a id="graded-pieces"></a>
+## IV.2.5 · The conormal sheaf and powers of the defining ideal
+
+The notation $S^n$ on [p. 609 of the notes](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=627) means $I^n/I^{n+1}$. The construction does not assume an identification with a symmetric power of the conormal sheaf.
+
+Fix a neighborhood model `A` with defining ideal $I$. The zeroth jet $i\colon X_0\hookrightarrow X$ may be nonreduced. The coherent module `degree A n` is the pullback of $I^n$ to $X_0$. The [short exact sequence](../ANNSUedaBridge/IdealGradeExact.lean)
+$$0\longrightarrow I^{n+1}\longrightarrow I^n\longrightarrow i_*(\mathrm{degree}\ A\ n)\longrightarrow 0$$
+identifies its direct image with $I^n/I^{n+1}$. Degree zero gives $\mathcal O_{X_0}$ and degree one gives the conormal sheaf `normalDual A`.
+
+[`centerIso`](../ANNSUedaBridge/IdealGradeNotation.lean) compares these pieces with the inverse image on the reduced center as additive sheaves. The module structure still uses the structure sheaf of the zeroth jet. [`notation_2_5_invariance`](../ANNSUedaBridge/GradeChangeInvariance.lean) identifies the modules in each degree after pullback along the induced isomorphism of zeroth jets, both for shrinking around the center and for a specified isomorphism of models.
+
+```lean
+import ANNSUedaBridge.GradeChangeInvariance
+
+open ANNS.ChapterIV.SteinLimit.IdealGrade
+
+#check notation_2_5
+#check normalDual
+#check degree
+#check short
+#check zeroIso
+#check centerIso
+#check pushIso
+#check notation_2_5_invariance
+#check specified
+#check conormalIso
+#check restrictDegree
+#check restrictConormal
+```
+
+<a id="hypersurface-powers"></a>
+
+## IV.2.6 · Graded pieces for smooth hypersurfaces and conormal lines
+
+[ANNS p. 609](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=627) · [`example_2_6_hypersurface`](../ANNSUedaBridge/IdealGradeHypersurface.lean#L91)
+
+For a closed smooth hypersurface of pure dimension d in a Hausdorff second-countable complex manifold of pure dimension d + 1, each graded piece Iⁿ/Iⁿ⁺¹ is invertible and isomorphic to the n-th tensor power of the conormal sheaf. For a smooth curve in a surface this also gives an isomorphism with the sheaf of sections of the n-th power of the dual of the normal line bundle.
+
+`example_2_6_hypersurface` uses the zeroth jet of IV.2.5. `submanifold_tensor` transports the comparison to the given atlas on Z. For a curve, `curve_conormal_iso` uses the dual of the tangent quotient in III.2.145. The proof compares Picard classes and gives the existence of module isomorphisms. It does not identify these with a specified differential or multiplication map. Higher codimension and general symmetric powers are outside this result.
+
+```lean
+import ANNSUedaBridge.IdealGradeCurve
+
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.example_2_6_hypersurface
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.submanifold_tensor
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.example_2_6_curve
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.curve_conormal_iso
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.hypersurface_pieces
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.degreeTensor
+#check ANNS.ChapterIV.SteinLimit.IdealGrade.degreeInvertible
+```
+
+<a id="pointed-germs"></a>
+
+## IV.1.13 · Pointed analytic germs and germs of holomorphic maps
+
+[Lecture notes, p. 590](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=608) · [Lean](../ANNSUedaBridge/PointedModelBijection.lean#L50)
+
+For $x$ in a reduced complex space $A$, `A.atPoint x` is the model defined by the ideal of $x$. Starting with an analytic subset, `subsetModel` uses its canonical reduced structure.
+
+To give a morphism to the corresponding model at $y$ in $B$ is to give a germ of a holomorphic map sending $x$ to $y$. Use `example_1_13` for this bijection and `example_1_13_comp` for its compatibility with composition.
+
+Shrinking $A$ to an open neighborhood of $x$ preserves the isomorphism class. By `example_1_13_iso`, two such models are isomorphic exactly when a biholomorphism between suitable open neighborhoods takes one marked point to the other.
+
+```lean
+import ANNSUedaBridge.PointedModelProposition
+
+open ANNS.ChapterIV.RedCpxSp
+
+#check example_1_13
+#check example_1_13_iso
+#check example_1_13_shrink
+#check example_1_13_comp
+#check subsetModel
+#check MapGerm
+```
+
+<a id="center-adjunction"></a>
+
+## IV.1.14 · A fully faithful left adjoint to the reduced center functor
+
+[Lecture notes, pp. 590–591](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=608) · [Lean](../ANNSUedaBridge/CenterAdjunctionProposition.lean#L33)
+
+Give a reduced complex space $A$ the zero ideal. Its center is all of $A$. For a model $M=(X,I)$ with reduced center $Z(M)$, there is a natural bijection
+
+$$
+\mathrm{Hom}_{\mathrm{ANM}}((A,0),M)\ \simeq\ \mathrm{Hom}_{\mathrm{RedCpxSp}}(A,Z(M)).
+$$
+
+Indeed, the holomorphic map $A\to X$ representing a morphism pulls $I$ back to zero. Since $A$ is reduced, it also pulls $\sqrt{I}$ back to zero. The map therefore factors uniquely through the reduced center.
+
+Use `centerEquiv` in either direction. The declaration `centerAdjunction` gives the adjunction $E\dashv Z$ for $E(A)=(A,0)$, and `fullyFaithfulE` proves that $E$ is fully faithful.
+
+```lean
+import ANNSUedaBridge.CenterAdjunctionProposition
+
+open ANNS.ChapterIV.ANM
+
+#check proposition_1_14
+#check centerAdjunction
+#check centerEquiv
+#check fullyFaithfulE
+#check E
+#check Z
+#check adjunction_equiv
 ```
 
 <a id="formal-spaces"></a>
@@ -248,6 +373,115 @@ open ANNS.ChapterIV.JetTopology.FormalPrinciple.Change
 #check ANM.proposition_2_25
 #check ANM.proposition_2_26
 #check ANM.proposition_2_26_iso
+```
+
+<a id="finite-topology"></a>
+
+## IV.2.27 · Cohomology of finite jets and its natural topology
+
+[ANNS p. 619](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=637) · [`natural_2_27`](../ANNSUedaBridge/JetNeighborhoodProposition.lean#L70)
+
+For a coherent sheaf on a neighborhood model with compact reduced center, the cohomology of every finite jet is finite-dimensional and Hausdorff in every degree. The topology agrees with the one in (218) for the corresponding quotient sheaf on the ambient space. Restriction (282) is continuous for the locally convex final topology induced by the Čech quotients of all finite Stein covers of neighborhoods of the center.
+
+The map `derivedEquiv` compares the jet on the center with the quotient by I^(μ+1) on the ambient space. The quotient has compact support even when the ambient space is noncompact. This is where Cartan–Serre finiteness applies. For a specified cofinal family, `natural_eq_germ` compares the final topology obtained from the cohomology of the open neighborhoods in (218) with the one used in `proposition_2_27`. Use `realized_topology` for the existence of a cofinal sequence on the fixed model.
+
+```lean
+import ANNSUedaBridge.JetNeighborhoodRange
+
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_27
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.natural_eq_germ
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.realized_topology
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_27
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.continuous_rho
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.jet_intrinsic
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.derivedEquiv
+```
+
+<a id="formal-cohomology"></a>
+
+## IV.2.28 · Formal cohomology as an inverse limit of cohomology groups of finite jets
+
+[ANNS p. 619](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=637) · [`proposition_2_28`](../ANNSUedaBridge/JetCohomologyProposition.lean#L48)
+
+For a coherent sheaf F on a neighborhood model with compact reduced center, cohomology of the completion of F is naturally isomorphic, over ℂ, to the inverse limit of the cohomology groups of its finite jets. This holds in every degree, including zero. The ideal defining the jets need not be radical. Naturality here concerns morphisms of coherent sheaves on the fixed model.
+
+Use `linear_283` to work with compatible sequences and `unique_formal_class` to recover a class from its projections. For the inverse limit in `ModuleCat ℂ` use `module_283`. The projections recover restriction (282) by `module_283_rho`. The comparison `natural_283` is natural in coherent sheaves on the model. No topological isomorphism is asserted.
+
+```lean
+import ANNSUedaBridge.JetComparisonFamilies
+import ANNSUedaBridge.JetCohomologyProposition
+
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_28
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.equation_283
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.linear_283
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.unique_formal_class
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.module_283
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.natural_283
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.module_283_rho
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.coefficient_quotient
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.derived_283
+```
+
+<a id="formal-kernel"></a>
+
+## IV.2.29 · The kernel of restriction to the formal completion
+
+[ANNS p. 620](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=638) · [`definition_2_29`](../ANNSUedaBridge/JetKernelDefinition.lean#L70)
+
+For a coherent sheaf on a neighborhood model with compact reduced center, Kfor is the kernel of restriction to the completion. In each cohomological degree it equals the intersection of the kernels of restriction to all finite jets. The equality holds for complex subspaces on the center and for additive subgroups in the direct limit over neighborhoods.
+
+Use `rhoHat_zero_iff` to test a single class. To start with an element of the direct limit over neighborhoods, use `germIso` and `equation_284_germs`. The comparison with each finite jet is `germRhoHat_proj`.
+
+```lean
+import ANNSUedaBridge.JetKernelGerms
+
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.definition_2_29
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.Kfor
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.equation_284
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.equation_284_germs
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.rhoHat_zero_iff
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.germIso
+```
+
+<a id="kernel-stabilization"></a>
+
+## IV.2.30 · When a finite jet detects the kernel of formal restriction
+
+[ANNS p. 620](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=638) · [`natural_2_30_i`](../ANNSUedaBridge/JetNeighborhoodRange.lean#L53)
+
+For a coherent sheaf with compact reduced center, if degree-q cohomology is finite-dimensional, the kernels of finite restriction eventually equal Kfor. The induced map from the quotient by Kfor to the image is then a topological vector space isomorphism. In infinite dimension every finite restriction has nonzero kernel, but their intersection vanishes if formal restriction is injective. In the non-Hausdorff case Kfor is nonzero.
+
+Use the locally convex final topology from the finite Stein covers in IV.2.27. For (i), the image carries the subspace topology. For (ii), the Lean proof of nontriviality works without a Hausdorff hypothesis. Use `natural_2_30_i` and `natural_2_30_iii` to work with the topology of a specified cofinal family on the same model.
+
+```lean
+import ANNSUedaBridge.JetNeighborhoodRange
+
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_30_i
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_30_ii
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_30_iii
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_30_i
+#check ANNS.ChapterIV.SteinLimit.JetCohomology.stable_kernel
+```
+
+<a id="picard-completion"></a>
+
+## IV.6.9 · The Picard group of a neighborhood germ and completion
+
+[ANNS p. 652](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=670) · [`equation_304`](../ANNSUedaBridge/PicardNeighborhoodIso.lean#L54)
+
+Fix an analytic neighborhood model (X, I) with compact reduced center Z. The direct limit of the Picard groups of open neighborhoods identifies with the direct limit of H¹(V, O_V^×) over the same neighborhoods, with H¹(Z, j⁻¹ O_X^×), and with Pic(Z, j⁻¹ O_X). Completion induces a homomorphism to the Picard group of the formal completion. On cohomology this is the map of units in (305).
+
+In (304), the coefficients retain convergent ambient germs along Z. The ideal I may be nonradical. `picardToLimit_apply` computes the comparison on an open neighborhood. `rho_line` computes the image of a representative under the formal inclusion. For a line on the entire model, `rho_completed` identifies the result with the inverse-limit completion of IV.2.19. `rho_pic` identifies the homomorphism with pullback along the map of ringed spaces given by completion. No injectivity or surjectivity of the completion homomorphism is asserted. For an application to a suspension, see [IV.7.3](SUSPENSION.md).
+
+```lean
+import ANNSUedaBridge.PicardCompletionMap
+
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_304
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_304_pic
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.picardToLimit
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.picardToLimit_apply
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.rho
+#check ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_305
 ```
 
 <a id="primitives"></a>

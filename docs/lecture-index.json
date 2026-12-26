@@ -40,32 +40,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.1.13",
-      "chapter": "IV",
-      "kind": "Example",
-      "pdf": 608,
-      "page": 590,
-      "title": "",
-      "en": "A germ with a point center",
-      "ja": "一点を中心とする解析的集合の芽",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.14",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 608,
-      "page": 590,
-      "title": "",
-      "en": "A fully faithful left adjoint to the center functor",
-      "ja": "被約中心をとる関手の充満忠実な左随伴",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.1.15",
       "chapter": "IV",
       "kind": "Definition",
@@ -152,19 +126,6 @@
       "title": "",
       "en": "Abelian categories of sheaves and injectives",
       "ja": "層のアーベル圏と入射的対象",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.1.22",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 613,
-      "page": 595,
-      "title": "",
-      "en": "Coherent cohomology along a compact center",
-      "ja": "コンパクトな中心に沿う連接層のコホモロジー",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -508,32 +469,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.2.5",
-      "chapter": "IV",
-      "kind": "Notation",
-      "pdf": 627,
-      "page": 609,
-      "title": "",
-      "en": "Conormal sheaf and associated graded algebra",
-      "ja": "余法層と随伴次数環",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.6",
-      "chapter": "IV",
-      "kind": "Example",
-      "pdf": 627,
-      "page": 609,
-      "title": "",
-      "en": "Conormal bundles and symmetric powers",
-      "ja": "余法束と対称冪",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.2.12",
       "chapter": "IV",
       "kind": "Remark",
@@ -542,58 +477,6 @@
       "title": "",
       "en": "Compact sets with Stein neighborhoods",
       "ja": "Stein 近傍基をもつコンパクト集合",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.27",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 637,
-      "page": 619,
-      "title": "",
-      "en": "Cohomology and restriction to finite jets",
-      "ja": "有限ジェットへの制限とコホモロジー",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.28",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 637,
-      "page": 619,
-      "title": "",
-      "en": "Formal cohomology as an inverse limit",
-      "ja": "形式コホモロジーの射影極限表示",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.29",
-      "chapter": "IV",
-      "kind": "Definition",
-      "pdf": 638,
-      "page": 620,
-      "title": "",
-      "en": "Kernel of restriction to the formal jet",
-      "ja": "形式ジェットへの制限写像の核",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.2.30",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 638,
-      "page": 620,
-      "title": "",
-      "en": "Stabilization of restriction kernels",
-      "ja": "ジェットへの制限写像の核の安定化",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -872,19 +755,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.6.9",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 670,
-      "page": 652,
-      "title": "",
-      "en": "Picard groups and multiplicative cohomology",
-      "ja": "Picard 群と乗法的コホモロジー",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.6.10",
       "chapter": "IV",
       "kind": "Definition",
@@ -937,19 +807,6 @@
       "preferred": 0
     },
     {
-      "id": "IV.8.1",
-      "chapter": "IV",
-      "kind": "Proposition",
-      "pdf": 681,
-      "page": 663,
-      "title": "",
-      "en": "Ueda obstruction to lifting a defining-function system",
-      "ja": "定義関数系の次数を上げる上田の障害類",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
       "id": "IV.8.2",
       "chapter": "IV",
       "kind": "Remark",
@@ -971,19 +828,6 @@
       "title": "",
       "en": "An elliptic leaf of Ueda type one with nonunitary holonomy",
       "ja": "非ユニタリなホロノミーをもつ上田型1の楕円曲線の葉",
-      "status": "notes",
-      "loc": [],
-      "preferred": 0
-    },
-    {
-      "id": "IV.8.8",
-      "chapter": "IV",
-      "kind": "Lemma",
-      "pdf": 687,
-      "page": 669,
-      "title": "",
-      "en": "Lifting compatible comparisons by homogeneous corrections",
-      "ja": "斉次補正による比較の持ち上げ",
       "status": "notes",
       "loc": [],
       "preferred": 0
@@ -4826,11 +4670,44 @@
     "IV.1.13": [
       "Oka",
       "岡の第2連接性定理",
-      "point ideal"
+      "point ideal",
+      "正則写像の芽",
+      "点付き正則写像の芽",
+      "正則写像の芽と射",
+      "germ of a holomorphic map",
+      "germs of holomorphic maps",
+      "pointed holomorphic map germs",
+      "点付き解析的集合の芽",
+      "点付き解析的な芽",
+      "双正則な芽の判定",
+      "点付きの芽の双正則同値",
+      "pointed analytic germ",
+      "pointed analytic germs",
+      "biholomorphic pointed germs",
+      "一点を中心とする解析的集合の芽",
+      "一点を中心とする近傍モデル",
+      "pointed neighborhood model",
+      "a germ with a point center"
     ],
     "IV.1.14": [
       "adjunction",
-      "零イデアル"
+      "零イデアル",
+      "被約中心の随伴",
+      "被約中心の左随伴",
+      "被約中心をとる関手の左随伴",
+      "中心関手の左随伴",
+      "被約中心をとる関手の充満忠実な左随伴",
+      "reduced center adjunction",
+      "left adjoint to the reduced center functor",
+      "left adjoint to the center functor",
+      "reduced centre adjunction",
+      "被約中心への正則写像",
+      "被約中心への射",
+      "maps to the reduced center",
+      "holomorphic maps to the reduced center",
+      "零イデアルによる充満忠実な埋め込み",
+      "被約複素空間の充満忠実な埋め込み",
+      "fully faithful embedding of reduced complex spaces"
     ],
     "IV.1.15": [
       "admissible comparison",
@@ -4865,7 +4742,17 @@
     ],
     "IV.1.22": [
       "restriction",
-      "逆像層"
+      "逆像層",
+      "近傍コホモロジー",
+      "中心への制限同型",
+      "コンパクトな中心に沿う連接層",
+      "neighborhood cohomology",
+      "restriction to a compact center",
+      "余終有限 Leray 細分",
+      "有限 Leray 細分",
+      "cofinal finite Leray refinement",
+      "有限 Stein 細分",
+      "finite Stein refinement"
     ],
     "IV.1.23": [
       "representatives",
@@ -5019,11 +4906,57 @@
     "IV.2.5": [
       "conormal",
       "余法束",
-      "次数付き環"
+      "次数付き環",
+      "随伴次数層の不変性",
+      "余法層の不変性",
+      "invariance of graded pieces",
+      "中心の近傍への縮小",
+      "graded pieces under shrinking",
+      "モデル同型と余法層",
+      "conormal sheaf under a model isomorphism",
+      "随伴次数層",
+      "指定イデアルの随伴次数層",
+      "随伴次数環の各次数",
+      "associated graded pieces",
+      "associated graded sheaves",
+      "余法層",
+      "余法加群",
+      "conormal sheaf",
+      "conormal module",
+      "指定イデアルの冪の商",
+      "graded piece of the defining ideal",
+      "イデアルの冪の短完全列",
+      "exact sequence of ideal powers",
+      "第0ジェットの構造層",
+      "structure sheaf of the zeroth jet",
+      "被約中心上の次数層",
+      "graded pieces on the reduced center"
     ],
     "IV.2.6": [
       "symmetric power",
-      "部分多様体"
+      "部分多様体",
+      "超曲面の余法層",
+      "余法層のテンソル冪",
+      "余法層の冪",
+      "conormal powers",
+      "graded pieces of a hypersurface",
+      "式 (281)",
+      "(281)",
+      "equation 281",
+      "式281",
+      "式（281）",
+      "滑らかな超曲面の随伴次数層",
+      "graded pieces of a smooth hypersurface",
+      "曲面内の余法束",
+      "余法線束の冪",
+      "powers of the conormal line",
+      "曲面内の曲線の余法束",
+      "conormal line of a curve in a surface",
+      "法線束の双対",
+      "dual of the normal line",
+      "余法束の正則切断層",
+      "holomorphic sections of the conormal line",
+      "tensor powers of the conormal sheaf"
     ],
     "IV.2.7": [
       "Bingener",
@@ -5345,20 +5278,107 @@
     "IV.2.27": [
       "Hausdorff",
       "ハウスドルフ",
-      "有限次元"
+      "有限次元",
+      "有限ジェットの有限次元性",
+      "有限ジェットのコホモロジー",
+      "finite jet cohomology",
+      "finiteness for finite jets",
+      "有限ジェットの自然な位相",
+      "有限ジェットの位相",
+      "natural topology on finite jets",
+      "有限ジェットの閉埋め込み比較",
+      "ambient comparison for finite jets",
+      "有限ジェットへの制限",
+      "restriction to finite jets",
+      "IV.2.27 (282)",
+      "有限ジェットへの制限の連続性",
+      "continuity of restriction to jets",
+      "近傍コホモロジーの位相",
+      "近傍の局所凸終位相",
+      "final topology on neighborhood cohomology",
+      "自然位相と有限ジェット",
+      "有限ジェットへの連続な制限",
+      "finite jets in the natural topology",
+      "共終縮小族と自然位相",
+      "nearby Stein covers and the final topology",
+      "共終縮小列",
+      "cofinal shrinking sequence"
     ],
     "IV.2.28": [
       "finite jets",
       "有限ジェット",
-      "逆極限"
+      "逆極限",
+      "形式コホモロジー",
+      "形式コホモロジーの射影極限",
+      "formal cohomology",
+      "formal cohomology comparison",
+      "コホモロジーの射影極限",
+      "コホモロジーと射影極限",
+      "完備化のコホモロジー",
+      "式 (283)",
+      "式（283）",
+      "equation 283",
+      "(283)",
+      "式283",
+      "Equation (283)",
+      "有限ジェットの射影極限",
+      "inverse limit of cohomology groups of finite jets",
+      "射影極限の各成分",
+      "formal comparison projections",
+      "有限ジェットへの制限との両立",
+      "compatibility of jet restrictions",
+      "整合する列と完備化",
+      "式 (283) の複素線形同型",
+      "複素線形な射影極限",
+      "linear formal comparison",
+      "整合する列からの復元",
+      "形式コホモロジー類の一意性",
+      "reconstruction from compatible classes",
+      "複素ベクトル空間の圏での射影極限",
+      "inverse limit in ModuleCat",
+      "形式コホモロジーの自然性",
+      "式 (283) の自然性",
+      "naturality of formal cohomology",
+      "完備化と有限商",
+      "finite quotients of a completion"
     ],
     "IV.2.29": [
       "formal kernel",
-      "形式的核"
+      "形式的核",
+      "形式完備化への制限の核",
+      "形式ジェットへの制限写像の核",
+      "kernel of formal restriction",
+      "Kfor",
+      "形式的な制限の核",
+      "(284)",
+      "式 (284)",
+      "式284",
+      "equation 284",
+      "Equation (284)",
+      "ジェットの核の共通部分",
+      "intersection of jet kernels",
+      "近傍の順極限と制限の核",
+      "formal kernel on germs"
     ],
     "IV.2.30": [
       "finite-dimensional cohomology",
-      "有限次元コホモロジー"
+      "有限次元コホモロジー",
+      "有限ジェットの核の安定化",
+      "制限の核の安定化",
+      "stabilization of jet kernels",
+      "finite jets and quotient topology",
+      "無限次元の有限ジェット制限",
+      "無限次元と非零の核",
+      "infinite-dimensional jet restriction",
+      "非 Hausdorff と形式的な核",
+      "非ハウスドルフと形式完備化",
+      "non-Hausdorff formal kernel",
+      "Kfor の安定化",
+      "stable formal kernel",
+      "制限の商と像の位相線形同型",
+      "quotient and image of jet restriction",
+      "非 Hausdorff と制限の核",
+      "non-Hausdorff neighborhood cohomology"
     ],
     "IV.3.1": [
       "Hermitian norm",
@@ -5691,7 +5711,22 @@
     "IV.6.9": [
       "ピカール群",
       "可逆層",
-      "正則単元"
+      "正則単元",
+      "式 (304)",
+      "equation 304",
+      "(304)",
+      "近傍の芽の Picard 群",
+      "Picard group of a neighborhood germ",
+      "収束する芽の環層",
+      "ring of convergent ambient germs",
+      "式 (305)",
+      "equation 305",
+      "Picard 群と完備化",
+      "completion map on Picard groups",
+      "Picard (305)",
+      "IV.6.9 (305)",
+      "可逆層の完備化",
+      "completion of an invertible sheaf"
     ],
     "IV.6.10": [
       "Koike",
@@ -6016,7 +6051,63 @@
       "上田理論",
       "defining functions",
       "余法束",
-      "高次障害類"
+      "高次障害類",
+      "指定した定義関数系",
+      "定義関数系の持ち上げ",
+      "定義関数系の次数を上げる",
+      "定義関数系の障害類",
+      "Ueda obstruction to lifting",
+      "lifting a defining-function system",
+      "指定した系の上田類",
+      "定義関数系の上田の障害類",
+      "Ueda class of a fixed system",
+      "定義関数系のジェット",
+      "same defining jet",
+      "上田類の消滅と持ち上げ",
+      "vanishing of the Ueda obstruction",
+      "上田類の符号",
+      "sign of the Ueda class",
+      "商層で指定した定義関数系",
+      "商層の切断からの持ち上げ",
+      "lifting a jet of the conormal frame",
+      "商層の切断と上田類",
+      "Ueda obstruction for sections",
+      "局所代表の選び方によらない上田類",
+      "independence of the Ueda obstruction",
+      "Hom 層を係数とする上田類",
+      "Hom 層と上田類",
+      "定義関数の上田類",
+      "Ueda class with Hom coefficients",
+      "余法層と上田類",
+      "conormal Hom obstruction",
+      "上田類が消える条件",
+      "lifting criterion for defining jets",
+      "上田コサイクルの評価",
+      "Ueda cocycle formula",
+      "定義関数系を与える層の射",
+      "指定された射の上田の障害類",
+      "定義関数系の延長",
+      "lifting a defining map",
+      "lifting a defining morphism",
+      "Ueda obstruction class of a morphism",
+      "定義射の持ち上げ",
+      "上田類の消滅と定義射",
+      "vanishing criterion for a defining morphism",
+      "定義関数系と層の射",
+      "defining maps and jets",
+      "定義関数系から層の射へ",
+      "from defining coordinates to a sheaf morphism",
+      "上田類の座標表示",
+      "coordinate formula for the Ueda class",
+      "定義関数の一段持ち上げ",
+      "lifting a defining morphism in coordinates",
+      "上田類と局所射",
+      "上田類の構成",
+      "定義関数系の持ち上げと上田類",
+      "Ueda class from local lifts",
+      "Ueda obstruction and local lifts",
+      "局所持ち上げの差",
+      "difference of local lifts"
     ],
     "IV.8.2": [
       "Ueda theory",
@@ -6177,7 +6268,20 @@
       "Ueda theory",
       "上田理論",
       "formal lifting",
-      "形式的持ち上げ"
+      "形式的持ち上げ",
+      "横断比較の持ち上げ",
+      "比較ジェットの持ち上げ",
+      "比較ジェットの切断写像の全射性",
+      "lifting a transverse comparison",
+      "surjectivity of jet truncation",
+      "斉次補正",
+      "斉次ベクトル多項式",
+      "homogeneous corrections",
+      "比較の補正空間",
+      "Ker δν",
+      "kernel of the comparison coboundary",
+      "後合成による補正",
+      "effect of postcomposition"
     ],
     "IV.8.9": [
       "Ueda theory",
@@ -7025,7 +7129,86 @@
       "equation (380)",
       "formula (380)",
       "equation 380",
-      "formula 380"
+      "formula 380",
+      "上田理論とアフィン直線束",
+      "アフィン直線束と上田理論",
+      "無限遠切断と上田理論",
+      "小池・上田と有限型",
+      "V.4.6 V.4.10",
+      "affine bundles and Ueda theory",
+      "affine_and_ueda",
+      "無限遠切断の強多重劣調和関数",
+      "strictly plurisubharmonic growth at infinity",
+      "無限遠切断の定数性",
+      "Ueda constancy at infinity",
+      "無限遠切断の上田型",
+      "無限遠切断の有限型",
+      "無限遠切断の有限型1",
+      "上田型1",
+      "Ueda type of the section at infinity",
+      "Ueda type one at infinity",
+      "type_one_intrinsic",
+      "無限遠切断の位数1",
+      "order one at infinity",
+      "位数2の系から正則切断",
+      "holomorphic section from an order-two system",
+      "無限遠切断の定義イデアル",
+      "ideal of the section at infinity",
+      "無限遠切断の定義関数系",
+      "defining cover at infinity",
+      "無限遠切断の滑らかさ",
+      "smoothness of the section at infinity",
+      "滑らかな計量での小池・上田の定理",
+      "V.4.10 smooth",
+      "theorem_4_10_smooth",
+      "ノルムの二乗の滑らかさ",
+      "smooth squared norm at infinity",
+      "無限遠での滑らかな因子",
+      "smooth local factor at infinity",
+      "無限遠の計量の取り替え",
+      "changing the metric at infinity",
+      "アフィン直線束のコンパクト化版",
+      "V.4.10 コンパクト化版",
+      "小池・上田の定理のコンパクト化版",
+      "compactified affine line bundle theorem",
+      "V.4.10 compactified",
+      "theorem_4_10_compactified",
+      "無限遠切断の正則性",
+      "holomorphic section at infinity",
+      "regular_infinity",
+      "無限遠でのノルムの局所表示",
+      "local expression for the radius at infinity",
+      "無限遠で零になる連続関数",
+      "continuous radius at infinity",
+      "無限遠の局所表示の構成",
+      "construction of infinity charts",
+      "無限遠での正の連続因子",
+      "positive continuous factor at infinity",
+      "無限遠座標の遷移の正則性",
+      "無限遠での正則な座標変換",
+      "holomorphic transitions at infinity",
+      "regular_change",
+      "無限遠座標",
+      "無限遠の座標",
+      "アフィン直線束の逆数座標",
+      "charts at infinity",
+      "reciprocal coordinates at infinity",
+      "無限遠座標の遷移式",
+      "無限遠座標の変換公式",
+      "transition formula at infinity",
+      "transition_chart",
+      "無限遠座標の共通定義域",
+      "overlap of charts at infinity",
+      "アフィン直線束のコンパクト化",
+      "アフィン直線束の射影コンパクト化",
+      "compactification of an affine line bundle",
+      "fiberwise compactification",
+      "コンパクト化したアフィン直線束の局所自明化",
+      "local trivialization of the compactified affine line bundle",
+      "無限遠切断の座標",
+      "coordinate of the section at infinity",
+      "有限部分での逆数座標",
+      "reciprocal coordinate on the affine part"
     ],
     "V.4.11": [
       "Ueda theory",
@@ -163546,6 +163729,1087 @@
       "queries": [
         "有限ジェットの余極限",
         "colimit of finite jets"
+      ]
+    },
+    {
+      "id": "IV.1.13",
+      "declaration": "ANNS.ChapterIV.RedCpxSp.example_1_13",
+      "import_module": "ANNSUedaBridge.PointedModelBijection",
+      "queries": [
+        "正則写像の芽",
+        "点付き正則写像の芽",
+        "正則写像の芽と射",
+        "germ of a holomorphic map",
+        "germs of holomorphic maps",
+        "pointed holomorphic map germs"
+      ]
+    },
+    {
+      "id": "IV.1.13",
+      "declaration": "ANNS.ChapterIV.RedCpxSp.example_1_13_iso",
+      "import_module": "ANNSUedaBridge.PointedModelIsomorphism",
+      "queries": [
+        "点付き解析的集合の芽",
+        "点付き解析的な芽",
+        "双正則な芽の判定",
+        "点付きの芽の双正則同値",
+        "pointed analytic germ",
+        "pointed analytic germs",
+        "biholomorphic pointed germs"
+      ]
+    },
+    {
+      "id": "IV.1.13",
+      "declaration": "ANNS.ChapterIV.RedCpxSp.subsetModel",
+      "import_module": "ANNSUedaBridge.PointedModelProposition",
+      "queries": [
+        "一点を中心とする解析的集合の芽",
+        "一点を中心とする近傍モデル",
+        "pointed neighborhood model",
+        "a germ with a point center"
+      ]
+    },
+    {
+      "id": "IV.1.14",
+      "declaration": "ANNS.ChapterIV.ANM.centerAdjunction",
+      "import_module": "ANNSUedaBridge.CenterAdjunctionNatural",
+      "queries": [
+        "被約中心の随伴",
+        "被約中心の左随伴",
+        "被約中心をとる関手の左随伴",
+        "中心関手の左随伴",
+        "被約中心をとる関手の充満忠実な左随伴",
+        "reduced center adjunction",
+        "left adjoint to the reduced center functor",
+        "left adjoint to the center functor",
+        "reduced centre adjunction"
+      ]
+    },
+    {
+      "id": "IV.1.14",
+      "declaration": "ANNS.ChapterIV.ANM.centerEquiv",
+      "import_module": "ANNSUedaBridge.CenterAdjunctionEquivalence",
+      "queries": [
+        "被約中心への正則写像",
+        "被約中心への射",
+        "maps to the reduced center",
+        "holomorphic maps to the reduced center"
+      ]
+    },
+    {
+      "id": "IV.1.14",
+      "declaration": "ANNS.ChapterIV.ANM.fullyFaithfulE",
+      "import_module": "ANNSUedaBridge.CenterAdjunctionFunctors",
+      "queries": [
+        "零イデアルによる充満忠実な埋め込み",
+        "被約複素空間の充満忠実な埋め込み",
+        "fully faithful embedding of reduced complex spaces"
+      ]
+    },
+    {
+      "id": "IV.1.22",
+      "declaration": "ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.proposition_1_22",
+      "import_module": "ANNSUedaBridge.LerayNeighborhood",
+      "queries": [
+        "近傍コホモロジー",
+        "中心への制限同型",
+        "コンパクトな中心に沿う連接層",
+        "neighborhood cohomology",
+        "restriction to a compact center"
+      ]
+    },
+    {
+      "id": "IV.1.22",
+      "declaration": "ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.cofinal_leray",
+      "import_module": "ANNSUedaBridge.LerayCofinal",
+      "queries": [
+        "余終有限 Leray 細分",
+        "有限 Leray 細分",
+        "cofinal finite Leray refinement"
+      ]
+    },
+    {
+      "id": "IV.1.22",
+      "declaration": "ANNS.ChapterIV.SteinLimit.NeighborhoodCohomology.stein_refinement",
+      "import_module": "ANNSUedaBridge.LerayCofinal",
+      "queries": [
+        "有限 Stein 細分",
+        "finite Stein refinement"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.notation_2_5_invariance",
+      "import_module": "ANNSUedaBridge.GradeChangeInvariance",
+      "queries": [
+        "随伴次数層の不変性",
+        "余法層の不変性",
+        "invariance of graded pieces"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.restrictDegree",
+      "import_module": "ANNSUedaBridge.GradeChangeInvariance",
+      "queries": [
+        "中心の近傍への縮小",
+        "graded pieces under shrinking"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.conormalIso",
+      "import_module": "ANNSUedaBridge.GradeChangeSpecified",
+      "queries": [
+        "モデル同型と余法層",
+        "conormal sheaf under a model isomorphism"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.notation_2_5",
+      "import_module": "ANNSUedaBridge.IdealGradeNotation",
+      "queries": [
+        "随伴次数層",
+        "指定イデアルの随伴次数層",
+        "随伴次数環の各次数",
+        "associated graded pieces",
+        "associated graded sheaves"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.normalDual",
+      "import_module": "ANNSUedaBridge.IdealGradeNotation",
+      "queries": [
+        "余法層",
+        "余法加群",
+        "conormal sheaf",
+        "conormal module"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.degree",
+      "import_module": "ANNSUedaBridge.IdealGradeNotation",
+      "queries": [
+        "指定イデアルの冪の商",
+        "graded piece of the defining ideal"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.short",
+      "import_module": "ANNSUedaBridge.IdealGradeExact",
+      "queries": [
+        "イデアルの冪の短完全列",
+        "exact sequence of ideal powers"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.zeroIso",
+      "import_module": "ANNSUedaBridge.IdealGradePiece",
+      "queries": [
+        "第0ジェットの構造層",
+        "structure sheaf of the zeroth jet"
+      ]
+    },
+    {
+      "id": "IV.2.5",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.centerIso",
+      "import_module": "ANNSUedaBridge.IdealGradeNotation",
+      "queries": [
+        "被約中心上の次数層",
+        "graded pieces on the reduced center"
+      ]
+    },
+    {
+      "id": "IV.2.6",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.example_2_6_hypersurface",
+      "import_module": "ANNSUedaBridge.IdealGradeHypersurface",
+      "queries": [
+        "超曲面の余法層",
+        "余法層のテンソル冪",
+        "余法層の冪",
+        "conormal powers",
+        "graded pieces of a hypersurface",
+        "式 (281)",
+        "(281)",
+        "equation 281",
+        "式281",
+        "式（281）",
+        "滑らかな超曲面の随伴次数層",
+        "graded pieces of a smooth hypersurface"
+      ]
+    },
+    {
+      "id": "IV.2.6",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.example_2_6_curve",
+      "import_module": "ANNSUedaBridge.IdealGradeCurve",
+      "queries": [
+        "曲面内の余法束",
+        "余法線束の冪",
+        "powers of the conormal line",
+        "曲面内の曲線の余法束",
+        "conormal line of a curve in a surface"
+      ]
+    },
+    {
+      "id": "IV.2.6",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.curve_conormal_iso",
+      "import_module": "ANNSUedaBridge.IdealGradeCurve",
+      "queries": [
+        "法線束の双対",
+        "dual of the normal line",
+        "余法束の正則切断層",
+        "holomorphic sections of the conormal line"
+      ]
+    },
+    {
+      "id": "IV.2.6",
+      "declaration": "ANNS.ChapterIV.SteinLimit.IdealGrade.submanifold_tensor",
+      "import_module": "ANNSUedaBridge.IdealGradeSection",
+      "queries": [
+        "tensor powers of the conormal sheaf"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_27_target",
+      "import_module": "ANNSUedaBridge.JetFiniteIntrinsic",
+      "queries": [
+        "有限ジェットの有限次元性",
+        "有限ジェットのコホモロジー",
+        "finite jet cohomology",
+        "finiteness for finite jets"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.jet_intrinsic",
+      "import_module": "ANNSUedaBridge.JetFiniteIntrinsic",
+      "queries": [
+        "有限ジェットの自然な位相",
+        "有限ジェットの位相",
+        "natural topology on finite jets"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.derivedEquiv",
+      "import_module": "ANNSUedaBridge.JetFiniteFiniteness",
+      "queries": [
+        "有限ジェットの閉埋め込み比較",
+        "ambient comparison for finite jets"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_27",
+      "import_module": "ANNSUedaBridge.JetRestrictionContinuous",
+      "queries": [
+        "有限ジェットへの制限",
+        "restriction to finite jets",
+        "IV.2.27 (282)"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.continuous_rho",
+      "import_module": "ANNSUedaBridge.JetRestrictionContinuous",
+      "queries": [
+        "有限ジェットへの制限の連続性",
+        "continuity of restriction to jets"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.germTopology",
+      "import_module": "ANNSUedaBridge.JetRestrictionFinal",
+      "queries": [
+        "近傍コホモロジーの位相",
+        "近傍の局所凸終位相",
+        "final topology on neighborhood cohomology"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_27",
+      "import_module": "ANNSUedaBridge.JetNeighborhoodProposition",
+      "queries": [
+        "自然位相と有限ジェット",
+        "有限ジェットへの連続な制限",
+        "finite jets in the natural topology"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.natural_eq_germ",
+      "import_module": "ANNSUedaBridge.JetNeighborhoodNatural",
+      "queries": [
+        "共終縮小族と自然位相",
+        "nearby Stein covers and the final topology"
+      ]
+    },
+    {
+      "id": "IV.2.27",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.realized_topology",
+      "import_module": "ANNSUedaBridge.JetNeighborhoodProposition",
+      "queries": [
+        "共終縮小列",
+        "cofinal shrinking sequence"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_28",
+      "import_module": "ANNSUedaBridge.JetCohomologyProposition",
+      "queries": [
+        "形式コホモロジー",
+        "形式コホモロジーの射影極限",
+        "formal cohomology",
+        "formal cohomology comparison",
+        "コホモロジーの射影極限",
+        "コホモロジーと射影極限",
+        "完備化のコホモロジー"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.equation_283",
+      "import_module": "ANNSUedaBridge.JetCohomologyEquation",
+      "queries": [
+        "式 (283)",
+        "式（283）",
+        "equation 283",
+        "(283)",
+        "式283",
+        "Equation (283)"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.jetComparison",
+      "import_module": "ANNSUedaBridge.JetCohomologyProposition",
+      "queries": [
+        "有限ジェットの射影極限",
+        "inverse limit of cohomology groups of finite jets"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.jetComparison_proj",
+      "import_module": "ANNSUedaBridge.JetCohomologyProposition",
+      "queries": [
+        "射影極限の各成分",
+        "formal comparison projections"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.restriction_proj",
+      "import_module": "ANNSUedaBridge.JetCohomologyProposition",
+      "queries": [
+        "有限ジェットへの制限との両立",
+        "compatibility of jet restrictions"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.linear_283",
+      "import_module": "ANNSUedaBridge.JetComparisonLinear",
+      "queries": [
+        "整合する列と完備化",
+        "式 (283) の複素線形同型",
+        "複素線形な射影極限",
+        "linear formal comparison"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.unique_formal_class",
+      "import_module": "ANNSUedaBridge.JetComparisonLinear",
+      "queries": [
+        "整合する列からの復元",
+        "形式コホモロジー類の一意性",
+        "reconstruction from compatible classes"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.module_283",
+      "import_module": "ANNSUedaBridge.JetComparisonModule",
+      "queries": [
+        "複素ベクトル空間の圏での射影極限",
+        "inverse limit in ModuleCat"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.natural_283",
+      "import_module": "ANNSUedaBridge.JetComparisonFamilies",
+      "queries": [
+        "形式コホモロジーの自然性",
+        "式 (283) の自然性",
+        "naturality of formal cohomology"
+      ]
+    },
+    {
+      "id": "IV.2.28",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.coefficient_quotient",
+      "import_module": "ANNSUedaBridge.JetComparisonQuotient",
+      "queries": [
+        "完備化と有限商",
+        "finite quotients of a completion"
+      ]
+    },
+    {
+      "id": "IV.2.29",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.definition_2_29",
+      "import_module": "ANNSUedaBridge.JetKernelDefinition",
+      "queries": [
+        "形式完備化への制限の核",
+        "形式ジェットへの制限写像の核",
+        "kernel of formal restriction"
+      ]
+    },
+    {
+      "id": "IV.2.29",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.Kfor",
+      "import_module": "ANNSUedaBridge.JetKernelDefinition",
+      "queries": [
+        "Kfor",
+        "形式的な制限の核"
+      ]
+    },
+    {
+      "id": "IV.2.29",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.equation_284",
+      "import_module": "ANNSUedaBridge.JetKernelDefinition",
+      "queries": [
+        "(284)",
+        "式 (284)",
+        "式284",
+        "equation 284",
+        "Equation (284)",
+        "ジェットの核の共通部分",
+        "intersection of jet kernels"
+      ]
+    },
+    {
+      "id": "IV.2.29",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.equation_284_germs",
+      "import_module": "ANNSUedaBridge.JetKernelGerms",
+      "queries": [
+        "近傍の順極限と制限の核",
+        "formal kernel on germs"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_30_i",
+      "import_module": "ANNSUedaBridge.JetRestrictionProposition",
+      "queries": [
+        "有限ジェットの核の安定化",
+        "制限の核の安定化",
+        "stabilization of jet kernels",
+        "finite jets and quotient topology"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_30_ii",
+      "import_module": "ANNSUedaBridge.JetRestrictionInfinite",
+      "queries": [
+        "無限次元の有限ジェット制限",
+        "無限次元と非零の核",
+        "infinite-dimensional jet restriction"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.proposition_2_30_iii",
+      "import_module": "ANNSUedaBridge.JetRestrictionProposition",
+      "queries": [
+        "非 Hausdorff と形式的な核",
+        "非ハウスドルフと形式完備化",
+        "non-Hausdorff formal kernel"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.stable_kernel",
+      "import_module": "ANNSUedaBridge.JetRestrictionDescent",
+      "queries": [
+        "Kfor の安定化",
+        "stable formal kernel"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_30_i",
+      "import_module": "ANNSUedaBridge.JetNeighborhoodRange",
+      "queries": [
+        "制限の商と像の位相線形同型",
+        "quotient and image of jet restriction"
+      ]
+    },
+    {
+      "id": "IV.2.30",
+      "declaration": "ANNS.ChapterIV.SteinLimit.JetCohomology.natural_2_30_iii",
+      "import_module": "ANNSUedaBridge.JetNeighborhoodProposition",
+      "queries": [
+        "非 Hausdorff と制限の核",
+        "non-Hausdorff neighborhood cohomology"
+      ]
+    },
+    {
+      "id": "IV.6.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_304",
+      "import_module": "ANNSUedaBridge.PicardNeighborhoodIso",
+      "queries": [
+        "式 (304)",
+        "equation 304",
+        "(304)",
+        "近傍の芽の Picard 群",
+        "Picard group of a neighborhood germ"
+      ]
+    },
+    {
+      "id": "IV.6.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_304_pic",
+      "import_module": "ANNSUedaBridge.PicardNeighborhoodIso",
+      "queries": [
+        "収束する芽の環層",
+        "ring of convergent ambient germs"
+      ]
+    },
+    {
+      "id": "IV.6.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.equation_305",
+      "import_module": "ANNSUedaBridge.PicardGermCompletion",
+      "queries": [
+        "式 (305)",
+        "equation 305",
+        "Picard 群と完備化",
+        "completion map on Picard groups",
+        "Picard (305)",
+        "IV.6.9 (305)"
+      ]
+    },
+    {
+      "id": "IV.6.9",
+      "declaration": "ANNS.ChapterIV.JetTopology.ComparisonLine.AlongCenter.rho_completed",
+      "import_module": "ANNSUedaBridge.PicardGermLine",
+      "queries": [
+        "可逆層の完備化",
+        "completion of an invertible sheaf"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.proposition_8_1",
+      "import_module": "ANNSUedaBridge.Ueda81Proposition",
+      "queries": [
+        "指定した定義関数系",
+        "定義関数系の持ち上げ",
+        "定義関数系の次数を上げる",
+        "定義関数系の障害類",
+        "Ueda obstruction to lifting",
+        "lifting a defining-function system"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.uedaClass",
+      "import_module": "ANNSUedaBridge.Ueda81Discrepancy",
+      "queries": [
+        "指定した系の上田類",
+        "定義関数系の上田の障害類",
+        "Ueda class of a fixed system"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.SameJet",
+      "import_module": "ANNSUedaBridge.Ueda81Specified",
+      "queries": [
+        "定義関数系のジェット",
+        "same defining jet"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.class_zero_iff_step",
+      "import_module": "ANNSUedaBridge.Ueda81Proposition",
+      "queries": [
+        "上田類の消滅と持ち上げ",
+        "vanishing of the Ueda obstruction"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.class_sign",
+      "import_module": "ANNSUedaBridge.Ueda81Discrepancy",
+      "queries": [
+        "上田類の符号",
+        "sign of the Ueda class"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.proposition_8_1",
+      "import_module": "ANNSUedaBridge.Ueda81Cohomology",
+      "queries": [
+        "商層で指定した定義関数系",
+        "商層の切断からの持ち上げ",
+        "lifting a jet of the conormal frame"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.obstruction_zero_iff",
+      "import_module": "ANNSUedaBridge.Ueda81Cohomology",
+      "queries": [
+        "商層の切断と上田類",
+        "Ueda obstruction for sections"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.Computes.unique",
+      "import_module": "ANNSUedaBridge.Ueda81Cohomology",
+      "queries": [
+        "局所代表の選び方によらない上田類",
+        "independence of the Ueda obstruction"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.proposition_8_1_hom",
+      "import_module": "ANNSUedaBridge.Ueda81HomTheorem",
+      "queries": [
+        "Hom 層を係数とする上田類",
+        "Hom 層と上田類",
+        "定義関数の上田類",
+        "Ueda class with Hom coefficients"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.uedaClassHom",
+      "import_module": "ANNSUedaBridge.Ueda81HomTheorem",
+      "queries": [
+        "余法層と上田類",
+        "conormal Hom obstruction"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.uedaClassHom_zero",
+      "import_module": "ANNSUedaBridge.Ueda81HomTheorem",
+      "queries": [
+        "上田類が消える条件",
+        "lifting criterion for defining jets"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.homCycle_value",
+      "import_module": "ANNSUedaBridge.Ueda81HomCycle",
+      "queries": [
+        "上田コサイクルの評価",
+        "Ueda cocycle formula"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.proposition_8_1",
+      "import_module": "ANNSUedaBridge.Ueda81LinearCriterion",
+      "queries": [
+        "定義関数系を与える層の射",
+        "指定された射の上田の障害類",
+        "定義関数系の延長",
+        "lifting a defining map",
+        "lifting a defining morphism",
+        "Ueda obstruction class of a morphism"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.ueda_zero_iff",
+      "import_module": "ANNSUedaBridge.Ueda81LinearCriterion",
+      "queries": [
+        "定義射の持ち上げ",
+        "上田類の消滅と定義射",
+        "vanishing criterion for a defining morphism"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.equivalence",
+      "import_module": "ANNSUedaBridge.Ueda81Isomorphism",
+      "queries": [
+        "定義関数系と層の射",
+        "defining maps and jets"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.definingMap",
+      "import_module": "ANNSUedaBridge.Ueda81AtlasFrames",
+      "queries": [
+        "定義関数系から層の射へ",
+        "from defining coordinates to a sheaf morphism"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.definingMap_comparison",
+      "import_module": "ANNSUedaBridge.Ueda81AtlasComparison",
+      "queries": [
+        "上田類の座標表示",
+        "coordinate formula for the Ueda class"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.definingMap_lifts",
+      "import_module": "ANNSUedaBridge.Ueda81AtlasComparison",
+      "queries": [
+        "定義関数の一段持ち上げ",
+        "lifting a defining morphism in coordinates"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.proposition_8_1_local",
+      "import_module": "ANNSUedaBridge.Ueda81ArbitraryLifts",
+      "queries": [
+        "上田類と局所射",
+        "上田類の構成",
+        "定義関数系の持ち上げと上田類",
+        "Ueda class from local lifts",
+        "Ueda obstruction and local lifts"
+      ]
+    },
+    {
+      "id": "IV.8.1",
+      "declaration": "ANNS.ChapterIV.SmoothCurve.System.FlatData.difference_class",
+      "import_module": "ANNSUedaBridge.Ueda81ArbitraryLifts",
+      "queries": [
+        "局所持ち上げの差",
+        "difference of local lifts"
+      ]
+    },
+    {
+      "id": "IV.8.8",
+      "declaration": "ANNS.ChapterIV.ComparisonJet.Diagram.lemma_8_8",
+      "import_module": "ANNSUedaBridge.LiftComparison",
+      "queries": [
+        "横断比較の持ち上げ",
+        "比較ジェットの持ち上げ",
+        "比較ジェットの切断写像の全射性",
+        "lifting a transverse comparison",
+        "surjectivity of jet truncation"
+      ]
+    },
+    {
+      "id": "IV.8.8",
+      "declaration": "ANNS.ChapterIV.ComparisonJet.Diagram.Represented",
+      "import_module": "ANNSUedaBridge.LiftComparison",
+      "queries": [
+        "斉次補正",
+        "斉次ベクトル多項式",
+        "homogeneous corrections"
+      ]
+    },
+    {
+      "id": "IV.8.8",
+      "declaration": "ANNS.ChapterIV.ComparisonJet.Diagram.InKernel",
+      "import_module": "ANNSUedaBridge.LiftKernel",
+      "queries": [
+        "比較の補正空間",
+        "Ker δν",
+        "kernel of the comparison coboundary"
+      ]
+    },
+    {
+      "id": "IV.8.8",
+      "declaration": "ANNS.ChapterIV.ComparisonJet.Diagram.post_degree",
+      "import_module": "ANNSUedaBridge.LiftPost",
+      "queries": [
+        "後合成による補正",
+        "effect of postcomposition"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.affine_and_ueda",
+      "import_module": "ANNSUedaBridge.Koike410PBothTheorems",
+      "queries": [
+        "上田理論とアフィン直線束",
+        "アフィン直線束と上田理論",
+        "無限遠切断と上田理論",
+        "小池・上田と有限型",
+        "V.4.6 V.4.10",
+        "affine bundles and Ueda theory",
+        "affine_and_ueda"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.ueda_growth",
+      "import_module": "ANNSUedaBridge.Koike410PApplication",
+      "queries": [
+        "無限遠切断の強多重劣調和関数",
+        "strictly plurisubharmonic growth at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.ueda_constancy",
+      "import_module": "ANNSUedaBridge.Koike410PApplication",
+      "queries": [
+        "無限遠切断の定数性",
+        "Ueda constancy at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.type_one_intrinsic",
+      "import_module": "ANNSUedaBridge.Koike410PFiniteType",
+      "queries": [
+        "無限遠切断の上田型",
+        "無限遠切断の有限型",
+        "無限遠切断の有限型1",
+        "上田型1",
+        "Ueda type of the section at infinity",
+        "Ueda type one at infinity",
+        "type_one_intrinsic"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.first",
+      "import_module": "ANNSUedaBridge.Koike410PTransport",
+      "queries": [
+        "無限遠切断の位数1",
+        "order one at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.section_of_order",
+      "import_module": "ANNSUedaBridge.Koike410PSectionOfOrder",
+      "queries": [
+        "位数2の系から正則切断",
+        "holomorphic section from an order-two system"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.generates",
+      "import_module": "ANNSUedaBridge.Koike410PGenerator",
+      "queries": [
+        "無限遠切断の定義イデアル",
+        "ideal of the section at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.definingCover",
+      "import_module": "ANNSUedaBridge.Koike410PGenerator",
+      "queries": [
+        "無限遠切断の定義関数系",
+        "defining cover at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.Ruled.smooth",
+      "import_module": "ANNSUedaBridge.Koike410PSurface",
+      "queries": [
+        "無限遠切断の滑らかさ",
+        "smoothness of the section at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.theorem_4_10_smooth",
+      "import_module": "ANNSUedaBridge.Koike410PSmoothTheorem",
+      "queries": [
+        "滑らかな計量での小池・上田の定理",
+        "V.4.10 smooth",
+        "theorem_4_10_smooth"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.smooth_square",
+      "import_module": "ANNSUedaBridge.Koike410PSmoothRadius",
+      "queries": [
+        "ノルムの二乗の滑らかさ",
+        "smooth squared norm at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.smooth_factor",
+      "import_module": "ANNSUedaBridge.Koike410PSmoothRadius",
+      "queries": [
+        "無限遠での滑らかな因子",
+        "smooth local factor at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.MetricRadius.conclusions",
+      "import_module": "ANNSUedaBridge.Koike410PMetric",
+      "queries": [
+        "無限遠の計量の取り替え",
+        "changing the metric at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.theorem_4_10_compactified",
+      "import_module": "ANNSUedaBridge.Koike410PCompactified",
+      "queries": [
+        "アフィン直線束のコンパクト化版",
+        "V.4.10 コンパクト化版",
+        "小池・上田の定理のコンパクト化版",
+        "compactified affine line bundle theorem",
+        "V.4.10 compactified",
+        "theorem_4_10_compactified"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.regular_infinity",
+      "import_module": "ANNSUedaBridge.Koike410PSection",
+      "queries": [
+        "無限遠切断の正則性",
+        "holomorphic section at infinity",
+        "regular_infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.norm_param",
+      "import_module": "ANNSUedaBridge.Koike410PLocalNorm",
+      "queries": [
+        "無限遠でのノルムの局所表示",
+        "local expression for the radius at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.continuous_radius",
+      "import_module": "ANNSUedaBridge.Koike410PContinuity",
+      "queries": [
+        "無限遠で零になる連続関数",
+        "continuous radius at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.infinity_charts",
+      "import_module": "ANNSUedaBridge.Koike410PLocalNorm",
+      "queries": [
+        "無限遠の局所表示の構成",
+        "construction of infinity charts"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.frame_continuous",
+      "import_module": "ANNSUedaBridge.Koike410PNorm",
+      "queries": [
+        "無限遠での正の連続因子",
+        "positive continuous factor at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.regular_change",
+      "import_module": "ANNSUedaBridge.Koike410PAnalyticOverlap",
+      "queries": [
+        "無限遠座標の遷移の正則性",
+        "無限遠での正則な座標変換",
+        "holomorphic transitions at infinity",
+        "regular_change"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.chart",
+      "import_module": "ANNSUedaBridge.Koike410PParameter",
+      "queries": [
+        "無限遠座標",
+        "無限遠の座標",
+        "アフィン直線束の逆数座標",
+        "charts at infinity",
+        "reciprocal coordinates at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.transition_chart",
+      "import_module": "ANNSUedaBridge.Koike410POverlap",
+      "queries": [
+        "無限遠座標の遷移式",
+        "無限遠座標の変換公式",
+        "transition formula at infinity",
+        "transition_chart"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.overlap",
+      "import_module": "ANNSUedaBridge.Koike410POverlap",
+      "queries": [
+        "無限遠座標の共通定義域",
+        "overlap of charts at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.compactification",
+      "import_module": "ANNSUedaBridge.Koike410PDense",
+      "queries": [
+        "アフィン直線束のコンパクト化",
+        "アフィン直線束の射影コンパクト化",
+        "compactification of an affine line bundle",
+        "fiberwise compactification"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.trivialization",
+      "import_module": "ANNSUedaBridge.Koike410PTrivialization",
+      "queries": [
+        "コンパクト化したアフィン直線束の局所自明化",
+        "local trivialization of the compactified affine line bundle"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.chart_infinity",
+      "import_module": "ANNSUedaBridge.Koike410PChart",
+      "queries": [
+        "無限遠切断の座標",
+        "coordinate of the section at infinity"
+      ]
+    },
+    {
+      "id": "V.4.10",
+      "declaration": "ANNS.ChapterV.Affine.Projective.chart_embed",
+      "import_module": "ANNSUedaBridge.Koike410PChart",
+      "queries": [
+        "有限部分での逆数座標",
+        "reciprocal coordinate on the affine part"
       ]
     }
   ]

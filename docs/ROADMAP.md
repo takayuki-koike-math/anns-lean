@@ -28,6 +28,8 @@ The [assumption registry](ASSUMPTIONS.md) records the proof of the former triang
 
 ## Chapters IV and V
 
+[IV.1.13](FORMAL_SPACES.md#pointed-germs) identifies morphisms of models centered at points with germs of holomorphic maps preserving the marked points. [IV.1.14](FORMAL_SPACES.md#center-adjunction) constructs the fully faithful left adjoint to the reduced center functor.
+
 The [guide to formal complex spaces](FORMAL_SPACES.md#formal-spaces) connects intrinsic thickenings to coherent modules and [Theorems A and B](FORMAL_SPACES.md#formal-modules). [IV.2.17–19](FORMAL_SPACES.md#closed-formal) give closed formal subspaces, the formal space associated to a coherent ideal and exactness of completion on coherent modules. See [models](FORMAL_SPACES.md#models) and [jet functors](FORMAL_SPACES.md#jets) for the comparison maps.
 
 [Finite jets and stalks](JET_LIMIT.md) covers IV.2.1, IV.2.4 and IV.2.20–21 for a fixed model, including the comparison derived from the two-variable holomorphic local ring. [Holomorphic germs and Ueda’s invertible sheaf](ADIC_GERMS.md) covers the coefficient calculation in IV.2.20, IV.2.22–24, the divergent formal unit in IV.6.4 and the comparison class in IV.6.5.
@@ -40,7 +42,7 @@ The [guide to pluriharmonic primitives](FORMAL_SPACES.md#primitives) connects V.
 
 [Extending conjugacy jets](JETS_AND_AFFINE.md#obstruction) treats the next coefficient in Schröder’s equation for a prescribed jet (IV.8.11). The [degree-two examples](../Examples/SchroederJets.lean) distinguish a unique correction, an obstruction and a free coefficient. The result for all nonresonant degrees concerns formal series.
 
-[Koike–Ueda’s theorem](JETS_AND_AFFINE.md#affine) covers V.4.10(i)–(iii) for holomorphic affine line bundles. The [bundle coordinates](../Examples/Koike410Applications.lean) and the [norm of the divisor at infinity](../Examples/Koike410Scale.lean) give two ways to state the growth conditions.
+[Koike–Ueda’s theorem](JETS_AND_AFFINE.md#affine) covers V.4.10(i)–(iii) for holomorphic affine line bundles. The [bundle coordinates](../Examples/Koike410Applications.lean) and the [norm of the divisor at infinity](../Examples/Koike410Scale.lean) give two ways to state the growth conditions. The [projective compactification](../ANNSUedaBridge/Koike410PCompactified.lean) supplies the data at infinity directly from the original bundle hypotheses.
 
 For a unitary flat holomorphic line bundle over a compact connected Riemann surface, see [best constants and the formal principle](FLAT_BOUNDS.md) (IV.3.5–6, IV.3.8–9). Over an elliptic curve the library also describes [restriction from analytic germs to formal cohomology](JET_SERIES.md) (IV.3.4) and the [three cases in IV.6.14](ELLIPTIC_LINE.md). These results use a presentation on a finite good cover by planar charts. The general vector bundle case over a compact reduced complex space remains outside this selection.
 

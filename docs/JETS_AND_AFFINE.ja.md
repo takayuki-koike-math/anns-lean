@@ -1,8 +1,60 @@
-# 共役ジェットとアフィン直線束
+# 上田類、ジェットの持ち上げとアフィン直線束
 
-[English](JETS_AND_AFFINE.md) · [共役ジェットの延長](#obstruction) · [アフィン直線束](#affine) · [ビルドと利用](../README.ja.md#ビルドと利用)
+[English](JETS_AND_AFFINE.md) · [定義関数系](#defining-functions) · [横断比較](#comparison-jet-lifting) · [共役ジェットの延長](#obstruction) · [アフィン直線束](#affine) · [ビルドと利用](../README.ja.md#ビルドと利用)
 
-IV.8.11 では指定した共役ジェットを次の次数へ延長できるかを判定します。V.4.10 ではアフィン直線束上の多重劣調和関数の増大度と定数性を扱います。両方とも `import ANNS.Ueda` で使えます。個別に使うには以下の `import` を参照してください。
+IV.8.1 では曲面内の曲線に沿う定義関数系の持ち上げを上田類で判定し、IV.8.8・11 では比較や共役のジェットを一段延長する条件を扱います。V.4.10 ではアフィン直線束上の多重劣調和関数の増大度と定数性を扱います。まとめて使うには `import ANNS.Ueda` を、個別に使うには以下の各用例の `import` を指定してください。
+
+<a id="defining-functions"></a>
+
+## IV.8.1 · 指定した定義関数系の持ち上げと上田類
+
+[ANNS p. 663](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=681) · [`proposition_8_1_local`](../ANNSUedaBridge/Ueda81ArbitraryLifts.lean#L66)
+
+Hausdorff な複素曲面内の滑らかなコンパクト曲線で、余法束のユニタリ平坦な延長と位数 μ ≥ 1 の定義関数系を指定します。障害類は Hom(I/I², I^(μ+1)/I^(μ+2)) を係数とする H¹ の元で、係数層は余法束の μ 乗と同一視できます。この類は局所的な持ち上げの選択によらず、元の系に制限される位数 μ + 1 の系が存在するとき、かつそのときに限り消えます。
+
+`FlatData.proposition_8_1_local` は、ある被覆上で局所的な持ち上げが存在し、どの被覆でもそこで選んだ局所的な持ち上げの差が同じ類を与えることを示します。μ = n + 1 として `F : D.DefiningMap n` を指定します。`F.ueda_zero_iff hs hc` では、持ち上げた射と自然な商写像との合成が F に等しいことを、層の射の等式で表します。代表コサイクルを [wᵢ] に作用させると I^(μ+2) を法として [Tᵢⱼ wⱼ − wᵢ] を得ます。差は ψⱼ − ψᵢ の順です。逆数を使う式 (312) との符号の対応は `class_sign` を参照してください。
+
+局所枠の像から始める場合は `FlatData.DefiningJet`、定義関数から始める場合は `System` と `SameJet` を使えます。曲面内の曲線の場合を扱い、高余次元の場合は含みません。 既存の `A.Order (n+1)` からは `definingMap` で射を作り、`definingMap_lifts` で同じ座標系の一段の持ち上げに戻せます。
+
+```lean
+import ANNSUedaBridge.Ueda81ArbitraryLifts
+import ANNSUedaBridge.Ueda81AtlasComparison
+import ANNSUedaBridge.Ueda81FirstComparison
+
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.proposition_8_1_local
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.proposition_8_1
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.ueda_zero_iff
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.ueda
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.equivalence
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.uedaClassHom_zero
+#check ANNS.ChapterIV.SmoothCurve.System.homCycle_value
+#check ANNS.ChapterIV.SmoothCurve.System.proposition_8_1
+#check ANNS.ChapterIV.SmoothCurve.System.class_sign
+#check ANNS.ChapterIV.SmoothCurve.System.definingMap_comparison
+#check ANNS.ChapterIV.SmoothCurve.System.definingMap_lifts
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.Represents.unique_comparison
+```
+
+<a id="comparison-jet-lifting"></a>
+
+## IV.8.8 · 斉次補正による指定した横断比較ジェットの持ち上げ
+
+[ANNS p. 669](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=687) · [`lemma_8_8`](../ANNSUedaBridge/LiftComparison.lean#L73)
+
+一次の比較を固定し、各成分の許容される持ち上げ全体が指定した補正空間の平行移動になるとします。ν ≥ 2 で Ker δν の各元が、射の行列と両立する複素定数係数の ν 次斉次ベクトル多項式 Q で表され、X ↦ X + Q(X) の後合成が許容性を保つと仮定します。すべての正の次数に許容される自然な比較が存在すれば、指定した任意の μ 次の比較を μ + 1 次へ持ち上げられます。
+
+図式 D に対して `D.T μ` は各モデルの有限ジェット上の大域切断の組を使います。許容成分は指定された自己同型の逆写像との合成で与え、制限も射の条件に含めます。許容される持ち上げのアフィン空間を `D.AffineLifts`、射と両立する補正の仮定を `D.Represented` に渡します。`D.lemma_8_8 hM hQ hne μ hμ u` は指定した比較 `u` の持ち上げを返します。証明では高次のジェットに 2 次から μ 次まで順に補正を加えます。 有限次数の持ち上げまでで、解析的収束は含みません。
+
+```lean
+import ANNSUedaBridge.LiftComparison
+
+#check ANNS.ChapterIV.ComparisonJet.Diagram.lemma_8_8
+#check ANNS.ChapterIV.ComparisonJet.Diagram.T
+#check ANNS.ChapterIV.ComparisonJet.Diagram.AffineLifts
+#check ANNS.ChapterIV.ComparisonJet.Diagram.Represented
+#check ANNS.ChapterIV.ComparisonJet.Diagram.InKernel
+#check ANNS.ChapterIV.ComparisonJet.Diagram.restrict
+```
 
 <a id="obstruction"></a>
 
@@ -86,11 +138,66 @@ open ANNS.ChapterV.Affine
 
 `h₁ : n = 1` と `h₂ : 2 ≤ n` は底の次元についての仮定です。[`FirstOrder`](../ANNSUedaBridge/AffineOrder.lean) は底の開被覆の各有限縮小に共通の上下界を与えます。[`BelowFirst`](../ANNSUedaBridge/AffineCompare.lean) は底の各点の近くで、任意の $\varepsilon>0$ に対し十分大きい $|w_i|$ で $u\le\varepsilon|w_i|$ となることを求めます。(ii) ではコンパクト Hausdorff 空間への $A$ の埋め込みと、像の補集合の開近傍を指定します。$u$ の値として $-\infty$ も許します。
 
+### コンパクト化と無限遠でのノルムを構成する
+
+`theorem_4_10` と同じ入力で [`theorem_4_10_compactified g hg ht hn`](../ANNSUedaBridge/Koike410PCompactified.lean) が使えます。コンパクト化と、ちょうど無限遠切断上で零になる連続関数 $r$ を構成し、`Conclusions` で $1/r$ を用いた (i)–(iii) を得ます。(ii) では実数値の $u$ に対し、無限遠で一様に $|u|r\to0$ となることを仮定します。
+
+```lean
+import ANNSUedaBridge.Koike410PSmoothTheorem
+
+open ANNS.ChapterV.Affine.Projective
+
+#check theorem_4_10_compactified
+#check Conclusions
+#check compactification
+#check regular_infinity
+#check transition_chart
+#check regular_change
+#check norm_param
+#check frame_pos
+#check frame_continuous
+#check theorem_4_10_smooth
+#check MetricRadius
+#check smooth_factor
+#check smooth_square
+#check MetricRadius.conclusions
+```
+
+[`compactification`](../ANNSUedaBridge/Koike410PDense.lean) はアフィン直線束を `Total D` の稠密な開集合と同定します。射影と無限遠切断は正則です。逆数座標 $v_i=1/w_i$ では無限遠切断が $v_i=0$ で表されます。$U_i\cap U_j$ 上の[座標変換](../ANNSUedaBridge/Koike410PAnalyticOverlap.lean)は、$v_j=0$ も含め、分母が零でない範囲で正則です。
+
+$$
+v_i=\frac{v_j}{\rho_{ij}(x)+a_{ij}(x)v_j}.
+$$
+
+[`norm_param`](../ANNSUedaBridge/Koike410PLocalNorm.lean) により、$v_i=0$ を含む近傍で $r=|v_i|G_i$ と書けます。[因子 $G_i$](../ANNSUedaBridge/Koike410PNorm.lean) は正の連続関数で、この評価に $G_i$ の滑らかさは必要ありません。
+
+[`theorem_4_10_smooth`](../ANNSUedaBridge/Koike410PSmoothTheorem.lean) では $G_i$ を滑らかな正の関数に取ります。無限遠切断上を含めて $r^2$ は滑らかで、$r$ 自身は連続です。同じコンパクト化上で `MetricRadius D r` を満たす別の $r$ を選んだときも、`MetricRadius.conclusions` からその $r$ に対する (i)–(iii) が得られます。
+
+#### 無限遠切断の上田型
+
+底が曲線なら、無限遠切断は複素曲面内の滑らかな曲線です。逆数座標の芽が各点で定義イデアルを生成します。[`Ruled.definingCover`](../ANNSUedaBridge/Koike410PGenerator.lean) はこれらを上田理論で使う定義関数系にまとめます。
+
+V.4.10 の仮定のもとで、[`Ruled.type_one_intrinsic`](../ANNSUedaBridge/Koike410PFiniteType.lean) はこの曲線が上田の意味で有限型 1 であることを示します。平坦な枠から位数 1 の系を作ります。位数 2 の系があれば元のアフィン束の正則大域切断が得られ、仮定に矛盾します。
+
+[`Ruled.affine_and_ueda`](../ANNSUedaBridge/Koike410PBothTheorems.lean) は、V.4.10 と [V.4.6](UEDA.ja.md) に同じ半径 $r$ を使います。任意の $a>1$ に対し、無限遠切断の穿孔近傍で $r^{-a}$ と同程度に増大する強多重劣調和関数が存在します。一方、$0<d<1$ に対し、実数値多重劣調和関数 $u$ が切断に近づくとき $u r^d\to 0$ を満たせば、穿孔近傍を縮めると $u$ は定数になります。
+
+```lean
+import ANNSUedaBridge.Koike410PBothTheorems
+
+open ANNS.ChapterV.Affine.Projective
+
+#check Ruled.smooth
+#check Ruled.generates
+#check Ruled.definingCover
+#check Ruled.first
+#check Ruled.section_of_order
+#check Ruled.type_one_intrinsic
+#check Ruled.affine_and_ueda
+```
+
 ### 無限遠の因子のノルムで使う
 
-ファイバーごとに射影直線でコンパクト化し、無限遠切断を $Z$、その因子の標準切断のノルムを $r$ とします。[`theorem_4_10_divisor`](../ANNSUedaBridge/Koike410Divisor.lean) にはコンパクト Hausdorff 空間への埋め込み $e$ と局所表示 [`InfinityCharts D e r`](../ANNSUedaBridge/Koike410Chart.lean) を与えます。座標 $v=1/w_i$ を使い、$H(x,v)$ は $v\ne0$ では束座標を通じて $e$ で埋め込んだ点、$v=0$ では無限遠の点を表します。局所的に $r(H(x,v))=|v|G(x,v)$ と書け、$H$ と $G$ は $(x,0)$ で連続、$G(x,0)>0$ とします。
-
-コンパクト化と計量についてはこの局所表示を入力します。ある一つの穿孔近傍で正の定数 $a,b$ による評価 $a/r\le\Psi\le b/r$ が成り立つことは証明の中で導きます。(ii) では実数値の $u$ に対し、無限遠で一様に $|u|r\to0$ となることを仮定します。
+コンパクト Hausdorff 空間への埋め込み $e$ と、無限遠因子の標準切断のノルム $r$ の局所表示 [`InfinityCharts D e r`](../ANNSUedaBridge/Koike410Chart.lean) を指定する場合は、[`theorem_4_10_divisor`](../ANNSUedaBridge/Koike410Divisor.lean) を使います。ある穿孔近傍で正の定数 $a,b$ による評価 $a/r\le\Psi\le b/r$ が得られます。
 
 ### 証明の流れ
 

@@ -1,0 +1,50 @@
+takayuki-koike-math/ueda-type-linearization-for-singular-curves 9e29e4172b6a2d298f1c430183e5362017d9cbe5
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+ANNS v0.87.0 261e275fb5fe127d4ba31caf71fb818cb1623b88
+mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+Matched all 10 package revisions against the v0.87.0 verification record. Reusing compiled dependencies.
+upstream git blob 458309ea2c6d4f32ed1cc0f265c7e10a6f03da74 UedaSupplement/Theorems.lean
+upstream git blob 0e09131d2c1333da2d2f4e12a486bc7497ce1a05 UedaSupplement.lean
+upstream git blob 4fd4524fbbdbe92e78b4ad9673c214d5cd8a148b Verification/Audit.lean
+upstream git blob 78b595462df34bb619114a35351f22649f89efad lake-manifest.json
+upstream git blob dc91d0124ef2e5d4fbd82b67457060059b720551 lakefile.toml
+upstream git blob 0e037f58f9a1aa2d5139277bcc4be0061ebeeb05 lean-toolchain
+example sha256 64a9b649746c3278ddcade7b8d15818108de0af50b4fa114141c3da5a0b3cd37
+ReducedInfiniteType sha256 e1eb9a2e894da82367b83546cd98b9f78c4bf1972c6ef94bf333ce7d5eb57970
+Checking UedaSupplement.Theorems
+Checking UedaSupplement
+Checking ReducedDefiningFunction
+'SingularCurveExample.definingFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReducedInfiniteType
+'SingularCurveExample.fixedSystem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularCurveExample.ofOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularCurveExample.definingFunctionOfOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking upstream Verification/Audit.lean
+PASS Ueda.Manuscript.theorem_1_1_normalization_foundations -> Ueda.Manuscript.theorem_1_1_normalization_foundations_from_anns | Round 84 match | axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS Ueda.Manuscript.theorem_1_1_normalization_foundations_arbitrary -> Ueda.Manuscript.theorem_1_1_normalization_foundations_arbitrary_from_anns | Round 84 match | axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS Ueda.Manuscript.theorem_1_2_normalization_foundations -> Ueda.Manuscript.theorem_1_2_riemann_from_anns | Round 84 match | axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS Ueda.Manuscript.theorem_1_2_normalization_foundations_arbitrary -> Ueda.Manuscript.theorem_1_2_riemann_arbitrary_from_anns | Round 84 match | axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS wrapper UedaSupplement.theorem_1_1 | exact type | axioms [propext, Classical.choice, Quot.sound]
+PASS wrapper UedaSupplement.theorem_1_1_arbitrary | exact type | axioms [propext, Classical.choice, Quot.sound]
+PASS wrapper UedaSupplement.theorem_1_2 | exact type | axioms [propext, Classical.choice, Quot.sound]
+PASS wrapper UedaSupplement.theorem_1_2_arbitrary | exact type | axioms [propext, Classical.choice, Quot.sound]
+Checking kernel replay
+Checking 4 modules, 20 constants against 4 imports
+Identical repeated theorem entries 0
+Generated implementations 0, already imported identical theorems 0
+KERNEL_OK 4 modules 20 constants
+Checking portable -R first file
+'SingularCurveExample.definingFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking portable -R second file
+'SingularCurveExample.fixedSystem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularCurveExample.ofOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingularCurveExample.definingFunctionOfOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

@@ -71,7 +71,7 @@
 
 - [式 (202)・(203)](INTEGRAL_INTERSECTION_NUMBERS.ja.md) で交点数とカップ積を比較する際に使う滑らかな向き付き分割は、純次元のコンパクト Hausdorff 複素多様体について構成済みです。`b : A.Pure n` から [`triangulable_of_pure b`](../ANNS/ChapterIII/CupTriangulable.lean) を作り、従来の `pairing` などに渡せます。III.2.55 の実解析的な零点集合への適合条件や、一般の滑らかな多様体の三角形分割とは適用範囲が異なります。[補足の式番号](CHAPTER_III_SUPPLEMENT.md)は番号付きの項目と別に集計します。 [分割に必要な条件と旧入力の記録](ASSUMPTIONS.md#smooth-oriented-triangulation)も参照してください。 同じ開被覆のもとですべての直線束の組に使える分割を得るには [`pairing_ordinary_cells`](../ANNS/ChapterIII/CupTriangulatedComparison.lean) を使えます。
 - [III.3.11](CHAPTER_III.ja.md#herman-global) の局所 Brjuno 条件と大域 Herman 条件は、ともに必要十分条件です。対象は指定した回転数をもつ写像全体で、局所版では正の帯幅を固定し、回転に十分近い写像に限ります。
-- ANNS 全体で部分形式化は22件です。各項目の収録範囲と仮定は[番号別索引](THEOREM_INDEX.md)から確認できます。
+- ANNS 全体で部分形式化は24件です。各項目の収録範囲と仮定は[番号別索引](THEOREM_INDEX.md)から確認できます。 [余法層の冪](FORMAL_SPACES.ja.md#hypersurface-powers)は余次元 1 で、[指定した定義関数系の上田類](JETS_AND_AFFINE.ja.md#defining-functions)は曲面内の滑らかなコンパクト曲線で扱います。
 - [III.3.6](CHAPTER_III.ja.md#circle-conjugacy) は、回転数が Diophantine 条件を満たし、向きを保つ実解析的な円周微分同相写像について、実解析的な共役の存在を示します。
 - [III.3.18 と III.3.24](CHAPTER_III.ja.md#siegel-compacta) は許容領域と固定点での乗数を用います。実二次無理数の場合の境界接触は III.3.24 で示します。III.3.18 はこの結果を証明中で使い、任意の回転角について Siegel コンパクト集合を構成します。
 - [III.3.23](CHAPTER_III.ja.md#exterior-convergence) では各コンパクト集合と、極限集合の穴を埋めた集合について、正規化した外部写像を与えます。(i) では全列と逆写像が無限遠を含めて収束します。(ii) は各集合を保つ正則写像の共通近傍での局所一様収束を仮定します。円周上の写像を与えれば、`lemma_3_23_ii` で単位円をまたぐ収束と回転数の収束が得られます。`common_annulus_exists` は円周上の写像も構成します。
@@ -87,4 +87,4 @@
 - [IV.6.6–8、IV.8.3、IV.8.5、IV.8.7、V.3.4](SUSPENSION.ja.md) と [IV.8.13](UEDA.ja.md) でも、次元や対象などを限定しています。V.3.4 で因子束の半正値性などから上田可逆層の形式的自明性を得た後、近傍での正則な自明性まで導く段階では直線束の形式原理を仮定します。
 - [V.4.7・8](FORMAL_SPACES.ja.md#primitives) ではコンパクト Kähler 多様体を中心とし、平坦な枠を選びます。V.4.8 では適合座標、位数 $\mu$ の定義関数系、余境界が $k+1$ 次以上で消える正則 1 コチェインを与えます（$k\le\mu$）。中心上の多重調和な解は基本形では証明の中で構成し、定数項を指定する形では入力します。
 - [IV.8.11](JETS_AND_AFFINE.ja.md#obstruction) では乗数が零でない正則な芽に対し、一次係数が 1 で第 $n-1$ 次まで共役を与えるジェットを固定します。次の係数の判定は共鳴する場合も含みます。全次数で非共鳴なら指定したジェットに一致する形式共役が一意に定まります。級数の収束は別途検証が必要です。
-- [小池・上田の定理 V.4.10](JETS_AND_AFFINE.ja.md#affine) にはコンパクト連結 Kähler 多様体上の正則アフィン直線束の座標、付随直線束の整係数第一 Chern 類が捩れであること、正則切断がないことを与えます。ユニタリな枠は証明中で構成します。[因子のノルムを使う形](../Examples/Koike410Scale.lean)では、さらにコンパクト Hausdorff 空間への埋め込みと無限遠でのノルムの局所表示（`InfinityCharts`）を与えます。増大度の上下界はこれらのデータから導きます。
+- [小池・上田の定理 V.4.10](JETS_AND_AFFINE.ja.md#affine) にはコンパクト連結 Kähler 多様体上の正則アフィン直線束の座標、付随直線束の整係数第一 Chern 類が捩れであること、正則切断がないことを与えます。[コンパクト化を構成する版](../ANNSUedaBridge/Koike410PCompactified.lean)は、これらの仮定からユニタリな枠、コンパクト化、無限遠でのノルムの局所表示（`InfinityCharts`）を導きます。別の埋め込みとノルムを指定する場合には、[その局所表示を与える版](../Examples/Koike410Scale.lean)が使えます。

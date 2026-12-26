@@ -19,6 +19,7 @@ from search_index import render
 # Each tuple records the log marker, distinct roots and the number of
 # named dependencies forbidden for that group.
 INPUT_AUDITS = {
+    'Release89BatchAudit.lean': ('RELEASE89_INPUT_FREE', 2165, 3),
     'Release88BatchAudit.lean': ('RELEASE88_INPUT_FREE', 3763, 3),
     'Release87BatchAudit.lean': ('RELEASE87_INPUT_FREE', 813, 3),
     'Release86BatchAudit.lean': ('RELEASE86_INPUT_FREE', 180, 3),
@@ -37,6 +38,7 @@ INPUT_AUDITS = {
     'CellsAudit.lean': ('CELLS_INPUT_FREE', 6, 2),
 }
 PINNED_CHECKS = {
+    'Release89BatchAudit.lean': '467b46a1ba94061dd6092fb5a99e08cb738e64fdb3f6b3bce482365829ffcca6',
     'Release88BatchAudit.lean': 'bd5fa1d47acf2c0c3b6a45dac22a14fd875b90c4b39ed062fae0384848e61dbd',
     'Release87BatchAudit.lean': 'a219ac832d935b9a98b217ccacd3d9edb9b1c9a8fbb3121509db8d1c18c76d71',
     'Release86BatchAudit.lean': 'e0aefee69020a10e6b8678e3e0249a0e4446ba9a50fedf69fabc2dc906be9df7',
@@ -174,6 +176,18 @@ def metadata_checks():
             or conditional_orbits not in rows['III.3.30']['lean_declarations']):
         raise ValueError('Check the complete and conditional forms of III.3.30')
     ueda_results = {
+        'IV.1.13': 'proved',
+        'IV.1.14': 'proved',
+        'IV.1.22': 'proved',
+        'IV.2.5': 'definition',
+        'IV.2.6': 'partial',
+        'IV.2.27': 'proved',
+        'IV.2.28': 'proved',
+        'IV.2.29': 'definition',
+        'IV.2.30': 'proved',
+        'IV.6.9': 'proved',
+        'IV.8.1': 'partial',
+        'IV.8.8': 'proved',
         'IV.2.26': 'proved',
         'IV.2.25': 'proved',
         'IV.2.19': 'proved',
@@ -733,12 +747,12 @@ def metadata_checks():
             key = path.relative_to(ROOT).as_posix()
             data = path.read_bytes().replace(b'\r\n', b'\n')
             ueda['release_hashes'][key] = hashlib.sha256(data).hexdigest()
-    if len(ueda['release_hashes']) != 3430:
+    if len(ueda['release_hashes']) != 3640:
         raise ValueError('Unexpected size of the Ueda release')
     # Pin the exact Chapter III and Ueda files used by this revision.
     pinned = {**extensions, **ueda['release_hashes']}
     digest = hashlib.sha256(json.dumps(pinned, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
-    if len(pinned) != 4823 or digest != '4fa86dee510f442c0a60700d438ea4727ec73e5960aae54fff120a09e10b8036':
+    if len(pinned) != 5033 or digest != '9b0a9a0839ddbe997369fbde48401dabbe5db26e4ba43b90f76cc0ec1dd43daf':
         raise ValueError('The Chapter III and Ueda source manifests do not match this revision')
     for source, h in ueda['release_hashes'].items():
         if hashlib.sha256((ROOT/source).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:

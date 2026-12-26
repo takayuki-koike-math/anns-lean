@@ -77,6 +77,8 @@ example {X : Type} [TopologicalSpace X] [ChartedSpace (ℂ × ℂ) X]
 
 ## V.4.6 · Existence and constancy
 
+Over a curve, the [section at infinity of the affine line bundle in V.4.10](JETS_AND_AFFINE.md#affine) has Ueda type one. Use `Ruled.affine_and_ueda` for the conclusions of V.4.6 and V.4.10 with a common radius.
+
 [`FiniteType C m`](../ANNSUeda/Order.lean) means $m>0$ and the curve admits a system
 of order $m$ but none of order $m+1$. [`theorem_4_6`](../ANNSUedaBridge/Theorem46.lean)
 supplies a [radius](../ANNSUeda/ChapterV/MetricRadius.lean) $r$ locally given by the

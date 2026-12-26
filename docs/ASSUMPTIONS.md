@@ -22,7 +22,7 @@ This count concerns the main statements. A partial entry may still offer a stron
 
 Both directions of [III.3.11](CHAPTER_III.md#herman-global) are available. The Brjuno and Herman criteria apply to all maps with the specified rotation number. The local criterion restricts to maps sufficiently close to the rotation on a fixed strip of positive width.
 
-The finder marks 22 ANNS entries as partial. The [numbered index](THEOREM_INDEX.md) links to the scope and hypotheses for each entry.
+The finder marks 24 ANNS entries as partial. The [numbered index](THEOREM_INDEX.md) links to the scope and hypotheses for each entry. The [conormal power formula](FORMAL_SPACES.md#hypersurface-powers) covers codimension one. The [obstruction to lifting a specified defining system](JETS_AND_AFFINE.md#defining-functions) covers smooth compact curves in surfaces.
 
 - For irrational θ, [`remark_3_12_unconditional`](../ANNSUedaBridge/BrjunoYoccoz.lean) proves both directions of the Brjuno–Yoccoz criterion in [III.3.12](CHAPTER_III.md#brjuno-yoccoz). The earlier [`remark_3_12`](../ANNSUedaBridge/QuadraticCriterion.lean) takes `Quadratic.FiniteEstimate θ` as a hypothesis. The new proof is independent of this estimate.
 - [III.3.6](CHAPTER_III.md#circle-conjugacy) proves analytic conjugacy for orientation-preserving real analytic circle diffeomorphisms with a Diophantine rotation number.
@@ -47,7 +47,7 @@ Other partial entries include IV.6.6–8, IV.8.3, IV.8.5, IV.8.7, IV.8.13 and V.
 
 [IV.8.11](JETS_AND_AFFINE.md#obstruction) fixes a conjugacy through degree $n-1$ with derivative one for a germ of nonzero multiplier. The criterion for the next coefficient includes resonance. Nonresonance in every degree gives a unique formal conjugacy with the prescribed jet. This statement gives no convergence estimate.
 
-[Koike–Ueda, V.4.10](JETS_AND_AFFINE.md#affine) takes holomorphic affine bundle charts over a compact connected Kähler base, a torsion integral first Chern class for the associated line bundle and absence of a holomorphic section. The proof constructs unitary frames. The [divisor norm version](../Examples/Koike410Scale.lean) also takes an embedding in a compact Hausdorff space and the local expression of the norm at infinity (`InfinityCharts`). The two-sided growth bounds follow from these data.
+[Koike–Ueda, V.4.10](JETS_AND_AFFINE.md#affine) takes holomorphic affine bundle charts over a compact connected Kähler base, a torsion integral first Chern class for the associated line bundle and absence of a holomorphic section. [The compactified version](../ANNSUedaBridge/Koike410PCompactified.lean) constructs the unitary frames, the compactification and the local formula for the norm at infinity (`InfinityCharts`) under these hypotheses. For a different embedding and norm, [supply their local data](../Examples/Koike410Scale.lean).
 
 For example, IV.7.4 assumes a monic polynomial of degree $d\ge 2$ fixing zero, with irrational unit multiplier satisfying (256) for a specified $A>1$. These are hypotheses on the example. V.3.4 treats a smooth compact connected curve with a specified order-one system. In its conclusion about holomorphic triviality on a neighborhood, the formal principle for line bundles is an explicit hypothesis. The conclusion of formal triviality uses no such principle.
 

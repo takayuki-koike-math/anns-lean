@@ -1,8 +1,60 @@
-# Conjugacy jets and affine line bundles
+# Ueda classes, jet lifting and affine line bundles
 
-[日本語](JETS_AND_AFFINE.ja.md) · [Extending a jet](#obstruction) · [Affine bundles](#affine) · [Build and reuse](../README.md#build-and-reuse)
+[日本語](JETS_AND_AFFINE.ja.md) · [Defining functions](#defining-functions) · [Transverse comparisons](#comparison-jet-lifting) · [Extending a jet](#obstruction) · [Affine bundles](#affine) · [Build and reuse](../README.md#build-and-reuse)
 
-Use IV.8.11 to decide whether a fixed conjugacy jet extends by one degree. Use V.4.10 to study growth and constancy of plurisubharmonic functions on an affine line bundle. Both are available through `import ANNS.Ueda`. The examples below also work with the more specific imports shown.
+Use IV.8.1 to test whether a defining system along a curve in a surface lifts to the next order. IV.8.8 and IV.8.11 address lifting comparison and conjugacy jets. V.4.10 gives growth and constancy results for plurisubharmonic functions on affine line bundles. Use `import ANNS.Ueda` for all four results or the individual imports below.
+
+<a id="defining-functions"></a>
+
+## IV.8.1 · The obstruction to lifting a specified defining-function system
+
+[ANNS p. 663](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=681) · [`proposition_8_1_local`](../ANNSUedaBridge/Ueda81ArbitraryLifts.lean#L66)
+
+For a smooth compact curve in a Hausdorff complex surface, fix a unitary flat extension of the conormal line and a defining system of order μ ≥ 1. Its obstruction lies in H¹ with coefficients in Hom(I/I², I^(μ+1)/I^(μ+2)), equivalently the μ-th tensor power of the conormal line. It is independent of the local lifts and vanishes exactly when a system of order μ + 1 restricts to the given one.
+
+`FlatData.proposition_8_1_local` proves that local lifts exist on some cover. On any cover where lifts are given, their differences compute the same class. Give `F : D.DefiningMap n` with μ = n + 1. `F.ueda_zero_iff hs hc` expresses the lifting criterion as equality of morphisms of sheaves. Composing a lift with the natural quotient must give F. The representing cocycle takes [wᵢ] to [Tᵢⱼ wⱼ − wᵢ] modulo I^(μ+2). This uses the sign ψⱼ − ψᵢ. See `class_sign` for comparison with (312).
+
+For an input in local frames use `FlatData.DefiningJet`. For explicit defining equations use `System` and `SameJet`. This covers curves in surfaces and does not address higher codimension. For an existing `A.Order (n+1)`, `definingMap` constructs the morphism. Use `definingMap_lifts` to recover the one-step lifting criterion for the same coordinates.
+
+```lean
+import ANNSUedaBridge.Ueda81ArbitraryLifts
+import ANNSUedaBridge.Ueda81AtlasComparison
+import ANNSUedaBridge.Ueda81FirstComparison
+
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.proposition_8_1_local
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.proposition_8_1
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.ueda_zero_iff
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.ueda
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.DefiningMap.equivalence
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.uedaClassHom_zero
+#check ANNS.ChapterIV.SmoothCurve.System.homCycle_value
+#check ANNS.ChapterIV.SmoothCurve.System.proposition_8_1
+#check ANNS.ChapterIV.SmoothCurve.System.class_sign
+#check ANNS.ChapterIV.SmoothCurve.System.definingMap_comparison
+#check ANNS.ChapterIV.SmoothCurve.System.definingMap_lifts
+#check ANNS.ChapterIV.SmoothCurve.System.FlatData.Represents.unique_comparison
+```
+
+<a id="comparison-jet-lifting"></a>
+
+## IV.8.8 · Lifting a prescribed transverse comparison by homogeneous corrections
+
+[ANNS p. 669](https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=687) · [`lemma_8_8`](../ANNSUedaBridge/LiftComparison.lean#L73)
+
+Fix the first-order comparison and the permissible component lifts, which form affine spaces with the given directions. Suppose every element of Ker δν for ν ≥ 2 is represented by homogeneous vector polynomials Q of degree ν with complex constant coefficients. The polynomials intertwine the arrow matrices, and postcomposition by X ↦ X + Q(X) preserves permissibility. If natural comparisons exist at every positive order, each prescribed order-μ comparison lifts to order μ + 1.
+
+For a diagram D, `D.T μ` uses tuples of global sections on the actual finite jets. An allowed component comes from an inverse source automorphism. The arrow equations include the prescribed restrictions. `D.AffineLifts` records the permitted translates and `D.Represented` supplies the equivariant corrections. Apply `D.lemma_8_8 hM hQ hne μ hμ u` to lift the chosen comparison `u`. The proof changes a higher jet successively in degrees 2 through μ. The conclusion is about finite orders. It does not give analytic convergence.
+
+```lean
+import ANNSUedaBridge.LiftComparison
+
+#check ANNS.ChapterIV.ComparisonJet.Diagram.lemma_8_8
+#check ANNS.ChapterIV.ComparisonJet.Diagram.T
+#check ANNS.ChapterIV.ComparisonJet.Diagram.AffineLifts
+#check ANNS.ChapterIV.ComparisonJet.Diagram.Represented
+#check ANNS.ChapterIV.ComparisonJet.Diagram.InKernel
+#check ANNS.ChapterIV.ComparisonJet.Diagram.restrict
+```
 
 <a id="obstruction"></a>
 
@@ -86,11 +138,66 @@ Set `h := theorem_4_10 g hg ht hn`, where `g` is the Kähler metric, `hg` proves
 
 Here `h₁ : n = 1` and `h₂ : 2 ≤ n` refer to the base. [`FirstOrder`](../ANNSUedaBridge/AffineOrder.lean) gives common bounds on each finite shrinking of the base cover. For [`BelowFirst`](../ANNSUedaBridge/AffineCompare.lean), an upper bound $u\le\varepsilon|w_i|$ near each base point for every $\varepsilon>0$ and all sufficiently large $|w_i|$ suffices. In (ii) the caller specifies a compact Hausdorff space containing $A$ by an embedding and an open neighborhood of its complement. The function may take the value $-\infty$.
 
+### Constructing the compactification and the radius
+
+Use [`theorem_4_10_compactified g hg ht hn`](../ANNSUedaBridge/Koike410PCompactified.lean) with the same inputs as `theorem_4_10`. It constructs the compactification and a continuous radius $r$ that vanishes exactly on the section at infinity. `Conclusions` gives (i)–(iii) with growth measured by $1/r$. In (ii), $u$ is real-valued and $|u|r\to0$ uniformly at infinity.
+
+```lean
+import ANNSUedaBridge.Koike410PSmoothTheorem
+
+open ANNS.ChapterV.Affine.Projective
+
+#check theorem_4_10_compactified
+#check Conclusions
+#check compactification
+#check regular_infinity
+#check transition_chart
+#check regular_change
+#check norm_param
+#check frame_pos
+#check frame_continuous
+#check theorem_4_10_smooth
+#check MetricRadius
+#check smooth_factor
+#check smooth_square
+#check MetricRadius.conclusions
+```
+
+[`compactification`](../ANNSUedaBridge/Koike410PDense.lean) identifies the affine bundle with a dense open subset of `Total D`. The projection and the section at infinity are holomorphic. In reciprocal coordinates $v_i=1/w_i$, the section is $v_i=0$. Over $U_i\cap U_j$ the [change of coordinates](../ANNSUedaBridge/Koike410PAnalyticOverlap.lean) is holomorphic wherever its denominator is nonzero, including at $v_j=0$.
+
+$$
+v_i=\frac{v_j}{\rho_{ij}(x)+a_{ij}(x)v_j}.
+$$
+
+[`norm_param`](../ANNSUedaBridge/Koike410PLocalNorm.lean) gives $r=|v_i|G_i$ locally, including at $v_i=0$. The [factor $G_i$](../ANNSUedaBridge/Koike410PNorm.lean) is positive and continuous. This estimate requires no smoothness of $G_i$.
+
+[`theorem_4_10_smooth`](../ANNSUedaBridge/Koike410PSmoothTheorem.lean) chooses $G_i$ smooth and positive and proves that $r^2$ is smooth even across the section at infinity. The norm $r$ itself is continuous there. For any other $r$ satisfying `MetricRadius D r` on this compactification, `MetricRadius.conclusions` gives (i)–(iii) for that choice.
+
+#### Ueda type of the section at infinity
+
+When the base is a curve, the section at infinity is a smooth curve in a complex surface. The reciprocal coordinate generates its defining ideal at each point. [`Ruled.definingCover`](../ANNSUedaBridge/Koike410PGenerator.lean) packages these functions for use in Ueda theory.
+
+Under the hypotheses of V.4.10, [`Ruled.type_one_intrinsic`](../ANNSUedaBridge/Koike410PFiniteType.lean) shows that this curve has Ueda type one. Flat frames give a system of order one. A system of order two would produce a global holomorphic section of the original affine bundle, contradicting the hypothesis.
+
+[`Ruled.affine_and_ueda`](../ANNSUedaBridge/Koike410PBothTheorems.lean) uses one radius $r$ for V.4.10 and [V.4.6](UEDA.md). For each $a>1$ there is a strictly plurisubharmonic function comparable to $r^{-a}$ on a punctured neighborhood of the section. If $0<d<1$ and a real-valued plurisubharmonic function $u$ satisfies $u r^d\to 0$ at the section, then $u$ is constant on a smaller punctured neighborhood.
+
+```lean
+import ANNSUedaBridge.Koike410PBothTheorems
+
+open ANNS.ChapterV.Affine.Projective
+
+#check Ruled.smooth
+#check Ruled.generates
+#check Ruled.definingCover
+#check Ruled.first
+#check Ruled.section_of_order
+#check Ruled.type_one_intrinsic
+#check Ruled.affine_and_ueda
+```
+
 ### Using the norm of the divisor at infinity
 
-Let $Z$ be the section at infinity in the fiberwise projective compactification, and $r$ the norm of its canonical divisor section. [`theorem_4_10_divisor`](../ANNSUedaBridge/Koike410Divisor.lean) takes the embedding $e$ in a compact Hausdorff space and the local data [`InfinityCharts D e r`](../ANNSUedaBridge/Koike410Chart.lean). In the coordinate $v=1/w_i$, the parametrization $H(x,v)$ agrees with the embedded affine chart for $v\ne0$ and lands at infinity for $v=0$. Locally $r(H(x,v))=|v|G(x,v)$. Both $H$ and $G$ must be continuous at $(x,0)$, with $G(x,0)>0$.
-
-The caller provides this description of the compactification and metric. The proof derives the bounds $a/r\le\Psi\le b/r$ on one punctured neighborhood, for positive $a,b$. In (ii) the hypothesis for real-valued $u$ is $|u|r\to0$ uniformly at infinity.
+If you already have an embedding $e$ into a compact Hausdorff space and local norm data [`InfinityCharts D e r`](../ANNSUedaBridge/Koike410Chart.lean), use [`theorem_4_10_divisor`](../ANNSUedaBridge/Koike410Divisor.lean). For the norm $r$ of the canonical divisor section, the proof gives $a/r\le\Psi\le b/r$ on a punctured neighborhood for some $a,b>0$.
 
 ### How the proof works
 

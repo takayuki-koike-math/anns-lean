@@ -88,9 +88,9 @@ example (q : ℕ) (e : 1 ≤ q) :
 | [第III章 §2](docs/CHAPTER_III.ja.md) | 168 | 0 | 0 | 39 | 207 |
 | [第III章 §3 抜粋](docs/CHAPTER_III.ja.md#local-dynamics) | 25 | 0 | 1 | 3 | 29 |
 | [第III章 章末問題 III.1–3](docs/CHAPTER_III.ja.md) | 3 | 0 | 0 | 0 | 3 |
-| [第IV章 抜粋](docs/UEDA.ja.md) | 26 | 0 | 20 | 14 | 60 |
+| [第IV章 抜粋](docs/UEDA.ja.md) | 34 | 0 | 22 | 16 | 72 |
 | [第V章 抜粋](docs/UEDA.ja.md) | 8 | 0 | 1 | 0 | 9 |
-| **計** | **608** | **0** | **22** | **100** | **730** |
+| **計** | **616** | **0** | **24** | **102** | **742** |
 
 **Lean 検証済み** は記載の仮定のもとで Lean が形式証明を検査した項目です。III.1.37 は数学的内容を対象にしています。**仮定付き** は主要な結論に[外部定理](docs/ASSUMPTIONS.ja.md)の入力が必要な項目、**部分形式化** は原文の一部を扱う項目です。より強い形には追加の仮定が必要なことがあります。
 
@@ -102,11 +102,13 @@ example (q : ℕ) (e : 1 ≤ q) :
 
 第III章 §3 は30項目中29項目を収録しています。[番号別索引](docs/THEOREM_INDEX.md)から原典も参照できます。
 
-Lean の検索対象は ANNS の730項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計754件です。講義ノートのみの147件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
+Lean の検索対象は ANNS の742項目、[Riemann 面に関する補足](docs/RIEMANN.ja.md)1件、[Oka の主要な結果](docs/OKA_INDEX.md)23件の計766件です。講義ノートのみの135件と[式番号の索引](docs/CHAPTER_III_SUPPLEMENT.md)は別に集計します。たとえば `III.2.202` はトロイダル群、`III.2.(202)` は交点数の式です。
 
 ## 検索
 
-[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.88.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
+[講義ページで検索](https://tkoike.com/lecture/komaba2026/?lang=ja#lean) · [オフライン検索用 HTML をダウンロード](https://github.com/takayuki-koike-math/anns-lean/raw/refs/tags/v0.89.0/docs/search.html) · [番号別索引](docs/THEOREM_INDEX.md)
+
+[論文の Lean 補助資料を併用する用例](docs/PAPER_EXAMPLES.ja.md)では、特異曲線の定義関数、有限上田型と増大指数、平面三次曲線に沿う9点ブローアップを扱います。各用例の実行環境と仮定を個別に記載しています。本体の収録件数には含めていません。
 
 [第I章](docs/CHAPTER_I_LOOKUP.md) · [第II章](docs/CHAPTER_II_LOOKUP.md) · [第III章](docs/CHAPTER_III_LOOKUP.md)
 
@@ -122,13 +124,13 @@ Lean の検索対象は ANNS の730項目、[Riemann 面に関する補足](docs
 
 ## ビルドと利用
 
-以下の用例は [v0.88.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.88.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
+以下の用例は [v0.89.0](https://github.com/takayuki-koike-math/anns-lean/releases/tag/v0.89.0) で利用できます。お使いの Lake プロジェクトで [Lean のバージョン](lean-toolchain)を合わせ、`lakefile.toml` に次の依存関係を追加します。
 
 ```toml
 [[require]]
 name = "anns"
 git = "https://github.com/takayuki-koike-math/anns-lean.git"
-rev = "v0.88.0"
+rev = "v0.89.0"
 ```
 
 更新後は `lake-manifest.json` を保存すると、使用したコミットを固定できます。冒頭の[定理 B の例](#使用例)を試すには、プロジェクトで次のコマンドを実行し、新しい Lean ファイルに最初のコードブロックを貼り付けてください。証明まで試すには、[用例ファイル](Examples/OkaCartanSpaces.lean)を先頭から使ってください。
@@ -143,15 +145,19 @@ lake build ANNS.ChapterIII.OkaCartanSpaces
 <details>
 <summary>上田理論・形式近傍・懸垂</summary>
 
+[一点を中心とするモデルの射と正則写像の芽](docs/FORMAL_SPACES.ja.md#pointed-germs)の対応は IV.1.13、[被約中心をとる関手の左随伴](docs/FORMAL_SPACES.ja.md#center-adjunction)は IV.1.14 で扱います。
+
 [形式複素空間の基礎](docs/FORMAL_SPACES.ja.md#formal-spaces)では、構造層の連接性と局所環のネーター性、有限段のデータからの連接加群の復元を扱います。[IV.2.16](docs/FORMAL_SPACES.ja.md#formal-modules) は第0段が Stein のときの大域生成と高次コホモロジーの消滅を与えます。[IV.2.18–19](docs/FORMAL_SPACES.ja.md#completion) では連接イデアルに沿う完備化と連接加群の完備化の完全性を扱います。
 
 各有限段で正則な単元に持ち上がっても、全段を実現する正則関数の芽があるとは限りません。[IV.2.22 と IV.6.4 の階乗級数](docs/ADIC_GERMS.ja.md)がその例です。[IV.6.5](Examples/UedaComparison.lean) では中心への制限がユニタリ平坦な直線束から上田の可逆層を作ります。
 
 無限型の場合は、法束が所定の条件を満たせば [IV.8.13](Examples/UedaLinearization.lean) で線形化できます。正の有限型 $m$ では [V.4.6](Examples/UedaFiniteType.lean) が、各 $a>m$ に対して増大度 $r^{-a}$ の強多重劣調和関数の存在と、ある $0<b<m$ で増大度が $o(r^{-b})$ となる多重劣調和関数の定数性を与えます。[楕円曲線の懸垂](docs/SUSPENSION.ja.md)では帰還写像から型を調べられます。
 
-[IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) では Schröder 方程式で固定した共役ジェットの延長障害を計算します。全次数で非共鳴なら形式共役が得られます。収束には別の議論が必要です。
+被約中心がコンパクトなら、[IV.2.28](docs/FORMAL_SPACES.ja.md#formal-cohomology) で完備化のコホモロジーを有限ジェットのコホモロジー群の射影極限として計算し、[IV.2.29](docs/FORMAL_SPACES.ja.md#formal-kernel) で完備化への制限の核を各段の核の共通部分として求められます。 可逆層の類を完備化に送る写像は [IV.6.9](docs/FORMAL_SPACES.ja.md#picard-completion) にあります。
 
-[小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) は、コンパクト連結 Kähler 多様体上の正則アフィン直線束で、線形部の第一 Chern 類が捩れで正則切断がない場合を扱います。底が曲線なら全空間は滑らかな強多重劣調和な尽きる関数をもち、Stein です。底の複素次元が 2 以上なら全空間上の強多重劣調和関数は存在しません。
+指定したジェットを一段延長したいときは、曲面内の滑らかなコンパクト曲線の定義関数系には [IV.8.1](docs/JETS_AND_AFFINE.ja.md#defining-functions) の上田類を、斉次補正が可能な図式の比較には [IV.8.8](docs/JETS_AND_AFFINE.ja.md#comparison-jet-lifting) を使えます。 [IV.8.11](docs/JETS_AND_AFFINE.ja.md#obstruction) では Schröder 方程式で固定した共役ジェットの延長障害を計算します。全次数で非共鳴なら形式共役が得られます。収束には別の議論が必要です。
+
+[小池・上田の定理 V.4.10](docs/JETS_AND_AFFINE.ja.md#affine) は、コンパクト連結 Kähler 多様体上の正則アフィン直線束で、線形部の第一 Chern 類が捩れで正則切断がない場合を扱います。底が曲線なら全空間は滑らかな強多重劣調和な尽きる関数をもち、Stein です。底の複素次元が 2 以上なら全空間上の強多重劣調和関数は存在しません。 [コンパクト化と無限遠でのノルムの構成](ANNSUedaBridge/Koike410PCompactified.lean)にも同じ仮定を使えます。
 
 上田理論には `lake build ANNS.Ueda` を使います。[別パッケージの追加は不要です](docs/UEDA_SOURCES.md)。
 
@@ -321,7 +327,7 @@ python3 scripts/verify.py
 
 ## 旧版からの移行
 
-公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.88.0 を指定し、利用する宣言と仮定を確認してください。
+公開履歴の整理に伴い、v0.61.0 から v0.80.0 までのリリースとタグは取り下げました。これらを参照していた場合は、新しい作業場所で v0.89.0 を指定し、利用する宣言と仮定を確認してください。
 
 **[III.2.72 の旧入力をお使いの方へ](docs/RESOLUTION.ja.md#以前の利用箇所の移行)**　すべての被約複素空間で自然数順の塔が一つ取れると仮定した旧入力 `DesingularizationInput` には反例があります。原文442頁の局所有限性に対応する `theorem_2_72_ordered` に移行してください。
 
@@ -329,6 +335,6 @@ python3 scripts/verify.py
 
 ## 引用とライセンス
 
-Takayuki Koike, *ANNS Lean*, 0.88.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
+Takayuki Koike, *ANNS Lean*, 0.89.0 (2026). 引用時にはコミットIDと宣言の完全修飾名を、番号付きの項目には ANNS v1.2 の番号も併記してください。[引用情報](CITATION.cff)
 
 Copyright © 2026 Takayuki Koike. ソフトウェアには [Apache License 2.0](LICENSE) を適用します。[第三者の著作物に関する表示](docs/THIRD_PARTY_NOTICES.md)もご覧ください。講義ノートや参考文献の PDF は適用対象外です。

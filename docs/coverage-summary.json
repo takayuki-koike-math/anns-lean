@@ -1,23 +1,23 @@
 {
-  "catalog_items": 733,
-  "numbered_items": 720,
+  "catalog_items": 745,
+  "numbered_items": 732,
   "chapter_end_exercises": 13,
   "exercise_items": 122,
   "exercise_status_counts": {
     "proved": 122
   },
   "status_counts": {
-    "proved": 607,
-    "definition": 100,
+    "proved": 615,
+    "definition": 102,
     "mathematics": 1,
     "notes": 2,
-    "partial": 22,
+    "partial": 24,
     "not-started": 1
   },
-  "mathematical_statements": 297,
+  "mathematical_statements": 305,
   "mathematical_status_counts": {
-    "proved": 284,
-    "partial": 13
+    "proved": 291,
+    "partial": 14
   },
-  "explicit_declarations": 76558
+  "explicit_declarations": 77713
 }

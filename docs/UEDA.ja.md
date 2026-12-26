@@ -76,6 +76,8 @@ example {X : Type} [TopologicalSpace X] [ChartedSpace (ℂ × ℂ) X]
 
 ## V.4.6　存在と定数性
 
+[アフィン直線束の無限遠切断](JETS_AND_AFFINE.ja.md#affine)は、V.4.10 の底が曲線の場合に有限型 1 となります。`Ruled.affine_and_ueda` はこのことを示し、同じ半径で V.4.6 と V.4.10 を適用します。
+
 [`FiniteType C m`](../ANNSUeda/Order.lean) は、$m>0$ で、位数 $m$ の系が存在し、位数 $m+1$ の系が
 存在しないことを表します。[`theorem_4_6`](../ANNSUedaBridge/Theorem46.lean) は、
 局所的に定義関数の絶対値と滑らかな正の関数の積で表せる[半径](../ANNSUeda/ChapterV/MetricRadius.lean)

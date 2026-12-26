@@ -1,0 +1,43 @@
+FiniteGrowthExample — verification record
+
+Public supplement
+https://github.com/takayuki-koike-math/divisor-neighborhoods/tree/a7fd736c3e1c14cc0ebc7c4c16f15d41d85a5a1a
+Import  Bridges.FiniteGrowth
+Lean  v4.37.0-rc1
+Mathlib  31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+ANNS  v0.89.0 source set used by the supplement
+Matching public ANNS base  5ef7a28b8838d8b4b10a1cabe9e6543fa381f90f
+
+SHA-256
+8fff2d73fac00adea12616cfa088b645e0ac2cb07d5060448a9ad9b556fd8c89  FiniteGrowthExample.lean
+86d953747fc8d268ff6da4c93b7f315bf4fccbd5060ec9a962cabbc53708daf9  sources-current.json
+
+The public supplement's 604 Lean files matched the pinned revision. In an
+isolated copy, Bridges/prepare.py checked the updated source snapshot and
+staged 7,928 ANNS modules. All 7,928 Git blob IDs matched the public base.
+The two groups whose hashes changed from the supplement's original snapshot
+are ANNS.ChapterIII and ANNSUeda. The preparation script was unchanged.
+
+The first kernel pass replayed the 255 supplement modules needed for
+Bridges.FiniteGrowth, including that module, using existing compiled objects
+and the current ANNS dependencies. The second pass checked a fresh compilation
+of Bridges.FiniteGrowth and FiniteGrowthExample with warnings treated as errors.
+The batches overlap in Bridges.FiniteGrowth. This check used an existing
+dependency cache. The README provides the steps for a fresh Lake build.
+
+Checking 255 modules, 5642 constants against 141 imports
+Identical repeated theorem entries 6
+ALREADY_IDENTICAL ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.coord.congr_simp
+ALREADY_IDENTICAL ANNS.ChapterIII.Bidegree.orientedVolume.eq_1
+ALREADY_IDENTICAL ANNS.ChapterIII.ComplexGeometry.Atlas.Pure.matrixIn.congr_simp
+Generated implementations 0, already imported identical theorems 3
+KERNEL_OK 255 modules 5642 constants
+
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+'DivisorNeighborhoods.VersionSeven.Examples.finiteGrowthThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking 2 modules, 9 constants against 5 imports
+Identical repeated theorem entries 0
+Generated implementations 0, already imported identical theorems 0
+KERNEL_OK 2 modules 9 constants

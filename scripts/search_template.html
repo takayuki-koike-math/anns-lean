@@ -45,15 +45,25 @@ pre a{color:inherit}
 #lecture-pages details>div{max-height:10em;overflow:auto;display:flex;flex-wrap:wrap;gap:2px 10px;padding:6px 0}
 #lecture-pages details a{white-space:nowrap;display:inline-block}
 @media print{#lecture-pages{display:none}}
+#paper-examples[hidden]{display:none}
+#paper-examples{font-size:.94rem;line-height:1.6;padding:12px 16px;margin:12px 0;border-left:3px solid #127764;background:rgba(30,130,110,.055);overflow-wrap:anywhere}
+#paper-examples strong{font-size:1em;color:inherit}
+#paper-examples p{font-size:inherit;color:inherit;margin:4px 0}
+#paper-examples section{padding:0;margin:10px 0 0;line-height:inherit}
+#paper-examples section+section{border-top:1px solid #abcac3;padding-top:8px}
+#paper-examples section div{display:flex;flex-wrap:wrap;column-gap:14px;row-gap:3px}
+#paper-examples small{display:block;margin-top:5px;font-size:.83em}
+#paper-examples a{text-decoration:underline;text-underline-offset:3px}
+@media print{#paper-examples{display:none}}
 </style></head>
-<body><header><div><strong>ANNS Lean</strong>　v0.88.0</div>
+<body><header><div><strong>ANNS Lean</strong>　v0.89.0</div>
 <a id="book" href="https://tkoike.com/lecture/komaba2026/?lang=en#notes">Lecture notes · ANNS v1.2</a>
 <div id="lang" role="group" aria-label="Language / 言語"><button id="en" lang="en">English</button><button id="ja" lang="ja">日本語</button></div></header>
 <main><aside><div id="counts"><label for="q" id="label"></label><small id="count" aria-live="polite"></small></div>
 <input type="search" id="q">
 <div id="filters"><select id="chapter"><option value=""></option><option value="I"></option><option value="II"></option><option value="III"></option><option value="IV">IV</option><option value="V">V</option><option value="A">Appendix</option><option value="supplement"></option><option value="Oka"></option></select>
 <select id="filter" aria-describedby="note"><option value=""></option><option value="proved"></option><option value="partial"></option><option value="definition"></option><option value="notes">Lecture reference</option></select></div>
-<div id="lecture-pages" hidden></div><p id="note"></p><p id="coverage"></p><nav id="results"></nav></aside>
+<div id="paper-examples" aria-live="polite" hidden></div><div id="lecture-pages" hidden></div><p id="note"></p><p id="coverage"></p><nav id="results"></nav></aside>
 <article id="detail"></article></main>
 <script type="application/json" id="data">@ROWS@</script><script>
 'use strict';
@@ -140,7 +150,7 @@ const norm=x=>x.normalize('NFKC').toLowerCase().trim().replace(/[‐‑‒–−
 const declText=declarations.map(([name,mod])=>norm(name+' '+modules[mod]));
 for(const r of rows)r.terms=norm([r.ja,r.en,r.title,r.scope,r.scopeJa||''].join(' '));
 const pdf='https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page=';
-const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.88.0/';
+const src='https://github.com/takayuki-koike-math/anns-lean/blob/v0.89.0/';
 function add(parent,tag,text,url){
  const e=document.createElement(tag);e.textContent=text;
  if(url){e.href=url;e.target='_blank';e.rel='noopener noreferrer'}
@@ -178,7 +188,7 @@ function language(next){
  $('label').textContent=tr('Number, topic or Lean name','番号・用語・Lean 宣言名');
  $('chapter').setAttribute('aria-label',tr('Chapter','章'));
  for(const opt of $('chapter').options)opt.textContent=opt.value==='A'?tr('Appendix','付録'):opt.value==='Oka'?'Oka':opt.value==='supplement'?tr('Supplement','補足'):opt.value?tr('Chapter '+opt.value,'第'+opt.value+'章'):tr('All chapters','全章');
- $('coverage').textContent=tr('Find Lean declarations for 730 entries in Chapters I and II, Chapter III §§1–2, selected results in III §3 and Chapters IV–V, and the end exercises. Search the Riemann surface supplement, 23 Oka entries, 147 further references and English keywords in the PDF.','第I・II章、第III章 §1・§2、各章末問題と第III章 §3・第IV・V章から選んだ項目を合わせ、730項目の Lean 宣言を検索できます。Riemann 面の補足、Oka の23項目、原典への案内147項目と英語本文の語も検索できます。');
+ $('coverage').textContent=tr('Find Lean declarations for 742 entries in Chapters I and II, Chapter III §§1–2, selected results in III §3 and Chapters IV–V, and the end exercises. Search the Riemann surface supplement, 23 Oka entries, 135 further references and English keywords in the PDF.','第I・II章、第III章 §1・§2、各章末問題と第III章 §3・第IV・V章から選んだ項目を合わせ、742項目の Lean 宣言を検索できます。Riemann 面の補足、Oka の23項目、原典への案内135項目と英語本文の語も検索できます。');
  add($('coverage'),'a',tr(' Chapter III formulas and passages',' 第III章の式と本文の補足表'),src+'docs/CHAPTER_III_SUPPLEMENT.md');
  $('filter').setAttribute('aria-label',tr('Formalization status','形式化の状況'));
  for(const opt of $('filter').options)opt.textContent=opt.value?label(opt.value):tr('All entries','すべて');
@@ -196,7 +206,7 @@ function language(next){
 function show(r,query){
  const d=$('detail');d.replaceChildren();
  if(!r){
-  if(!$('lecture-pages').hidden){
+  if(!$('paper-examples').hidden){add(d,'h1',tr('Companion repositories','論文の補足資料'));add(d,'p',tr('See the paper links in the search panel. These examples use a separate Lean environment.','検索欄にある論文のリンクから、用例とその実行環境をご覧ください。'));}else if(!$('lecture-pages').hidden){
    add(d,'h1',tr('Lecture notes','講義ノート'));
    add(d,'p',tr('No corresponding heading or Lean name. See the matching PDF pages.','番号・見出し・Lean 宣言の一致はありません。PDF の該当ページをご覧ください。'));
   }else add(d,'p',tr('No matches','該当項目がありません'));
@@ -326,13 +336,13 @@ function show(r,query){
   const snippet=[...new Set(loc.map(x=>'import '+modules[x[1]])),'',...note,...loc.map(x=>'#check '+x[0]+(retired.has(x[0])?tr(' -- [refuted premise]',' -- 反証済みの前提'):''))].join('\n');
   copy(tr('Copy Lean code','Lean コードをコピー'),snippet);
   const reference=r.chapter==='Oka'?'Oka 0.1135.0, '+r.en:r.chapter==='supplement'?r.en:'ANNS v1.2, '+r.id+', p. '+r.page;
-  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.88.0, '+reference+' · '+loc[0][0]+(retired.has(loc[0][0])?tr(' (refuted premise)','（反証済みの前提）'):['conditional','partial','external','notes'].includes(r.status)?' ('+label(r.status)+')':''));
+  copy(tr('Copy citation','引用例をコピー'),'Takayuki Koike, ANNS Lean v0.89.0, '+reference+' · '+loc[0][0]+(retired.has(loc[0][0])?tr(' (refuted premise)','（反証済みの前提）'):['conditional','partial','external','notes'].includes(r.status)?' ('+label(r.status)+')':''));
   add(block,'small','').id='status';$('status').setAttribute('aria-live','polite');
   add(block,'pre',snippet);add(block,'h2',tr('Source files','証明と定義'));
   for(const [name,mod,line] of loc)add(add(block,'div',retired.has(name)?tr('Refuted premise · ','反証済みの前提 · '):''),'a',name,src+modules[mod].replaceAll('.','/')+'.lean#L'+line);
  }
  match.oninput=render;limit.onchange=render;render();
- add(d,'p',tr('Headings summarize the topics. Source links open v0.88.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.88.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
+ add(d,'p',tr('Headings summarize the topics. Source links open v0.89.0. The citation uses the first declaration shown. Include the commit ID when citing a proof.','見出しは検索用の要約です。リンク先は v0.89.0 です。引用例には表示中の最初の宣言を使用します。引用時にはコミットIDも併記してください。'));
 }
 const topicNumbers=new Map([["łojasiewicz","iii.2.57"],["lojasiewicz","iii.2.57"],["łojasiewicz gradient inequality","iii.2.57"],["lojasiewicz gradient inequality","iii.2.57"],["gradient inequality","iii.2.57"],["勾配不等式","iii.2.57"],["fornæss-narasimhan","iii.2.88"],["fornaess-narasimhan","iii.2.88"],["fornæss narasimhan","iii.2.88"],["fornaess narasimhan","iii.2.88"],["fornæss","iii.2.88"],["fornaess","iii.2.88"],["正則円板判定","iii.2.88"],["円板判定","iii.2.88"],["holomorphic disk criterion","iii.2.88"],["disk criterion","iii.2.88"],["積分カレント","iii.2.96"],["integration current","iii.2.96"],["current of integration","iii.2.96"],["koebe","iii.2.176"],["koebe uniformization","iii.2.176"],["koebe uniformization theorem","iii.2.176"],["一意化","iii.2.176"],["一意化定理","iii.2.176"],["uniformization","iii.2.176"],["uniformization theorem","iii.2.176"],["universal covering","iii.2.178"],["普遍被覆","iii.2.178"],["integration currents","iii.2.96"],["currents of integration","iii.2.96"],["閉積分カレント","iii.2.96"],["divisor current","iii.2.98"],["divisor currents","iii.2.98"],["integration current of a divisor","iii.2.98"],["weil divisor current","iii.2.98"],["因子の積分カレント","iii.2.98"],["因子カレント","iii.2.98"],["weil 因子の積分カレント","iii.2.98"],["lelong-poincaré","iii.2.99"],["lelong-poincare","iii.2.99"],["poincaré-lelong","iii.2.99"],["poincare-lelong","iii.2.99"],["lelong poincaré","iii.2.99"],["lelong poincare","iii.2.99"],["poincaré lelong","iii.2.99"],["poincare lelong","iii.2.99"],["ルロン・ポアンカレ","iii.2.99"],["ルロン-ポアンカレ","iii.2.99"],["ポアンカレ・ルロン","iii.2.99"],["ポアンカレ-ルロン","iii.2.99"],["lelong-poincaré formula","iii.2.99"],["lelong-poincaré の公式","iii.2.99"],["lelong-poincaréの公式","iii.2.99"],["lelong-poincare formula","iii.2.99"],["lelong-poincare の公式","iii.2.99"],["lelong-poincareの公式","iii.2.99"],["poincaré-lelong formula","iii.2.99"],["poincaré-lelong の公式","iii.2.99"],["poincaré-lelongの公式","iii.2.99"],["poincare-lelong formula","iii.2.99"],["poincare-lelong の公式","iii.2.99"],["poincare-lelongの公式","iii.2.99"],["lelong poincaré formula","iii.2.99"],["lelong poincaré の公式","iii.2.99"],["lelong poincaréの公式","iii.2.99"],["lelong poincare formula","iii.2.99"],["lelong poincare の公式","iii.2.99"],["lelong poincareの公式","iii.2.99"],["poincaré lelong formula","iii.2.99"],["poincaré lelong の公式","iii.2.99"],["poincaré lelongの公式","iii.2.99"],["poincare lelong formula","iii.2.99"],["poincare lelong の公式","iii.2.99"],["poincare lelongの公式","iii.2.99"],["ルロン・ポアンカレ formula","iii.2.99"],["ルロン・ポアンカレ の公式","iii.2.99"],["ルロン・ポアンカレの公式","iii.2.99"],["ルロン-ポアンカレ formula","iii.2.99"],["ルロン-ポアンカレ の公式","iii.2.99"],["ルロン-ポアンカレの公式","iii.2.99"],["ポアンカレ・ルロン formula","iii.2.99"],["ポアンカレ・ルロン の公式","iii.2.99"],["ポアンカレ・ルロンの公式","iii.2.99"],["ポアンカレ-ルロン formula","iii.2.99"],["ポアンカレ-ルロン の公式","iii.2.99"],["ポアンカレ-ルロンの公式","iii.2.99"],["siu","iii.2.103"],["siu decomposition","iii.2.103"],["siu decomposition theorem","iii.2.103"],["siu 分解","iii.2.103"],["siu分解","iii.2.103"],["siu の分解","iii.2.103"],["siuの分解","iii.2.103"],["siu の分解定理","iii.2.103"],["siuの分解定理","iii.2.103"],["siu の上位集合","iii.2.103"],["first chern class of a divisor","iii.2.139"],["real first chern class of a divisor","iii.2.139"],["divisor class and current","iii.2.139"],["因子の第一 chern 類","iii.2.139"],["因子の第一chern類","iii.2.139"],["因子の実第一 chern 類","iii.2.139"],["因子の実第一chern類","iii.2.139"],["因子の第一チャーン類","iii.2.139"],["mittag-leffler","iii.2.179"],["mittag leffler","iii.2.179"],["mittag-leffler theorem","iii.2.179"],["mittag-leffler の定理","iii.2.179"],["mittag-lefflerの定理","iii.2.179"],["principalization","iii.2.71"],["principalisation","iii.2.71"],["local principalization","iii.2.71"],["principalization of ideals","iii.2.71"],["principalization on surfaces","iii.2.71"],["surface principalization","iii.2.71"],["surface principalisation","iii.2.71"],["principalization on a surface","iii.2.71"],["log resolution on surfaces","iii.2.71"],["surface log resolution","iii.2.71"],["log resolution","iii.2.71"],["主化","iii.2.71"],["局所主化","iii.2.71"],["曲面の主化","iii.2.71"],["曲面の主化定理","iii.2.71"],["曲面での主化","iii.2.71"],["曲面上の主化","iii.2.71"],["曲面上のイデアルの主化","iii.2.71"],["曲面の対数解消","iii.2.71"],["イデアルの主化","iii.2.71"],["対数解消","iii.2.71"],["resolution of singularities","iii.2.72"],["desingularization","iii.2.72"],["resolution of curves","iii.2.72"],["curve resolution","iii.2.72"],["resolution of singular curves","iii.2.72"],["resolution of reduced curves","iii.2.72"],["normalization tower","iii.2.72"],["normalization by blowups","iii.2.72"],["normalization of reduced curves","iii.2.72"],["resolution tower","iii.2.72"],["特異点解消","iii.2.72"],["特異点の解消","iii.2.72"],["曲線の解消","iii.2.72"],["被約曲線の解消","iii.2.72"],["曲線の特異点解消","iii.2.72"],["曲線の正規化","iii.2.72"],["被約曲線の正規化","iii.2.72"],["正規化の分解","iii.2.72"],["点ブローアップ","iii.2.72"],["解消塔","iii.2.72"],["restriction of currents","iii.2.100"],["restriction of positive currents","iii.2.100"],["pullback of currents","iii.2.100"],["pullback of positive currents","iii.2.100"],["restriction to a singular analytic subset","iii.2.100"],["induced volume","iii.2.100"],["induced volume on the regular locus","iii.2.100"],["local potentials","iii.2.100"],["カレントの制限","iii.2.100"],["カレントの引き戻し","iii.2.100"],["正閉カレントの制限","iii.2.100"],["正閉カレントの引き戻し","iii.2.100"],["特異集合への制限","iii.2.100"],["特異解析集合への制限","iii.2.100"],["誘導体積","iii.2.100"],["正則部分の誘導体積","iii.2.100"],["局所ポテンシャル","iii.2.100"],["ueda linearization","iv.8.13"],["ueda linearisation","iv.8.13"],["ueda linearization theorem","iv.8.13"],["ueda's linearization theorem","iv.8.13"],["ueda’s linearization theorem","iv.8.13"],["ueda-type linearization","iv.8.13"],["上田の線形化定理","iv.8.13"],["上田の線型化定理","iv.8.13"],["上田線形化定理","iv.8.13"],["上田線型化定理","iv.8.13"],["上田の線形化","iv.8.13"],["上田の線型化","iv.8.13"],["上田の無限型","iv.8.13"],["無限型","iv.8.13"],["infinite type","iv.8.13"],["ueda finite type","v.4.6"],["ueda finite-type theorem","v.4.6"],["ueda finite-type theorems","v.4.6"],["finite ueda type","v.4.6"],["finite type","v.4.6"],["上田の有限型","v.4.6"],["上田の有限型定理","v.4.6"],["有限上田型","v.4.6"],["有限型","v.4.6"],["上田の存在定理","v.4.6"],["上田の定数性定理","v.4.6"],["上田の増大度定理","v.4.6"],["上田の第1定理","v.4.6"],["上田の第2定理","v.4.6"],["spsh exhaustion","v.4.6"],["強多重劣調和関数の存在","v.4.6"],["多重劣調和関数の増大度","v.4.6"],["plurisubharmonic growth","v.4.6"],["psh growth","v.4.6"],["ueda constancy","v.4.6"],["ueda existence","v.4.6"],["ueda normalized","v.4.6"],["上田の正規化ポテンシャル","v.4.6"],["maximal contact","iii.2.71"],["maximum contact","iii.2.71"],["hypersurface of maximal contact","iii.2.71"],["maximal contact hypersurface","iii.2.71"],["最大接触","iii.2.71"],["最大接触超曲面","iii.2.71"],["giraud","iii.2.71"],["giraud’s lemma","iii.2.71"],["giraud's lemma","iii.2.71"],["giraud の補題","iii.2.71"],["giraudの補題","iii.2.71"],["ジローの補題","iii.2.71"],["admissible centre","iii.2.71"],["admissible center","iii.2.71"],["許容中心","iii.2.71"],["controlled transform","iii.2.71"],["制御変換","iii.2.71"]]);
 const suspensionPins=new Map();
@@ -346,6 +356,62 @@ function formulaNumber(){
  if(hit)return hit[1];
  const plain=norm($('q').value).match(/^(?:anns\s+)?(?:formula|equation|eq\.?|式)\s*(\d+)$/);
  return plain&&formulas[plain[1]]?plain[1]:null;
+}
+function matchingPapers(input,chapter,status){
+  const refs=[{"id":"singular","authors":"T. Koike","arxiv":"2612.09133","title":"Ueda-type linearization for singular curves","repo":"ueda-type-linearization-for-singular-curves","rev":"9e29e4172b6a2d298f1c430183e5362017d9cbe5","anns":"@ 261e275f","source":"UedaSupplement/Theorems.lean#L23-L39","main":"UedaSupplement.theorem_1_1","file":"docs/papers/singular/ReducedInfiniteType.lean","proof":"SingularCurveExample.definingFunctionOfOrders","ids":["IV.8.15"],"page":711,"chapters":["IV"],"ja":"被約曲線の正則な定義関数と IV.8.15","en":"A holomorphic defining function for a reduced curve · IV.8.15","noteJa":"法束が自明で上田の意味で無限型のコンパクト連結被約曲線を複素曲面内で考えます。論文の定理 1.1 から IV.8.15 の正則な定義関数を得る部分が従います。楕円ファイブレーションは扱いません。","noteEn":"Apply Theorem 1.1 to a compact connected reduced curve in a complex surface, assuming infinite Ueda type and trivial normal bundle. The example gives the holomorphic defining function in IV.8.15. It does not establish the elliptic fibration.","keys":["特異曲線","被約曲線","通常尖点","尖点曲線","特異曲線の線形化","定義関数","正則な定義関数","小池・上原","上田理論","上田","線形化","Koike Uehara","singular curves","singular curve","reduced curves","ordinary cusp","holomorphic defining function","Ueda theory","linearization","UedaSupplement","SingularCurveExample.definingFunction","SingularCurveExample.definingFunctionOfOrders","上田の無限型","Ueda infinite type"],"annsJa":"@ 261e275f（論文の固定版）","annsEn":"@ 261e275f (paper pin)"},{"id":"divisor","authors":"T. Koike & M. Takakura","arxiv":"2612.26812","title":"Pseudoconvexity and Pseudoconcavity of Divisor Neighborhoods and Ueda Theory","repo":"divisor-neighborhoods","rev":"a7fd736c3e1c14cc0ebc7c4c16f15d41d85a5a1a","anns":"v0.89.0","source":"Bridges/FiniteGrowth.lean#L139-L155","main":"DivisorNeighborhoods.VersionSeven.theorem_1_3_2_normal","file":"docs/papers/divisor/FiniteGrowthExample.lean","proof":"DivisorNeighborhoods.VersionSeven.Examples.finiteGrowthThreshold","ids":["V.4.6"],"page":746,"chapters":["V"],"ja":"有限上田型と増大指数の下限 · V.4.6 の応用","en":"Finite Ueda type and the growth threshold · An application of V.4.6","noteJa":"複素曲面内の滑らかなコンパクト連結曲線で、法束がユニタリ平坦、Kähler 近傍をもち、上田型が有限の m とします。論文の定理 1.3 (2) により、曲線を除いた近傍で滑らかかつ狭義多重劣調和で、曲線に近づくと +∞ に発散する関数の増大指数の下限は m です。","noteEn":"Let a smooth compact connected curve in a complex surface have a Kähler neighborhood, unitary flat normal bundle and finite Ueda type m. Theorem 1.3 (2) gives m as the infimum of growth exponents of smooth strictly plurisubharmonic functions on a punctured neighborhood tending to +∞ along the curve.","keys":["有限型","有限上田型","上田の有限型","上田理論","上田","増大度","増大度の下限","増大指数","狭義多重劣調和","強多重劣調和","因子の近傍","小池髙倉","髙倉","Koike–Takakura","Takakura","finite type","finite Ueda type","Ueda theory","growth exponent","growth threshold","divisor neighborhoods","finiteGrowthThreshold","theorem_1_3_2_normal"]},{"id":"nine","authors":"T. Koike & M. Takakura","arxiv":"2612.34962","title":"Ueda-type linearization of global complete intersections in compact Kähler manifolds","repo":"ueda-global-complete-intersections","rev":"385ebde59ad3ff9e07451fd3d161b7154105a7a5","anns":"v0.89.0 / @ db020a5a","source":"lean/DPApplication.lean#L62-L74","main":"KT3.CI.DP.Flag.metric_of_flag","file":"docs/papers/nine/NinePoint.lean","proof":"ANNSExamples.Nine.nine_point_semipositive","ids":["V.6.3"],"page":770,"chapters":["V"],"ja":"平面三次曲線に沿う9点ブローアップ · 第V章 §6.3","en":"Nine blowups along a smooth plane cubic · Chapter V §6.3","noteJa":"任意の滑らかな平面三次曲線から出発し、各段階でその時点の曲線上の任意の点を中心にブローアップし、狭義変換をとります。無限近点も許し、9回目の曲面の反標準束が半正値であることを小池・髙倉の Lean を使って示します。","noteEn":"Start with any smooth plane cubic. At each step blow up an arbitrary point on the current curve and take its strict transform. After nine steps, allowing infinitely near points, the Koike–Takakura code gives semipositivity of the anticanonical bundle.","original":"Chen–Filip–Sun–Tosatti–Zhang · Corollary 1.2","originalUrl":"https://arxiv.org/pdf/2609.26716v1#page=2","keys":["9点","九点","9点爆発","九点爆発","9点ブローアップ","九点ブローアップ","9点吹き上げ","9点の爆発","9回のブローアップ","平面三次曲線","三次曲線","反標準束","反標準線束","無限近点","半正値性","半正値","ブローアップ","P^2","P^2の9点爆発","P²の9点ブローアップ","射影平面","p.752","CFSTZ","Chen Filip Sun Tosatti Zhang","Chen","Filip","Tosatti","Zhang","2609.26716","小池髙倉","髙倉","Koike–Takakura","Takakura","complete intersections","nine points","9 points","nine point blowup","nine blowups","infinitely near","plane cubic","anticanonical","anti-canonical bundle","semipositivity","nine_point_semipositive","9点のブローアップ","九点のブローアップ","九点の爆発","9点の吹き上げ","9点吹上げ","九点吹上げ","吹き上げ","9点ブロウアップ","9点ブロウ・アップ","九点ブロウアップ","P2を9点","nine blow-ups","nine-point blow-up","9-point blowup","anticanonical bundle","smooth cubic","Blow-up of P2","V §6.3","§6.3","9回の爆発","射影平面の9点","nine points on a cubic","9 points on a cubic","9点での爆発"],"annsJa":"論文の固定版 @ db020a5a、v0.89.0 でも検査済み","annsEn":"@ db020a5a (paper pin), also checked with v0.89.0"}];
+  const fold=x=>x.normalize("NFKC").toLowerCase().replace(/髙/g,"高")
+    .replace(/[\\\s　・:：.,，。、()（）[\]{}'"’_\-−–—$^/]/g,"");
+  const original=input.normalize("NFKC").toLowerCase().trim().replace(/^anns\s*/,"");
+  if (!original || status || /(?:question|problem|conjecture|remark|未解決|予想|問題)/i.test(original)) return [];
+  const key=fold(original);
+  if (!key || /^(?:i{1,3}|iv|v|a)\s*[.\-]\s*\d/.test(original) &&
+      !refs.some(p=>p.ids.some(id=>id.toLowerCase()===original))) return [];
+  const all=["論文","関連論文","外部論文","論文のlean","paper","papers","paperexamples","publications","supplements","小池","koike","takayukikoike"];
+  return refs.filter(p=>{
+    if (chapter && !p.chapters.includes(chapter)) return false;
+    if (p.ids.some(id=>id.toLowerCase()===original)) return true;
+    if (all.includes(key)) return true;
+    return [p.arxiv,"arxiv"+p.arxiv,p.repo,p.title,p.main,...p.keys].some(k=>{
+      const v=fold(k);
+      return v===key || (key.length>=4 && v.includes(key)) ||
+        (v.length>=3 && key.includes(v) && !/^\d+$/.test(v));
+    });
+  });
+}
+function showPaperMatches(value,chapter,status,isJa){
+  const box=document.getElementById("paper-examples");
+  const rows=matchingPapers(value,chapter,status);
+  box.replaceChildren();
+  box.hidden=!rows.length;
+  if (!rows.length) return 0;
+  function el(parent,tag,txt,url){
+    const e=document.createElement(tag);
+    if (txt) e.textContent=txt;
+    if (url) {e.href=url;e.target="_blank";e.rel="noopener noreferrer";}
+    parent.append(e);
+    return e;
+  }
+  const tr=(ja,en)=>isJa?ja:en;
+  el(box,"strong",tr("論文側の Lean を併用","Lean examples using companion repositories"));
+  el(box,"p",tr("各論文のリポジトリと、用例ごとに指定した版の ANNS を組み合わせて使います。ANNS 単独の収録件数には含みません。","Each example uses the paper’s code with the version of ANNS indicated below. They are listed separately from the ANNS catalog."));
+  for(const d of rows){
+    const item=el(box,"section");
+    const line=el(item,"p");
+    el(line,"b",tr(d.ja,d.en));
+    el(item,"p",tr(d.noteJa,d.noteEn));
+    if(d.original) el(el(item,"p"),"a",tr("原典 · ","Source · ")+d.original,d.originalUrl);
+    const paper=el(item,"p");
+    el(paper,"span",tr("用例で使用した Lean 補助資料 · ","Lean supplement used here · "));
+    el(paper,"a",d.authors+" · arXiv:"+d.arxiv,"https://arxiv.org/abs/"+d.arxiv).title=d.title;
+    const host="https://github.com/takayuki-koike-math/";
+    const links=el(item,"div");
+    el(links,"a",tr("使い方と仮定","Usage and hypotheses"),host+"anns-lean/blob/v0.89.0/docs/PAPER_EXAMPLES"+tr(".ja","")+".md#"+d.id);
+    el(links,"a",tr("用例","Example"),host+"anns-lean/blob/v0.89.0/"+d.file);
+    el(links,"a",tr("論文の Lean","Paper’s Lean source"),host+d.repo+"/blob/"+d.rev+"/"+d.source).title=d.main;
+    if(d.page)el(links,"a",tr("講義ノート p.","Notes p.")+(d.page-18),"https://tkoike.com/lecture/komaba2026/ANNS_v1_2.pdf#page="+d.page);
+    el(item,"small",d.repo+" @ "+d.rev.slice(0,8)+tr(" · 用例の参照先 ANNS "," · Example dependency ANNS ")+(tr(d.annsJa,d.annsEn)||d.anns));
+  }
+  return rows.length;
 }
 function search(){
  const number=formulaNumber();
@@ -369,6 +435,7 @@ function search(){
  }
  const pages=lecturePages(bookIndex,term,chapter,filter);
  pageLinks($('lecture-pages'),pages,lang==='ja',!hits.length,pdf);
+ showPaperMatches(term,chapter,filter,lang==='ja');
  const list=$('results');list.replaceChildren();$('count').textContent=hits.length+' / '+rows.length;
  for(const r of hits){
   const b=add(list,'button','');b.dataset.key=r.id;
